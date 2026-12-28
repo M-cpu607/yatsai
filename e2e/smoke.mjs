@@ -118,8 +118,23 @@ await bouton('Filtres', 800, false);
 {
   const annonce = await page.locator('button', { hasText: /^Voir / }).last().textContent().catch(() => '');
   ok('Filtres : le bouton annonce le résultat', /^Voir \d+/.test(annonce || ''), annonce || '(absent)');
+  // « À partir de National » + sans club se cumulent ; l'un puis l'autre.
+  await page.locator('button', { hasText: /^Voir / }).last().evaluate(e => e.click());
+  await page.fill('textarea', '');
+  await bouton('Filtres', 800, false);
+  await page.getByRole('button', { name: 'Régional', exact: true }).evaluate(e => e.click());
+  await page.waitForTimeout(1200);
+  const seuil = await page.locator('main, body').first().innerText();
+  await page.getByRole('button', { name: 'Sans club', exact: true }).evaluate(e => e.click());
+  await page.waitForTimeout(1200);
   await page.locator('button', { hasText: /^Voir / }).last().evaluate(e => e.click());
   await page.waitForTimeout(500);
+  const cumul = await texte();
+  ok('Niveau « à partir de Régional » : National et Pro compris, Loisir exclu',
+     seuil.includes('Karim Benzaoui') && seuil.includes('Sékou Traoré') && !seuil.includes('Yanis Haddad'));
+  ok('« Sans club » se cumule avec le niveau',
+     cumul.includes('Lucas Mendes') && !cumul.includes('Enzo Garnier') && !cumul.includes('Karim Benzaoui')
+     && cumul.includes('À partir de Régional'));
 }
 
 // ── 6. Publier : trois étapes ──

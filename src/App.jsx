@@ -9,13 +9,13 @@ import {
   Mail, Edit3, Save, Loader2, Send, SlidersHorizontal,
   Eye, Flag, MoreVertical, AlertTriangle,
   Mic, MicOff, Bell, Video, Users, Settings, Lock,
-  Folder, FolderOpen, Upload, FileCheck2,
+  Folder, FolderOpen, 
   Calendar,
   // Remplacent les emoji des pastilles : un emoji change de dessin, de
   // couleur et de taille selon l'appareil, et aucun n'est alignable avec
   // le texte. Ceux-ci sont monochromes et suivent la couleur du libellé.
-  Trophy, Target, CircleSlash,
-  Hourglass, CircleCheck, CircleX, Ban, Tag, FileText, Shield,
+  Trophy, Target, 
+  Hourglass, CircleX, Ban, Tag, FileText, Shield, ChevronRight,
 } from 'lucide-react';
 import { supabase } from './supabase';
 import { suivre, couleurs } from './suivi';
@@ -23,6 +23,9 @@ import { C } from './theme';
 import { Halo, Logo } from './Halo';
 import Accueil from './Accueil';
 import { comprendreRecherche } from './comprendreRecherche';
+import { exigePreuve, niveauVisible, centreFormationVisible, niveauxAPartirDe, libelleAPartirDe,
+  lireCriteres, ecrireCriteres, libellesCriteres } from './niveaux';
+import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
 import { EcranConditions } from './EcranConditions';
@@ -148,7 +151,7 @@ const COLONNES_PROFIL_PUBLIC = [
   'id', 'username', 'full_name', 'age', 'sport', 'position', 'position_id',
   'club', 'bio', 'avatar_url', 'banner_url', 'is_recruiter', 'organization',
   'verified', 'created_at', 'city', 'region', 'country', 'gender',
-  'nationality', 'level', 'has_club', 'recruiting_gender', 'recruiting_levels',
+  'nationality', 'level', 'has_club', 'centre_formation', 'recruiting_gender', 'recruiting_levels',
   'recruiting_age_min', 'recruiting_age_max', 'is_private', 'hide_age',
   'hide_location', 'messaging_pref', 'social_links', 'level_proof_status',
   'role', 'season_start_month', 'followers_count', 'following_count',
@@ -296,19 +299,6 @@ function PermissionsOnboarding({ onDone }) {
 // « Nage libre »). Les deux copies étaient par ailleurs mortes — plus
 // personne ne les lisait. La table `positions` fait désormais foi ;
 // voir `src/referentiels.js`.
-
-// Niveaux qui nécessitent une preuve avant affichage sur le profil
-const LEVELS_REQUIRING_PROOF = ['young_pro', 'senior_pro'];
-function levelRequiresProof(level) {
-  return LEVELS_REQUIRING_PROOF.includes(level);
-}
-// Le niveau est affichable si soit il ne nécessite pas de preuve,
-// soit la preuve est approuvée.
-function isLevelDisplayable(profile) {
-  if (!profile?.level) return false;
-  if (!levelRequiresProof(profile.level)) return true;
-  return profile.level_proof_status === 'approved';
-}
 
 
 
@@ -2635,7 +2625,7 @@ function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) 
   const age = profile.hide_age ? null : (computeAge(profile.birthdate) ?? profile.age);
   const l1 = profile.is_recruiter ? ['Recruteur', profile.organization]
     : [posteLisible(profile), age ? `${age} ans` : null];
-  const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club, lieuCourt(profile)?.split(',')[0]];
+  const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club || (profile.has_club === false && 'Sans club'), lieuCourt(profile)?.split(',')[0]];
   const ligne = (parts) => parts.filter(Boolean).join(' · ');
   return (
     <li className="flex items-center gap-1 fade-in">
@@ -2671,7 +2661,7 @@ const EXEMPLES_RECHERCHE = [
   'Une gardienne à Rennes',
   'Un meneur de basket',
 ];
-const FILTRES_VIDES = { sport: null, positionId: null, levels: [], ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
+const FILTRES_VIDES = { sport: null, positionId: null, niveauMin: null, sansClub: false, centreFormation: false, ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
 const TAILLE_PAGE_PROFILS = 20;
 
 function SearchView({ currentUserId, onSelectProfile, athletesOnly,
@@ -2726,7 +2716,9 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
           p_region: null,
           p_city: criteres.city || null,
           p_nationality: null,
-          p_levels: criteres.levels.length ? criteres.levels : null,
+          p_levels: niveauxAPartirDe(criteres.niveauMin),
+          p_sans_club: criteres.sansClub,
+          p_centre_formation: criteres.centreFormation,
           p_position_id: poste || null,
           // Le recruteur ne cherche que des athlètes ; les autres trouvent
           // aussi les recruteurs, sauf quand leur phrase décrit un joueur.
@@ -2756,7 +2748,6 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
 
   const maj = (champs) => setFilters(f => ({ ...f, ...champs }));
   const resetFilters = () => setFilters(FILTRES_VIDES);
-  const toggleLevel = (id) => maj({ levels: filters.levels.includes(id) ? filters.levels.filter(l => l !== id) : [...filters.levels, id] });
 
   // Filtres du panneau, retirables d'un geste. Ceux que la phrase remplace
   // n'apparaissent pas deux fois.
@@ -2765,7 +2756,9 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
   if (sp && !lu.filtres.sport) pastilles.push({ cle: 'sport', texte: sp.label, retirer: () => maj({ sport: null, positionId: null }) });
   const poste = postesDuSport.find(o => o.id === posteFiltre);
   if (poste && !lu.filtres.positionIds) pastilles.push({ cle: 'poste', texte: poste.label, retirer: () => maj({ positionId: null }) });
-  if (!lu.filtres.levels) for (const lv of filters.levels) pastilles.push({ cle: `niveau-${lv}`, texte: LEVEL_LABELS[lv]?.label || lv, retirer: () => toggleLevel(lv) });
+  if (filters.niveauMin && !lu.filtres.niveauMin) pastilles.push({ cle: 'niveau', texte: libelleAPartirDe(filters.niveauMin), retirer: () => maj({ niveauMin: null }) });
+  if (filters.sansClub && !lu.filtres.sansClub) pastilles.push({ cle: 'sans-club', texte: 'Sans club', retirer: () => maj({ sansClub: false }) });
+  if (filters.centreFormation && !lu.filtres.centreFormation) pastilles.push({ cle: 'centre', texte: 'En centre de formation', retirer: () => maj({ centreFormation: false }) });
   if (lu.filtres.ageMin == null && (filters.ageMin !== FILTRES_VIDES.ageMin || filters.ageMax !== FILTRES_VIDES.ageMax)) {
     pastilles.push({ cle: 'age', texte: `${filters.ageMin} à ${filters.ageMax} ans`, retirer: () => maj({ ageMin: FILTRES_VIDES.ageMin, ageMax: FILTRES_VIDES.ageMax }) });
   }
@@ -2945,17 +2938,8 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
                 </div>
               </div>
 
-              <div>
-                <LibelleChamp>Niveau</LibelleChamp>
-                <div className="flex flex-wrap gap-2">
-                  {Object.entries(LEVEL_LABELS).map(([id, lv]) => (
-                    <button key={id} aria-pressed={filters.levels.includes(id)} onClick={() => toggleLevel(id)}
-                      className="h-11 px-4 rounded-full text-sm font-semibold" style={styleChoix(filters.levels.includes(id))}>
-                      {lv.label}
-                    </button>
-                  ))}
-                </div>
-              </div>
+              <ChoixNiveauRecherche niveauMin={filters.niveauMin} sansClub={filters.sansClub}
+                centreFormation={filters.centreFormation} onChange={maj} />
 
               <div className="grid grid-cols-2 gap-3">
                 {[{ libelle: 'Ville', champ: 'city', exemple: 'Rennes' }, { libelle: 'Pays', champ: 'country', exemple: 'France' }].map(ch => (
@@ -5043,20 +5027,6 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
   );
 }
 
-// ─── Labels niveau ────────────────────────────────────────────────
-// Couleurs travaillées pour un rendu chaleureux (palette pastel + accents),
-// pas le look "console / code" que donnait l'ancienne version mono.
-const LEVEL_LABELS = {
-  amateur:         { label: 'Amateur' },
-  young_pro:       { label: 'Jeune pro' },
-  senior_amateur:  { label: 'Amateur senior' },
-  senior_semi_pro: { label: 'Semi-pro' },
-  senior_pro:      { label: 'Pro' },
-  no_club:         { label: 'Sans club' },
-};
-
-
-
 // ─── Labels type vidéo ────────────────────────────────────────────
 const VIDEO_TYPE_LABELS = {
   match:    { label: 'Match' },
@@ -7109,7 +7079,9 @@ const styleCarteChoix = (actif) => ({
   border: `1.5px solid ${actif ? C.text : C.border}`,
 });
 
-function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
+function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur }) {
+  const niveauRef = useRef(null);
+  useEffect(() => { if (ouvrirSur === 'niveau') niveauRef.current?.scrollIntoView({ block: 'start' }); }, [ouvrirSur]);
   // Rôle réel (3 valeurs) pour adapter les champs affichés
   const editorRole = getUserRole(userProfile);
   const isObserverEditor = editorRole === 'observer';
@@ -7154,14 +7126,18 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
     userProfile?.has_club === true ? true : userProfile?.has_club === false ? false : null
   );
   const [level, setLevel] = useState(userProfile?.level || '');
-  // Preuve de niveau (pour young_pro / senior_pro)
+  const [centreFormation, setCentreFormation] = useState(!!userProfile?.centre_formation);
+  // Justificatif, pour « Pro » et « centre de formation » seulement.
   const [levelProofFile, setLevelProofFile] = useState(null);
   const initialProofStatus = userProfile?.level_proof_status || 'none';
-  const initialLevel = userProfile?.level || '';
-  const proofInputRef = useRef(null);
+  const preuveExigee = exigePreuve({ level, centre_formation: centreFormation });
+  // Ce que la preuve déjà envoyée ne couvre pas. La base applique la même
+  // règle (profiles_niveau_et_preuve).
+  const affirmeDuNeuf = (level === 'pro' && userProfile?.level !== 'pro')
+    || (centreFormation && !userProfile?.centre_formation);
   // Recruteur — critères de recrutement
   const [recruitingGender, setRecruitingGender] = useState(userProfile?.recruiting_gender || 'all');
-  const [recruitingLevels, setRecruitingLevels] = useState(userProfile?.recruiting_levels || []);
+  const [criteresNiveau, setCriteresNiveau] = useState(() => lireCriteres(userProfile?.recruiting_levels));
   const [recruitingAgeMin, setRecruitingAgeMin] = useState(userProfile?.recruiting_age_min ?? '');
   const [recruitingAgeMax, setRecruitingAgeMax] = useState(userProfile?.recruiting_age_max ?? '');
   const [avatarUrl, setAvatarUrl] = useState(userProfile?.avatar_url || null);
@@ -7231,14 +7207,10 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
     if (!isRecruiter) {
       // genre et nationalité non modifiables (définis à l'inscription)
       updates.has_club = hasClubLocal === true ? true : hasClubLocal === false ? false : null;
-      // Cohérence : si pas en club -> level=no_club, sinon le niveau choisi
       updates.club = (hasClubLocal === true && club.trim()) ? club.trim() : null;
-      // Le niveau est conservé tel que choisi par l'athlète, qu'il soit en club ou non.
       updates.level = level || null;
-      // ─── Gestion preuve niveau ───
-      const newNeedsProof = levelRequiresProof(level);
-      if (!newNeedsProof) {
-        // Niveau qui ne nécessite pas de preuve → statut neutralisé
+      updates.centre_formation = centreFormation;
+      if (!preuveExigee) {
         updates.level_proof_status = 'none';
       } else if (levelProofFile) {
         // Nouvelle preuve fournie → on l'uploade et on passe en pending
@@ -7261,9 +7233,8 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
           setSaving(false);
           return;
         }
-      } else if (level !== initialLevel) {
-        // L'athlète a changé pour un niveau exigeant une preuve sans en fournir une
-        setError(`Joins une preuve pour le niveau ${LEVEL_LABELS[level]?.label || level}.`);
+      } else if (affirmeDuNeuf) {
+        setError(`Joins une preuve pour « ${level === 'pro' ? 'Pro' : 'centre de formation'} ».`);
         setSaving(false);
         return;
       }
@@ -7271,7 +7242,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
     } else {
       // Recruteur : critères de recrutement (genre/nationalité non modifiables)
       updates.recruiting_gender = recruitingGender || null;
-      updates.recruiting_levels = recruitingLevels || [];
+      updates.recruiting_levels = ecrireCriteres(criteresNiveau);
       updates.recruiting_age_min = recruitingAgeMin === '' ? null : Number(recruitingAgeMin);
       updates.recruiting_age_max = recruitingAgeMax === '' ? null : Number(recruitingAgeMax);
     }
@@ -7480,36 +7451,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 </div>
               </div>
 
-              <div>
-                <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  Niveaux
-                  <span className="font-normal ml-1.5" style={{ color: C.textMute }}>plusieurs possibles</span>
-                </label>
-                <div className="flex flex-wrap gap-1.5">
-                  {[
-                    { id: 'amateur',         label: 'Amateur' },
-                    { id: 'young_pro',       label: 'Jeune pro' },
-                    { id: 'senior_amateur',  label: 'Amateur senior' },
-                    { id: 'senior_semi_pro', label: 'Semi-pro' },
-                    { id: 'senior_pro',      label: 'Pro' },
-                    { id: 'no_club',         label: 'Sans club' },
-                  ].map(lv => {
-                    const active = recruitingLevels.includes(lv.id);
-                    return (
-                      <button key={lv.id} type="button"
-                        onClick={() => setRecruitingLevels(prev =>
-                          active ? prev.filter(x => x !== lv.id) : [...prev, lv.id]
-                        )}
-                        aria-pressed={active}
-                        className="px-3 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1"
-                        style={styleChoix(active)}>
-                        {active && <CircleCheck size={12} strokeWidth={2.6} />}
-                        {lv.label}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
+              <ChoixNiveauRecherche {...criteresNiveau} onChange={(c) => setCriteresNiveau(p => ({ ...p, ...c }))} />
 
               <div>
                 <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
@@ -7552,7 +7494,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                     style={styleChoix(hasClubLocal === true)}>
                     Oui
                   </button>
-                  <button type="button" onClick={() => { setHasClubLocal(false); setClub(''); setLevel(''); }}
+                  <button type="button" onClick={() => { setHasClubLocal(false); setClub(''); }}
                     className="py-2.5 rounded-xl text-xs font-semibold"
                     aria-pressed={hasClubLocal === false}
                     style={styleChoix(hasClubLocal === false)}>
@@ -7574,118 +7516,19 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 </div>
               )}
 
-              {/* Si pas en club : badge "Sans club" */}
-              {hasClubLocal === false && (
-                <div className="rounded-xl px-3 py-2.5 flex items-start gap-2"
-                  style={{ backgroundColor: C.surface }}>
-                  <CircleSlash size={15} strokeWidth={2.2} className="flex-shrink-0 mt-0.5" style={{ color: C.textDim }} />
-                  <p className="text-[11px]" style={{ color: C.textDim }}>
-                    Tu seras affiché comme <strong style={{ color: C.text }}>« sans club »</strong>.
-                    Indique quand même ton niveau ci-dessous — les recruteurs peuvent te repérer pour te proposer une structure adaptée.
-                  </p>
-                </div>
-              )}
+              <div ref={niveauRef}>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
+                  {hasClubLocal === false ? 'Quel est le dernier championnat où tu as joué ?' : 'Dans quel championnat joues-tu ?'}
+                </label>
+                <ChoixNiveau level={level} centreFormation={centreFormation}
+                  onLevel={setLevel} onCentreFormation={setCentreFormation} />
+              </div>
 
-              {/* NIVEAU — toujours visible (avec ou sans club) */}
-              {hasClubLocal !== null && (
+              {preuveExigee && (
                 <div>
-                  <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Niveau</label>
-                  <div className="flex flex-col gap-1.5">
-                    {[
-                      { id: 'amateur',         label: 'Amateur',         desc: 'Joueur de loisir' },
-                      { id: 'young_pro',       label: 'Jeune pro',       desc: 'Espoir / centre de formation' },
-                      { id: 'senior_amateur',  label: 'Senior Amateur',  desc: 'Adulte non rémunéré' },
-                      { id: 'senior_semi_pro', label: 'Senior Semi-Pro', desc: 'Compensé sans contrat' },
-                      { id: 'senior_pro',      label: 'Senior Pro',      desc: 'Contrat professionnel' },
-                    ].map(lv => {
-                      const active = level === lv.id;
-                      const IconeNiveau = LEVEL_LABELS[lv.id]?.Icon;
-                      return (
-                        <button key={lv.id} type="button"
-                          onClick={() => { setLevel(lv.id); if (!levelRequiresProof(lv.id)) setLevelProofFile(null); }}
-                          aria-pressed={active}
-                          className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-left text-sm"
-                          style={styleCarteChoix(active)}>
-                          {IconeNiveau && <IconeNiveau size={15} strokeWidth={2.2} style={{ color: C.textDim }} />}
-                          <div className="flex-1 min-w-0">
-                            <div className="font-bold">{lv.label}</div>
-                            <div className="text-[11px]" style={{ color: C.textMute }}>{lv.desc}</div>
-                          </div>
-                          {active && <CircleCheck size={16} strokeWidth={2.4} style={{ color: C.text }} />}
-                          {levelRequiresProof(lv.id) && (
-                            <span className="text-[11px] px-1.5 py-0.5 rounded font-bold"
-                              style={{ backgroundColor: C.surface2, color: C.textDim }}>
-                              Preuve
-                            </span>
-                          )}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-
-              {/* PREUVE DE NIVEAU — affichée pour young_pro / senior_pro */}
-              {levelRequiresProof(level) && (
-                <div>
-                  <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-                    Preuve de niveau
-                  </label>
-                  {/* État actuel si on avait déjà un proof identique */}
-                  {!levelProofFile && level === initialLevel && initialProofStatus !== 'none' && (
-                    <div className="rounded-xl p-3 mb-2 flex items-center gap-2.5"
-                      style={{ backgroundColor: C.surface }}>
-                      <FileCheck2 size={16}
-                        style={{ color: initialProofStatus === 'approved' ? C.green : C.gold, flexShrink: 0 }} />
-                      <div className="flex-1 min-w-0 text-xs" style={{ color: C.text }}>
-                        {initialProofStatus === 'approved' && 'Preuve validée'}
-                        {initialProofStatus === 'pending' && 'Preuve en cours de vérification…'}
-                        {initialProofStatus === 'rejected' && 'Preuve refusée — joins-en une nouvelle.'}
-                      </div>
-                    </div>
-                  )}
-                  <p className="text-[11px] mb-2" style={{ color: C.textMute }}>
-                    Pour afficher ce niveau, joins un document qui le justifie
-                    (contrat, licence, attestation du club…). PDF ou image (max 10 Mo).
-                  </p>
-                  <input ref={proofInputRef} type="file"
-                    accept="image/jpeg,image/png,image/webp,application/pdf"
-                    className="hidden"
-                    onChange={(e) => {
-                      const f = e.target.files?.[0];
-                      if (!f) return;
-                      if (f.size > 10 * 1024 * 1024) {
-                        setError('Le fichier dépasse 10 Mo.');
-                        return;
-                      }
-                      setError('');
-                      setLevelProofFile(f);
-                    }} />
-                  {!levelProofFile ? (
-                    <button type="button" onClick={() => proofInputRef.current?.click()}
-                      className="w-full py-2.5 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold"
-                      style={{ backgroundColor: C.surface, color: C.textDim, border: `1.5px dashed ${C.borderGold}` }}>
-                      <Upload size={14} />
-                      {initialProofStatus === 'none' ? 'Joindre la preuve' : 'Remplacer la preuve'}
-                    </button>
-                  ) : (
-                    <div className="rounded-xl p-3 flex items-center gap-2.5"
-                      style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                      <FileCheck2 size={16} style={{ color: C.textDim, flexShrink: 0 }} />
-                      <div className="flex-1 min-w-0">
-                        <div className="text-xs font-bold truncate" style={{ color: C.text }}>{levelProofFile.name}</div>
-                        <div className="text-[11px]" style={{ color: C.textDim }}>
-                          {(levelProofFile.size / 1024 / 1024).toFixed(2)} Mo · En attente après enregistrement
-                        </div>
-                      </div>
-                      <button type="button"
-                        onClick={() => { setLevelProofFile(null); if (proofInputRef.current) proofInputRef.current.value = ''; }}
-                        className="px-2 py-1 rounded text-[11px] font-bold"
-                        style={{ color: C.red, border: `1px solid ${C.red}` }}>
-                        Retirer
-                      </button>
-                    </div>
-                  )}
+                  <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>Preuve</label>
+                  <PreuveNiveau fichier={levelProofFile} onFichier={setLevelProofFile} onErreur={setError}
+                    statut={affirmeDuNeuf ? 'none' : initialProofStatus} />
                 </div>
               )}
               </>)}
@@ -7737,15 +7580,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
             <AccountSecuritySection />
           </div>
 
-          {error && (
-            <div className="px-3 py-2 rounded-lg text-xs"
-              style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
-              {error}
-            </div>
-          )}
         </div>
 
         <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
+          {/* À côté du bouton : en bas du formulaire, on ne le voyait pas. */}
+          {error && <p role="alert" className="text-sm font-semibold mb-3 text-center" style={{ color: C.red }}>{error}</p>}
           <button onClick={handleSave} disabled={saving}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{
@@ -7998,11 +7837,14 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
   const sport = athlete ? SPORTS.find(s => s.id === profile.sport) : null;
   const age = (vuParSoi || !profile.hide_age) ? (computeAge(profile.birthdate) ?? profile.age) : null;
   const lieu = lieuCourt(profile, { ignorerMasquage: vuParSoi });
-  // Un athlète se lit comme une fiche : trois faits, en grand.
+  // Un athlète se lit comme une fiche : trois faits, en grand. Le niveau dit
+  // toujours s'il est vérifié ou seulement déclaré.
+  const niveau = athlete ? niveauVisible(profile) : null;
+  const sansClub = athlete && !profile.club && profile.has_club === false;
   const faits = athlete ? [
     [age ? `${age}` : null, 'ans'],
     [profile.position || sport?.label, profile.position ? sport?.label : 'sport'],
-    [isLevelDisplayable(profile) ? LEVEL_LABELS[profile.level]?.label : null, 'niveau'],
+    [niveau?.label, niveau?.verifie ? 'niveau vérifié' : 'niveau déclaré'],
   ].filter(([v]) => v) : [];
   return (
     <div className="px-5 mt-5 fade-in">
@@ -8011,7 +7853,7 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
         {profile.verified && <BadgeCheck aria-label="Vérifié" size={24} fill={C.gold} stroke={C.bg} strokeWidth={2.3} className="flex-shrink-0 mt-1" />}
       </div>
 
-      <LigneIdentite parts={athlete ? [profile.club, lieu]
+      <LigneIdentite parts={athlete ? [sansClub ? 'Sans club' : profile.club, lieu]
         : recruteur ? ['Recruteur', profile.organization, lieu] : [lieu]} />
 
       {faits.length > 0 && (
@@ -8024,7 +7866,10 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
           ))}
         </dl>
       )}
-      {extraPastilles && <div className="flex flex-wrap gap-2 mt-4 empty:hidden">{extraPastilles}</div>}
+      <div className="flex flex-wrap gap-2 mt-4 empty:hidden">
+        {athlete && centreFormationVisible(profile) && <PastilleProfil>Centre de formation vérifié</PastilleProfil>}
+        {extraPastilles}
+      </div>
     </div>
   );
 }
@@ -8047,13 +7892,13 @@ function trancheAge(min, max) {
 function CarteCriteres({ profile }) {
   const genre = GENRES_RECHERCHES[profile?.recruiting_gender] || null;
   const age = trancheAge(profile?.recruiting_age_min, profile?.recruiting_age_max);
-  const niveaux = (profile?.recruiting_levels || []).map(lv => LEVEL_LABELS[lv]?.label).filter(Boolean);
+  const niveaux = libellesCriteres(profile?.recruiting_levels);
   if (!genre && !age && niveaux.length === 0) return null;
   return (
     <div className="rounded-2xl px-5 py-4 mb-4" style={{ backgroundColor: C.surface }}>
       <div className="text-[13px] font-semibold" style={{ color: C.textDim }}>Recherche</div>
       <div className="text-[17px] font-semibold mt-1 leading-snug" style={{ color: C.text }}>
-        {[genre, age, niveaux.join(', ')].filter(Boolean).join(' · ')}
+        {[genre, age, ...niveaux].filter(Boolean).join(' · ')}
       </div>
     </div>
   );
@@ -8200,16 +8045,27 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
 
       <IdentiteProfil profile={userProfile} vuParSoi extraPastilles={<>
         {/* Preuve de niveau en attente / refusée : visible de soi seul */}
-        {userProfile?.level && levelRequiresProof(userProfile.level) && userProfile?.level_proof_status === 'pending' && (
+        {exigePreuve(userProfile) && userProfile?.level_proof_status === 'pending' && (
           <PastilleProfil icon={Hourglass}>Preuve en vérification</PastilleProfil>
         )}
-        {userProfile?.level && levelRequiresProof(userProfile.level) && userProfile?.level_proof_status === 'rejected' && (
+        {exigePreuve(userProfile) && userProfile?.level_proof_status === 'rejected' && (
           <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold inline-flex items-center gap-1"
             style={{ backgroundColor: 'rgba(255,90,95,0.15)', color: C.red }}>
             <CircleX size={10} strokeWidth={2.4} /> Preuve refusée
           </span>
         )}
       </>} />
+
+      {!userProfile?.level && (
+        <button onClick={() => onEdit('niveau')} className="mx-5 mt-5 rounded-2xl px-5 py-4 flex items-center gap-3 text-left"
+          style={{ backgroundColor: C.surface, width: 'calc(100% - 40px)' }}>
+          <span className="flex-1 min-w-0">
+            <span className="block text-[17px] font-semibold leading-snug" style={{ color: C.text }}>Dans quel championnat joues-tu ?</span>
+            <span className="block text-sm mt-1" style={{ color: C.textDim }}>Les recruteurs filtrent par niveau. Réponds pour qu'ils te trouvent.</span>
+          </span>
+          <ChevronRight size={20} className="flex-shrink-0" style={{ color: C.textDim }} />
+        </button>
+      )}
 
       <div className="px-5">
         <CompteursProfil items={[
@@ -10175,7 +10031,7 @@ export default function App() {
       case 'publish':   return <PublishView userProfile={userProfile} setTab={setTab} />;
       case 'messages': return <MessagesView {...messagesProps} />;
       case 'profile':   return <ProfileView userProfile={userProfile} userEmail={session?.user?.email}
-                                onLogout={handleLogout} onEdit={() => setProfileEditorOpen(true)}
+                                onLogout={handleLogout} onEdit={(champ) => setProfileEditorOpen(champ === 'niveau' ? 'niveau' : true)}
                                 onShowFollowList={showFollowList} onLoadFollowCounts={loadFollowCounts}
                                 onDeleteVideo={deleteVideo}
                                 onOpenSettings={() => setSettingsOpen(true)}
@@ -10474,6 +10330,7 @@ export default function App() {
         <ProfileEditor
           userProfile={userProfile}
           isRecruiter={!!userProfile?.is_recruiter}
+          ouvrirSur={profileEditorOpen}
           onClose={() => setProfileEditorOpen(false)}
           onSave={updateProfile}
         />

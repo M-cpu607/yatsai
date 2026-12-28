@@ -35,6 +35,7 @@ try { window.BroadcastChannel = undefined } catch { /* non modifiable : sans gra
 const faux = creerFauxSupabase({
   origine: ORIGINE,
   role: params.get('role') || undefined,          // ?role=recruteur
+  niveau: !params.has('sansniveau'),              // ?sansniveau : le profil n'a pas encore répondu
   video: (i, sport) => absolu(videos[`./media/${sport}.mp4`]),
   miniature: (i, sport) => absolu(images[`./media/${sport}.jpg`]),
   points: (sport) => traces[`./media/${sport}.json`],

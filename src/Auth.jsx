@@ -3,6 +3,8 @@ import { supabase } from './supabase'
 import { C } from './theme'
 import { Logo } from './Halo'
 import { useReferentiels } from './referentiels'
+import { exigePreuve, ecrireCriteres } from './niveaux'
+import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau'
 import { noterAcceptationInscription } from './conditions'
 import { CaseConditions } from './EcranConditions'
 import { AGE_SANS_ACCORD, emailValide, noterParentInscription } from './accordParental'
@@ -12,8 +14,6 @@ import { Loader2, X, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, 
 // La liste était auparavant codée en dur ici, en double avec App.jsx, avec
 // la consigne de « rester en phase » — ce qu'elle n'était plus. Une seule
 // source, celle que la base fait respecter.
-const LEVELS_REQUIRING_PROOF = ['young_pro', 'senior_pro']
-
 
 // Liste compacte des sports (alignée avec SPORTS dans App.jsx)
 const SPORTS = [
@@ -225,14 +225,6 @@ function NouveauMotDePasse({ onTermine }) {
   )
 }
 
-const LEVELS = [
-  { id: 'amateur',         label: 'Amateur',         desc: 'Joueur de loisir',                 icon: '🌱' },
-  { id: 'young_pro',       label: 'Jeune pro',       desc: 'Centre de formation / espoir pro', icon: '🚀' },
-  { id: 'senior_amateur',  label: 'Senior Amateur',  desc: 'Adulte non rémunéré',              icon: '⭐' },
-  { id: 'senior_semi_pro', label: 'Senior Semi-Pro', desc: 'Compensé sans contrat pro',        icon: '⭐⭐' },
-  { id: 'senior_pro',      label: 'Senior Pro',      desc: 'Contrat professionnel',            icon: '⭐⭐⭐' },
-]
-
 export default function Auth({ initialMode = 'login', initialRole = 'athlete', onPasswordReset, onRetour }) {
   const refs = useReferentiels()
   const [mode, setMode] = useState(
@@ -251,12 +243,12 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const [hasClub, setHasClub] = useState(null)      // true | false
   const [club, setClub] = useState('')
   const [level, setLevel] = useState('')
-  const [levelProofFile, setLevelProofFile] = useState(null) // preuve pour young_pro / senior_pro
-  const proofInputRef = useRef(null)
+  const [centreFormation, setCentreFormation] = useState(false)
+  const [levelProofFile, setLevelProofFile] = useState(null) // justificatif, pour « Pro » et « centre de formation »
   // Recruteur
   const [organization, setOrganization] = useState('')
   const [recruitingGender, setRecruitingGender] = useState('all')   // 'all' | 'M' | 'F' | 'O'
-  const [recruitingLevels, setRecruitingLevels] = useState([])      // array de levels
+  const [criteresNiveau, setCriteresNiveau] = useState({ niveauMin: null, sansClub: false, centreFormation: false })
   const [recruitingAgeMin, setRecruitingAgeMin] = useState('')
   const [recruitingAgeMax, setRecruitingAgeMax] = useState('')
   // Commun
@@ -308,15 +300,14 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   // Validation côté athlète
   // - Niveau requis dans tous les cas.
   // - Si en club : nom du club requis aussi.
-  // - Si young_pro/senior_pro : preuve obligatoire avant de soumettre.
-  const needsProof = LEVELS_REQUIRING_PROOF.includes(level)
+  // - « Pro » et « centre de formation » : preuve obligatoire avant de soumettre.
+  const needsProof = exigePreuve({ level, centre_formation: centreFormation })
   const athleteReady = isAthlete && fullName.trim() && gender && ageOk && parentOk && hasClub !== null
     && level
     && (hasClub === false || club.trim())
     && (!needsProof || !!levelProofFile)
   const recruiterReady = isRecruiter && fullName.trim() && organization.trim()
     && gender && ageOk && parentOk && sport && recruitingGender
-    && recruitingLevels.length > 0
     && recruitingAgeMin !== '' && recruitingAgeMax !== ''
     && Number(recruitingAgeMin) <= Number(recruitingAgeMax)
   // Observateur : juste un nom (date de naissance et genre non demandés)
@@ -332,7 +323,6 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
     ? (sport && hasClub !== null && level && (hasClub === false || club.trim())
         && (!needsProof || !!levelProofFile))
     : (organization.trim() && sport && recruitingGender
-        && recruitingLevels.length > 0
         && recruitingAgeMin !== '' && recruitingAgeMax !== ''
         && Number(recruitingAgeMin) <= Number(recruitingAgeMax))
   const step2Ready = baseReady // localisation optionnelle
@@ -376,6 +366,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           metadata.has_club = hasClub === true ? 'true' : 'false'
           metadata.club = (hasClub === true && club.trim()) ? club.trim() : null
           metadata.level = effectiveLevel
+          metadata.centre_formation = String(centreFormation)
         }
         if (isRecruiter) {
           metadata.gender = gender
@@ -385,7 +376,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           metadata.sport = sport || null
           metadata.organization = organization.trim() || null
           metadata.recruiting_gender = recruitingGender
-          metadata.recruiting_levels = recruitingLevels.join(',')
+          metadata.recruiting_levels = ecrireCriteres(criteresNiveau).join(',')
           metadata.recruiting_age_min = recruitingAgeMin !== '' ? String(Number(recruitingAgeMin)) : null
           metadata.recruiting_age_max = recruitingAgeMax !== '' ? String(Number(recruitingAgeMax)) : null
         }
@@ -428,6 +419,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             profileUpdate.has_club = hasClub
             profileUpdate.club = (hasClub === true && club.trim()) ? club.trim() : null
             profileUpdate.level = effectiveLevel
+            profileUpdate.centre_formation = centreFormation
             // Statut de la preuve : 'none' par défaut, 'pending' si preuve attachée
             // pour un niveau qui en exige une.
             if (needsProof) {
@@ -443,7 +435,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             profileUpdate.sport = sport || null
             profileUpdate.organization = organization.trim() || null
             profileUpdate.recruiting_gender = recruitingGender
-            profileUpdate.recruiting_levels = recruitingLevels
+            profileUpdate.recruiting_levels = ecrireCriteres(criteresNiveau)
             profileUpdate.recruiting_age_min = recruitingAgeMin !== '' ? Number(recruitingAgeMin) : null
             profileUpdate.recruiting_age_max = recruitingAgeMax !== '' ? Number(recruitingAgeMax) : null
           }
@@ -451,7 +443,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           // Pas de sport, pas de niveau, pas de critères de recrutement.
           await supabase.from('profiles').update(profileUpdate).eq('id', data.user.id)
 
-          // Upload de la preuve de niveau si fournie (young_pro / senior_pro)
+          // Upload de la preuve de niveau si fournie
           if (isAthlete && needsProof && levelProofFile) {
             try {
               const ext = (levelProofFile.name.split('.').pop() || 'jpg').toLowerCase()
@@ -682,17 +674,15 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                       className="py-3 rounded-xl text-sm font-semibold"
                       style={{
                         backgroundColor: hasClub === true ? C.text : C.surface,
-                        color: hasClub === true ? C.gold : C.text,
-                        border: `1px solid ${hasClub === true ? C.gold : C.border}`,
+                        color: hasClub === true ? C.bg : C.text,
                       }}>
                       Oui
                     </button>
-                    <button type="button" onClick={() => { setHasClub(false); setClub(''); setLevel('') }}
+                    <button type="button" onClick={() => { setHasClub(false); setClub('') }}
                       className="py-3 rounded-xl text-sm font-semibold"
                       style={{
                         backgroundColor: hasClub === false ? C.text : C.surface,
-                        color: hasClub === false ? C.gold : C.text,
-                        border: `1px solid ${hasClub === false ? C.gold : C.border}`,
+                        color: hasClub === false ? C.bg : C.text,
                       }}>
                       Non
                     </button>
@@ -713,95 +703,16 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   </Section>
                 )}
 
-                {/* Si pas en club : message d'info */}
-                {hasClub === false && (
-                  <div className="rounded-xl px-3 py-2.5 flex items-start gap-2"
-                    style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-                    <Trophy size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
-                    <p className="text-[13px]" style={{ color: C.textDim }}>
-                      Tu seras affiché comme <strong style={{ color: C.text }}>« sans club »</strong>.
-                      Indique quand même ton niveau ci-dessous : les recruteurs pourront te repérer pour te proposer une structure adaptée.
-                    </p>
-                  </div>
-                )}
-
-                {/* NIVEAU — toujours requis, avec ou sans club */}
                 {hasClub !== null && (
-                  <Section title="Quel est ton niveau ?">
-                    <div className="flex flex-col gap-1.5">
-                      {LEVELS.map(lv => {
-                        const active = level === lv.id
-                        return (
-                          <button key={lv.id} type="button"
-                            onClick={() => { setLevel(lv.id); if (!LEVELS_REQUIRING_PROOF.includes(lv.id)) setLevelProofFile(null) }}
-                            className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-left text-sm"
-                            style={{
-                              backgroundColor: active ? C.text : C.surface,
-                              color: active ? C.bg : C.text,
-                              border: 'none',
-                            }}>
-                            <div className="flex-1 min-w-0">
-                              <div className="font-bold">{lv.label}</div>
-                              <div className="text-xs" style={{ color: C.textMute }}>{lv.desc}</div>
-                            </div>
-                            {LEVELS_REQUIRING_PROOF.includes(lv.id) && (
-                              <span className="text-[9px] px-1.5 py-0.5 rounded font-bold"
-                                style={{ backgroundColor: 'rgba(255,219,122,0.15)', color: C.textDim, border: `1px solid ${C.borderGold}` }}>
-                                Preuve requise
-                              </span>
-                            )}
-                          </button>
-                        )
-                      })}
-                    </div>
+                  <Section title={hasClub ? 'Dans quel championnat joues-tu ?' : 'Quel est le dernier championnat où tu as joué ?'}>
+                    <ChoixNiveau level={level} centreFormation={centreFormation}
+                      onLevel={setLevel} onCentreFormation={setCentreFormation} />
                   </Section>
                 )}
 
-                {/* PREUVE DE NIVEAU — affichée uniquement si young_pro / senior_pro choisi */}
                 {needsProof && (
-                  <Section title="Preuve de ton niveau">
-                    <p className="text-[13px] mb-2" style={{ color: C.textMute }}>
-                      Pour afficher le niveau <strong style={{ color: C.textDim }}>{LEVELS.find(l => l.id === level)?.label}</strong> sur ton profil,
-                      joins un document qui le justifie (contrat, licence, attestation du club…). PDF ou image (max 10 Mo).
-                    </p>
-                    <input ref={proofInputRef} type="file"
-                      accept="image/jpeg,image/png,image/webp,application/pdf"
-                      className="hidden"
-                      onChange={(e) => {
-                        const f = e.target.files?.[0]
-                        if (!f) return
-                        if (f.size > 10 * 1024 * 1024) {
-                          setError('Le fichier dépasse 10 Mo.')
-                          return
-                        }
-                        setError(null)
-                        setLevelProofFile(f)
-                      }} />
-                    {!levelProofFile ? (
-                      <button type="button" onClick={() => proofInputRef.current?.click()}
-                        className="w-full py-3 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold"
-                        style={{ backgroundColor: C.surface, color: C.textDim, border: `1.5px dashed ${C.borderGold}` }}>
-                        <Upload size={15} />
-                        Joindre la preuve
-                      </button>
-                    ) : (
-                      <div className="rounded-xl p-3 flex items-center gap-2.5"
-                        style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                        <FileCheck2 size={18} style={{ color: C.textDim, flexShrink: 0 }} />
-                        <div className="flex-1 min-w-0">
-                          <div className="text-xs font-bold truncate" style={{ color: C.text }}>{levelProofFile.name}</div>
-                          <div className="text-xs" style={{ color: C.textDim }}>
-                            {(levelProofFile.size / 1024 / 1024).toFixed(2)} Mo · En attente de vérification
-                          </div>
-                        </div>
-                        <button type="button"
-                          onClick={() => { setLevelProofFile(null); if (proofInputRef.current) proofInputRef.current.value = '' }}
-                          className="px-2 py-1 rounded text-xs font-bold"
-                          style={{ color: C.red, border: `1px solid ${C.red}` }}>
-                          Retirer
-                        </button>
-                      </div>
-                    )}
+                  <Section title="Preuve">
+                    <PreuveNiveau fichier={levelProofFile} onFichier={setLevelProofFile} onErreur={(m) => setError(m || null)} />
                   </Section>
                 )}
               </>
@@ -930,44 +841,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   </div>
                 </Section>
 
-                <Section title="Niveaux recherchés">
-                  <div className="flex flex-wrap gap-1.5">
-                    {LEVELS.map(lv => {
-                      const active = recruitingLevels.includes(lv.id)
-                      return (
-                        <button key={lv.id} type="button"
-                          onClick={() => setRecruitingLevels(prev =>
-                            active ? prev.filter(x => x !== lv.id) : [...prev, lv.id]
-                          )}
-                          className="px-3 py-2 rounded-full text-xs font-semibold"
-                          style={{
-                            backgroundColor: active ? C.text : C.surface,
-                            color: active ? C.bg : C.text,
-                            border: 'none',
-                          }}>
-                          {lv.label}
-                        </button>
-                      )
-                    })}
-                    {/* Option « Tous » en dernier : sélectionne tous les niveaux d'un coup */}
-                    {(() => {
-                      const allIds = LEVELS.map(l => l.id)
-                      const allActive = allIds.every(id => recruitingLevels.includes(id))
-                      return (
-                        <button type="button"
-                          onClick={() => setRecruitingLevels(allActive ? [] : allIds)}
-                          className="px-3 py-2 rounded-full text-xs font-semibold"
-                          style={{
-                            backgroundColor: allActive ? C.gold : C.surface,
-                            color: allActive ? C.bg : C.text,
-                            border: 'none',
-                          }}>
-                          Tous
-                        </button>
-                      )
-                    })()}
-                  </div>
-                </Section>
+                <ChoixNiveauRecherche {...criteresNiveau} onChange={(c) => setCriteresNiveau(p => ({ ...p, ...c }))} />
 
                 <Section title="Tranche d'âge ciblée">
                   <div className="grid grid-cols-2 gap-2">

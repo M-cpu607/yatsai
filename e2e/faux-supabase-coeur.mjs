@@ -79,30 +79,31 @@ export function creerFauxSupabase(options = {}) {
 
   // ── Les athlètes ───────────────────────────────────────────────────
   // Des personnes inventées. nom, genre, âge, sport, poste, club, ville,
-  // région, niveau, vérifié.
+  // région, niveau, vérifié, en centre de formation.
   const uuid = (n) => `00000000-0000-7000-8000-${String(n).padStart(12, '0')}`;
   const athletes = [
-    ['Kylian Benga', 'M', 17, 'foot', 'attaquant', 'AS Bordeaux U19', 'Bordeaux', 'Nouvelle-Aquitaine', 'young_pro', 1],
-    ['Aminata Diallo', 'F', 16, 'basket', 'meneur', 'Rennes Avenir', 'Rennes', 'Bretagne', 'amateur', 1],
-    ['Tom Le Goff', 'M', 18, 'rugby', 'demi_melee', 'RC Vannes Espoirs', 'Vannes', 'Bretagne', 'young_pro', 0],
-    ['Inès Morel', 'F', 17, 'hand', 'demi_centre', 'Handball Clermont', 'Clermont-Ferrand', 'Auvergne-Rhône-Alpes', 'amateur', 0],
-    ['Hugo Pereira', 'M', 16, 'tennis', 'simple', 'TC Lyon Sud', 'Lyon', 'Auvergne-Rhône-Alpes', 'amateur', 0],
-    ['Sofia Lambert', 'F', 17, 'foot', 'gardien', 'Stade Rennes Féminin', 'Rennes', 'Bretagne', 'young_pro', 1],
-    ['Karim Benzaoui', 'M', 19, 'foot', 'milieu_central', 'FC Nantes Nord', 'Nantes', 'Pays de la Loire', 'senior_semi_pro', 1],
-    ['Noah Kouassi', 'M', 17, 'basket', 'ailier', 'Lyon Basket Jeunes', 'Lyon', 'Auvergne-Rhône-Alpes', 'amateur', 0],
-    ['Lucas Mendes', 'M', 18, 'foot', 'avant_centre', 'Marseille Provence FC', 'Marseille', "Provence-Alpes-Côte d'Azur", 'amateur', 0],
-    ['Jade Rousseau', 'F', 16, 'foot', 'milieu_defensif', 'Bordeaux Caudéran', 'Bordeaux', 'Nouvelle-Aquitaine', 'amateur', 0],
-    ['Sékou Traoré', 'M', 20, 'basket', 'pivot', 'Paris Est Basket', 'Paris', 'Île-de-France', 'senior_semi_pro', 1],
-    ['Léa Fontaine', 'F', 18, 'hand', 'pivot', 'Brest Handball Jeunes', 'Brest', 'Bretagne', 'young_pro', 0],
-    ['Enzo Garnier', 'M', 16, 'foot', 'lateral_gauche', 'ES Toulouse', 'Toulouse', 'Occitanie', 'amateur', 0],
-    ['Malik Sané', 'M', 17, 'foot', 'ailier_droit', 'Paris 19 FC', 'Paris', 'Île-de-France', 'amateur', 0],
-    ['Clara Vidal', 'F', 19, 'tennis', 'simple', 'TC Montpellier', 'Montpellier', 'Occitanie', 'senior_amateur', 1],
-    ['Yanis Haddad', 'M', 18, 'rugby', 'pilier', 'Stade Toulousain Amateur', 'Toulouse', 'Occitanie', 'amateur', 0],
-  ].map(([full_name, gender, age, sport, position_id, club, city, region, level, v], i) => ({
+    ['Kylian Benga', 'M', 17, 'foot', 'attaquant', 'AS Bordeaux U19', 'Bordeaux', 'Nouvelle-Aquitaine', 'national', 1, 1],
+    ['Aminata Diallo', 'F', 16, 'basket', 'meneur', 'Rennes Avenir', 'Rennes', 'Bretagne', 'regional', 1, 0],
+    ['Tom Le Goff', 'M', 18, 'rugby', 'demi_melee', 'RC Vannes Espoirs', 'Vannes', 'Bretagne', 'national', 0, 1],
+    ['Inès Morel', 'F', 17, 'hand', 'demi_centre', 'Handball Clermont', 'Clermont-Ferrand', 'Auvergne-Rhône-Alpes', 'regional', 0, 0],
+    ['Hugo Pereira', 'M', 16, 'tennis', 'simple', 'TC Lyon Sud', 'Lyon', 'Auvergne-Rhône-Alpes', 'departemental', 0, 0],
+    ['Sofia Lambert', 'F', 17, 'foot', 'gardien', 'Stade Rennes Féminin', 'Rennes', 'Bretagne', 'national', 1, 1],
+    ['Karim Benzaoui', 'M', 19, 'foot', 'milieu_central', 'FC Nantes Nord', 'Nantes', 'Pays de la Loire', 'national', 1, 0],
+    ['Noah Kouassi', 'M', 17, 'basket', 'ailier', 'Lyon Basket Jeunes', 'Lyon', 'Auvergne-Rhône-Alpes', 'regional', 0, 0],
+    ['Lucas Mendes', 'M', 18, 'foot', 'avant_centre', null, 'Marseille', "Provence-Alpes-Côte d'Azur", 'regional', 0, 0],
+    ['Jade Rousseau', 'F', 16, 'foot', 'milieu_defensif', 'Bordeaux Caudéran', 'Bordeaux', 'Nouvelle-Aquitaine', 'departemental', 0, 0],
+    ['Sékou Traoré', 'M', 20, 'basket', 'pivot', 'Paris Est Basket', 'Paris', 'Île-de-France', 'pro', 1, 0],
+    ['Léa Fontaine', 'F', 18, 'hand', 'pivot', 'Brest Handball Jeunes', 'Brest', 'Bretagne', 'national', 0, 1],
+    ['Enzo Garnier', 'M', 16, 'foot', 'lateral_gauche', null, 'Toulouse', 'Occitanie', 'departemental', 0, 0],
+    ['Malik Sané', 'M', 17, 'foot', 'ailier_droit', 'Paris 19 FC', 'Paris', 'Île-de-France', 'regional', 0, 0],
+    ['Clara Vidal', 'F', 19, 'tennis', 'simple', 'TC Montpellier', 'Montpellier', 'Occitanie', 'national', 1, 0],
+    ['Yanis Haddad', 'M', 18, 'rugby', 'pilier', 'Stade Toulousain Amateur', 'Toulouse', 'Occitanie', 'loisir', 0, 0],
+  ].map(([full_name, gender, age, sport, position_id, club, city, region, level, v, centre], i) => ({
     id: uuid(900 + i), full_name, username: 'joueur' + i, avatar_url: null, banner_url: null, verified: !!v,
     sport, position_id, position: POSITIONS.find(p => p.sport_id === sport && p.id === position_id).label,
     club, organization: null, is_recruiter: false, role: 'athlete', age, gender, country: 'France', region, city,
-    nationality: 'Française', level, level_proof_status: 'approved', bio: null, social_links: null,
+    nationality: 'Française', level, has_club: !!club, centre_formation: !!centre,
+    level_proof_status: level === 'pro' || centre ? 'approved' : 'none', bio: null, social_links: null,
     followers_count: 3000 - i * 137, following_count: 40 + i, videos_count: 3 + (i % 5), match_source: null,
   }));
   const recruteurs = [
@@ -112,7 +113,7 @@ export function creerFauxSupabase(options = {}) {
     id: uuid(700 + i), full_name, organization, city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
     verified: true, is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
     age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
-    recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['amateur', 'young_pro'], match_source: null,
+    recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['regional', 'centre_formation'], match_source: null,
   }));
 
   // ── Le fil ─────────────────────────────────────────────────────────
@@ -184,7 +185,7 @@ export function creerFauxSupabase(options = {}) {
     country_private: 'France', region_private: 'Nouvelle-Aquitaine', city_private: 'Bordeaux',
     nationality: 'Française', bio: 'Attaquant U19.',
     followers_count: 48, following_count: 12, videos_count: 7,
-    created_at: new Date().toISOString(), is_admin: false, level: 'amateur',
+    created_at: new Date().toISOString(), is_admin: false, level: options.niveau === false ? null : 'national', centre_formation: false,
     role: 'athlete', is_private: false, hide_age: false, hide_location: false,
     messaging_pref: 'all', social_links: null, level_proof_status: 'none',
     has_club: true, season_start_month: 9,
@@ -211,7 +212,7 @@ export function creerFauxSupabase(options = {}) {
       level: null, city: 'Rennes', city_private: 'Rennes', region: 'Bretagne', region_private: 'Bretagne',
       country: 'France', country_private: 'France', nationality: 'Française',
       recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18,
-      recruiting_levels: ['amateur', 'young_pro'], bio: null,
+      recruiting_levels: ['regional', 'centre_formation'], bio: null,
     });
     session.user.user_metadata.is_recruiter = true;
   }
@@ -315,7 +316,9 @@ export function creerFauxSupabase(options = {}) {
         if (p.p_gender && a.gender !== p.p_gender) return false;
         if (a.age != null && (a.age < (p.p_age_min ?? 0) || a.age > (p.p_age_max ?? 200))) return false;
         if (p.p_city && !sansAccents(a.city).includes(sansAccents(p.p_city))) return false;
-        if (p.p_levels?.length && !p.p_levels.includes(a.level)) return false;
+        if (p.p_levels?.length && !(p.p_levels.includes(a.level) && (a.level !== 'pro' || a.level_proof_status === 'approved'))) return false;
+        if (p.p_sans_club && a.has_club !== false) return false;
+        if (p.p_centre_formation && !(a.centre_formation && a.level_proof_status === 'approved')) return false;
         if (p.p_position_id && a.position_id !== p.p_position_id) return false;
         if (q && !(sansAccents(a.full_name).includes(q) || sansAccents(a.club || a.organization).includes(q))) return false;
         return true;

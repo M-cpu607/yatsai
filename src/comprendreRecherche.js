@@ -51,19 +51,24 @@ const POSTES_MOTS = [
 // Sans sport précisé, « un ailier » est d'abord un ailier de football.
 const ORDRE_SPORTS = ['foot', 'basket', 'rugby', 'hand', 'volley']
 
-// Du plus précis au plus large : « semi-pro » contient « pro ».
+// Du plus précis au plus large : « semi-pro » contient « pro ». Un niveau
+// demandé se lit « à partir de » : qui cherche un gardien en Régional veut
+// bien d'un gardien en National.
+const SITUATIONS_MOTS = [
+  ['centreFormation', ['en centre de formation', 'centre de formation', 'centre formation', 'jeune pro', 'jeunes pros', 'espoir', 'espoirs'], 'En centre de formation'],
+  ['sansClub', ['sans club', 'libre de tout club'], 'Sans club'],
+]
 const NIVEAUX_MOTS = [
-  [['semi pro', 'semipro'], ['senior_semi_pro'], 'Semi-pro'],
-  [['jeune pro', 'jeunes pros', 'young pro', 'espoir', 'espoirs'], ['young_pro'], 'Jeune pro'],
-  [['sans club', 'libre de tout club'], ['no_club'], 'Sans club'],
-  [['professionnel', 'professionnelle', 'pro'], ['senior_pro', 'young_pro'], 'Pro'],
-  [['amateur', 'amateurs', 'amatrice'], ['amateur', 'senior_amateur'], 'Amateur'],
+  ['national', ['semi pro', 'semipro', 'championnat de france', 'national 1', 'national 2', 'national 3', 'n1', 'n2', 'n3', 'national', 'nationale'], 'National et plus'],
+  ['pro', ['professionnel', 'professionnelle', 'pro'], 'Pro'],
+  ['regional', ['regional 1', 'regional 2', 'regional 3', 'r1', 'r2', 'r3', 'regional', 'regionale'], 'Régional et plus'],
+  ['departemental', ['departemental', 'departementale', 'district'], 'Départemental et plus'],
 ]
 
 const MOTS_VIDES = new Set(('je j un une des du de d le la les l au aux a en et ou pour avec sans qui que quoi dans sur vers pres '
   + 'cherche cherchons recherche recherchons trouve trouver veux voudrais besoin nous on mon ton son il elle est ans an age agee ages '
   + 'joueur joueuse joueurs joueuses sportif sportive athlete athletes profil profils talent talents jeune jeunes sport poste niveau '
-  + 'homme hommes femme femmes garcon garcons fille filles masculin feminin feminine region ville cote').split(' '))
+  + 'homme hommes femme femmes garcon garcons fille filles masculin feminin feminine region ville cote plus moins minimum championnat ou').split(' '))
 
 export function comprendreRecherche(phrase, { postesParSport = {} } = {}) {
   const brut = (phrase || '').replace(/[’`]/g, "'").trim()
@@ -106,9 +111,16 @@ export function comprendreRecherche(phrase, { postesParSport = {} } = {}) {
   }
 
   // Niveau
-  for (const [termes, ids, nom] of NIVEAUX_MOTS) {
-    if (termes.some(prendre)) { filtres.levels = ids; compris.push(nom); break }
+  // Les situations se lisent avant (« jeune pro » contient « pro ») mais se
+  // redisent après le niveau.
+  const situations = []
+  for (const [cle, termes, nom] of SITUATIONS_MOTS) {
+    if (termes.some(prendre)) { filtres[cle] = true; situations.push(nom) }
   }
+  for (const [id, termes, nom] of NIVEAUX_MOTS) {
+    if (termes.some(prendre)) { filtres.niveauMin = id; compris.push(nom); break }
+  }
+  compris.push(...situations)
 
   // Genre
   const F = / (femme|femmes|fille|filles|joueuse|joueuses|sportive|feminin|feminine|attaquante|gardienne|defenseuse|ailiere|buteuse|meneuse|footballeuse|basketteuse|handballeuse|volleyeuse|rugbywoman|tenniswoman) /

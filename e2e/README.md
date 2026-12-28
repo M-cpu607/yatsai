@@ -34,7 +34,8 @@ rm .env.local                                            # revenir au vrai backe
    touchant le titre, pagination par curseur (20 → 60), ancien lien YouTube
    écarté.
 4. La recherche : une phrase est comprise, redite, et ramène le bon joueur ;
-   le panneau de filtres annonce le nombre de résultats.
+   le panneau de filtres annonce le nombre de résultats ; le niveau se lit
+   « à partir de » et se cumule avec « sans club ».
 5. La publication en trois étapes : durée et quota annoncés, un toucher
    lance le suivi, le formulaire final s'affiche.
 6. Messages (demandes et conversations ensemble) et profil.
