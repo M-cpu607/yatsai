@@ -125,6 +125,11 @@ depuis les outils dont je dispose :
 Sur mobile, même réserve : le lien s'ouvre dans un navigateur et non dans
 l'application tant qu'un lien profond n'est pas configuré.
 
+**Mise à jour du 28 décembre 2026.** Le lien est remplacé par un code à
+6 chiffres à taper dans l'application : plus besoin d'adresse de site ni
+de lien profond. Restent à faire dans la console le modèle d'e-mail et le
+service d'envoi, décrits dans `EMAIL-MOT-DE-PASSE.md`.
+
 ---
 
 ## A2. Les profils « privés » sont lisibles par tout le monde

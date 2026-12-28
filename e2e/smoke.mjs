@@ -65,8 +65,23 @@ ok('Écran de connexion affiché', await page.locator('input[type="email"]').cou
 
 // ── 2. « Mot de passe oublié » ──
 await clic(/mot de passe oublié/i);
-ok('Écran de réinitialisation atteignable', (await texte()).includes('Envoyer le lien'));
-await clic(/retour à la connexion/i);
+await page.fill('input[type="email"]', 'andreas@example.com');
+await clic(/recevoir un code/i);
+await page.fill('input[autocomplete="one-time-code"]', '000000');
+await bouton('Continuer');
+ok('Mot de passe oublié : un mauvais code est refusé', (await texte()).includes('Code incorrect ou expiré'));
+await page.fill('input[autocomplete="one-time-code"]', '123456');
+await bouton('Continuer');
+ok('Mot de passe oublié : le bon code mène au nouveau mot de passe',
+   (await page.locator('input[type="password"]').count()) === 2);
+await page.locator('input[type="password"]').nth(0).fill('nouveau123');
+await page.locator('input[type="password"]').nth(1).fill('nouveau123');
+await clic(/enregistrer et entrer/i);
+await page.waitForTimeout(800);
+ok('Mot de passe oublié : on entre dans l\'application', await page.locator('nav button').count() === 5);
+await page.evaluate(() => localStorage.clear());
+await page.reload(); await page.waitForTimeout(3600);
+await clic(/se connecter/i);
 
 // ── 3. Connexion ──
 await page.fill('input[type="email"]', 'andreas@example.com');

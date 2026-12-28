@@ -306,6 +306,11 @@ export function creerFauxSupabase(options = {}) {
     if (u.pathname === '/auth/v1/user') return envoyer(200, session.user);
     if (u.pathname === '/auth/v1/logout') return envoyer(204, {});
     if (u.pathname === '/auth/v1/recover') return envoyer(200, {});
+    // Le code reçu par e-mail : 123456 est toujours le bon.
+    if (u.pathname === '/auth/v1/verify') {
+      return JSON.parse(corps || '{}').token === '123456' ? envoyer(200, session)
+        : envoyer(403, { code: 403, error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
+    }
 
     // ── Fonctions ──
     if (u.pathname === '/rest/v1/rpc/get_feed') {

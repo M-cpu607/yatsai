@@ -8623,7 +8623,8 @@ export default function App() {
 // ─── AUTHENTIFICATION SUPABASE ─────────────────────────────────
   const [session, setSession] = useState(null);
   const [authLoading, setAuthLoading] = useState(true);
-  // Vrai quand la personne arrive par un lien « mot de passe oublié ».
+  // Vrai quand la personne vient de prouver, par un code ou un lien reçu
+  // par e-mail, que le compte est à elle : il reste à choisir le mot de passe.
   // L'état initial lit l'adresse : `onAuthStateChange` finit par émettre
   // PASSWORD_RECOVERY, mais `getSession()` peut répondre avant lui, et
   // l'application s'afficherait alors une fraction de seconde.
@@ -10065,7 +10066,9 @@ export default function App() {
   // ouverte, mais tant que le mot de passe n'est pas choisi il n'y a rien
   // d'autre à faire.
   if (recuperationMdp) {
-    return <Auth initialMode="reset" onPasswordReset={() => setRecuperationMdp(false)} />;
+    // `key` : sans elle, React garderait l'écran où l'on vient de taper le
+    // code, et le nouveau mot de passe ne serait jamais demandé.
+    return <Auth key="reset" initialMode="reset" onPasswordReset={() => setRecuperationMdp(false)} />;
   }
 
   // Pas connecté → Landing page puis écran d'authentification

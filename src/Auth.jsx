@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react'
+import React, { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 import { C } from './theme'
 import { Logo } from './Halo'
@@ -58,6 +58,19 @@ function Section({ title, hint, children }) {
   )
 }
 
+// Les refus de Supabase arrivent en anglais.
+const ERREURS = {
+  invalid_credentials: 'E-mail ou mot de passe incorrect.',
+  otp_expired: 'Code incorrect ou expiré. Vérifie-le, ou demande-en un autre.',
+  over_email_send_rate_limit: 'Trop de demandes. Attends quelques minutes avant de réessayer.',
+  over_request_rate_limit: 'Trop de tentatives. Attends quelques minutes avant de réessayer.',
+  email_address_not_authorized: "L'e-mail n'a pas pu être envoyé. Écris-nous si cela continue.",
+  same_password: "C'est déjà ton mot de passe actuel. Choisis-en un autre.",
+  weak_password: 'Ce mot de passe est trop facile à deviner. Choisis-en un plus long.',
+  user_already_exists: 'Un compte existe déjà avec cette adresse.',
+}
+const messageErreur = (err) => ERREURS[err?.code] || err?.message || 'Une erreur est survenue. Réessaie.'
+
 // ─── MOT DE PASSE OUBLIÉ ─────────────────────────────────────────
 // Deux écrans, volontairement séparés du grand formulaire : ils ne
 // partagent aucun de ses états (rôle, sport, étapes) et les y mêler
@@ -96,78 +109,105 @@ function Alerte({ type, children }) {
   )
 }
 
-// Écran 1 : demander le lien de réinitialisation.
+const DELAI_RENVOI = 60 // secondes : Supabase refuse deux envois plus rapprochés
+
+// Écran 1 : demander un code, puis le taper. Un code et non un lien : dans
+// une application iPhone, un lien reçu par e-mail s'ouvre dans le navigateur
+// et n'y ramène pas. Le modèle d'e-mail « Reset password » du projet doit
+// donc contenir {{ .Token }} (voir docs/EMAIL-MOT-DE-PASSE.md).
 function MotDePasseOublie({ emailInitial, onRetour }) {
   const [email, setEmail] = useState(emailInitial || '')
+  const [code, setCode] = useState('')
+  const [envoye, setEnvoye] = useState(false)
+  const [attente, setAttente] = useState(0)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(null)
-  const [envoye, setEnvoye] = useState(false)
+
+  useEffect(() => {
+    if (attente <= 0) return
+    const t = setTimeout(() => setAttente(n => n - 1), 1000)
+    return () => clearTimeout(t)
+  }, [attente])
 
   const envoyer = async (e) => {
+    e?.preventDefault()
+    setError(null); setLoading(true)
+    const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim())
+    setLoading(false)
+    if (err) { setError(messageErreur(err)); return }
+    setCode(''); setEnvoye(true); setAttente(DELAI_RENVOI)
+  }
+
+  const verifier = async (e) => {
     e.preventDefault()
     setError(null); setLoading(true)
-    // `redirectTo` doit figurer dans la liste des URL autorisées du projet
-    // Supabase (Authentication → URL Configuration), sinon le lien reçu
-    // ramène vers l'URL du site par défaut.
-    const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim(), {
-      redirectTo: `${window.location.origin}${window.location.pathname}`,
-    })
+    // Un bon code ouvre une session et émet PASSWORD_RECOVERY : App.jsx
+    // affiche alors l'écran 2 à la place de celui-ci.
+    const { error: err } = await supabase.auth.verifyOtp({ email: email.trim(), token: code, type: 'recovery' })
     setLoading(false)
-    if (err) { setError(err.message); return }
-    setEnvoye(true)
+    if (err) setError(messageErreur(err))
   }
 
   if (envoye) {
+    const pret = code.length >= 6
     return (
-      <CadreAuth sousTitre="Vérifie ta boîte mail">
-        <Alerte type="ok">
-          Si un compte existe pour <strong>{email.trim()}</strong>, un lien de
-          réinitialisation vient d'être envoyé. Il est valable une heure.
-        </Alerte>
-        <p className="text-xs" style={{ color: C.textMute }}>
-          Rien reçu au bout de quelques minutes ? Regarde dans les courriers
-          indésirables, et vérifie l'adresse saisie.
-        </p>
-        <button type="button" onClick={onRetour}
-          className="w-full h-14 rounded-full font-bold text-base mt-2"
-          style={{ backgroundColor: 'transparent', color: C.text, border: '1px solid transparent' }}>
-          ← Retour à la connexion
-        </button>
+      <CadreAuth sousTitre="Tape ton code" onRetour={onRetour}>
+        <form onSubmit={verifier} className="flex flex-col gap-3">
+          <p className="text-[15px] leading-relaxed mb-2" style={{ color: C.textDim }}>
+            Si un compte existe pour <strong className="break-words" style={{ color: C.text }}>{email.trim()}</strong>, il vient
+            de recevoir un code à 6 chiffres. Regarde aussi dans les indésirables.
+          </p>
+          <input type="text" inputMode="numeric" autoComplete="one-time-code" autoFocus aria-label="Code reçu par e-mail"
+            value={code} onChange={(e) => { setCode(e.target.value.replace(/\D/g, '').slice(0, 8)); setError(null) }}
+            placeholder="000000"
+            className="code w-full h-16 rounded-2xl text-center text-[28px] font-bold outline-none"
+            style={{ backgroundColor: C.surface, color: C.text, letterSpacing: '0.3em', fontVariantNumeric: 'tabular-nums' }} />
+          {error && <p role="alert" className="text-sm font-semibold text-center" style={{ color: C.red }}>{error}</p>}
+          <button type="submit" disabled={loading || !pret}
+            className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2 mt-1"
+            style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !pret ? 0.5 : 1 }}>
+            {loading && <Loader2 size={16} className="animate-spin" />} Continuer
+          </button>
+          <button type="button" onClick={() => envoyer()} disabled={loading || attente > 0}
+            className="h-11 text-sm font-semibold" style={{ color: attente > 0 ? C.textMute : C.text }}>
+            {attente > 0 ? `Renvoyer un code dans ${attente} s` : 'Renvoyer un code'}
+          </button>
+          <button type="button" onClick={() => { setEnvoye(false); setError(null) }} className="h-11 text-sm" style={{ color: C.textDim }}>
+            Changer d'adresse
+          </button>
+        </form>
       </CadreAuth>
     )
   }
 
   return (
-    <CadreAuth sousTitre="Mot de passe oublié">
+    <CadreAuth sousTitre="Mot de passe oublié" onRetour={onRetour}>
       <form onSubmit={envoyer} className="flex flex-col gap-3">
-        <p className="text-xs" style={{ color: C.textDim }}>
-          Saisis l'adresse de ton compte. Tu recevras un lien pour choisir un
-          nouveau mot de passe.
+        <p className="text-[15px] leading-relaxed mb-2" style={{ color: C.textDim }}>
+          Donne l'adresse de ton compte. Tu recevras un code à 6 chiffres pour choisir un nouveau mot de passe.
         </p>
         <div className="relative">
-          <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
-            style={{ color: C.textDim }} />
-          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
-            placeholder="ton@email.com" required autoFocus
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
+          <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
+          <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)}
+            placeholder="ton@email.com" required autoFocus aria-label="Adresse e-mail"
+            className="w-full h-14 pl-10 pr-3 rounded-2xl text-base outline-none"
+            style={{ backgroundColor: C.surface, color: C.text }} />
         </div>
-        {error && <Alerte type="err">{error}</Alerte>}
+        {error && <p role="alert" className="text-sm font-semibold text-center" style={{ color: C.red }}>{error}</p>}
         <button type="submit" disabled={loading || !email.trim()}
-          className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
+          className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2 mt-1"
           style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !email.trim() ? 0.5 : 1 }}>
-          {loading ? <Loader2 size={16} className="animate-spin" /> : null}
-          Envoyer le lien
+          {loading && <Loader2 size={16} className="animate-spin" />} Recevoir un code
         </button>
-        <button type="button" onClick={onRetour} className="text-xs mt-1" style={{ color: C.textDim }}>
-          ← Retour à la connexion
+        <button type="button" onClick={onRetour} className="h-11 text-sm" style={{ color: C.textDim }}>
+          Retour à la connexion
         </button>
       </form>
     </CadreAuth>
   )
 }
 
-// Écran 2 : choisir le nouveau mot de passe, après avoir suivi le lien.
+// Écran 2 : choisir le nouveau mot de passe, une fois le code accepté.
 // Supabase a déjà ouvert une session de récupération à ce stade ; c'est
 // elle qui autorise `updateUser`.
 function NouveauMotDePasse({ onTermine }) {
@@ -185,7 +225,7 @@ function NouveauMotDePasse({ onTermine }) {
     setError(null); setLoading(true)
     const { error: err } = await supabase.auth.updateUser({ password: motDePasse })
     setLoading(false)
-    if (err) { setError(err.message); return }
+    if (err) { setError(messageErreur(err)); return }
     // Le lien de récupération laisse ses jetons dans l'adresse : les effacer
     // évite que le simple fait de recharger la page relance cet écran.
     try {
@@ -477,7 +517,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
         if (error) throw error
       }
     } catch (err) {
-      setError(err.message)
+      setError(messageErreur(err))
     } finally {
       setLoading(false)
     }
