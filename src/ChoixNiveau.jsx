@@ -21,20 +21,23 @@ function Carte({ actif, titre, description, preuve, onClick }) {
   )
 }
 
-// Côté athlète.
-export function ChoixNiveau({ level, centreFormation, onLevel, onCentreFormation }) {
+// Côté athlète. `parCode` : un code de club dit déjà s'il est en centre ou
+// pro ; il ne reste que le championnat à indiquer.
+export function ChoixNiveau({ level, centreFormation, onLevel, onCentreFormation, parCode = false }) {
   return (
     <div>
       <div className="flex flex-col gap-1.5" role="group" aria-label="Niveau">
-        {NIVEAUX.map(n => (
+        {NIVEAUX.filter(n => !parCode || n.id !== 'pro').map(n => (
           <Carte key={n.id} actif={level === n.id} titre={n.label} description={n.desc}
             preuve={n.id === 'pro'} onClick={() => onLevel(n.id)} />
         ))}
       </div>
-      <div className="mt-4">
-        <Carte actif={centreFormation} titre="Centre de formation" preuve
-          description="J'y suis inscrit cette saison" onClick={() => onCentreFormation(!centreFormation)} />
-      </div>
+      {!parCode && (
+        <div className="mt-4">
+          <Carte actif={centreFormation} titre="Centre de formation" preuve
+            description="J'y suis inscrit cette saison" onClick={() => onCentreFormation(!centreFormation)} />
+        </div>
+      )}
     </div>
   )
 }
@@ -48,7 +51,7 @@ export function PreuveNiveau({ fichier, onFichier, onErreur, statut = 'none' }) 
   return (
     <div>
       <p className="text-[13px] leading-relaxed mb-3" style={{ color: C.textDim }}>
-        Contrat, licence ou attestation du club, en PDF ou en photo (10 Mo maximum).
+        Pas de code du club ? Joins un contrat, une licence ou une attestation, en PDF ou en photo (10 Mo maximum).
         Les recruteurs ne verront cette information qu'une fois la preuve validée. Le document reste privé.
       </p>
       {etat && !fichier && (
@@ -108,7 +111,7 @@ export function ChoixNiveauRecherche({ niveauMin, sansClub, centreFormation, onC
           {pastille('centre', centreFormation, 'En centre de formation', { centreFormation: !centreFormation })}
         </div>
         <p className="text-[13px] mt-3 leading-relaxed" style={{ color: C.textDim }}>
-          Le niveau est déclaré par le joueur. « Pro » et « En centre de formation » sont vérifiés sur justificatif.
+          Le niveau est déclaré par le joueur. « Pro » et « En centre de formation » sont confirmés par le club ou sur justificatif.
         </p>
       </div>
     </div>

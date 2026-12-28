@@ -192,6 +192,14 @@ await clic(/plus tard/i, 400);
   ok('Profil : aucune ligne qui commence par « · »', !lignes.some(l => l.startsWith('·')));
 }
 await page.screenshot({ path: `${SHOT}/4-profil.png` });
+// Le code du club remplace le justificatif.
+await bouton('Modifier', 800);
+await page.getByLabel('Code du club').fill('demo-cent');
+await page.getByText('FC Nantes').waitFor({ timeout: 5000 });
+await page.getByRole('button', { name: /^Enregistrer/ }).evaluate(e => e.click());
+await page.waitForTimeout(1200);
+ok('Code du club : club et centre de formation confirmés',
+   /FC Nantes[\s\S]*Centre de formation vérifié/.test(await texte()));
 
 // ── 8. Aucune erreur applicative ──
 // Le proxy de cet environnement bloque tout hôte externe. On distingue donc

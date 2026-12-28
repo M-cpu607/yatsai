@@ -26,6 +26,9 @@ import { comprendreRecherche } from './comprendreRecherche';
 import { exigePreuve, niveauVisible, centreFormationVisible, niveauxAPartirDe, libelleAPartirDe,
   lireCriteres, ecrireCriteres, libellesCriteres } from './niveaux';
 import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau';
+import { ChampCodeClub, CarteClub } from './ChampCodeClub';
+import { monClub, prendreCodeInscription, quitterClub, utiliserCode } from './codeClub';
+import { BoutonMesJoueurs, MesJoueurs } from './MesJoueurs';
 import { FileDeVerification, chargerFile, nombreEnAttente } from './FileDeVerification';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
@@ -5428,7 +5431,7 @@ function BoutonModeration({ onClick }) {
   );
 }
 
-function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModeration, onUnblock }) {
+function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModeration, onOpenMesJoueurs, onUnblock }) {
   // Sections togglables
   const [section, setSection] = useState(null); // 'password' | 'delete' | null
 
@@ -5615,6 +5618,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
       <div className="px-4 py-4 space-y-5 pb-32">
         {/* Modération — admin uniquement */}
         {userProfile?.is_admin && <BoutonModeration onClick={onOpenModeration} />}
+        {userProfile?.is_recruiter && <BoutonMesJoueurs onClick={onOpenMesJoueurs} />}
 
         {/* Compte */}
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
@@ -7140,10 +7144,22 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   // Justificatif, pour « Pro » et « centre de formation » seulement.
   const [levelProofFile, setLevelProofFile] = useState(null);
   const initialProofStatus = userProfile?.level_proof_status || 'none';
-  const preuveExigee = exigePreuve({ level, centre_formation: centreFormation });
+  // Le club confirmé par un code, et ce qu'on veut en faire. Rien ne part
+  // avant « Enregistrer ».
+  const [clubConfirme, setClubConfirme] = useState(null); // { club, statut, expire_le }
+  const [quitte, setQuitte] = useState(false);
+  const [nouveauCode, setNouveauCode] = useState(null);
+  useEffect(() => {
+    if (!isAthleteEditor) return;
+    let annule = false;
+    monClub().then(c => { if (!annule) setClubConfirme(c); }).catch(e => console.warn('Mon club :', e));
+    return () => { annule = true; };
+  }, [isAthleteEditor]);
+  const parCode = nouveauCode?.statut || (clubConfirme && !quitte ? clubConfirme.statut : null);
+  const preuveExigee = !parCode && exigePreuve({ level, centre_formation: centreFormation });
   // Ce que la preuve déjà envoyée ne couvre pas. La base applique la même
   // règle (profiles_niveau_et_preuve).
-  const affirmeDuNeuf = (level === 'pro' && userProfile?.level !== 'pro')
+  const affirmeDuNeuf = quitte || (level === 'pro' && userProfile?.level !== 'pro')
     || (centreFormation && !userProfile?.centre_formation);
   // Recruteur — critères de recrutement
   const [recruitingGender, setRecruitingGender] = useState(userProfile?.recruiting_gender || 'all');
@@ -7184,7 +7200,18 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   };
 
   const handleSave = async () => {
-    setError(''); setSaving(true);
+    setError('');
+    if (preuveExigee && affirmeDuNeuf && !levelProofFile) {
+      setError(`Joins une preuve pour « ${level === 'pro' ? 'Pro' : 'centre de formation'} ».`);
+      return;
+    }
+    setSaving(true);
+    // Le code d'abord : la base inscrit le club et le statut, et refuse
+    // ensuite qu'on les modifie.
+    if (nouveauCode || quitte) {
+      const { error: refus } = nouveauCode ? await utiliserCode(nouveauCode.code) : await quitterClub();
+      if (refus) { setError(refus.message); setSaving(false); return; }
+    }
     const updates = {
       // full_name et birthdate sont volontairement omis (non modifiables).
       // L'âge est recalculé en cache à partir de birthdate. Il part dans
@@ -7216,11 +7243,19 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     };
     if (!isRecruiter) {
       // genre et nationalité non modifiables (définis à l'inscription)
-      updates.has_club = hasClubLocal === true ? true : hasClubLocal === false ? false : null;
-      updates.club = (hasClubLocal === true && club.trim()) ? club.trim() : null;
-      updates.level = level || null;
-      updates.centre_formation = centreFormation;
-      if (!preuveExigee) {
+      if (parCode) {
+        // Le club et le statut viennent du code ; seul le championnat se choisit.
+        delete updates.club;
+        if (parCode === 'centre' && level !== 'pro') updates.level = level || null;
+      } else {
+        updates.has_club = hasClubLocal === true ? true : hasClubLocal === false ? false : null;
+        updates.club = (hasClubLocal === true && club.trim()) ? club.trim() : null;
+        updates.level = level || null;
+        updates.centre_formation = centreFormation;
+      }
+      if (parCode) {
+        // Pas de preuve à gérer.
+      } else if (!preuveExigee) {
         updates.level_proof_status = 'none';
       } else if (levelProofFile) {
         // Nouvelle preuve fournie → on l'uploade et on passe en pending
@@ -7243,10 +7278,6 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
           setSaving(false);
           return;
         }
-      } else if (affirmeDuNeuf) {
-        setError(`Joins une preuve pour « ${level === 'pro' ? 'Pro' : 'centre de formation'} ».`);
-        setSaving(false);
-        return;
       }
       // Sinon : niveau inchangé et preuve déjà présente → on n'écrase rien
     } else {
@@ -7425,6 +7456,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                   placeholder="Ex : Paris Saint-Germain" maxLength={80}
                   className="w-full px-4 py-3 rounded-xl text-sm outline-none"
                   style={{ backgroundColor: C.surface, color: C.text }} />
+                {userProfile?.verified && organization.trim() !== (userProfile.organization || '') && (
+                  <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: C.red }}>
+                    Ton badge vérifié vaut pour {userProfile.organization}. En changeant d'organisation, tu le perds et les codes de ton club s'arrêtent.
+                  </p>
+                )}
               </div>
 
               {/* Critères de recrutement */}
@@ -7492,8 +7528,29 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
               {/* Club + niveau — athlètes uniquement (pas les observateurs) */}
               {isAthleteEditor && (<>
-              {/* Inscrit en club ? */}
               <div>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
+                  {clubConfirme && !quitte && !nouveauCode ? 'Club confirmé' : 'Code de ton club (si tu en as un)'}
+                </label>
+                {clubConfirme && !quitte && !nouveauCode && (
+                  <div className="mb-4">
+                    <CarteClub club={clubConfirme.club} statut={clubConfirme.statut} expireLe={clubConfirme.expire_le} action="Quitter"
+                      onAction={() => { setQuitte(true); setCentreFormation(false); setLevel(l => (l === 'pro' ? '' : l)); }} />
+                    <p className="text-[13px] font-semibold mt-4" style={{ color: C.textDim }}>Tu as changé de club ? Saisis son code</p>
+                  </div>
+                )}
+                <ChampCodeClub trouve={nouveauCode} onTrouve={setNouveauCode} />
+                {quitte && !nouveauCode && (
+                  <p role="status" className="text-[13px] mt-3 leading-relaxed" style={{ color: C.text }}>
+                    Tu quitteras {clubConfirme.club} en enregistrant.{' '}
+                    <button type="button" className="font-bold underline"
+                      onClick={() => { setQuitte(false); setLevel(userProfile?.level || ''); setCentreFormation(!!userProfile?.centre_formation); }}>Annuler</button>
+                  </p>
+                )}
+              </div>
+
+              {/* Inscrit en club ? */}
+              {!parCode && <div>
                 <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
                   Inscrit en club ?
                 </label>
@@ -7511,10 +7568,10 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                     Non
                   </button>
                 </div>
-              </div>
+              </div>}
 
               {/* Si en club : nom du club */}
-              {hasClubLocal === true && (
+              {!parCode && hasClubLocal === true && (
                 <div>
                   <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
                     Nom du club / structure
@@ -7526,13 +7583,13 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                 </div>
               )}
 
-              <div ref={niveauRef}>
+              {parCode !== 'pro' && <div ref={niveauRef}>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
                   {hasClubLocal === false ? 'Quel est le dernier championnat où tu as joué ?' : 'Dans quel championnat joues-tu ?'}
                 </label>
-                <ChoixNiveau level={level} centreFormation={centreFormation}
+                <ChoixNiveau level={level} centreFormation={centreFormation} parCode={!!parCode}
                   onLevel={setLevel} onCentreFormation={setCentreFormation} />
-              </div>
+              </div>}
 
               {preuveExigee && (
                 <div>
@@ -8760,10 +8817,18 @@ export default function App() {
     // `get_my_profile()` plutôt qu'un select : elle seule donne accès aux
     // colonnes privées (date de naissance, téléphone), dont le formulaire
     // de profil a besoin. Elle ne peut renvoyer que la ligne de l'appelant.
-    const { data, error } = await supabase.rpc('get_my_profile');
+    let { data, error } = await supabase.rpc('get_my_profile');
     if (error) {
       console.error('Erreur chargement profil:', error);
       return;
+    }
+    // Code de club saisi à l'inscription. S'il est refusé, le compte existe
+    // quand même, sans statut : on le dit, sinon le joueur croirait l'avoir.
+    const code = data && prendreCodeInscription();
+    if (code) {
+      const { error: refus } = await utiliserCode(code);
+      if (refus) alert("Ton compte est créé, mais le code de ton club n'a pas été pris en compte. Saisis-le à nouveau dans « Modifier mon profil ».");
+      else data = (await supabase.rpc('get_my_profile')).data || data;
     }
     // Auto-sync de l'âge en cache si birthdate existe (l'âge change chaque année)
     if (data?.birthdate) {
@@ -9912,6 +9977,7 @@ export default function App() {
   // SettingsView state
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [moderationOpen, setModerationOpen] = useState(false);
+  const [mesJoueursOuvert, setMesJoueursOuvert] = useState(false);
 
   // Search overlay sur le feed (loupe en haut à gauche)
   const [searchPlayingVideo, setSearchPlayingVideo] = useState(null);
@@ -10189,8 +10255,13 @@ export default function App() {
           onClose={() => setSettingsOpen(false)}
           onLogout={async () => { await handleLogout(); setSettingsOpen(false); }}
           onOpenModeration={() => { setSettingsOpen(false); setModerationOpen(true); }}
+          onOpenMesJoueurs={() => { setSettingsOpen(false); setMesJoueursOuvert(true); }}
           onUnblock={debloquerUtilisateur}
         />
+      )}
+
+      {mesJoueursOuvert && (
+        <MesJoueurs profil={userProfile} onClose={() => setMesJoueursOuvert(false)} onSelectProfile={openProfile} />
       )}
 
       {moderationOpen && (

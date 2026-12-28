@@ -7,6 +7,8 @@ import { exigePreuve, ecrireCriteres } from './niveaux'
 import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau'
 import { noterAcceptationInscription } from './conditions'
 import { CaseConditions } from './EcranConditions'
+import { ChampCodeClub } from './ChampCodeClub'
+import { noterCodeInscription } from './codeClub'
 import { AGE_SANS_ACCORD, emailValide, noterParentInscription } from './accordParental'
 import { Loader2, X, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, Flag, Trophy, Upload, FileCheck2 } from 'lucide-react'
 
@@ -284,6 +286,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const [club, setClub] = useState('')
   const [level, setLevel] = useState('')
   const [centreFormation, setCentreFormation] = useState(false)
+  const [codeClub, setCodeClub] = useState(null) // { code, club, statut, expire_le } : remplace la preuve
   const [levelProofFile, setLevelProofFile] = useState(null) // justificatif, pour « Pro » et « centre de formation »
   // Recruteur
   const [organization, setOrganization] = useState('')
@@ -341,10 +344,14 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   // - Niveau requis dans tous les cas.
   // - Si en club : nom du club requis aussi.
   // - « Pro » et « centre de formation » : preuve obligatoire avant de soumettre.
-  const needsProof = exigePreuve({ level, centre_formation: centreFormation })
-  const athleteReady = isAthlete && fullName.trim() && gender && ageOk && parentOk && hasClub !== null
-    && level
-    && (hasClub === false || club.trim())
+  // - Avec un code de club : ni nom de club ni preuve, et rien d'autre à
+  //   dire pour un pro.
+  const parCode = hasClub === true && codeClub ? codeClub.statut : null
+  const needsProof = !parCode && exigePreuve({ level, centre_formation: centreFormation })
+  const niveauDonne = parCode === 'pro' || (!!level && !(parCode && level === 'pro'))
+  const clubDonne = hasClub === false || (hasClub === true && (!!parCode || !!club.trim()))
+  const athleteReady = isAthlete && fullName.trim() && gender && ageOk && parentOk
+    && niveauDonne && clubDonne
     && (!needsProof || !!levelProofFile)
   const recruiterReady = isRecruiter && fullName.trim() && organization.trim()
     && gender && ageOk && parentOk && sport && recruitingGender
@@ -360,7 +367,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
     ? (role && fullName.trim() && au15ans)
     : (role && fullName.trim() && gender && ageOk && parentOk)
   const step1Ready = isAthlete
-    ? (sport && hasClub !== null && level && (hasClub === false || club.trim())
+    ? (sport && niveauDonne && clubDonne
         && (!needsProof || !!levelProofFile))
     : (organization.trim() && sport && recruitingGender
         && recruitingAgeMin !== '' && recruitingAgeMax !== ''
@@ -388,7 +395,11 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
         // Pour les athlètes : on conserve le niveau choisi par l'athlète,
         // que ce soit avec ou sans club. Le statut "sans club" est dérivé
         // du champ `club` vide côté UI.
-        const effectiveLevel = isAthlete ? (level || null) : null
+        // « Pro » et « centre » ne s'écrivent pas quand un code les donne :
+        // c'est la base qui les inscrit, en appliquant le code.
+        const effectiveLevel = isAthlete && !(parCode && (parCode === 'pro' || level === 'pro')) ? (level || null) : null
+        const effectiveClub = hasClub === true ? (parCode ? codeClub.club : club.trim() || null) : null
+        const enCentre = !parCode && centreFormation
         const metadata = {
           full_name: fullName.trim(),
           is_recruiter: isRecruiter,
@@ -404,9 +415,9 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           // ensuite par le trigger profiles_sync_position_label.
           metadata.position_id = positionId || null
           metadata.has_club = hasClub === true ? 'true' : 'false'
-          metadata.club = (hasClub === true && club.trim()) ? club.trim() : null
+          metadata.club = effectiveClub
           metadata.level = effectiveLevel
-          metadata.centre_formation = String(centreFormation)
+          metadata.centre_formation = String(enCentre)
         }
         if (isRecruiter) {
           metadata.gender = gender
@@ -428,6 +439,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
         // src/conditions.js) : ici, le compte n'est pas encore créé.
         noterAcceptationInscription()
         if (estMineur) noterParentInscription(parentNom, parentEmail)
+        noterCodeInscription(isAthlete && parCode ? codeClub.code : null)
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
@@ -457,9 +469,9 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             profileUpdate.sport = sport || null
             profileUpdate.position_id = positionId || null
             profileUpdate.has_club = hasClub
-            profileUpdate.club = (hasClub === true && club.trim()) ? club.trim() : null
+            profileUpdate.club = effectiveClub
             profileUpdate.level = effectiveLevel
-            profileUpdate.centre_formation = centreFormation
+            profileUpdate.centre_formation = enCentre
             // Statut de la preuve : 'none' par défaut, 'pending' si preuve attachée
             // pour un niveau qui en exige une.
             if (needsProof) {
@@ -731,6 +743,11 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
 
                 {/* Si en club : nom du club */}
                 {hasClub === true && (
+                  <Section title="Code de ton club (si tu en as un)">
+                    <ChampCodeClub trouve={codeClub} onTrouve={setCodeClub} />
+                  </Section>
+                )}
+                {hasClub === true && !parCode && (
                   <Section title="Nom de ton club">
                     <div className="relative">
                       <Building2 size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
@@ -743,9 +760,9 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   </Section>
                 )}
 
-                {hasClub !== null && (
+                {hasClub !== null && parCode !== 'pro' && (
                   <Section title={hasClub ? 'Dans quel championnat joues-tu ?' : 'Quel est le dernier championnat où tu as joué ?'}>
-                    <ChoixNiveau level={level} centreFormation={centreFormation}
+                    <ChoixNiveau level={level} centreFormation={centreFormation} parCode={!!parCode}
                       onLevel={setLevel} onCentreFormation={setCentreFormation} />
                   </Section>
                 )}

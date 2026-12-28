@@ -192,7 +192,7 @@ export function creerFauxSupabase(options = {}) {
   // privées comprises, puisque c'est celui de l'appelant.
   const profil = {
     id: USER_ID, username: 'andreas', full_name: 'Andreas Faure', avatar_url: null,
-    banner_url: null, is_recruiter: false, verified: true, sport: 'foot',
+    banner_url: null, is_recruiter: false, verified: options.verifie !== false, sport: 'foot',
     position: 'Attaquant', position_id: 'attaquant', club: 'AS Bordeaux U19',
     birthdate: `${new Date().getFullYear() - 17}-01-12`, phone: '0600000000',
     age: 17, age_private: 17, gender: 'M',
@@ -259,6 +259,14 @@ export function creerFauxSupabase(options = {}) {
     applications: [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
   };
   const personnes = () => [profil, ...athletes, ...recruteurs];
+  const FIN_SAISON = `${new Date().getFullYear() + (new Date().getMonth() >= 5 ? 1 : 0)}-06-30`;
+  const lireCodeClub = (code) => ({
+    DEMOCENT: { club: 'FC Nantes', statut: 'centre', expire_le: FIN_SAISON },
+    DEMOPR99: { club: 'LOSC Lille', statut: 'pro', expire_le: FIN_SAISON },
+  })[code] ?? null;
+  let clubConfirme = null;
+  const effectif = { codes: {}, joueurs: athletes.slice(0, 2).map((a, i) => ({ id: a.id, full_name: a.full_name, avatar_url: null,
+    sport: a.sport, club: 'Académie des Lices', statut: i ? 'pro' : 'centre', rejoint_le: ilYa(3000 + i * 9000) })) };
   // Filtres PostgREST : eq, in, is, neq, et `or=(a.eq.x,b.eq.y)`.
   const passe = (ligne, champ, expr) => {
     const [op, ...r] = expr.split('.'); const v = r.join('.');
@@ -364,6 +372,32 @@ export function creerFauxSupabase(options = {}) {
     if (u.pathname === '/rest/v1/rpc/confirmer_accord_parental') {
       profil.parental_consent_at = new Date().toISOString();
       return envoyer(200, null);
+    }
+    // Codes de club. DEMOCENT et DEMOPR99 sont toujours valables.
+    if (u.pathname === '/rest/v1/rpc/lire_code_club') return envoyer(200, lireCodeClub(JSON.parse(corps || '{}').p_code));
+    if (u.pathname === '/rest/v1/rpc/mon_club') return envoyer(200, clubConfirme);
+    if (u.pathname === '/rest/v1/rpc/utiliser_code_club') {
+      const c = lireCodeClub(JSON.parse(corps || '{}').p_code);
+      if (!c) return envoyer(400, { message: "Ce code n'est pas valable. Demande le code actuel à ton club." });
+      clubConfirme = c;
+      Object.assign(profil, { club: c.club, has_club: true, centre_formation: c.statut === 'centre', level_proof_status: 'approved',
+        level: c.statut === 'pro' ? 'pro' : profil.level === 'pro' ? null : profil.level });
+      return envoyer(200, c);
+    }
+    if (u.pathname === '/rest/v1/rpc/quitter_club') {
+      clubConfirme = null;
+      Object.assign(profil, { centre_formation: false, level_proof_status: 'none', level: profil.level === 'pro' ? null : profil.level });
+      return envoyer(204, null);
+    }
+    if (u.pathname === '/rest/v1/rpc/mon_effectif') return envoyer(200, effectif);
+    if (u.pathname === '/rest/v1/rpc/creer_code_club') {
+      const s = JSON.parse(corps || '{}').p_statut;
+      effectif.codes[s] = { code: effectif.codes[s] ? 'R4TWP8HC' : 'K7QF29MX', expire_le: FIN_SAISON };
+      return envoyer(200, effectif);
+    }
+    if (u.pathname === '/rest/v1/rpc/retirer_joueur_club') {
+      effectif.joueurs = effectif.joueurs.filter((j) => j.id !== JSON.parse(corps || '{}').p_joueur);
+      return envoyer(204, null);
     }
     // Vérification des comptes et des preuves, réservée à l'administrateur.
     if (u.pathname === '/rest/v1/rpc/file_de_verification') {
