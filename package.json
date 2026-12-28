@@ -12,7 +12,7 @@
     "mobile:sync": "vite build && cap sync",
     "mobile:ios": "vite build && cap sync ios && cap open ios",
     "mobile:android": "vite build && cap sync android && cap open android",
-    "mobile:icons": "capacitor-assets generate --iconBackgroundColor '#080F20' --iconBackgroundColorDark '#080F20' --splashBackgroundColor '#080F20' --splashBackgroundColorDark '#080F20'"
+    "mobile:icons": "node outils/icones/generer.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^8.4.0",

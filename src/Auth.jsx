@@ -227,7 +227,7 @@ function NouveauMotDePasse({ onTermine }) {
 
 const LEVELS = [
   { id: 'amateur',         label: 'Amateur',         desc: 'Joueur de loisir',                 icon: '🌱' },
-  { id: 'young_pro',       label: 'Young Pro',       desc: 'Centre de formation / espoir pro', icon: '🚀' },
+  { id: 'young_pro',       label: 'Jeune pro',       desc: 'Centre de formation / espoir pro', icon: '🚀' },
   { id: 'senior_amateur',  label: 'Senior Amateur',  desc: 'Adulte non rémunéré',              icon: '⭐' },
   { id: 'senior_semi_pro', label: 'Senior Semi-Pro', desc: 'Compensé sans contrat pro',        icon: '⭐⭐' },
   { id: 'senior_pro',      label: 'Senior Pro',      desc: 'Contrat professionnel',            icon: '⭐⭐⭐' },
@@ -649,7 +649,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
                     {SPORTS.map(s => (
-                      <option key={s.id} value={s.id}>{s.icon} {s.label}</option>
+                      <option key={s.id} value={s.id}>{s.label}</option>
                     ))}
                   </select>
                 </Section>
@@ -740,7 +740,6 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                               color: active ? C.bg : C.text,
                               border: 'none',
                             }}>
-                            <span>{lv.icon}</span>
                             <div className="flex-1 min-w-0">
                               <div className="font-bold">{lv.label}</div>
                               <div className="text-xs" style={{ color: C.textMute }}>{lv.desc}</div>
@@ -893,7 +892,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
                     {SPORTS.map(s => (
-                      <option key={s.id} value={s.id}>{s.icon} {s.label}</option>
+                      <option key={s.id} value={s.id}>{s.label}</option>
                     ))}
                   </select>
                 </Section>
@@ -946,7 +945,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                             color: active ? C.bg : C.text,
                             border: 'none',
                           }}>
-                          {lv.icon} {lv.label}
+                          {lv.label}
                         </button>
                       )
                     })}

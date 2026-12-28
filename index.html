@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
-    <meta name="theme-color" content="#080F20" />
-    <meta name="description" content="Yatsai — réseau social sportif pour athlètes et recruteurs" />
+    <meta name="theme-color" content="#07080C" />
+    <meta name="description" content="Yatsai — filme ton action, le halo te suit, les recruteurs te repèrent" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -24,7 +24,7 @@
     <style>
       html, body, #root {
         margin: 0;
-        background-color: #080F20;
+        background-color: #07080C;
         min-height: 100%;
       }
       html { height: 100%; }
@@ -32,18 +32,20 @@
       #boot-splash {
         position: fixed; inset: 0;
         display: flex; align-items: center; justify-content: center;
-        background-color: #080F20;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-        font-weight: 800; font-size: 40px; letter-spacing: -0.03em;
-        color: #FFFFFF;
+        background-color: #07080C;
         z-index: 0;
       }
-      #boot-splash .accent { color: #FFB800; }
     </style>
   </head>
   <body>
     <div id="root">
-      <div id="boot-splash">Yat<span class="accent">sai</span></div>
+      <div id="boot-splash">
+        <!-- Le même halo que sur l'écran de lancement natif (outils/icones) -->
+        <svg width="100" height="36" viewBox="0 0 100 36" aria-hidden="true" style="overflow:visible;transform:rotate(-8deg);filter:drop-shadow(0 0 7px rgba(255,219,122,.6))">
+          <defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#F5C04A"/><stop offset=".38" stop-color="#FFF6DC"/><stop offset=".62" stop-color="#FFF"/><stop offset="1" stop-color="#A9D8FF"/></linearGradient></defs>
+          <path fill="url(#hb)" fill-rule="evenodd" d="M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z"/>
+        </svg>
+      </div>
     </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

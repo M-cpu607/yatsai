@@ -27,33 +27,29 @@ rm .env.local                                            # revenir au vrai backe
 
 ## Ce qui est vérifié
 
-1. La page d'accueil, puis l'écran de connexion, s'affichent.
-2. Le lien « mot de passe oublié » mène bien à l'écran de réinitialisation.
-3. La connexion fait basculer sur le feed, sans état vide à tort.
-4. `author_name` s'affiche — le champ **à plat** renvoyé par `get_feed`,
-   là où l'ancien code lisait un objet imbriqué `profiles.full_name`.
-5. La carte montre le niveau de l'adversaire et la date du match, et **pas**
-   la saison : la date la contient déjà.
-6. La première page est bien limitée à 20 cartes, et le défilement infini
-   charge la suivante (20 → 60), ce qui valide la pagination par curseur
-   de bout en bout.
-7. YouTube a été retiré : l'ancien lien YouTube que contient le faux fil
-   n'apparaît pas, aucun lecteur YouTube n'est chargé, et le formulaire de
-   publication ne propose plus que la vidéo filmée ou importée.
-8. Le formulaire de publication ouvre avec le bloc « Le contexte » replié,
-   et son ouverture révèle les cinq listes alimentées par les référentiels :
-   postes restreints au sport choisi, saisons avec la courante en tête.
-   L'en-tête annonce la durée maximale (30 s) et les publications restantes
-   du jour (`FAUX_QUOTA=0` simule un quota épuisé : bouton « Reviens demain »).
-9. La recherche rend des résultats et annonce un nombre « affichés », pas
-   « trouvés » — la liste est paginée. Ses filtres s'ouvrent en panneau, dont
-   le bouton annonce le résultat ; un filtre actif devient une pastille, qui
-   le retire d'un geste. La loupe du fil ouvre ce même écran.
-10. Le profil montre une galerie de vignettes et une ligne d'identité sans
-    séparateur orphelin.
-11. Aucune requête applicative en échec (les requêtes HEAD, que Chromium
-    signale toujours comme interrompues, sont écartées).
-12. Aucune erreur JavaScript.
+1. L'accueil montre la promesse et les deux entrées, et son halo suit le
+   joueur de la vidéo.
+2. Connexion, et écran « mot de passe oublié ».
+3. Le fil : une ligne d'identité, les détails (adversaire, date) en
+   touchant le titre, pagination par curseur (20 → 60), ancien lien YouTube
+   écarté.
+4. La recherche : une phrase est comprise, redite, et ramène le bon joueur ;
+   le panneau de filtres annonce le nombre de résultats.
+5. La publication en trois étapes : durée et quota annoncés, un toucher
+   lance le suivi, le formulaire final s'affiche.
+6. Messages (demandes et conversations ensemble) et profil.
+7. Aucune requête applicative en échec, aucune erreur JavaScript.
+
+## Tests sans navigateur
+
+```bash
+node --test e2e/recherche.test.mjs   # phrases de recherche → filtres
+node --test e2e/suivi.test.mjs       # le halo suit-il le bon joueur ?
+```
+
+Le second rejoue cinq actions dont la position exacte du joueur est connue
+(scènes 3D de `outils/scenes`), avec les détections du vrai modèle. Des
+vidéos réelles donneront des résultats différents : à mesurer sur téléphone.
 
 Les échecs réseau vers Google Fonts sont comptés à
 part : ce sont des hôtes externes, et ils échouent normalement derrière

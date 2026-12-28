@@ -1,15 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2732" height="2732" viewBox="0 0 2732 2732">
-  <defs>
-    <radialGradient id="halo" cx="50%" cy="50%" r="40%">
-      <stop offset="0%" stop-color="#FFB800" stop-opacity="0.18"/>
-      <stop offset="60%" stop-color="#FFB800" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="2732" height="2732" fill="#080F20"/>
-  <rect width="2732" height="2732" fill="url(#halo)"/>
-  <text x="1366" y="1366" text-anchor="middle" dominant-baseline="central"
-    font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="300"
-    letter-spacing="-10">
-    <tspan fill="#FFFFFF">Yat</tspan><tspan fill="#FFB800">sai</tspan>
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="h" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#F5C04A"/><stop offset=".38" stop-color="#FFF6DC"/><stop offset=".62" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A9D8FF"/></linearGradient>
+  <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D3E2"/></linearGradient>
+  <radialGradient id="f" gradientUnits="userSpaceOnUse" cx="50" cy="26" r="72"><stop offset="0" stop-color="#232838"/><stop offset=".5" stop-color="#10131C"/><stop offset="1" stop-color="#07080C"/></radialGradient>
+  <filter id="b" x="-60%" y="-160%" width="220%" height="420%"><feGaussianBlur stdDeviation="5"/></filter></defs><rect x="-200" y="-200" width="500" height="500" fill="#07080C"/><g transform="translate(50 50) rotate(-8) scale(0.26) translate(-50 -18)">
+  <path d="M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z" fill-rule="evenodd" fill="#FFDB7A" opacity="0.8" filter="url(#b)"/><path d="M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z" fill-rule="evenodd" fill="url(#h)"/></g></svg>

@@ -52,7 +52,7 @@ async function initNative() {
       const { StatusBar, Style } = await import('@capacitor/status-bar')
       await StatusBar.setStyle({ style: Style.Dark }) // Dark = contenu clair
       if (Capacitor.getPlatform() === 'android') {
-        await StatusBar.setBackgroundColor({ color: '#080F20' })
+        await StatusBar.setBackgroundColor({ color: '#07080C' })
       }
     } catch {}
 

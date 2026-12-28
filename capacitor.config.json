@@ -2,18 +2,18 @@
   "appId": "com.yatsai.app",
   "appName": "Yatsai",
   "webDir": "dist",
-  "backgroundColor": "#080F20",
+  "backgroundColor": "#07080C",
   "ios": {
     "contentInset": "always",
-    "backgroundColor": "#080F20"
+    "backgroundColor": "#07080C"
   },
   "android": {
-    "backgroundColor": "#080F20"
+    "backgroundColor": "#07080C"
   },
   "plugins": {
     "SplashScreen": {
       "launchShowDuration": 1200,
-      "backgroundColor": "#080F20",
+      "backgroundColor": "#07080C",
       "showSpinner": false,
       "androidScaleType": "CENTER_CROP"
     }

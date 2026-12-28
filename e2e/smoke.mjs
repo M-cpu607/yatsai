@@ -1,6 +1,7 @@
 // Test de fumée : l'app tourne-t-elle vraiment, de l'accueil au feed ?
 // Voir e2e/README.md.
 import { chromium } from 'playwright';
+import { fileURLToPath } from 'node:url';
 
 const BASE = 'http://127.0.0.1:4173';
 const SHOT = process.env.SHOT_DIR ?? '.';
@@ -11,6 +12,7 @@ const nav = await chromium.launch(
   process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
 const ctx = await nav.newContext({ viewport: { width: 420, height: 900 } });
 const page = await ctx.newPage();
+page.setDefaultTimeout(8000);
 
 const erreurs = [];
 page.on('console', m => { if (m.type() === 'error') erreurs.push(m.text()); });
@@ -20,12 +22,12 @@ page.on('requestfailed', r => {
   // à lire, il coupe la lecture — même quand la réponse est arrivée et
   // qu'elle est bonne. Les comptages de Supabase passent par HEAD.
   if (r.method() === 'HEAD' && r.failure()?.errorText === 'net::ERR_ABORTED') return;
+  // Idem pour la vidéo locale (blob:) qu'on quitte ou dont on change l'instant.
+  if (r.url().startsWith('blob:') && r.failure()?.errorText === 'net::ERR_ABORTED') return;
   echecsReseau.push(`${r.url()} :: ${r.failure()?.errorText}`);
 });
 page.on('pageerror', e => erreurs.push('PAGEERROR: ' + e.message));
 
-// La page d'accueil pose un halo décoratif par-dessus ses boutons : un clic
-// aux coordonnées l'atteindrait lui. On déclenche donc le clic sur l'élément.
 const clic = async (motif, attente = 700) => {
   const el = page.getByText(motif).first();
   if (!(await el.count())) return false;
@@ -34,160 +36,132 @@ const clic = async (motif, attente = 700) => {
   return true;
 };
 
+const bouton = async (nom, attente = 700, exact = true) => {
+  await page.getByRole('button', { name: nom, exact }).first().evaluate(e => e.click());
+  await page.waitForTimeout(attente);
+};
+const texte = () => page.locator('body').innerText();
+
 // ── 1. Accueil, puis écran de connexion ──
-// L'écran de lancement dure 3 s au minimum, et la page d'accueil s'intercale
-// avant l'authentification : les attendre, sinon tout le reste échoue.
 await page.goto(BASE, { waitUntil: 'domcontentloaded' });
-await page.waitForTimeout(4200);
-ok('Page d\'accueil affichée', (await page.textContent('body')).includes('Yatsai'));
+await page.getByText('Je suis athlète').waitFor({ timeout: 10000 });
+ok('Accueil : la promesse et les deux entrées', /On ne verra\s+que toi/.test(await texte())
+   && await page.getByText('Je recrute').count() > 0);
+await page.waitForTimeout(900);
 await page.screenshot({ path: `${SHOT}/1-accueil.png` });
+{
+  // Le halo de l'intro doit être posé sur la vidéo, et bouger avec elle.
+  const position = () => page.evaluate(() => {
+    const v = document.querySelector('video');
+    const h = v?.parentElement?.querySelector('svg')?.getBoundingClientRect();
+    return h ? [Math.round(h.x), Math.round(h.y)] : null;
+  });
+  const p1 = await position(); await page.waitForTimeout(900); const p2 = await position();
+  ok('Accueil : le halo suit le joueur', !!p1 && !!p2 && String(p1) !== String(p2), `${p1} → ${p2}`);
+}
 
 await clic(/se connecter/i);
-const aFormulaire = await page.locator('input[type="email"]').count() > 0;
-ok('Écran de connexion affiché', aFormulaire);
+ok('Écran de connexion affiché', await page.locator('input[type="email"]').count() > 0);
 
 // ── 2. « Mot de passe oublié » ──
-const aLienOubli = await page.getByText(/mot de passe oublié/i).count() > 0;
-ok('Lien « mot de passe oublié » présent', aLienOubli);
-if (aLienOubli) {
-  await clic(/mot de passe oublié/i);
-  ok('Écran de réinitialisation atteignable',
-     (await page.textContent('body')).includes('Envoyer le lien'));
-  await clic(/retour à la connexion/i);
-}
+await clic(/mot de passe oublié/i);
+ok('Écran de réinitialisation atteignable', (await texte()).includes('Envoyer le lien'));
+await clic(/retour à la connexion/i);
 
 // ── 3. Connexion ──
 await page.fill('input[type="email"]', 'andreas@example.com');
 await page.fill('input[type="password"]', 'motdepasse123');
 await page.click('button[type="submit"]');
-await page.waitForTimeout(2500);
+await page.locator('nav button').first().waitFor({ timeout: 10000 });
+await page.waitForTimeout(1500);
 await clic(/plus tard/i, 400);            // écarter la bannière de saison
 
-// ── 4. Le feed s'affiche ──
-const corps = await page.textContent('body');
-ok('Feed rendu après connexion', corps.includes('Highlights saison 2026'));
-ok('Pas d\'état vide "Aucune vidéo"', !corps.includes('Aucune vidéo encore'));
-
-// Les colonnes que `get_feed` doit rendre, vues depuis l'écran. Si l'une
-// disparaît du contrat serveur, c'est ici que ça se voit.
-ok('Niveau de l\'adversaire affiché', /Régional|National|District|International|Loisir/.test(corps),
-   'colonne opponent_level');
-// La saison a été RETIRÉE de la carte : la date de match la contient déjà,
-// et les afficher toutes les deux disait deux fois la même chose. Le test
-// vérifie donc l'inverse de ce qu'il vérifiait avant.
-ok('Date du match affichée', /\d\d\/\d\d\/\d{4}/.test(corps), 'colonne match_date');
-ok('Saison absente de la carte', !/20\d\d-20\d\d/.test(corps),
-   'la date la contient : l\'afficher aussi ferait doublon');
-await page.screenshot({ path: `${SHOT}/2-feed.png` });
-
-// ── 5. Pagination par curseur ──
-// Le feed ne doit PAS tout charger d'un coup : une première page, puis les
-// suivantes à l'approche du bas.
-const compter = async () =>
-  (await page.textContent('body')).match(/Highlights saison 2026/g)?.length ?? 0;
-const avant = await compter();
+// ── 4. Le fil ──
+// Une carte = un titre qui déplie les détails.
+const cartes = () => page.locator('button[aria-expanded]').count();
+const avant = await cartes();
 ok('Première page limitée', avant > 0 && avant <= 25, `${avant} cartes au chargement`);
+ok('Fil : nom et identité en une ligne', /Kylian Benga\n+Attaquant · 17 ans · Bordeaux/.test(await texte()));
+await page.locator('button[aria-expanded]').first().evaluate(e => e.click());
+await page.waitForTimeout(400);
+{
+  // Ce que `get_feed` doit rendre, vu depuis l'écran.
+  const t = await texte();
+  ok('Détails : adversaire et date du match', /Adversaire\s+\S+/.test(t) && /Date\s+\d+ \S+ \d{4}/.test(t));
+}
+await page.screenshot({ path: `${SHOT}/2-fil.png` });
 
 const scroller = page.locator('div.overflow-y-auto').first();
-if (await scroller.count()) {
-  for (let i = 0; i < 8; i++) {
-    await scroller.evaluate(el => { el.scrollTop = el.scrollHeight; });
-    await page.waitForTimeout(400);
-  }
+for (let i = 0; i < 8; i++) {
+  await scroller.evaluate(el => { el.scrollTop = el.scrollHeight; });
+  await page.waitForTimeout(400);
 }
-const apres = await compter();
+const apres = await cartes();
 ok('Défilement infini charge une page suivante', apres > avant, `${avant} → ${apres} cartes`);
-await page.screenshot({ path: `${SHOT}/3-scroll.png` });
+ok('Ancien lien YouTube écarté du fil', !(await texte()).includes('Ancien lien YouTube')
+   && await page.locator('iframe[src*="youtube"]').count() === 0);
 
-// YouTube a été retiré : seules les vidéos filmées ou importées s'affichent.
-// Le faux fil contient un ancien lien YouTube, sans fichier : il ne doit
-// apparaître nulle part. Toutes les autres cartes ont leur miniature.
-{
-  const corpsFil = await page.textContent('body');
-  ok('Ancien lien YouTube écarté du fil', !corpsFil.includes('Ancien lien YouTube'));
-  const iframesYouTube = await page.locator('iframe[src*="youtube"]').count();
-  ok('Aucun lecteur YouTube dans le fil', iframesYouTube === 0, `${iframesYouTube} iframe(s)`);
-}
-
-// ── 6. Les référentiels alimentent le formulaire de publication ──
-await page.locator('nav button').nth(2).evaluate(e => e.click());
-await page.waitForTimeout(1500);
-// Le bloc « Le contexte » arrive replié : seul « Sport » est visible avant.
-const avantOuverture = await page.locator('select').count();
-ok('Bloc « Le contexte » replié à l\'ouverture', avantOuverture < 3,
-   `${avantOuverture} liste${avantOuverture > 1 ? 's' : ''} visible${avantOuverture > 1 ? 's' : ''} sur 5`);
-ok('Publication : durée et quota annoncés',
-   /30 secondes au plus · 3 publications restantes aujourd'hui/.test(await page.textContent('body')));
-ok('Publication : plus d\'option YouTube',
-   !(await page.textContent('body')).includes('Lien YouTube'),
-   'seules les vidéos filmées ou importées se publient');
-await page.getByText('Le contexte').first().evaluate(e => e.click());
-await page.waitForTimeout(500);
-const listes = page.locator('select');
-const nbListes = await listes.count();
-ok('Formulaire de publication : listes déroulantes', nbListes >= 5, `${nbListes} listes`);
-if (nbListes >= 4) {
-  const postes = await listes.nth(1).locator('option').allTextContents();
-  ok('Postes restreints au sport choisi', postes.length > 1 && postes.length < 30,
-     postes.slice(1, 4).join(', '));
-  const saisons = await listes.nth(3).locator('option').allTextContents();
-  const premiere = saisons[1] ?? '';
-  const anneeCourante = new Date().getFullYear();
-  ok('Saisons ordonnées : la courante en tête',
-     Number(premiere.slice(0, 4)) >= anneeCourante - 1 && Number(premiere.slice(0, 4)) <= anneeCourante + 1,
-     `première proposée : ${premiere}`);
-}
-
-// ── 7. La recherche passe par le serveur ──
+// ── 5. La recherche en une phrase ──
 await page.locator('nav button').nth(1).evaluate(e => e.click());
-await page.waitForTimeout(2000);
-const corpsRecherche = await page.textContent('body');
-ok('Recherche : résultats rendus', /utilisateur|athlète/.test(corpsRecherche));
-ok('Compte annoncé comme « affichés », pas « trouvés »', /affich/i.test(corpsRecherche),
+await page.waitForTimeout(1500);
+ok('Compte annoncé comme « affichés », pas « trouvés »', /affich/i.test(await texte()),
    'la liste est paginée : annoncer un total qu\'on n\'a pas serait faux');
-await page.screenshot({ path: `${SHOT}/4-recherche.png` });
-
-// Filtres : panneau monté du bas, pastilles retirables, bouton qui annonce
-// le résultat.
+await page.fill('textarea', 'Un milieu de moins de 20 ans à Nantes');
+await page.waitForTimeout(1500);
 {
-  await clic(/^Filtres/, 800);
+  const t = await texte();
+  ok('Phrase comprise et redite', /Je cherche Milieu, Jusqu'à 19 ans, Nantes/.test(t));
+  ok('Phrase : le bon joueur, et lui seul', t.includes('Karim Benzaoui') && !t.includes('Kylian Benga'));
+}
+await page.screenshot({ path: `${SHOT}/3-recherche.png` });
+await bouton('Filtres', 800, false);
+{
   const annonce = await page.locator('button', { hasText: /^Voir / }).last().textContent().catch(() => '');
   ok('Filtres : le bouton annonce le résultat', /^Voir \d+/.test(annonce || ''), annonce || '(absent)');
-  await page.getByRole('button', { name: /Football/ }).first().evaluate(e => e.click());
-  await page.waitForTimeout(700);
   await page.locator('button', { hasText: /^Voir / }).last().evaluate(e => e.click());
   await page.waitForTimeout(500);
-  const pastilles = page.locator('[aria-label^="Retirer le filtre"]');
-  ok('Filtres : le filtre actif s\'affiche en pastille', await pastilles.count() === 1);
-  await pastilles.first().evaluate(e => e.click());
-  await page.waitForTimeout(500);
-  ok('Filtres : la pastille retire le filtre', await pastilles.count() === 0);
 }
 
-// La loupe du fil ouvre le même écran de recherche que l'onglet.
-await page.locator('nav button').nth(0).evaluate(e => e.click());
-await page.waitForTimeout(1500);
-await page.locator('[aria-label="Recherche"]').first().evaluate(e => e.click());
-await page.waitForTimeout(1500);
-ok('Loupe du fil : écran de recherche unifié',
-   await page.locator('button', { hasText: /^Filtres/ }).count() > 0
-   && await page.getByText(/affiché/).count() > 0);
-await page.locator('[aria-label="Fermer"]').first().evaluate(e => e.click()).catch(() => {});
-await page.waitForTimeout(500);
+// ── 6. Publier : trois étapes ──
+await bouton('Filmer');
+{
+  const t = await texte();
+  ok('Publier : durée et quota annoncés', /30 secondes au plus/.test(t) && /Encore 3 publications/.test(t));
+  await page.locator('input[type=file]').first().setInputFiles(
+    fileURLToPath(new URL('../src/demo/media/foot.mp4', import.meta.url)));
+  await page.getByText('Touche-toi sur la vidéo').waitFor({ timeout: 10000 });
+  const b = await page.locator('form video').boundingBox();
+  await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
+  // On vérifie ici que l'analyse démarre ; sa justesse est mesurée par
+  // suivi.test.mjs (elle prend une minute sans carte graphique).
+  let vu = false;
+  for (let i = 0; i < 40 && !vu; i++) {
+    await page.waitForTimeout(500);
+    vu = /Le halo te suit… ([3-9]|\d\d)\s?%/.test(await texte());
+  }
+  ok('Publier : un toucher lance le suivi', vu);
+  await bouton('Arrêter le suivi', 400);
+  await page.getByRole('button', { name: /^Continuer/ }).first().evaluate(e => e.click());
+  await page.waitForTimeout(500);
+  ok('Publier : dernière étape', (await texte()).includes('Raconte')
+     && await page.getByRole('button', { name: 'Publier', exact: true }).count() === 1);
+}
 
-// ── 7 bis. Le profil ──
-// Galerie en vignettes (le faux backend donne sept vidéos au profil
-// connecté) et ligne d'identité sans séparateur orphelin.
+// ── 7. Messages et profil ──
+await page.locator('nav button').nth(3).evaluate(e => e.click());
+await page.waitForTimeout(1200);
+ok('Messages : demandes et conversations sur un seul écran',
+   /En attente de réponse[\s\S]*Conversations/.test(await texte()));
 await page.locator('nav button').nth(4).evaluate(e => e.click());
-await page.waitForTimeout(2000);
+await page.waitForTimeout(1500);
 await clic(/plus tard/i, 400);
 {
   const vignettes = await page.locator('[aria-label="Options de la vidéo"]').count();
   ok('Profil : galerie de vidéos', vignettes === 7, `${vignettes} vignettes sur 7`);
-  const lignes = (await page.locator('body').innerText()).split('\n').map(l => l.trim());
+  const lignes = (await texte()).split('\n').map(l => l.trim());
   ok('Profil : aucune ligne qui commence par « · »', !lignes.some(l => l.startsWith('·')));
 }
-await page.screenshot({ path: `${SHOT}/5-profil.png` });
+await page.screenshot({ path: `${SHOT}/4-profil.png` });
 
 // ── 8. Aucune erreur applicative ──
 // Le proxy de cet environnement bloque tout hôte externe. On distingue donc

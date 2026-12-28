@@ -261,7 +261,7 @@ function PermissionsOnboarding({ onDone }) {
 
       <div className="flex-1 flex flex-col items-center justify-center px-8 text-center">
         <div className="w-24 h-24 rounded-3xl flex items-center justify-center mb-7"
-          style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
+          style={{ backgroundColor: C.surface }}>
           <Icon size={42} style={{ color: C.textDim }} strokeWidth={2} />
         </div>
         <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>
@@ -1401,7 +1401,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
           <button onClick={handleNativeShare}
             className="w-full py-3 rounded-xl flex items-center justify-center gap-2 font-semibold text-sm transition-colors"
             style={{
-              backgroundColor: copyState === 'success' ? C.green : copyState === 'failed' ? C.red : C.gold,
+              backgroundColor: copyState === 'success' ? C.green : copyState === 'failed' ? C.red : C.text,
               color: copyState === 'idle' ? C.bg : C.text,
             }}>
             <Share2 size={16} strokeWidth={2.4} />
@@ -2013,7 +2013,7 @@ function PlayerTrackingEditor({ src, points, onChange }) {
     <div>
       <canvas ref={canvasRef} style={{ display: 'none' }} />
       <div className="relative rounded-2xl overflow-hidden mx-auto"
-        style={{ aspectRatio: String(format), maxHeight: '54dvh', maxWidth: '100%', backgroundColor: '#000' }}>
+        style={{ aspectRatio: String(format), maxHeight: '46dvh', maxWidth: '100%', backgroundColor: '#000' }}>
         <video ref={vref} src={src} playsInline muted loop={!enCours} preload="metadata" crossOrigin="anonymous"
           onTimeUpdate={(e) => setCur(e.target.currentTime || 0)}
           onLoadedMetadata={(e) => {
@@ -2517,7 +2517,7 @@ function PublishView({ userProfile, setTab }) {
 
             <button type="submit" disabled={loading || quotaEpuise}
               className="gold-tap w-full h-14 mt-auto rounded-full text-base font-bold flex items-center justify-center gap-2"
-              style={{ backgroundColor: C.gold, color: C.bg, opacity: (loading || quotaEpuise) ? 0.6 : 1 }}>
+              style={{ backgroundColor: C.text, color: C.bg, opacity: (loading || quotaEpuise) ? 0.6 : 1 }}>
               {loading && <Loader2 size={18} className="animate-spin" />}{libelleEnvoi}
             </button>
           </div>
@@ -3406,7 +3406,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                               </div>
                               {vsport && (
                                 <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                                  {vsport.icon} {vsport.label}
+                                  {vsport.label}
                                 </div>
                               )}
                             </div>
@@ -3437,7 +3437,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
               <button onClick={handleSend} disabled={submitting || selected.size === 0}
                 className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: submitting || selected.size === 0 ? 'rgba(255,255,255,0.35)' : C.gold,
+                  backgroundColor: submitting || selected.size === 0 ? 'rgba(255,255,255,0.35)' : C.text,
                   color: C.bg,
                 }}>
                 {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
@@ -3459,7 +3459,6 @@ function ProposalModal({ athlete, onClose, onSend }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [done, setDone] = useState(false);
-  const sport = SPORTS.find(s => s.id === athlete?.sport);
 
   const submit = async () => {
     if (loading) return;
@@ -3497,7 +3496,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
                 <div className="min-w-0">
                   <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                    {sport ? `${sport.icon} ${sport.label}` : ''}{athlete?.position ? ` · ${athlete.position}` : ''}
+                    {posteLisible(athlete)}
                   </div>
                 </div>
               </div>
@@ -3511,7 +3510,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
               )}
               <button onClick={submit} disabled={loading || !message.trim()}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-                style={{ background: `linear-gradient(135deg, ${C.gold} 0%, ${C.goldDeep} 100%)`, color: C.bg, opacity: (loading || !message.trim()) ? 0.6 : 1 }}>
+                style={{ backgroundColor: C.text, color: C.bg, opacity: (loading || !message.trim()) ? 0.6 : 1 }}>
                 {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
@@ -3535,7 +3534,6 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [done, setDone] = useState(false);
-  const sport = SPORTS.find(s => s.id === athlete?.sport);
   const todayStr = new Date().toISOString().slice(0, 10);
 
   const submit = async () => {
@@ -3579,7 +3577,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
                 <div className="min-w-0">
                   <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                    {sport ? `${sport.icon} ${sport.label}` : ''}{athlete?.position ? ` · ${athlete.position}` : ''}
+                    {posteLisible(athlete)}
                   </div>
                 </div>
               </div>
@@ -3613,7 +3611,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
               )}
               <button onClick={submit} disabled={loading}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-                style={{ background: `linear-gradient(135deg, ${C.gold} 0%, ${C.goldDeep} 100%)`, color: C.bg, opacity: loading ? 0.6 : 1 }}>
+                style={{ backgroundColor: C.text, color: C.bg, opacity: loading ? 0.6 : 1 }}>
                 {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer l'invitation
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
@@ -4497,7 +4495,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
 
         <div className="px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="rounded-lg p-2.5 flex items-start gap-2 mb-3"
-            style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
+            style={{ backgroundColor: C.surface }}>
             <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
               Les utilisateurs sélectionnés pourront <strong style={{ color: C.text }}>lire ET modifier</strong> cette note.
@@ -4554,7 +4552,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
         <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
           <button onClick={handleSave} disabled={saving}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
-            style={{ backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.gold, color: C.bg }}>
+            style={{ backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.text, color: C.bg }}>
             {saving ? <Loader2 size={16} className="animate-spin" /> : <Share2 size={14} />}
             {saving ? 'Sauvegarde…' : `Partager avec ${selected.size} utilisateur${selected.size > 1 ? 's' : ''}`}
           </button>
@@ -4881,7 +4879,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
           <button onClick={handleSubmit} disabled={submitting || !file}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{
-              backgroundColor: submitting || !file ? 'rgba(255,255,255,0.35)' : C.gold,
+              backgroundColor: submitting || !file ? 'rgba(255,255,255,0.35)' : C.text,
               color: C.bg,
             }}>
             {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
@@ -5203,7 +5201,7 @@ function CertificationSection({ userProfile }) {
       ) : open ? (
         <div className="px-4 pb-4 space-y-3">
           <div className="rounded-lg p-2.5 flex items-start gap-2"
-            style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
+            style={{ backgroundColor: C.surface }}>
             <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
               La certification confirme ton identité de recruteur officiel et rassure les athlètes. Notre équipe vérifie ton profil, ton organisation et tes références.
@@ -5231,7 +5229,7 @@ function CertificationSection({ userProfile }) {
             </button>
             <button onClick={submit} disabled={submitting}
               className="flex-1 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-              style={{ backgroundColor: submitting ? 'rgba(255,255,255,0.35)' : C.gold, color: C.bg }}>
+              style={{ backgroundColor: submitting ? 'rgba(255,255,255,0.35)' : C.text, color: C.bg }}>
               {submitting && <Loader2 size={12} className="animate-spin" />}
               Envoyer la demande
             </button>
@@ -5621,7 +5619,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
         {userProfile?.is_admin && (
           <button onClick={onOpenModeration}
             className="w-full rounded-xl px-4 py-3 flex items-center gap-3 text-left"
-            style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
+            style={{ backgroundColor: C.surface }}>
             <Shield size={17} strokeWidth={2.2} style={{ color: C.textDim }} />
             <div className="flex-1">
               <div className="text-sm font-bold" style={{ color: C.text }}>Modération</div>
@@ -6047,7 +6045,7 @@ function PermissionsModal({ onFinish }) {
         </div>
 
         <div className="rounded-xl p-3 mb-6 flex items-start gap-2"
-          style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
+          style={{ backgroundColor: C.surface }}>
           <AlertTriangle size={13} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
           <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
             Tu peux modifier ces choix à tout moment dans les paramètres de ton navigateur.
@@ -6158,7 +6156,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                       <button onClick={() => isFollowed ? onUnfollow(p.id) : onFollow(p.id)}
                         className="px-3 py-1.5 rounded-full text-xs font-bold flex-shrink-0"
                         style={{
-                          backgroundColor: isFollowed ? 'transparent' : C.gold,
+                          backgroundColor: isFollowed ? 'transparent' : C.text,
                           color: isFollowed ? C.gold : C.bg,
                           border: `1.5px solid ${C.gold}`,
                         }}>
@@ -6264,8 +6262,7 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                         color: active ? C.bg : C.text,
                         border: `1px solid ${active ? C.text : C.border}`,
                       }}>
-                      <span className="text-base">{r.icon}</span>
-                      <span className="flex-1 font-medium">{r.label}</span>
+                                            <span className="flex-1 font-medium">{r.label}</span>
                       {active && <CheckCircle2 size={14} fill={C.gold} stroke={C.bg} />}
                     </button>
                   );
@@ -6886,7 +6883,7 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
           <div className="rounded-xl p-5 flex flex-col items-center"
             style={{ backgroundColor: '#FFFFFF' }}>
             {QRComp ? (
-              <QRComp value={profileUrl} size={220} bgColor="#FFFFFF" fgColor="#080F20" level="M" />
+              <QRComp value={profileUrl} size={220} bgColor="#FFFFFF" fgColor="#07080C" level="M" />
             ) : (
               <div className="w-[220px] h-[220px] flex items-center justify-center">
                 <Loader2 size={20} className="animate-spin" style={{ color: C.bg }} />
@@ -6909,7 +6906,7 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
                 style={{ backgroundColor: C.surface, color: C.textDim, border: `1px solid ${C.borderGold}` }} />
               <button onClick={copyLink}
                 className="px-4 py-2.5 rounded-lg text-xs font-bold flex items-center gap-1"
-                style={{ backgroundColor: copied ? C.green : C.gold, color: C.bg }}>
+                style={{ backgroundColor: copied ? C.green : C.text, color: C.bg }}>
                 {copied ? 'Copié' : 'Copier'}
               </button>
             </div>
@@ -7491,9 +7488,9 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 <div className="flex flex-wrap gap-1.5">
                   {[
                     { id: 'amateur',         label: 'Amateur' },
-                    { id: 'young_pro',       label: 'Young Pro' },
-                    { id: 'senior_amateur',  label: 'Senior Am.' },
-                    { id: 'senior_semi_pro', label: 'Semi-Pro' },
+                    { id: 'young_pro',       label: 'Jeune pro' },
+                    { id: 'senior_amateur',  label: 'Amateur senior' },
+                    { id: 'senior_semi_pro', label: 'Semi-pro' },
                     { id: 'senior_pro',      label: 'Pro' },
                     { id: 'no_club',         label: 'Sans club' },
                   ].map(lv => {
@@ -7596,7 +7593,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                   <div className="flex flex-col gap-1.5">
                     {[
                       { id: 'amateur',         label: 'Amateur',         desc: 'Joueur de loisir' },
-                      { id: 'young_pro',       label: 'Young Pro',       desc: 'Espoir / centre de formation' },
+                      { id: 'young_pro',       label: 'Jeune pro',       desc: 'Espoir / centre de formation' },
                       { id: 'senior_amateur',  label: 'Senior Amateur',  desc: 'Adulte non rémunéré' },
                       { id: 'senior_semi_pro', label: 'Senior Semi-Pro', desc: 'Compensé sans contrat' },
                       { id: 'senior_pro',      label: 'Senior Pro',      desc: 'Contrat professionnel' },
@@ -7709,7 +7706,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
           <div>
             <LibelleChamp icon={PinIcon}>
               Localisation
-              <span className="text-[11px] font-normal ml-1.5" style={{ color: C.textMute }}>pour le matching recruteurs</span>
+              <span className="text-[11px] font-normal ml-1.5" style={{ color: C.textMute }}></span>
             </LibelleChamp>
             {/* Un libellé au-dessus de chaque case : une fois remplies,
                 « espagne / madrid / madrid » ne disaient plus laquelle était
@@ -7752,7 +7749,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
           <button onClick={handleSave} disabled={saving}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{
-              backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.gold,
+              backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.text,
               color: C.bg,
             }}>
             {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
