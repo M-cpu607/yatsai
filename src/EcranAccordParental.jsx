@@ -4,19 +4,10 @@
 import { useEffect, useState } from 'react'
 import { Loader2, ShieldCheck, Share2, Copy, Check, RefreshCw, Pencil } from 'lucide-react'
 import { supabase } from './supabase'
+import { C } from './theme'
+import { Logo } from './Halo'
 import { emailValide, lienAccordParental, prendreParentInscription } from './accordParental'
 
-const C = {
-  bg: '#080F20',
-  surface: '#0F172A',
-  border: 'rgba(255,255,255,0.08)',
-  gold: '#FFB800',
-  text: '#FFFFFF',
-  textDim: 'rgba(255,255,255,0.6)',
-  textMute: 'rgba(255,255,255,0.4)',
-  red: '#FF4757',
-  green: '#22C55E',
-}
 
 const champ = 'w-full px-3.5 py-3 rounded-xl text-sm outline-none'
 const styleChamp = { backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }
@@ -135,8 +126,8 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
             placeholder="Son adresse e-mail" className={champ} style={styleChamp} />
           {erreur && <p className="text-xs" style={{ color: C.red }}>{erreur}</p>}
           <button onClick={valider} disabled={enCours || nom.trim().length < 2 || !emailValide(email)}
-            className="w-full py-3.5 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-            style={{ backgroundColor: C.gold, color: C.bg,
+            className="w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
+            style={{ backgroundColor: C.text, color: C.bg,
                      opacity: (enCours || nom.trim().length < 2 || !emailValide(email)) ? 0.4 : 1 }}>
             {enCours && <Loader2 size={16} className="animate-spin" />}
             Continuer
@@ -162,8 +153,8 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
             <p className="text-xs break-all mb-4 select-all" style={{ color: C.textDim }}>{lien}</p>
             <div className="grid grid-cols-2 gap-2">
               <button onClick={partager}
-                className="py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-                style={{ backgroundColor: C.gold, color: C.bg }}>
+                className="py-3 rounded-xl text-base font-bold flex items-center justify-center gap-2"
+                style={{ backgroundColor: C.text, color: C.bg }}>
                 <Share2 size={15} /> Envoyer
               </button>
               <button onClick={copier}
@@ -235,7 +226,7 @@ export function PageAccordParental({ jeton }) {
     <div className="min-h-screen px-5 pt-14 pb-12" style={{ backgroundColor: C.bg }}>
       <div className="max-w-md mx-auto">
         <div className="text-2xl font-black mb-10" style={{ color: C.text }}>
-          Yat<span style={{ color: C.gold }}>sai</span>
+          <Logo size={26} />
         </div>
 
         {etat === 'chargement' && (
@@ -307,8 +298,8 @@ export function PageAccordParental({ jeton }) {
 
             {erreur && <p className="text-xs mb-3" style={{ color: C.red }}>{erreur}</p>}
             <button onClick={confirmer} disabled={enCours || !autorite || nom.trim().length < 2}
-              className="w-full py-3.5 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-              style={{ backgroundColor: C.gold, color: C.bg,
+              className="w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
+              style={{ backgroundColor: C.text, color: C.bg,
                        opacity: (enCours || !autorite || nom.trim().length < 2) ? 0.4 : 1 }}>
               {enCours && <Loader2 size={16} className="animate-spin" />}
               Je donne mon accord

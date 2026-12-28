@@ -16,6 +16,7 @@
 //   conditions  false : conditions d'utilisation non acceptées
 //   age         âge du compte connecté (ex. 12 : sans accord parental)
 //   role        'recruteur' : le compte connecté est un recruteur
+//   points(sport) tracé du halo pour les vidéos du fil
 //   quota       publications restantes aujourd'hui (défaut 3)
 export function creerFauxSupabase(options = {}) {
   const origine = options.origine ?? 'http://127.0.0.1:8901';
@@ -23,11 +24,6 @@ export function creerFauxSupabase(options = {}) {
   const miniature = options.miniature ?? ((i) => `${origine}/media/miniature-${i}.svg`);
 
   const USER_ID = '11111111-1111-4111-8111-111111111111';
-  const SPORTS = ['foot', 'basket', 'tennis', 'rugby', 'nat'];
-  const NOMS = ['Kylian Benga', 'Aminata Diallo', 'Karim Benzaoui', 'Sophie Martin', 'Lucas Mendes'];
-  const CLUBS = ['AS Bordeaux U19', 'Stade Rennais', 'ASVEL U21', 'CN Marseille', 'FC Nantes'];
-  const NIVEAUX_AUTEUR = ['amateur', 'senior_amateur', 'young_pro', 'senior_semi_pro', 'senior_pro'];
-
   // Une ligne du fil est un ancien lien YouTube, sans fichier : l'application
   // doit l'écarter. C'est la forme qu'ont encore les vidéos publiées avant le
   // retrait de YouTube.
@@ -40,7 +36,12 @@ export function creerFauxSupabase(options = {}) {
     { sport_id: 'foot', id: 'defenseur_central', label: 'Défenseur central', sort_order: 4 },
     { sport_id: 'foot', id: 'milieu_central', label: 'Milieu central', sort_order: 6 },
     { sport_id: 'foot', id: 'ailier_droit', label: 'Ailier droit', sort_order: 8 },
+    { sport_id: 'foot', id: 'milieu_defensif', label: 'Milieu défensif', sort_order: 7 },
+    { sport_id: 'foot', id: 'lateral_gauche', label: 'Latéral gauche', sort_order: 5 },
     { sport_id: 'foot', id: 'attaquant', label: 'Attaquant', sort_order: 10 },
+    { sport_id: 'foot', id: 'avant_centre', label: 'Avant-centre', sort_order: 11 },
+    { sport_id: 'hand', id: 'demi_centre', label: 'Demi-centre', sort_order: 1 },
+    { sport_id: 'hand', id: 'pivot', label: 'Pivot', sort_order: 2 },
     { sport_id: 'basket', id: 'meneur', label: 'Meneur', sort_order: 1 },
     { sport_id: 'basket', id: 'ailier', label: 'Ailier', sort_order: 3 },
     { sport_id: 'basket', id: 'pivot', label: 'Pivot', sort_order: 5 },
@@ -48,8 +49,6 @@ export function creerFauxSupabase(options = {}) {
     { sport_id: 'rugby', id: 'demi_melee', label: 'Demi de mêlée', sort_order: 6 },
     { sport_id: 'tennis', id: 'simple', label: 'Simple', sort_order: 1 },
     { sport_id: 'tennis', id: 'double', label: 'Double', sort_order: 2 },
-    { sport_id: 'nat', id: 'nage_libre', label: 'Nage libre', sort_order: 1 },
-    { sport_id: 'nat', id: 'papillon', label: 'Papillon', sort_order: 4 },
   ];
 
   const AGE_CATEGORIES = [
@@ -75,72 +74,89 @@ export function creerFauxSupabase(options = {}) {
     { id: 'basket', label: 'Basketball', icon: '🏀', has_jersey_number: true },
     { id: 'rugby', label: 'Rugby', icon: '🏉', has_jersey_number: true },
     { id: 'tennis', label: 'Tennis', icon: '🎾', has_jersey_number: false },
-    { id: 'nat', label: 'Natation', icon: '🏊', has_jersey_number: false },
+    { id: 'hand', label: 'Handball', icon: '🤾', has_jersey_number: true },
   ];
+
+  // ── Les athlètes ───────────────────────────────────────────────────
+  // Des personnes inventées. nom, genre, âge, sport, poste, club, ville,
+  // région, niveau, vérifié.
+  const uuid = (n) => `00000000-0000-7000-8000-${String(n).padStart(12, '0')}`;
+  const athletes = [
+    ['Kylian Benga', 'M', 17, 'foot', 'attaquant', 'AS Bordeaux U19', 'Bordeaux', 'Nouvelle-Aquitaine', 'young_pro', 1],
+    ['Aminata Diallo', 'F', 16, 'basket', 'meneur', 'Rennes Avenir', 'Rennes', 'Bretagne', 'amateur', 1],
+    ['Tom Le Goff', 'M', 18, 'rugby', 'demi_melee', 'RC Vannes Espoirs', 'Vannes', 'Bretagne', 'young_pro', 0],
+    ['Inès Morel', 'F', 17, 'hand', 'demi_centre', 'Handball Clermont', 'Clermont-Ferrand', 'Auvergne-Rhône-Alpes', 'amateur', 0],
+    ['Hugo Pereira', 'M', 16, 'tennis', 'simple', 'TC Lyon Sud', 'Lyon', 'Auvergne-Rhône-Alpes', 'amateur', 0],
+    ['Sofia Lambert', 'F', 17, 'foot', 'gardien', 'Stade Rennes Féminin', 'Rennes', 'Bretagne', 'young_pro', 1],
+    ['Karim Benzaoui', 'M', 19, 'foot', 'milieu_central', 'FC Nantes Nord', 'Nantes', 'Pays de la Loire', 'senior_semi_pro', 1],
+    ['Noah Kouassi', 'M', 17, 'basket', 'ailier', 'Lyon Basket Jeunes', 'Lyon', 'Auvergne-Rhône-Alpes', 'amateur', 0],
+    ['Lucas Mendes', 'M', 18, 'foot', 'avant_centre', 'Marseille Provence FC', 'Marseille', "Provence-Alpes-Côte d'Azur", 'amateur', 0],
+    ['Jade Rousseau', 'F', 16, 'foot', 'milieu_defensif', 'Bordeaux Caudéran', 'Bordeaux', 'Nouvelle-Aquitaine', 'amateur', 0],
+    ['Sékou Traoré', 'M', 20, 'basket', 'pivot', 'Paris Est Basket', 'Paris', 'Île-de-France', 'senior_semi_pro', 1],
+    ['Léa Fontaine', 'F', 18, 'hand', 'pivot', 'Brest Handball Jeunes', 'Brest', 'Bretagne', 'young_pro', 0],
+    ['Enzo Garnier', 'M', 16, 'foot', 'lateral_gauche', 'ES Toulouse', 'Toulouse', 'Occitanie', 'amateur', 0],
+    ['Malik Sané', 'M', 17, 'foot', 'ailier_droit', 'Paris 19 FC', 'Paris', 'Île-de-France', 'amateur', 0],
+    ['Clara Vidal', 'F', 19, 'tennis', 'simple', 'TC Montpellier', 'Montpellier', 'Occitanie', 'senior_amateur', 1],
+    ['Yanis Haddad', 'M', 18, 'rugby', 'pilier', 'Stade Toulousain Amateur', 'Toulouse', 'Occitanie', 'amateur', 0],
+  ].map(([full_name, gender, age, sport, position_id, club, city, region, level, v], i) => ({
+    id: uuid(900 + i), full_name, username: 'joueur' + i, avatar_url: null, banner_url: null, verified: !!v,
+    sport, position_id, position: POSITIONS.find(p => p.sport_id === sport && p.id === position_id).label,
+    club, organization: null, is_recruiter: false, role: 'athlete', age, gender, country: 'France', region, city,
+    nationality: 'Française', level, level_proof_status: 'approved', bio: null, social_links: null,
+    followers_count: 3000 - i * 137, following_count: 40 + i, videos_count: 3 + (i % 5), match_source: null,
+  }));
+  const recruteurs = [
+    ['Marc Duval', 'Centre de formation Atlantique', 'Nantes'],
+    ['Nadia Ferrand', 'Académie Sud-Ouest', 'Bordeaux'],
+  ].map(([full_name, organization, city], i) => ({
+    id: uuid(700 + i), full_name, organization, city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
+    verified: true, is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
+    age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
+    recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['amateur', 'young_pro'], match_source: null,
+  }));
 
   // ── Le fil ─────────────────────────────────────────────────────────
   // Toutes les colonnes que `get_feed` rend réellement. En omettre une
   // ferait passer le test alors que l'application manquerait la donnée.
-  const POSTES_PAR_SPORT = POSITIONS.reduce((m, p) => {
-    (m[p.sport_id] ||= []).push(p); return m;
-  }, {});
+  const TITRES = {
+    foot: ['Débordement et centre en retrait', 'Récupération et relance', 'Appel dans le dos de la défense', 'Une-deux à la surface'],
+    basket: ['Drive main gauche', 'Contre-attaque en solo', 'Lecture du pick and roll'],
+    rugby: ['Sortie de mêlée rapide', 'Percée plein axe', 'Relais au large'],
+    hand: ['Un contre un et tir en appui', 'Montée de balle', 'Feinte et passe au pivot'],
+    tennis: ['Échange du fond de court', 'Coup droit long de ligne', 'Défense puis contre'],
+  };
+  // Le fil commence par un tour des sports, pour montrer leur variété.
+  const ORDRE = [0, 3, 1, 2, 5, 4, 6, 7, 9, 11, 8, 15, 13, 10, 12, 14];
+  const points = options.points ?? (() => null);
 
   const feed = Array.from({ length: 60 }, (_, i) => {
-    const sport = SPORTS[i % SPORTS.length];
-    const poste = POSTES_PAR_SPORT[sport][i % POSTES_PAR_SPORT[sport].length];
-    const niveauAdv = COMPETITION_LEVELS[(i * 3) % COMPETITION_LEVELS.length];
-    const saison = SEASONS[SEASONS.length - 1 - (i % 3)];
-    const categorie = AGE_CATEGORIES[i % AGE_CATEGORIES.length];
-    const aMaillot = SPORTS_TABLE.find(s => s.id === sport)?.has_jersey_number;
+    const a = athletes[ORDRE[i % ORDRE.length]];
+    const ancien = i === INDEX_ANCIEN_YOUTUBE;
+    const niveauAdv = COMPETITION_LEVELS[2 + ((i * 3) % 6)];
+    const pts = ancien ? null : points(a.sport);
     return {
-      id: `00000000-0000-7000-8000-${String(i).padStart(12, '0')}`,
-      user_id: `00000000-0000-7000-8000-${String(900 + (i % 5)).padStart(12, '0')}`,
-      title: i === INDEX_ANCIEN_YOUTUBE ? 'Ancien lien YouTube' : `Highlights saison 2026 — action ${i + 1}`,
-      description: 'Compilation de mes meilleures actions de la saison.',
-      sport,
-      position: poste.label,
-      position_id: poste.id,
-      level: ['amateur', 'semi_pro', 'pro', 'entrainement'][i % 4],
-      video_type: i % 3 === 0 ? 'training' : 'match',
-      youtube_url: i === INDEX_ANCIEN_YOUTUBE ? 'https://youtube.com/shorts/9O2sPKYRbKo' : null,
-      video_url: i === INDEX_ANCIEN_YOUTUBE ? null : video(i, sport),
-      thumbnail_url: i === INDEX_ANCIEN_YOUTUBE ? null : miniature(i, sport),
-      duration_seconds: 45 + (i % 120),
-      views: 1000 + i * 137,
-      likes_count: 42 + i * 3,
-      comments_count: 7 + i,
-      saves_count: 3 + i,
-      shares_count: 1 + (i % 9),
+      id: uuid(i),
+      user_id: a.id,
+      title: ancien ? 'Ancien lien YouTube' : TITRES[a.sport][Math.floor(i / 3) % TITRES[a.sport].length],
+      description: 'Demi-finale régionale, deuxième mi-temps.',
+      sport: a.sport, position: a.position, position_id: a.position_id,
+      level: null,
+      video_type: i % 4 === 3 ? 'training' : 'match',
+      youtube_url: ancien ? 'https://youtube.com/shorts/9O2sPKYRbKo' : null,
+      video_url: ancien ? null : video(i, a.sport),
+      thumbnail_url: ancien ? null : miniature(i, a.sport),
+      duration_seconds: 6 + (i % 24),
+      views: 3100 - i * 37, likes_count: 214 - i * 3, comments_count: 18 - (i % 15), saves_count: 9, shares_count: 1 + (i % 9),
       created_at: new Date(Date.now() - i * 3600_000).toISOString(),
-      championship: i % 2 ? 'Championnat régional' : null,
-      age_category: categorie.label,
-      age_category_id: categorie.id,
-      season: saison.label,
-      season_id: saison.id,
-      opponent_level: niveauAdv.label,
-      opponent_level_id: niveauAdv.id,
-      match_date: new Date(Date.now() - i * 86_400_000).toISOString().slice(0, 10),
-      jersey_number: aMaillot ? (i % 99) : null,
-      city: ['Bordeaux', 'Rennes', 'Lyon', 'Marseille', 'Nantes'][i % 5],
-      region: 'Nouvelle-Aquitaine',
-      country: 'FR',
-      tracking_points: null,
-      tracking_color: null,
-      tracking_shape: null,
-      tracking_size: null,
+      championship: null, age_category: null, age_category_id: null, season: null, season_id: null,
+      opponent_level: niveauAdv.label, opponent_level_id: niveauAdv.id,
+      match_date: new Date(Date.now() - (i + 3) * 86_400_000).toISOString().slice(0, 10),
+      jersey_number: null, city: a.city, region: a.region, country: a.country,
+      tracking_points: pts, tracking_color: pts ? '#FFDB7A' : null, tracking_shape: pts ? 'circle' : null, tracking_size: pts ? 1 : null,
       needs_review: false,
-      author_id: `00000000-0000-7000-8000-${String(900 + (i % 5)).padStart(12, '0')}`,
-      author_name: NOMS[i % NOMS.length],
-      author_username: NOMS[i % NOMS.length].toLowerCase().replace(/[^a-z]/g, '.'),
-      author_avatar: null,
-      author_verified: i % 3 === 0,
-      author_club: CLUBS[i % CLUBS.length],
-      author_age: 17 + (i % 6),
-      author_gender: i % 2 ? 'F' : 'M',
-      author_level: NIVEAUX_AUTEUR[i % NIVEAUX_AUTEUR.length],
-      author_is_recruiter: false,
-      viewer_liked: i % 7 === 0,
-      viewer_saved: i % 11 === 0,
+      author_id: a.id, author_name: a.full_name, author_username: a.username, author_avatar: null, author_verified: a.verified,
+      author_club: a.club, author_age: a.age, author_gender: a.gender, author_level: a.level, author_is_recruiter: false,
+      viewer_liked: i % 7 === 1, viewer_saved: false,
     };
   });
 
@@ -162,13 +178,13 @@ export function creerFauxSupabase(options = {}) {
     id: USER_ID, username: 'andreas', full_name: 'Andreas Faure', avatar_url: null,
     banner_url: null, is_recruiter: false, verified: true, sport: 'foot',
     position: 'Attaquant', position_id: 'attaquant', club: 'AS Bordeaux U19',
-    birthdate: '2007-04-12', phone: '0600000000',
-    age: 19, age_private: 19, gender: 'M',
-    country: 'FR', region: 'Nouvelle-Aquitaine', city: 'Bordeaux',
-    country_private: 'FR', region_private: 'Nouvelle-Aquitaine', city_private: 'Bordeaux',
+    birthdate: `${new Date().getFullYear() - 17}-01-12`, phone: '0600000000',
+    age: 17, age_private: 17, gender: 'M',
+    country: 'France', region: 'Nouvelle-Aquitaine', city: 'Bordeaux',
+    country_private: 'France', region_private: 'Nouvelle-Aquitaine', city_private: 'Bordeaux',
     nationality: 'Française', bio: 'Attaquant U19.',
-    followers_count: 2400, following_count: 186, videos_count: 12,
-    created_at: new Date().toISOString(), is_admin: false, level: 'senior_amateur',
+    followers_count: 48, following_count: 12, videos_count: 7,
+    created_at: new Date().toISOString(), is_admin: false, level: 'amateur',
     role: 'athlete', is_private: false, hide_age: false, hide_location: false,
     messaging_pref: 'all', social_links: null, level_proof_status: 'none',
     has_club: true, season_start_month: 9,
@@ -190,47 +206,73 @@ export function creerFauxSupabase(options = {}) {
   // les écrans qui lui sont propres (proposition, critères de recrutement).
   if (options.role === 'recruteur') {
     Object.assign(profil, {
-      is_recruiter: true, role: 'recruiter', full_name: 'Marc Duval',
-      organization: 'FC Barcelona Academy', position: null, position_id: null, club: null,
-      level: null, city: 'Madrid', city_private: 'Madrid', region: 'Madrid', region_private: 'Madrid',
-      country: 'Espagne', country_private: 'Espagne', nationality: 'Espagnole',
+      is_recruiter: true, role: 'recruiter', full_name: 'Camille Laurent',
+      organization: 'Académie des Lices', position: null, position_id: null, club: null,
+      level: null, city: 'Rennes', city_private: 'Rennes', region: 'Bretagne', region_private: 'Bretagne',
+      country: 'France', country_private: 'France', nationality: 'Française',
       recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18,
-      recruiting_levels: ['amateur', 'young_pro'], bio: 'Croire en ses rêves.',
+      recruiting_levels: ['amateur', 'young_pro'], bio: null,
     });
     session.user.user_metadata.is_recruiter = true;
   }
 
-  // Quelques profils pour l'écran de recherche, au format `search_athletes`.
-  const athletes = Array.from({ length: 12 }, (_, i) => ({
-    id: `00000000-0000-7000-8000-${String(900 + i).padStart(12, '0')}`,
-    full_name: NOMS[i % NOMS.length] + (i >= NOMS.length ? ` ${i}` : ''),
-    username: 'joueur' + i,
-    avatar_url: null,
-    verified: i % 3 === 0,
-    sport: SPORTS[i % SPORTS.length],
-    position: POSITIONS[i % POSITIONS.length].label,
-    position_id: POSITIONS[i % POSITIONS.length].id,
-    club: CLUBS[i % CLUBS.length],
-    organization: null,
-    is_recruiter: false,
-    role: 'athlete',
-    age: 16 + (i % 8),
-    gender: i % 2 ? 'F' : 'M',
-    country: 'FR',
-    region: 'Nouvelle-Aquitaine',
-    city: ['Bordeaux', 'Rennes', 'Lyon', 'Marseille', 'Nantes'][i % 5],
-    nationality: 'Française',
-    level: NIVEAUX_AUTEUR[i % NIVEAUX_AUTEUR.length],
-    followers_count: 3000 - i * 137,
-    videos_count: 2 + (i % 9),
-    match_source: null,
-  }));
+  // ── Tables ─────────────────────────────────────────────────────────
+  // Assez pour que messages, sélection et demandes se remplissent, et que
+  // les ajouts et retraits se voient jusqu'au rechargement.
+  const recruteurConnecte = options.role === 'recruteur';
+  const ilYa = (minutes) => new Date(Date.now() - minutes * 60_000).toISOString();
+  const [autre1, autre2, autre3] = recruteurConnecte ? [athletes[0], athletes[5], athletes[6]] : [recruteurs[0], recruteurs[1], athletes[9]];
+  const msg = (n, de, a, content, minutes, read = true) => ({ id: uuid(5000 + n), sender_id: de, receiver_id: a, content, read, created_at: ilYa(minutes), video_id: null });
+  const tables = {
+    messages: recruteurConnecte ? [
+      msg(1, USER_ID, autre1.id, 'Bonjour Kylian, belle action samedi. Tu es disponible mercredi ?', 95),
+      msg(2, autre1.id, USER_ID, 'Bonjour ! Oui, après 16 h. Mon père peut venir ?', 12, false),
+      msg(3, USER_ID, autre2.id, 'Bonjour Sofia, on organise une détection en janvier.', 1500),
+      msg(4, autre2.id, USER_ID, 'Merci beaucoup, je serai là.', 1440),
+    ] : [
+      msg(1, autre1.id, USER_ID, 'Bonjour, ton appel de balle à la 63e est très bon. On peut en parler ?', 14, false),
+      msg(2, autre2.id, USER_ID, 'Merci pour ta vidéo, je la montre au staff.', 1500),
+      msg(3, USER_ID, autre3.id, 'Bien joué hier !', 3000),
+    ],
+    proposals: recruteurConnecte ? [] : [
+      { id: uuid(6001), recruiter_id: autre2.id, athlete_id: USER_ID, message: "On aimerait te voir à l'entraînement une semaine en janvier.", sport: 'foot', video_ids: [], status: 'sent', created_at: ilYa(180), viewed_at: null, decided_at: null },
+    ],
+    shortlist: recruteurConnecte ? [
+      [0, 'essai_en_cours'], [5, 'en_attente'], [6, 'en_attente'], [1, 'en_attente'],
+    ].map(([n, status]) => ({ recruiter_id: USER_ID, athlete_id: athletes[n].id, status, created_at: ilYa(4000 + n) })) : [],
+    applications: [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
+  };
+  const personnes = () => [profil, ...athletes, ...recruteurs];
+  // Filtres PostgREST : eq, in, is, neq, et `or=(a.eq.x,b.eq.y)`.
+  const passe = (ligne, champ, expr) => {
+    const [op, ...r] = expr.split('.'); const v = r.join('.');
+    const x = ligne[champ];
+    if (op === 'eq') return String(x) === v;
+    if (op === 'neq') return String(x) !== v;
+    if (op === 'in') return v.replace(/[()"]/g, '').split(',').includes(String(x));
+    if (op === 'is') return v === 'null' ? x == null : String(x) === v;
+    return true;
+  };
+  const filtrer = (lignes, u) => {
+    for (const [champ, expr] of u.searchParams) {
+      if (['select', 'order', 'limit', 'offset', 'on_conflict', 'columns'].includes(champ)) continue;
+      if (champ === 'or') {
+        const groupes = expr.slice(1, -1).match(/and\([^)]*\)|[^,]+/g) || [];
+        const cond = (l, t) => { const [c, ...r] = t.split('.'); return passe(l, c, r.join('.')); };
+        lignes = lignes.filter(l => groupes.some(g => g.startsWith('and(') ? g.slice(4, -1).split(',').every(t => cond(l, t)) : cond(l, g)));
+      } else if (!champ.includes('.') && !expr.startsWith('not.')) lignes = lignes.filter(l => passe(l, champ, expr));
+    }
+    const ordre = u.searchParams.get('order');
+    if (ordre) { const [c, sens] = ordre.split('.'); lignes = [...lignes].sort((a, b) => (a[c] < b[c] ? -1 : 1) * (sens === 'desc' ? -1 : 1)); }
+    return lignes;
+  };
 
   const sansAccents = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
   // Rend { code, data } pour une réponse JSON, ou { code, type, brut }
   // pour un fichier.
-  function repondre(methode, u, corps = '') {
+  // `objet` : l'appelant attend une ligne seule (`.single()`), pas une liste.
+  function repondre(methode, u, corps = '', objet = false) {
     const envoyer = (code, data) => ({ code, data });
     if (methode === 'OPTIONS') return envoyer(200, {});
 
@@ -268,13 +310,14 @@ export function creerFauxSupabase(options = {}) {
     if (u.pathname === '/rest/v1/rpc/search_athletes') {
       const p = corps ? JSON.parse(corps) : {};
       const q = sansAccents(p.p_query);
-      let r = athletes.filter((a) => {
+      let r = [...athletes, ...(p.p_include_recruiters ? recruteurs : [])].filter((a) => {
         if (p.p_sport && a.sport !== p.p_sport) return false;
         if (p.p_gender && a.gender !== p.p_gender) return false;
+        if (a.age != null && (a.age < (p.p_age_min ?? 0) || a.age > (p.p_age_max ?? 200))) return false;
         if (p.p_city && !sansAccents(a.city).includes(sansAccents(p.p_city))) return false;
         if (p.p_levels?.length && !p.p_levels.includes(a.level)) return false;
         if (p.p_position_id && a.position_id !== p.p_position_id) return false;
-        if (q && !(sansAccents(a.full_name).includes(q) || sansAccents(a.club).includes(q))) return false;
+        if (q && !(sansAccents(a.full_name).includes(q) || sansAccents(a.club || a.organization).includes(q))) return false;
         return true;
       });
       r = r.map((a) => ({ ...a, match_source: q ? 'nom' : null }));
@@ -316,16 +359,32 @@ export function creerFauxSupabase(options = {}) {
     if (u.pathname === '/rest/v1/sports') return envoyer(200, SPORTS_TABLE);
 
     // ── Tables ──
-    if (u.pathname === '/rest/v1/profiles') return envoyer(200, [profil]);
+    const uneOuListe = (lignes) => envoyer(200, objet ? (lignes[0] ?? null) : lignes);
+    if (u.pathname === '/rest/v1/profiles') {
+      if (methode === 'PATCH') { Object.assign(profil, JSON.parse(corps || '{}')); return uneOuListe([profil]); }
+      return uneOuListe(filtrer(personnes(), u));
+    }
     // Vidéos d'un profil (galerie) : les lignes du fil qui ont un fichier.
     // Le profil connecté en reçoit sept, pour que sa galerie ne soit pas vide.
     if (u.pathname === '/rest/v1/videos') {
       const auteur = (u.searchParams.get('user_id') || '').replace(/^eq\./, '');
       const avecFichier = feed.filter(v => v.video_url);
       const lignes = auteur === USER_ID
-        ? avecFichier.slice(0, 7).map(v => ({ ...v, user_id: USER_ID }))
+        ? avecFichier.filter(v => v.sport === 'foot').slice(0, 7).map(v => ({ ...v, user_id: USER_ID }))
         : auteur ? avecFichier.filter(v => v.user_id === auteur) : avecFichier;
       return envoyer(200, lignes);
+    }
+    const nomTable = u.pathname.replace('/rest/v1/', '');
+    if (tables[nomTable]) {
+      const t = tables[nomTable];
+      if (methode === 'POST') {
+        const neuves = [JSON.parse(corps || '[]')].flat().map((l, i) => ({ id: uuid(8000 + t.length + i), created_at: new Date().toISOString(), read: false, ...l }));
+        t.push(...neuves); return uneOuListe(neuves);
+      }
+      const visees = filtrer(t, u);
+      if (methode === 'PATCH') { visees.forEach(l => Object.assign(l, JSON.parse(corps || '{}'))); return uneOuListe(visees); }
+      if (methode === 'DELETE') { tables[nomTable] = t.filter(l => !visees.includes(l)); return uneOuListe(visees); }
+      return uneOuListe(visees);
     }
     if (u.pathname.startsWith('/rest/v1/')) return envoyer(200, []);
 

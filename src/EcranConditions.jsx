@@ -5,16 +5,8 @@ import { useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Loader2, X, FileText } from 'lucide-react'
 import { accepter } from './conditions'
+import { C } from './theme'
 
-const C = {
-  bg: '#080F20',
-  surface: '#0F172A',
-  border: 'rgba(255,255,255,0.08)',
-  gold: '#FFB800',
-  text: '#FFFFFF',
-  textDim: 'rgba(255,255,255,0.6)',
-  red: '#FF4757',
-}
 
 // Les pages légales sont des fichiers statiques embarqués avec l'application.
 // Y naviguer ferait sortir de l'application sur iPhone, sans bouton retour :
@@ -99,8 +91,8 @@ export function EcranConditions({ onAcceptees, onDeconnexion }) {
         <CaseConditions coche={coche} onChange={setCoche} />
         {erreur && <p className="text-xs mt-3" style={{ color: C.red }}>{erreur}</p>}
         <button onClick={valider} disabled={!coche || enCours}
-          className="w-full mt-5 py-3.5 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: (!coche || enCours) ? 0.4 : 1 }}>
+          className="w-full mt-5 h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
+          style={{ backgroundColor: C.text, color: C.bg, opacity: (!coche || enCours) ? 0.4 : 1 }}>
           {enCours && <Loader2 size={16} className="animate-spin" />}
           Accepter et continuer
         </button>

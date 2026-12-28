@@ -6,5 +6,25 @@ html, body, #root {
   margin: 0;
   padding: 0;
   height: 100%;
-  background: #080F20;
+  background: #07080C;
+}
+
+/* Une seule famille, deux largeurs : normale pour lire, étendue pour les
+   titres et les chiffres. Embarquée dans l'application, sans appel réseau. */
+body, button, input, select, textarea {
+  font-family: 'Archivo Variable', system-ui, sans-serif;
+}
+body { color: #fff; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+h1, h2, .etendu {
+  font-stretch: 122%;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+:focus-visible { outline: 2px solid #FFDB7A; outline-offset: 2px; }
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.5); }
+
+textarea.recherche:focus-visible { box-shadow: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }

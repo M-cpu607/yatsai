@@ -1,10 +1,12 @@
 import React, { useState, useRef } from 'react'
 import { supabase } from './supabase'
+import { C } from './theme'
+import { Logo } from './Halo'
 import { useReferentiels } from './referentiels'
 import { noterAcceptationInscription } from './conditions'
 import { CaseConditions } from './EcranConditions'
 import { AGE_SANS_ACCORD, emailValide, noterParentInscription } from './accordParental'
-import { Loader2, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, Flag, Trophy, Upload, FileCheck2 } from 'lucide-react'
+import { Loader2, X, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, Flag, Trophy, Upload, FileCheck2 } from 'lucide-react'
 
 // Les postes viennent de la table `positions` (voir src/referentiels.js).
 // La liste était auparavant codée en dur ici, en double avec App.jsx, avec
@@ -12,20 +14,6 @@ import { Loader2, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, Fla
 // source, celle que la base fait respecter.
 const LEVELS_REQUIRING_PROOF = ['young_pro', 'senior_pro']
 
-const C = {
-  bg: '#080F20',
-  surface: '#0F172A',
-  surface2: '#16213A',
-  border: 'rgba(255,255,255,0.06)',
-  borderGold: 'rgba(255,184,0,0.25)',
-  gold: '#FFB800',
-  goldSoft: 'rgba(255,184,0,0.12)',
-  text: '#FFFFFF',
-  textDim: 'rgba(255,255,255,0.6)',
-  textMute: 'rgba(255,255,255,0.4)',
-  red: '#FF4757',
-  green: '#22C55E',
-}
 
 // Liste compacte des sports (alignée avec SPORTS dans App.jsx)
 const SPORTS = [
@@ -60,7 +48,7 @@ function Section({ title, hint, children }) {
         {title}
       </div>
       {hint && (
-        <div className="text-[11px] mb-2" style={{ color: C.textMute }}>
+        <div className="text-[13px] mb-2" style={{ color: C.textMute }}>
           {hint}
         </div>
       )}
@@ -75,16 +63,20 @@ function Section({ title, hint, children }) {
 // partagent aucun de ses états (rôle, sport, étapes) et les y mêler
 // aurait rendu les deux illisibles.
 
-function CadreAuth({ sousTitre, children }) {
+function CadreAuth({ sousTitre, onRetour, children }) {
   return (
-    <div className="min-h-screen flex flex-col items-center px-4 py-8"
-      style={{ backgroundColor: C.bg }}>
-      <div className="mb-6 mt-4">
-        <div className="text-4xl font-extrabold text-center" style={{ color: C.text }}>
-          Yat<span style={{ color: C.gold }}>sai</span>
-        </div>
-        <p className="text-sm text-center mt-2" style={{ color: C.textDim }}>{sousTitre}</p>
+    <div className="flex flex-col items-center px-5 pb-10"
+      style={{ minHeight: '100dvh', backgroundColor: C.bg, paddingTop: 'max(28px, calc(env(safe-area-inset-top, 0px) + 12px))' }}>
+      <div className="w-full max-w-sm h-11 flex items-center justify-between">
+        <Logo size={25} />
+        {onRetour && (
+          <button type="button" onClick={onRetour} aria-label="Fermer"
+            className="w-11 h-11 -mr-2 rounded-full flex items-center justify-center" style={{ color: C.textDim }}>
+            <X size={21} />
+          </button>
+        )}
       </div>
+      <h1 className="w-full max-w-sm text-[32px] font-extrabold leading-none mt-9 mb-7" style={{ color: C.text }}>{sousTitre}</h1>
       <div className="w-full max-w-sm flex flex-col gap-3">{children}</div>
     </div>
   )
@@ -95,7 +87,7 @@ function Alerte({ type, children }) {
   return (
     <div className="text-xs px-3 py-2 rounded-lg"
       style={{
-        backgroundColor: rouge ? 'rgba(255,71,87,0.1)' : 'rgba(255,184,0,0.1)',
+        backgroundColor: rouge ? 'rgba(255,90,95,0.1)' : 'rgba(255,219,122,0.1)',
         color: rouge ? C.red : C.gold,
         border: `1px solid ${rouge ? C.red : C.borderGold}`,
       }}>
@@ -137,8 +129,8 @@ function MotDePasseOublie({ emailInitial, onRetour }) {
           indésirables, et vérifie l'adresse saisie.
         </p>
         <button type="button" onClick={onRetour}
-          className="w-full py-3 rounded-xl font-semibold text-sm mt-2"
-          style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}>
+          className="w-full h-14 rounded-full font-bold text-base mt-2"
+          style={{ backgroundColor: 'transparent', color: C.text, border: '1px solid transparent' }}>
           ← Retour à la connexion
         </button>
       </CadreAuth>
@@ -157,13 +149,13 @@ function MotDePasseOublie({ emailInitial, onRetour }) {
             style={{ color: C.textDim }} />
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
             placeholder="ton@email.com" required autoFocus
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+            style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         </div>
         {error && <Alerte type="err">{error}</Alerte>}
         <button type="submit" disabled={loading || !email.trim()}
-          className="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: loading || !email.trim() ? 0.5 : 1 }}>
+          className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
+          style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !email.trim() ? 0.5 : 1 }}>
           {loading ? <Loader2 size={16} className="animate-spin" /> : null}
           Envoyer le lien
         </button>
@@ -209,22 +201,22 @@ function NouveauMotDePasse({ onTermine }) {
           <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
           <input type="password" value={motDePasse} onChange={(e) => setMotDePasse(e.target.value)}
             placeholder="Nouveau mot de passe (6 caractères min)" required minLength={6} autoFocus
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+            style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         </div>
         <div className="relative">
           <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
           <input type="password" value={confirmation} onChange={(e) => setConfirmation(e.target.value)}
             placeholder="Confirme le mot de passe" required
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+            style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         </div>
         {tropCourt && <Alerte type="err">Six caractères au minimum.</Alerte>}
         {different && <Alerte type="err">Les deux saisies ne correspondent pas.</Alerte>}
         {error && <Alerte type="err">{error}</Alerte>}
         <button type="submit" disabled={loading || !pret}
-          className="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: loading || !pret ? 0.5 : 1 }}>
+          className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
+          style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !pret ? 0.5 : 1 }}>
           {loading ? <Loader2 size={16} className="animate-spin" /> : null}
           Enregistrer et entrer
         </button>
@@ -241,11 +233,11 @@ const LEVELS = [
   { id: 'senior_pro',      label: 'Senior Pro',      desc: 'Contrat professionnel',            icon: '⭐⭐⭐' },
 ]
 
-export default function Auth({ initialMode = 'login', onPasswordReset }) {
+export default function Auth({ initialMode = 'login', initialRole = 'athlete', onPasswordReset, onRetour }) {
   const refs = useReferentiels()
   const [mode, setMode] = useState(
     ['signup', 'forgot', 'reset'].includes(initialMode) ? initialMode : 'login')
-  const [role, setRole] = useState('athlete')
+  const [role, setRole] = useState(initialRole || 'athlete')
   // Champs communs
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -486,7 +478,7 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
         // des metadata (role, birthdate, sport, niveau…). L'utilisateur est donc
         // auto-connecté avec un profil correct : on le laisse entrer directement
         // dans l'app, sans le forcer à se reconnecter.
-        setMessage('Compte créé ! Bienvenue 🎉')
+        setMessage('Compte créé ! Bienvenue')
         // (la session active déclenche le rendu de l'app principale dans App.jsx)
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email, password })
@@ -516,46 +508,27 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
       <div className="space-y-2">
         <input type="text" value={parentNom} onChange={(e) => setParentNom(e.target.value)}
           placeholder="Nom de ton parent" maxLength={120}
-          className="w-full px-3.5 py-3 rounded-xl text-sm outline-none"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+          className="w-full px-3.5 py-3 rounded-xl text-base outline-none"
+          style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         <input type="email" value={parentEmail} onChange={(e) => setParentEmail(e.target.value)}
           placeholder="Son adresse e-mail"
-          className="w-full px-3.5 py-3 rounded-xl text-sm outline-none"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+          className="w-full px-3.5 py-3 rounded-xl text-base outline-none"
+          style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
       </div>
     </Section>
   )
 
   return (
-    <div className="min-h-screen flex flex-col items-center px-4 py-8"
-      style={{ backgroundColor: C.bg }}>
-      <div className="mb-6 mt-4">
-        <div className="text-4xl font-extrabold text-center" style={{ color: C.text }}>
-          Yat<span style={{ color: C.gold }}>sai</span>
-        </div>
-        <p className="text-sm text-center mt-2" style={{ color: C.textDim }}>
-          {mode === 'signup' ? 'Crée ton compte' : 'Connecte-toi'}
-        </p>
-      </div>
-
-      <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col gap-3">
-        {/* Progress bar de l'inscription (3 étapes) */}
+    <CadreAuth onRetour={onRetour} sousTitre={mode === 'login' ? 'Content de te revoir'
+      : signupStep === STEP_LABELS.length - 1 ? 'Dernière étape'
+        : signupStep > 0 ? (isAthlete ? 'Ton sport' : 'Ce que tu cherches') : 'Qui es-tu\u00a0?'}>
+      <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         {mode === 'signup' && (
-          <div className="mb-2">
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-xs font-semibold" style={{ color: C.textDim }}>
-                Étape {signupStep + 1} / {STEP_LABELS.length} · <span style={{ color: C.gold }}>{STEP_LABELS[signupStep]}</span>
-              </span>
-              <span className="text-[10px]" style={{ color: C.textMute }}>
-                {Math.round(((signupStep + 1) / STEP_LABELS.length) * 100)}%
-              </span>
-            </div>
-            <div className="h-1.5 rounded-full overflow-hidden"
-              style={{ backgroundColor: C.surface }}>
-              <div className="h-full transition-all duration-300"
-                style={{ width: `${((signupStep + 1) / STEP_LABELS.length) * 100}%`, backgroundColor: C.gold }} />
-            </div>
-          </div>
+          <ol className="flex gap-1.5 -mt-2 mb-2" aria-label={`Étape ${signupStep + 1} sur ${STEP_LABELS.length}`}>
+            {STEP_LABELS.map((l, n) => (
+              <li key={l} className="h-1.5 rounded-full" style={{ width: n === signupStep ? 34 : 14, backgroundColor: n <= signupStep ? C.gold : C.surface2, transition: 'width .3s ease' }} />
+            ))}
+          </ol>
         )}
 
         {/* ========== Contenu des étapes (inscription) ========== */}
@@ -564,53 +537,27 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
             {/* Étape 0 : rôle + nom (visibles uniquement à l'étape 0) */}
             {signupStep === 0 && (
               <>
-                <Section title="Je suis…">
-              <div className="grid grid-cols-3 gap-2">
-                <button type="button" onClick={() => setRole('athlete')}
-                  className="py-3 rounded-xl text-xs font-semibold transition-all"
-                  style={{
-                    backgroundColor: isAthlete ? C.goldSoft : C.surface,
-                    color: isAthlete ? C.gold : C.text,
-                    border: `1px solid ${isAthlete ? C.gold : C.border}`,
-                  }}>
-                  ⚽ Athlète
-                </button>
-                <button type="button" onClick={() => setRole('recruiter')}
-                  className="py-3 rounded-xl text-xs font-semibold transition-all"
-                  style={{
-                    backgroundColor: isRecruiter ? C.goldSoft : C.surface,
-                    color: isRecruiter ? C.gold : C.text,
-                    border: `1px solid ${isRecruiter ? C.gold : C.border}`,
-                  }}>
-                  💼 Recruteur
-                </button>
-                <button type="button" onClick={() => setRole('observer')}
-                  className="py-3 rounded-xl text-xs font-semibold transition-all"
-                  style={{
-                    backgroundColor: isObserver ? C.goldSoft : C.surface,
-                    color: isObserver ? C.gold : C.text,
-                    border: `1px solid ${isObserver ? C.gold : C.border}`,
-                  }}>
-                  👀 Observateur
-                </button>
+                <Section title="Je suis">
+              <div className="grid grid-cols-2 gap-2">
+                {[{ id: 'athlete', label: 'Athlète' }, { id: 'recruiter', label: 'Recruteur' }].map(o => (
+                  <button key={o.id} type="button" aria-pressed={role === o.id} onClick={() => setRole(o.id)}
+                    className="h-14 rounded-full text-base font-bold transition-colors"
+                    style={{ backgroundColor: role === o.id ? C.text : C.surface, color: role === o.id ? C.bg : C.text }}>
+                    {o.label}
+                  </button>
+                ))}
               </div>
-              {isObserver && (
-                <p className="text-[11px] mt-2" style={{ color: C.textMute }}>
-                  Tu pourras enregistrer les vidéos que tu aimes, suivre des athlètes
-                  et explorer le feed. Pas de publication ni de recrutement.
-                </p>
-              )}
             </Section>
 
                 {/* Nom */}
-                <Section title="Comment t'appelles-tu ?">
+                <Section title="Ton nom">
                   <div className="relative">
                     <UserIcon size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
                       style={{ color: C.textDim }} />
                     <input type="text" value={fullName} onChange={(e) => setFullName(e.target.value)}
                       placeholder="Ton nom complet" required maxLength={80}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
                 {isObserver && (
@@ -633,18 +580,18 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 <Section title="Genre">
                   <div className="grid grid-cols-3 gap-2">
                     {[
-                      { id: 'M', label: '♂ Homme' },
-                      { id: 'F', label: '♀ Femme' },
-                      { id: 'O', label: '⚧ Autre' },
+                      { id: 'M', label: 'Homme' },
+                      { id: 'F', label: 'Femme' },
+                      { id: 'O', label: 'Autre' },
                     ].map(opt => {
                       const active = gender === opt.id
                       return (
                         <button key={opt.id} type="button" onClick={() => setGender(opt.id)}
-                          className="py-2.5 rounded-xl text-xs font-semibold"
+                          className="h-12 rounded-full text-sm font-semibold"
                           style={{
-                            backgroundColor: active ? C.goldSoft : C.surface,
-                            color: active ? C.gold : C.text,
-                            border: `1px solid ${active ? C.gold : C.border}`,
+                            backgroundColor: active ? C.text : C.surface,
+                            color: active ? C.bg : C.text,
+                            border: 'none',
                           }}>
                           {opt.label}
                         </button>
@@ -654,8 +601,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 </Section>
 
                 {/* Date de naissance (non modifiable après inscription) */}
-                <Section title="Quelle est ta date de naissance ?"
-                  hint="Non modifiable après création. Ton âge se mettra à jour automatiquement chaque année.">
+                <Section title="Ta date de naissance"
+                  hint="Elle ne pourra plus être changée.">
                   <div className="relative">
                     <Calendar size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                       style={{ color: C.textDim }} />
@@ -664,11 +611,11 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                       required
                       max={maxBirthdate}
                       min="1925-01-01"
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}`, colorScheme: 'dark' }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent', colorScheme: 'dark' }} />
                   </div>
                   {birthdate && (
-                    <p className="text-[11px] mt-1.5"
+                    <p className="text-[13px] mt-1.5"
                       style={{ color: ageOk ? C.gold : C.red }}>
                       {ageOk
                         ? `Âge actuel : ${computedAge} ans`
@@ -685,8 +632,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                       style={{ color: C.textDim }} />
                     <input type="text" value={nationality} onChange={(e) => setNationality(e.target.value)}
                       placeholder="Ex : Française, Sénégalaise…" maxLength={60}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
               </>
@@ -698,8 +645,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 {/* Sport */}
                 <Section title="Ton sport principal">
                   <select value={sport} onChange={(e) => { setSport(e.target.value); setPositionId('') }}
-                    className="w-full px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
+                    className="w-full px-3 py-3 rounded-xl text-base outline-none"
+                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
                     {SPORTS.map(s => (
                       <option key={s.id} value={s.id}>{s.icon} {s.label}</option>
@@ -714,14 +661,14 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                   return (
                     <Section title="Ton poste / ta spécialité (optionnel)">
                       <select value={positionId} onChange={(e) => setPositionId(e.target.value)}
-                        className="w-full px-3 py-3 rounded-xl text-sm outline-none"
-                        style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
+                        className="w-full px-3 py-3 rounded-xl text-base outline-none"
+                        style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                         <option value="">— Choisir un poste —</option>
                         {postes.map(p => (
                           <option key={p.id} value={p.id}>{p.label}</option>
                         ))}
                       </select>
-                      <p className="text-[10px] mt-1.5" style={{ color: C.textMute }}>
+                      <p className="text-xs mt-1.5" style={{ color: C.textMute }}>
                         C'est ce qui permet aux recruteurs de te trouver en filtrant par poste.
                       </p>
                     </Section>
@@ -734,20 +681,20 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                     <button type="button" onClick={() => { setHasClub(true) }}
                       className="py-3 rounded-xl text-sm font-semibold"
                       style={{
-                        backgroundColor: hasClub === true ? C.goldSoft : C.surface,
+                        backgroundColor: hasClub === true ? C.text : C.surface,
                         color: hasClub === true ? C.gold : C.text,
                         border: `1px solid ${hasClub === true ? C.gold : C.border}`,
                       }}>
-                      ✅ Oui
+                      Oui
                     </button>
                     <button type="button" onClick={() => { setHasClub(false); setClub(''); setLevel('') }}
                       className="py-3 rounded-xl text-sm font-semibold"
                       style={{
-                        backgroundColor: hasClub === false ? C.goldSoft : C.surface,
+                        backgroundColor: hasClub === false ? C.text : C.surface,
                         color: hasClub === false ? C.gold : C.text,
                         border: `1px solid ${hasClub === false ? C.gold : C.border}`,
                       }}>
-                      ❌ Non
+                      Non
                     </button>
                   </div>
                 </Section>
@@ -760,8 +707,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                         style={{ color: C.textDim }} />
                       <input type="text" value={club} onChange={(e) => setClub(e.target.value)}
                         placeholder="Ex : OL Centre Formation" maxLength={80}
-                        className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                        style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                        className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                        style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                     </div>
                   </Section>
                 )}
@@ -770,8 +717,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 {hasClub === false && (
                   <div className="rounded-xl px-3 py-2.5 flex items-start gap-2"
                     style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-                    <Trophy size={14} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
-                    <p className="text-[11px]" style={{ color: C.textDim }}>
+                    <Trophy size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
+                    <p className="text-[13px]" style={{ color: C.textDim }}>
                       Tu seras affiché comme <strong style={{ color: C.text }}>« sans club »</strong>.
                       Indique quand même ton niveau ci-dessous : les recruteurs pourront te repérer pour te proposer une structure adaptée.
                     </p>
@@ -789,18 +736,18 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                             onClick={() => { setLevel(lv.id); if (!LEVELS_REQUIRING_PROOF.includes(lv.id)) setLevelProofFile(null) }}
                             className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-left text-sm"
                             style={{
-                              backgroundColor: active ? C.goldSoft : C.surface,
-                              color: active ? C.gold : C.text,
-                              border: `1px solid ${active ? C.gold : C.border}`,
+                              backgroundColor: active ? C.text : C.surface,
+                              color: active ? C.bg : C.text,
+                              border: 'none',
                             }}>
                             <span>{lv.icon}</span>
                             <div className="flex-1 min-w-0">
                               <div className="font-bold">{lv.label}</div>
-                              <div className="text-[10px]" style={{ color: C.textMute }}>{lv.desc}</div>
+                              <div className="text-xs" style={{ color: C.textMute }}>{lv.desc}</div>
                             </div>
                             {LEVELS_REQUIRING_PROOF.includes(lv.id) && (
                               <span className="text-[9px] px-1.5 py-0.5 rounded font-bold"
-                                style={{ backgroundColor: 'rgba(255,184,0,0.15)', color: C.gold, border: `1px solid ${C.borderGold}` }}>
+                                style={{ backgroundColor: 'rgba(255,219,122,0.15)', color: C.textDim, border: `1px solid ${C.borderGold}` }}>
                                 Preuve requise
                               </span>
                             )}
@@ -814,8 +761,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 {/* PREUVE DE NIVEAU — affichée uniquement si young_pro / senior_pro choisi */}
                 {needsProof && (
                   <Section title="Preuve de ton niveau">
-                    <p className="text-[11px] mb-2" style={{ color: C.textMute }}>
-                      Pour afficher le niveau <strong style={{ color: C.gold }}>{LEVELS.find(l => l.id === level)?.label}</strong> sur ton profil,
+                    <p className="text-[13px] mb-2" style={{ color: C.textMute }}>
+                      Pour afficher le niveau <strong style={{ color: C.textDim }}>{LEVELS.find(l => l.id === level)?.label}</strong> sur ton profil,
                       joins un document qui le justifie (contrat, licence, attestation du club…). PDF ou image (max 10 Mo).
                     </p>
                     <input ref={proofInputRef} type="file"
@@ -834,23 +781,23 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                     {!levelProofFile ? (
                       <button type="button" onClick={() => proofInputRef.current?.click()}
                         className="w-full py-3 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold"
-                        style={{ backgroundColor: C.surface, color: C.gold, border: `1.5px dashed ${C.borderGold}` }}>
+                        style={{ backgroundColor: C.surface, color: C.textDim, border: `1.5px dashed ${C.borderGold}` }}>
                         <Upload size={15} />
                         Joindre la preuve
                       </button>
                     ) : (
                       <div className="rounded-xl p-3 flex items-center gap-2.5"
                         style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                        <FileCheck2 size={18} style={{ color: C.gold, flexShrink: 0 }} />
+                        <FileCheck2 size={18} style={{ color: C.textDim, flexShrink: 0 }} />
                         <div className="flex-1 min-w-0">
                           <div className="text-xs font-bold truncate" style={{ color: C.text }}>{levelProofFile.name}</div>
-                          <div className="text-[10px]" style={{ color: C.textDim }}>
+                          <div className="text-xs" style={{ color: C.textDim }}>
                             {(levelProofFile.size / 1024 / 1024).toFixed(2)} Mo · En attente de vérification
                           </div>
                         </div>
                         <button type="button"
                           onClick={() => { setLevelProofFile(null); if (proofInputRef.current) proofInputRef.current.value = '' }}
-                          className="px-2 py-1 rounded text-[10px] font-bold"
+                          className="px-2 py-1 rounded text-xs font-bold"
                           style={{ color: C.red, border: `1px solid ${C.red}` }}>
                           Retirer
                         </button>
@@ -869,18 +816,18 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 <Section title="Genre">
                   <div className="grid grid-cols-3 gap-2">
                     {[
-                      { id: 'M', label: '♂ Homme' },
-                      { id: 'F', label: '♀ Femme' },
-                      { id: 'O', label: '⚧ Autre' },
+                      { id: 'M', label: 'Homme' },
+                      { id: 'F', label: 'Femme' },
+                      { id: 'O', label: 'Autre' },
                     ].map(opt => {
                       const active = gender === opt.id
                       return (
                         <button key={opt.id} type="button" onClick={() => setGender(opt.id)}
-                          className="py-2.5 rounded-xl text-xs font-semibold"
+                          className="h-12 rounded-full text-sm font-semibold"
                           style={{
-                            backgroundColor: active ? C.goldSoft : C.surface,
-                            color: active ? C.gold : C.text,
-                            border: `1px solid ${active ? C.gold : C.border}`,
+                            backgroundColor: active ? C.text : C.surface,
+                            color: active ? C.bg : C.text,
+                            border: 'none',
                           }}>
                           {opt.label}
                         </button>
@@ -889,8 +836,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                   </div>
                 </Section>
 
-                <Section title="Quelle est ta date de naissance ?"
-                  hint="Non modifiable après création. Ton âge se mettra à jour automatiquement chaque année.">
+                <Section title="Ta date de naissance"
+                  hint="Elle ne pourra plus être changée.">
                   <div className="relative">
                     <Calendar size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                       style={{ color: C.textDim }} />
@@ -899,11 +846,11 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                       required
                       max={maxBirthdate}
                       min="1925-01-01"
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}`, colorScheme: 'dark' }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent', colorScheme: 'dark' }} />
                   </div>
                   {birthdate && (
-                    <p className="text-[11px] mt-1.5"
+                    <p className="text-[13px] mt-1.5"
                       style={{ color: ageOk ? C.gold : C.red }}>
                       {ageOk
                         ? `Âge actuel : ${computedAge} ans`
@@ -919,8 +866,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                       style={{ color: C.textDim }} />
                     <input type="text" value={nationality} onChange={(e) => setNationality(e.target.value)}
                       placeholder="Ex : Française, Sénégalaise…" maxLength={60}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
               </>
@@ -935,15 +882,15 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                       style={{ color: C.textDim }} />
                     <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
                       placeholder="Ex : Paris Saint-Germain, OL…" required maxLength={80}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
 
                 <Section title="Ton sport principal">
                   <select value={sport} onChange={(e) => setSport(e.target.value)}
-                    className="w-full px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
+                    className="w-full px-3 py-3 rounded-xl text-base outline-none"
+                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
                     {SPORTS.map(s => (
                       <option key={s.id} value={s.id}>{s.icon} {s.label}</option>
@@ -954,8 +901,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                 {/* Critères de recrutement */}
                 <div className="rounded-xl p-3 mt-2 flex items-start gap-2"
                   style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-                  <Trophy size={14} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
-                  <p className="text-[11px]" style={{ color: C.textDim }}>
+                  <Trophy size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
+                  <p className="text-[13px]" style={{ color: C.textDim }}>
                     <strong style={{ color: C.text }}>Tes critères de recrutement</strong> : tu seras affiché aux athlètes correspondants et tu pourras filtrer tes recherches.
                   </p>
                 </div>
@@ -964,18 +911,18 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                   <div className="grid grid-cols-4 gap-2">
                     {[
                       { id: 'all', label: 'Tous' },
-                      { id: 'M',   label: '♂ H' },
-                      { id: 'F',   label: '♀ F' },
-                      { id: 'O',   label: '⚧ Autre' },
+                      { id: 'M',   label: 'Hommes' },
+                      { id: 'F',   label: 'Femmes' },
+                      { id: 'O',   label: 'Autre' },
                     ].map(opt => {
                       const active = recruitingGender === opt.id
                       return (
                         <button key={opt.id} type="button" onClick={() => setRecruitingGender(opt.id)}
-                          className="py-2.5 rounded-xl text-xs font-semibold"
+                          className="h-12 rounded-full text-sm font-semibold"
                           style={{
-                            backgroundColor: active ? C.goldSoft : C.surface,
-                            color: active ? C.gold : C.text,
-                            border: `1px solid ${active ? C.gold : C.border}`,
+                            backgroundColor: active ? C.text : C.surface,
+                            color: active ? C.bg : C.text,
+                            border: 'none',
                           }}>
                           {opt.label}
                         </button>
@@ -995,9 +942,9 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                           )}
                           className="px-3 py-2 rounded-full text-xs font-semibold"
                           style={{
-                            backgroundColor: active ? C.goldSoft : C.surface,
-                            color: active ? C.gold : C.text,
-                            border: `1px solid ${active ? C.gold : C.border}`,
+                            backgroundColor: active ? C.text : C.surface,
+                            color: active ? C.bg : C.text,
+                            border: 'none',
                           }}>
                           {lv.icon} {lv.label}
                         </button>
@@ -1014,9 +961,9 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                           style={{
                             backgroundColor: allActive ? C.gold : C.surface,
                             color: allActive ? C.bg : C.text,
-                            border: `1px solid ${allActive ? C.gold : C.border}`,
+                            border: 'none',
                           }}>
-                          ✅ Tous
+                          Tous
                         </button>
                       )
                     })()}
@@ -1028,17 +975,17 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                     <input type="number" value={recruitingAgeMin}
                       onChange={(e) => setRecruitingAgeMin(e.target.value)}
                       placeholder="Âge min" min={10} max={100}
-                      className="px-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="px-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                     <input type="number" value={recruitingAgeMax}
                       onChange={(e) => setRecruitingAgeMax(e.target.value)}
                       placeholder="Âge max" min={10} max={100}
-                      className="px-3 py-3 rounded-xl text-sm outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                      className="px-3 py-3 rounded-xl text-base outline-none"
+                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                   {recruitingAgeMin !== '' && recruitingAgeMax !== ''
                     && Number(recruitingAgeMin) > Number(recruitingAgeMax) && (
-                    <p className="text-[10px] mt-1" style={{ color: C.red }}>
+                    <p className="text-xs mt-1" style={{ color: C.red }}>
                       L'âge min doit être inférieur ou égal à l'âge max
                     </p>
                   )}
@@ -1048,20 +995,20 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
 
             {/* ===== Localisation (athlètes + recruteurs) — demandée dès l'étape 1 (Profil) ===== */}
             {!isObserver && signupStep === 0 && (
-              <Section title="Où es-tu basé ?" hint="Permet aux recruteurs / athlètes de ta zone de te trouver.">
+              <Section title="Où es-tu basé ?" hint="Pour que l'on te trouve près de chez toi.">
                 <div className="grid grid-cols-3 gap-2">
                   <input type="text" value={country} onChange={(e) => setCountry(e.target.value)}
                     placeholder="Pays" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    className="px-3 py-3 rounded-xl text-base outline-none"
+                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   <input type="text" value={region} onChange={(e) => setRegion(e.target.value)}
                     placeholder="Région" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    className="px-3 py-3 rounded-xl text-base outline-none"
+                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   <input type="text" value={city} onChange={(e) => setCity(e.target.value)}
                     placeholder="Ville" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    className="px-3 py-3 rounded-xl text-base outline-none"
+                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                 </div>
               </Section>
             )}
@@ -1077,8 +1024,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                   style={{ color: C.textDim }} />
                 <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
                   placeholder="ton@email.com" required
-                  className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                  className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                  style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
               </div>
 
               <div className="relative">
@@ -1086,8 +1033,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
                   style={{ color: C.textDim }} />
                 <input type="password" value={password} onChange={(e) => setPassword(e.target.value)}
                   placeholder="Mot de passe (6 caractères min)" required minLength={6}
-                  className="w-full pl-10 pr-3 py-3 rounded-xl text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                  className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                  style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
               </div>
             </div>
           </Section>
@@ -1099,14 +1046,14 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
 
         {error && (
           <div className="text-xs px-3 py-2 rounded-lg"
-            style={{ backgroundColor: 'rgba(255,71,87,0.1)', color: C.red, border: `1px solid ${C.red}` }}>
+            style={{ backgroundColor: 'rgba(255,90,95,0.1)', color: C.red, border: `1px solid ${C.red}` }}>
             {error}
           </div>
         )}
 
         {message && (
           <div className="text-xs px-3 py-2 rounded-lg"
-            style={{ backgroundColor: 'rgba(255,184,0,0.1)', color: C.gold, border: `1px solid ${C.borderGold}` }}>
+            style={{ backgroundColor: 'rgba(255,219,122,0.1)', color: C.textDim, border: `1px solid ${C.borderGold}` }}>
             {message}
           </div>
         )}
@@ -1117,27 +1064,27 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
             {signupStep > 0 && (
               <button type="button"
                 onClick={() => { setError(null); setSignupStep(s => Math.max(0, s - 1)) }}
-                className="px-4 py-3 rounded-xl text-sm font-semibold"
-                style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}>
-                ← Précédent
+                className="h-14 px-6 rounded-full text-sm font-semibold"
+                style={{ backgroundColor: 'transparent', color: C.text, border: '1px solid transparent' }}>
+                Retour
               </button>
             )}
             {signupStep < STEP_LABELS.length - 1 ? (
               <button type="button"
                 disabled={!stepReady[signupStep]}
                 onClick={() => { setError(null); setSignupStep(s => Math.min(STEP_LABELS.length - 1, s + 1)) }}
-                className="flex-1 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
+                className="flex-1 h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: C.gold, color: C.bg,
+                  backgroundColor: C.text, color: C.bg,
                   opacity: stepReady[signupStep] ? 1 : 0.5,
                 }}>
-                Suivant →
+                Continuer
               </button>
             ) : (
               <button type="submit" disabled={loading || !canSubmit}
-                className="flex-1 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
+                className="flex-1 h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: C.gold, color: C.bg,
+                  backgroundColor: C.text, color: C.bg,
                   opacity: loading || !canSubmit ? 0.5 : 1,
                 }}>
                 {loading ? <Loader2 size={16} className="animate-spin" /> : null}
@@ -1147,8 +1094,8 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
           </div>
         ) : (
           <button type="submit" disabled={loading || !canSubmit}
-            className="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 mt-2"
-            style={{ backgroundColor: C.gold, color: C.bg,
+            className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2 mt-2"
+            style={{ backgroundColor: C.text, color: C.bg,
                      opacity: loading || !canSubmit ? 0.5 : 1 }}>
             {loading ? <Loader2 size={16} className="animate-spin" /> : null}
             Se connecter
@@ -1157,7 +1104,7 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
 
         {mode === 'login' && (
           <button type="button" onClick={() => { setMode('forgot'); setError(null); setMessage(null) }}
-            className="text-xs mt-2" style={{ color: C.gold }}>
+            className="text-xs mt-2" style={{ color: C.textDim }}>
             Mot de passe oublié ?
           </button>
         )}
@@ -1168,6 +1115,6 @@ export default function Auth({ initialMode = 'login', onPasswordReset }) {
           {mode === 'login' ? "Pas encore de compte ? S'inscrire" : 'Déjà un compte ? Se connecter'}
         </button>
       </form>
-    </div>
+    </CadreAuth>
   )
 }

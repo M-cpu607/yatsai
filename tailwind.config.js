@@ -5,7 +5,10 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      // Des formes plus rondes, réglées une fois pour toute l'application.
+      borderRadius: { lg: '14px', xl: '18px', '2xl': '26px' },
+    },
   },
   plugins: [],
 }

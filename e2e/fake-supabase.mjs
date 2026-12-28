@@ -29,7 +29,7 @@ createServer((req, res) => {
   req.on('end', () => {
     const u = new URL(req.url, 'http://x');
     journal.push(`${req.method} ${u.pathname}${u.search}`);
-    const r = repondre(req.method, u, corps);
+    const r = repondre(req.method, u, corps, (req.headers.accept || '').includes('pgrst.object'));
     if (r.brut !== undefined) {
       res.writeHead(r.code, { 'Content-Type': r.type, 'Access-Control-Allow-Origin': '*' });
       return res.end(r.brut);

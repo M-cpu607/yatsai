@@ -1,0 +1,85 @@
+<!doctype html><body style="margin:0;background:#000"><canvas id=c></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three';
+const q=new URLSearchParams(location.search), sport=q.get('s')||'foot', W=540,H=960, D=6;
+const r=new T.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H,false);
+r.shadowMap.enabled=true; r.shadowMap.type=T.PCFSoftShadowMap; r.toneMapping=T.ACESFilmicToneMapping; r.toneMappingExposure=1.02;
+const S={
+ foot:{sol:['#2a6540','#245a39'],l:'#e9f4ea',a:'#e8edf5',b:'#c23a3a',n:5,fond:'#060a10',bande:4},
+ rugby:{sol:['#356544','#2f5b3d'],l:'#f1f5e8',a:'#17386e',b:'#e6dcc4',n:6,fond:'#070b12',bande:5},
+ basket:{sol:['#a67a50','#9f744c'],l:'#f7efe4',a:'#f2f2f2',b:'#2c4b8f',n:4,fond:'#0b0807',bande:.7},
+ hand:{sol:['#2c5a70','#2a566b'],l:'#f3f7f9',a:'#e8b23a',b:'#23262f',n:4,fond:'#060a0e',bande:30},
+ tennis:{sol:['#a4593f','#9f553c'],l:'#fbf3ec',a:'#f4f4f4',b:'#1f2b45',n:1,fond:'#0c0806',bande:30}}[sport];
+const sc=new T.Scene(); sc.background=new T.Color(S.fond); sc.fog=new T.Fog(S.fond,15,44);
+const cam=new T.PerspectiveCamera(31,W/H,.1,200);
+// sol
+const cv=document.createElement('canvas'); cv.width=cv.height=2048; const g=cv.getContext('2d'); const M=2048/80;
+for(let i=0;i<80/S.bande;i++){g.fillStyle=S.sol[i%2];g.fillRect(0,i*S.bande*M,2048,S.bande*M+1);}
+for(let i=0;i<60000;i++){g.fillStyle=`rgba(${i%2?255:0},${i%2?255:0},${i%2?255:0},.035)`;g.fillRect(Math.random()*2048,Math.random()*2048,2,2);}
+g.strokeStyle=S.l;g.lineWidth=.13*M;const X=x=>(x+40)*M,Z=z=>(z+40)*M;
+const rect=(x,z,w,h)=>g.strokeRect(X(x),Z(z),w*M,h*M),arc=(x,z,R,a=0,b=7)=>{g.beginPath();g.arc(X(x),Z(z),R*M,a,b);g.stroke();},lig=(a,b,d,e)=>{g.beginPath();g.moveTo(X(a),Z(b));g.lineTo(X(d),Z(e));g.stroke();};
+let but=-20;
+if(sport==='foot'){rect(-26,-20,52,40);rect(-12,-20,24,11);rect(-6,-20,12,4);arc(0,-9,5,.35,2.8);lig(-26,8,26,8);arc(0,8,7);}
+if(sport==='rugby'){rect(-26,-20,52,44);for(const z of[-12,-4,4,12])lig(-26,z,26,z);}
+if(sport==='basket'){but=-13;rect(-9,-14,18,28);rect(-2.6,-14,5.2,6);arc(0,-8,2,0,3.15);arc(0,-12.4,7,.12,3.02);lig(-9,0,9,0);arc(0,0,2);}
+if(sport==='hand'){but=-14;rect(-10,-14,20,28);arc(0,-14,6.6,0,3.15);g.setLineDash([14,14]);arc(0,-14,9.3,.15,3);g.setLineDash([]);lig(-10,0,10,0);}
+if(sport==='tennis'){but=0;rect(-5.5,-12,11,24);rect(-4.1,-12,8.2,24);lig(-4.1,-6.4,4.1,-6.4);lig(-4.1,6.4,4.1,6.4);lig(0,-6.4,0,6.4);}
+const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=8;
+const sol=new T.Mesh(new T.PlaneGeometry(80,80),new T.MeshStandardMaterial({map:tx,roughness:sport==='basket'||sport==='hand'?.35:.95}));sol.rotation.x=-Math.PI/2;sol.receiveShadow=true;sc.add(sol);
+const blanc=new T.MeshStandardMaterial({color:'#f4f4f4',roughness:.5});
+const cyl=(R,h,x,y,z,rz=0,rx=0,m=blanc)=>{const o=new T.Mesh(new T.CylinderGeometry(R,R,h,10),m);o.position.set(x,y,z);o.rotation.set(rx,0,rz);o.castShadow=true;sc.add(o);return o;};
+if(sport==='foot'||sport==='hand'){const w=sport==='foot'?3.6:1.6,h=sport==='foot'?2.5:2.1;cyl(.08,h,-w,h/2,but);cyl(.08,h,w,h/2,but);cyl(.08,2*w,0,h,but,Math.PI/2);
+ const net=new T.Mesh(new T.PlaneGeometry(2*w,h*1.15,28,12),new T.MeshBasicMaterial({color:'#fff',wireframe:true,transparent:true,opacity:.22}));net.position.set(0,h/2,but-1);net.rotation.x=-.35;sc.add(net);}
+if(sport==='rugby'){cyl(.09,9,-2.8,4.5,but);cyl(.09,9,2.8,4.5,but);cyl(.08,5.6,0,3,but,Math.PI/2);}
+if(sport==='basket'){const p=new T.Mesh(new T.BoxGeometry(1.8,1.1,.05),new T.MeshStandardMaterial({color:'#fff',transparent:true,opacity:.55}));p.position.set(0,3.6,but);sc.add(p);const a=new T.Mesh(new T.TorusGeometry(.24,.03,8,24),new T.MeshStandardMaterial({color:'#e2572b'}));a.position.set(0,3.15,but+.35);a.rotation.x=Math.PI/2;sc.add(a);cyl(.1,3.6,0,1.8,but-1);}
+if(sport==='tennis'){const n=new T.Mesh(new T.PlaneGeometry(12,1,60,8),new T.MeshBasicMaterial({color:'#ddd',wireframe:true,transparent:true,opacity:.35,side:2}));n.position.set(0,.5,0);sc.add(n);cyl(.04,12,0,1,0,Math.PI/2);}
+// tribunes
+const sp=new T.BufferGeometry(),pp=[],pc=[];for(let i=0;i<5200;i++){const a=Math.random()*Math.PI-Math.PI,R=34+Math.random()*14;pp.push(Math.cos(a)*R,2+(R-34)*.55+Math.random(),Math.sin(a)*R*.9);const k=.12+Math.random()*.3;pc.push(k,k,k*1.15);}
+sp.setAttribute('position',new T.Float32BufferAttribute(pp,3));sp.setAttribute('color',new T.Float32BufferAttribute(pc,3));sc.add(new T.Points(sp,new T.PointsMaterial({size:.2,vertexColors:true,fog:false})));
+// lumière
+sc.add(new T.HemisphereLight('#bcd2ff','#141a1c',.5));
+const sl=new T.DirectionalLight('#fff4dc',2.9);sl.position.set(14,24,10);sl.castShadow=true;sl.shadow.mapSize.set(2048,2048);Object.assign(sl.shadow.camera,{left:-22,right:22,top:22,bottom:-22,far:70});sc.add(sl,sl.target);
+const s2=new T.DirectionalLight('#9cc4ff',1.5);s2.position.set(-16,18,-14);sc.add(s2);
+// joueurs
+const peaux=['#8d5a3b','#c98f69','#5b3825','#e0ac86','#a86f4a'];
+function joueur(col,i){const G=new T.Group(),mk=(c)=>new T.MeshStandardMaterial({color:c,roughness:.75}),K=mk(col),P=mk(peaux[i%5]),B=mk('#14161c'),N=mk(i%3?'#1a1210':'#3b2414');
+ const cap=(R,L,m)=>{const o=new T.Mesh(new T.CapsuleGeometry(R,L,5,12),m);o.castShadow=true;return o;};
+ const buste=new T.Group();buste.position.y=.95;G.add(buste);const t=cap(.19,.36,K);t.scale.z=.72;t.position.y=.32;buste.add(t);const sh=cap(.175,.12,B);sh.scale.z=.8;buste.add(sh);
+ const cou=cap(.06,.06,P);cou.position.y=.64;buste.add(cou);const tete=new T.Mesh(new T.SphereGeometry(.125,20,16),P);tete.scale.y=1.18;tete.position.y=.81;tete.castShadow=true;buste.add(tete);const ch=new T.Mesh(new T.SphereGeometry(.132,20,12,0,7,0,1.45),N);ch.position.set(0,.84,-.012);ch.rotation.x=-.25;buste.add(ch);
+ const mb=(par,x,y,L1,L2,R,m1,m2,pied)=>{const h=new T.Group();h.position.set(x,y,0);par.add(h);const a=cap(R,L1-R,m1);a.position.y=-L1/2;h.add(a);const k=new T.Group();k.position.y=-L1;h.add(k);const b=cap(R*.8,L2-R,m2);b.position.y=-L2/2;k.add(b);if(pied){const f=new T.Mesh(new T.BoxGeometry(.1,.08,.26),mk('#f2f2f2'));f.position.set(0,-L2,.07);f.castShadow=true;k.add(f);}return[h,k];};
+ const jg=mb(G,-.1,.95,.45,.44,.085,P,K,1),jd=mb(G,.1,.95,.45,.44,.085,P,K,1),bg=mb(buste,-.25,.55,.3,.28,.055,K,P),bd=mb(buste,.25,.55,.3,.28,.055,K,P);
+ sc.add(G);return{G,buste,tete,jg,jd,bg,bd,ph:i*1.7};}
+const TT=2*Math.PI/D, sin=Math.sin,cos=Math.cos;
+const traj={
+ foot:t=>[sin(TT*t)*6.2+sin(2*TT*t+.6)*1.2,-6-cos(TT*t)*5],
+ rugby:t=>[sin(TT*t+.4)*5.4+sin(3*TT*t)*.6,-2-cos(TT*t)*6.5],
+ basket:t=>[sin(TT*t)*3.6+sin(2*TT*t)*.9,-7-cos(TT*t)*3.6],
+ hand:t=>[sin(TT*t+1)*4.6,-6.4-cos(TT*t+.3)*2.8],
+ tennis:t=>[sin(TT*t)*3.2+sin(2*TT*t)*.8,9.2-cos(2*TT*t)*.9]}[sport];
+const J=[];const moi=joueur(S.a,2);J.push([moi,traj]);
+for(let i=0;i<S.n*2;i++){const eq=i%2,j=joueur(eq?S.b:S.a,i+3),a=i*2.4,R=2.6+i*.75;const amp=1.2+(i%3)*.6;
+ J.push([j,sport==='tennis'?(t=>[-sin(TT*t+.5)*3,-10.6+cos(2*TT*t)*.6]):(t=>{const m=traj((t+D-.35-(i%4)*.12)%D);return[m[0]*.72+cos(a)*R+sin(TT*t+i)*amp,m[1]*.75-2+sin(a)*R+cos(TT*t+i*1.3)*amp];})]);if(sport==='tennis')break;}
+const balle=new T.Mesh(new T.SphereGeometry(sport==='tennis'?.09:sport==='rugby'?.14:.13,18,14),new T.MeshStandardMaterial({color:sport==='basket'?'#d9682c':sport==='tennis'?'#dcf04b':sport==='hand'?'#f2f2f2':'#fafafa',roughness:.5}));if(sport==='rugby')balle.scale.z=1.6;balle.castShadow=true;sc.add(balle);
+const anime=(j,f,t)=>{const e=.04,[x,z]=f(t),[x2,z2]=f((t+e)%D);const vx=(x2-x)/e,vz=(z2-z)/e,v=Math.min(9,Math.hypot(vx,vz));j.G.position.set(x,0,z);const cap=Math.atan2(vx,vz);j.G.rotation.y=cap;
+ const cyc=Math.round(D*1.55),p=2*Math.PI*cyc*t/D+j.ph,A=.25+v*.1;j.G.position.y=Math.abs(sin(p))*.05*v/5;
+ j.jg[0].rotation.x=-sin(p)*A;j.jd[0].rotation.x=sin(p)*A;j.jg[1].rotation.x=.25+Math.max(0,cos(p))*A*1.5;j.jd[1].rotation.x=.25+Math.max(0,-cos(p))*A*1.5;
+ j.bg[0].rotation.x=sin(p)*A*.9;j.bd[0].rotation.x=-sin(p)*A*.9;j.bg[1].rotation.x=-1.15;j.bd[1].rotation.x=-1.15;j.buste.rotation.x=.08+v*.022;j.buste.rotation.y=sin(p)*.14;return[cap,p];};
+window.D=D;
+window.image=(t)=>{let cap,p;J.forEach(([j,f],i)=>{const a=anime(j,f,t);if(!i)[cap,p]=a;});
+ const [mx,mz]=traj(t);
+ if(sport==='basket'){balle.position.set(mx+sin(cap+.6)*.5,.15+Math.abs(cos(2*Math.PI*9*t/D))*.85,mz+cos(cap+.6)*.5);moi.bd[0].rotation.x=-.75;}
+ else if(sport==='rugby'||sport==='hand'){balle.position.set(mx+sin(cap+.75)*.36,1.22,mz+cos(cap+.75)*.36);balle.rotation.y=cap+1;moi.bd[0].rotation.x=-.5;moi.bd[1].rotation.x=-1.7;}
+ else if(sport==='tennis'){const k=(t/D*2)%1,al=Math.floor(t/D*2)%2,u=al?1-k:k,z=9-u*19;balle.position.set(sin(TT*t)*2.6,1+sin(k*Math.PI)*1.4,z);}
+ else balle.position.set(mx+sin(cap)*(.62+.18*sin(p*2)),.13,mz+cos(cap)*(.62+.18*sin(p*2)));
+ const [cx,cz]=traj((t+D-.25)%D);const loin=sport==='tennis'?[0,8.6,24]:sport==='basket'||sport==='hand'?[0,6.4,13.5]:[0,7.2,15.5];
+ cam.position.set(cx*.86+loin[0],loin[1],(sport==='tennis'?0:cz*.7)+loin[2]);cam.lookAt(cx*.93,1.1,sport==='tennis'?2:cz-1.2);sl.target.position.set(cx,0,cz);sl.position.set(cx+14,24,cz+10);
+ r.render(sc,cam);const v=new T.Vector3();moi.tete.updateWorldMatrix(true,false);v.setFromMatrixPosition(moi.tete.matrixWorld).project(cam);return[(v.x+1)/2,(1-v.y)/2];};
+
+const o=document.createElement('canvas');o.width=W;o.height=H;const h=o.getContext('2d');
+window.jpeg=(t)=>{const p=image(t);h.globalCompositeOperation='source-over';h.drawImage(c,0,0);
+ h.globalCompositeOperation='screen';for(const[x,y,R,k]of[[60,36,330,'255,232,190'],[490,20,360,'190,220,255']]){const q=h.createRadialGradient(x,y,0,x,y,R);q.addColorStop(0,`rgba(${k},.75)`);q.addColorStop(.06,`rgba(${k},.3)`);q.addColorStop(1,`rgba(${k},0)`);h.fillStyle=q;h.fillRect(0,0,W,H);}
+ h.globalCompositeOperation='multiply';const x=p[0]*W,y=p[1]*H+70,v=h.createRadialGradient(x,y,120,x,y,720);v.addColorStop(0,'#fff');v.addColorStop(.45,'#9aa3b4');v.addColorStop(1,'#10131b');h.fillStyle=v;h.fillRect(0,0,W,H);
+ return[o.toDataURL('image/jpeg',.93).slice(23),p];};
+window.pret=true;
+</script>

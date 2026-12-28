@@ -2,24 +2,27 @@ import React, { useState, useRef, useEffect, useMemo, useCallback } from 'react'
 import { createPortal } from 'react-dom';
 import {
   Heart, MessageCircle, Bookmark, Share2, Volume2, VolumeX,
-  Plus, Search, User, Home, Inbox, Sparkles, BadgeCheck,
+  Plus, Search, User, BadgeCheck,
   ChevronDown, ChevronUp, RotateCcw, Camera, X, ArrowLeft,
   Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2, ArrowDown,
-  Briefcase, Star, NotebookPen, Building2,
-  Mail, Edit3, Save, Loader2,
-  Bot, Send, SlidersHorizontal, Wand2,
+  Briefcase, Star, NotebookPen,
+  Mail, Edit3, Save, Loader2, Send, SlidersHorizontal,
   Eye, Flag, MoreVertical, AlertTriangle,
   Mic, MicOff, Bell, Video, Users, Settings, Lock,
   Folder, FolderOpen, Upload, FileCheck2,
-  Calendar, Clock,
+  Calendar,
   // Remplacent les emoji des pastilles : un emoji change de dessin, de
   // couleur et de taille selon l'appareil, et aucun n'est alignable avec
   // le texte. Ceux-ci sont monochromes et suivent la couleur du libellé.
-  Trophy, Dumbbell, Swords, Target, Sprout, Rocket, CircleSlash,
-  Hourglass, CircleCheck, CircleX, Ban, CalendarDays, Download,
-  Globe, Tag, Cake, FileText, Shield, Shirt, Medal,
+  Trophy, Target, CircleSlash,
+  Hourglass, CircleCheck, CircleX, Ban, Tag, FileText, Shield,
 } from 'lucide-react';
 import { supabase } from './supabase';
+import { suivre, couleurs } from './suivi';
+import { C } from './theme';
+import { Halo, Logo } from './Halo';
+import Accueil from './Accueil';
+import { comprendreRecherche } from './comprendreRecherche';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
 import { EcranConditions } from './EcranConditions';
@@ -28,45 +31,12 @@ import { EcranAttenteAccord } from './EcranAccordParental';
 import { compresserVideo } from './compressionVideo';
 import { useReferentiels, normaliserPoste } from './referentiels';
 import Auth from './Auth';
-import { useEditor, EditorContent } from '@tiptap/react';
-import StarterKit from '@tiptap/starter-kit';
-import Underline from '@tiptap/extension-underline';
-import Placeholder from '@tiptap/extension-placeholder';
-import TextAlign from '@tiptap/extension-text-align';
-import { TextStyle, Color, FontFamily, FontSize } from '@tiptap/extension-text-style';
-import Highlight from '@tiptap/extension-highlight';
-import Link from '@tiptap/extension-link';
-import { Table, TableRow, TableCell, TableHeader } from '@tiptap/extension-table';
-// Attention : ce nom masque le constructeur `Image` du navigateur dans tout
-// le fichier. Pour une image HTML, écrire `new window.Image()`.
-import Image from '@tiptap/extension-image';
-import CharacterCount from '@tiptap/extension-character-count';
 
 // ─── PALETTE ───────────────────────────────────────────────────────
-const C = {
-  bg: '#080F20', bgDeep: '#040812',
-  surface: '#0F172A', surface2: '#16213A',
-  border: 'rgba(255,255,255,0.06)',
-  // Contour d'avatar : neutre. Il était doré partout, ce qui faisait de
-  // l'accent la couleur la plus répétée des listes et des cartes.
-  ring: 'rgba(255,255,255,0.18)',
-  borderGold: 'rgba(255,184,0,0.25)',
-  gold: '#FFB800', goldDeep: '#E0A100',
-  goldSoft: 'rgba(255,184,0,0.12)',
-  text: '#FFFFFF',
-  textDim: 'rgba(255,255,255,0.6)',
-  textMute: 'rgba(255,255,255,0.4)',
-  red: '#FF4757', green: '#22C55E',
-};
 
 const FontStyles = () => (
   <style>{`
-    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap');
-    * { font-family: 'Outfit', system-ui, sans-serif; }
-    /* font-mono : on garde le visuel pour les CHIFFRES uniquement (compteurs).
-       Avant : tous les labels avaient cette police, ce qui faisait "terminal de dev".
-       Maintenant on l'utilise seulement quand c'est explicitement appliqué. */
-    .font-mono { font-family: 'JetBrains Mono', monospace; letter-spacing: -0.02em; }
+    .font-mono { font-family: inherit; font-stretch: 115%; }
     /* Labels de section : nouvelle classe douce qui remplace 'font-semibold uppercase' */
     .label-soft { font-weight: 600; font-size: 12px; letter-spacing: 0; text-transform: none; }
     body { margin: 0; background: ${C.bg}; }
@@ -74,7 +44,7 @@ const FontStyles = () => (
        de chaque bouton à chaque appui — beaucoup de doré pour rien. */
     .gold-tap:active { opacity: 0.72; }
     /* Pulsation d'enregistrement (micro en écoute) : rouge, comme un point REC. */
-    @keyframes recPulse { 0% { box-shadow: 0 0 0 0 rgba(255,71,87,0.45); } 100% { box-shadow: 0 0 0 10px rgba(255,71,87,0); } }
+    @keyframes recPulse { 0% { box-shadow: 0 0 0 0 rgba(255,90,95,0.45); } 100% { box-shadow: 0 0 0 10px rgba(255,90,95,0); } }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
     .fade-in { animation: fadeIn 0.3s ease-out both; }
     @keyframes heartPop { 0% { transform: scale(1); } 50% { transform: scale(1.4); } 100% { transform: scale(1); } }
@@ -87,103 +57,20 @@ const FontStyles = () => (
     .dot-jump > span:nth-child(1) { animation-delay: -0.32s; }
     .dot-jump > span:nth-child(2) { animation-delay: -0.16s; }
     .dot-jump > span:nth-child(3) { animation-delay: 0s; }
-    /* Flèche de suivi du joueur : léger rebond vertical */
-    @keyframes playerArrowBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
-    .player-arrow-bob { animation: playerArrowBob 1s ease-in-out infinite; }
-    @keyframes playerCirclePulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.08); opacity: 0.82; } }
-    .player-circle-pulse { animation: playerCirclePulse 1.4s ease-in-out infinite; transform-origin: center; }
+    /* Le halo flotte au-dessus du joueur : un souffle, pas un rebond. */
+    @keyframes haloFlotte { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-3px) rotate(-3deg); } }
+    .halo-flotte { animation: haloFlotte 2.6s ease-in-out infinite; }
+    @keyframes monte { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .monte { animation: monte 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
     input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; }
     input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 50%; background: ${C.gold}; cursor: pointer; margin-top: -7px; }
     input[type="range"]::-webkit-slider-runnable-track { height: 4px; background: rgba(255,255,255,0.12); border-radius: 2px; }
     button { -webkit-tap-highlight-color: transparent; }
     .scrollbar-none::-webkit-scrollbar { display: none; }
     .scrollbar-none { scrollbar-width: none; }
-    /* Styles pour l'éditeur TipTap (rich text Word/Pages-like, sur fond blanc "page") */
-    .tiptap-editor { outline: none; color: #1A1A1A; font-size: 14px; line-height: 1.6; min-height: 60vh; }
-    .tiptap-editor p { margin: 0 0 0.5em; }
-    .tiptap-editor h1 { font-size: 1.8em; font-weight: 800; margin: 0.6em 0 0.3em; color: #1A1A1A; }
-    .tiptap-editor h2 { font-size: 1.4em; font-weight: 700; margin: 0.5em 0 0.3em; color: #1A1A1A; }
-    .tiptap-editor h3 { font-size: 1.15em; font-weight: 700; margin: 0.5em 0 0.3em; color: #555; }
-    .tiptap-editor ul, .tiptap-editor ol { padding-left: 1.5em; margin: 0.4em 0; }
-    .tiptap-editor ul { list-style: disc; }
-    .tiptap-editor ol { list-style: decimal; }
-    .tiptap-editor li { margin: 0.2em 0; }
-    .tiptap-editor blockquote { border-left: 3px solid #FFB800; padding-left: 1em; margin: 0.6em 0; color: #555; font-style: italic; }
-    .tiptap-editor code { background: #F5F5F5; padding: 0.1em 0.3em; border-radius: 3px; font-family: 'JetBrains Mono', monospace; font-size: 0.9em; color: #C7254E; }
-    .tiptap-editor pre { background: #F8F8F8; border: 1px solid #E0E0E0; padding: 0.8em; border-radius: 8px; margin: 0.6em 0; overflow-x: auto; }
-    .tiptap-editor pre code { background: transparent; padding: 0; color: #1A1A1A; }
-    .tiptap-editor s { text-decoration: line-through; }
-    .tiptap-editor a { color: #2563EB; text-decoration: underline; cursor: pointer; }
-    .tiptap-editor mark { background: #FFEB3B; padding: 0 2px; border-radius: 2px; }
-    /* Tableaux */
-    .tiptap-editor table { border-collapse: collapse; margin: 0.8em 0; width: 100%; table-layout: fixed; overflow: hidden; }
-    .tiptap-editor th, .tiptap-editor td { border: 1px solid #D0D0D0; padding: 6px 10px; vertical-align: top; min-width: 60px; position: relative; }
-    .tiptap-editor th { background: #F5F5F5; font-weight: 700; text-align: left; }
-    .tiptap-editor .selectedCell:after { background: rgba(255,184,0,0.15); content: ""; position: absolute; inset: 0; pointer-events: none; }
-    .tiptap-editor p.is-editor-empty:first-child::before { content: attr(data-placeholder); color: #B0B0B0; pointer-events: none; float: left; height: 0; }
-    /* Image insérée */
-    .tiptap-editor img { max-width: 100%; height: auto; border-radius: 6px; margin: 0.5em 0; }
-    /* Saut de page : trait horizontal stylisé */
-    .tiptap-editor hr[data-page-break] { border: 0; border-top: 2px dashed #D0D0D0; margin: 2em 0; height: 0; position: relative; page-break-after: always; }
-    .tiptap-editor hr[data-page-break]::before { content: '— Saut de page —'; position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: #FFFFFF; padding: 0 12px; font-size: 0.75em; color: #999; }
   `}</style>
 );
 
-// ─── IA SPORT ──────────────────────────────────────────────────────
-class SportDetectorAI {
-  static W = { motion: 0.32, equipment: 0.24, environment: 0.18, audio: 0.14, pose: 0.12 };
-  static analyze(meta) {
-    const f = {
-      motion: meta.motion ?? 0,
-      equipment: Math.min((meta.equipment?.length ?? 0) / 3, 1),
-      environment: ['stadium', 'court', 'pool', 'ring', 'track', 'gym'].includes(meta.environment) ? 1 : 0,
-      audio: Math.min((meta.audio?.length ?? 0) / 2, 1),
-      pose: meta.pose ?? 0.8,
-    };
-    let score = 0;
-    for (const k in this.W) score += f[k] * this.W[k];
-    score = Math.min(0.99, score + (Math.random() * 0.04 - 0.02));
-    return { isSport: score >= 0.65, sport: meta.sport, confidence: Math.round(score * 100) };
-  }
-  static filter(videos) {
-    const enriched = videos.map(v => ({ ...v, detection: this.analyze(v) }));
-    return { videos: enriched.filter(v => v.detection.isSport) };
-  }
-}
-
-// ─── DATA ──────────────────────────────────────────────────────────
-const VIDEOS = [
-  { id: 1, name: 'Kylian Benga', handle: '@kylian.b', age: 19, sport: 'Football', icon: '⚽', gender: 'M',
-    position: 'Attaquant', club: 'AS Bordeaux U19', rating: 8.7, verified: true,
-    likes: '14.2K', comments: '423', views: '2.1M',
-    poster: 'https://images.unsplash.com/photo-1551958219-acbc608c6377?w=800',
-    motion: 0.92, equipment: ['ball', 'goalpost'], environment: 'stadium', audio: ['crowd', 'whistle'], pose: 0.95,
-    stats: [{ v: 12, l: 'Buts' }, { v: 24, l: 'Matchs' }, { v: 18, l: 'Passes' }, { v: 89, l: 'Note moy' }] },
-  { id: 2, name: 'Aminata Diallo', handle: '@aminata.d', age: 21, sport: 'Athlétisme', icon: '🏃‍♀️', gender: 'F',
-    position: 'Sprint 100m', club: 'Stade Lyonnais', rating: 8.9, verified: true,
-    likes: '22.8K', comments: '892', views: '4.6M',
-    poster: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800',
-    motion: 0.97, equipment: ['blocks'], environment: 'track', audio: ['crowd'], pose: 0.93,
-    stats: [{ v: '11.2s', l: '100m' }, { v: '23.4s', l: '200m' }, { v: 6, l: 'Médailles' }, { v: 92, l: 'Note moy' }] },
-  { id: 3, name: 'Karim Benzaoui', handle: '@karim.bz', age: 22, sport: 'Basketball', icon: '🏀', gender: 'M',
-    position: 'Point Guard', club: 'Paris Basket', rating: 9.1, verified: true,
-    likes: '31.5K', comments: '1.2K', views: '3.4M',
-    poster: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800',
-    motion: 0.88, equipment: ['ball'], environment: 'court', audio: ['crowd'], pose: 0.91,
-    stats: [{ v: 24.5, l: 'Pts/match' }, { v: 7.2, l: 'Passes' }, { v: 4.1, l: 'Rebonds' }, { v: 91, l: 'Note moy' }] },
-  { id: 4, name: 'Sophie Martin', handle: '@sophie.swim', age: 20, sport: 'Natation', icon: '🏊', gender: 'F',
-    position: '200m papillon', club: 'CN Marseille', rating: 8.5, verified: true,
-    likes: '8.7K', comments: '267', views: '1.3M',
-    poster: 'https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800',
-    motion: 0.85, equipment: ['cap'], environment: 'pool', audio: ['water'], pose: 0.88,
-    stats: [{ v: '2:08.5', l: '200m papillon' }, { v: 4, l: 'Médailles' }, { v: 87, l: 'Note moy' }] },
-  { id: 5, name: 'Lucas Mendes', handle: '@lucas.mendes', age: 18, sport: 'Football', icon: '⚽', gender: 'M',
-    position: 'Milieu', club: 'OM Centre Formation', rating: 8.3, verified: false,
-    likes: '5.1K', comments: '142', views: '980K',
-    poster: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800',
-    motion: 0.89, equipment: ['ball'], environment: 'stadium', audio: ['crowd'], pose: 0.86,
-    stats: [{ v: 8, l: 'Buts' }, { v: 18, l: 'Matchs' }, { v: 12, l: 'Passes' }, { v: 84, l: 'Note moy' }] },
-];
 
 // Liste volontairement limitée aux sports que l'IA embarquée (COCO-SSD) sait
 // reconnaître à leur matériel/équipement visible. Les sports « au geste seul »
@@ -207,22 +94,13 @@ const SPORTS = [
   { id: 'kite', label: 'Kitesurf', icon: '🪁' },
 ];
 
-// Liste déroulante commune aux formulaires et aux filtres.
 // ─── Libellé de champ ─────────────────────────────────────────────
-// Trois choses tenaient sur la même ligne au même poids : un emoji, le nom
-// du champ, et « (optionnel) » entre parenthèses. On lisait donc « (optionnel) »
-// aussi fort que le nom du champ, sur presque tous les champs du formulaire.
-// L'icône passe en gris, et « optionnel » en retrait à droite.
-function LibelleChamp({ icon: Icon, children, optionnel, obligatoire, compact }) {
+function LibelleChamp({ children, optionnel }) {
   return (
-    <label className="text-xs font-semibold mb-2 flex items-center gap-1.5"
-      style={{ color: compact ? C.text : C.textDim }}>
-      {Icon && <Icon size={12} strokeWidth={2.4} style={{ color: C.textMute }} />}
-      <span>{children}{obligatoire ? ' *' : ''}</span>
-      {optionnel && (
-        <span className="text-[10px] font-normal" style={{ color: C.textMute }}>optionnel</span>
-      )}
-    </label>
+    <span className="flex items-baseline justify-between text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
+      <span>{children}</span>
+      {optionnel && <span className="font-normal" style={{ color: C.textMute }}>facultatif</span>}
+    </span>
   );
 }
 
@@ -384,7 +262,7 @@ function PermissionsOnboarding({ onDone }) {
       <div className="flex-1 flex flex-col items-center justify-center px-8 text-center">
         <div className="w-24 h-24 rounded-3xl flex items-center justify-center mb-7"
           style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-          <Icon size={42} style={{ color: C.gold }} strokeWidth={2} />
+          <Icon size={42} style={{ color: C.textDim }} strokeWidth={2} />
         </div>
         <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>
           {step.title}
@@ -397,7 +275,7 @@ function PermissionsOnboarding({ onDone }) {
       <div className="px-6 pb-10 flex flex-col gap-3">
         <button onClick={allow} disabled={busy}
           className="w-full py-4 rounded-2xl font-extrabold text-base flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: busy ? 0.6 : 1 }}>
+          style={{ backgroundColor: C.text, color: C.bg, opacity: busy ? 0.6 : 1 }}>
           {busy ? <Loader2 size={18} className="animate-spin" /> : null}
           Autoriser
         </button>
@@ -410,77 +288,6 @@ function PermissionsOnboarding({ onDone }) {
   );
 }
 
-// ─── LANDING PAGE ────────────────────────────────────────────────
-function LandingPage({ onStart }) {
-  return (
-    <div className="min-h-screen flex flex-col" style={{ backgroundColor: '#080F20' }}>
-      {/* Top bar */}
-      <div className="px-6 pt-8 pb-4 flex items-center justify-between">
-        <div className="text-2xl font-extrabold" style={{ color: '#FFFFFF', letterSpacing: '-0.02em' }}>
-          Yat<span style={{ color: '#FFB800' }}>sai</span>
-        </div>
-        <button onClick={() => onStart('login')}
-          className="px-4 py-2 rounded-full text-xs font-bold"
-          style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.15)' }}>
-          Se connecter
-        </button>
-      </div>
-
-      {/* Hero */}
-      <div className="flex-1 flex flex-col items-center justify-center px-6 text-center">
-        {/* Halo doré derrière le logo */}
-        <div className="relative mb-6">
-          <div className="relative text-7xl font-extrabold" style={{ color: '#FFFFFF', letterSpacing: '-0.04em' }}>
-            Yat<span style={{ color: '#FFB800' }}>sai</span>
-          </div>
-        </div>
-
-        <h1 className="text-3xl font-extrabold mb-3 max-w-md" style={{ color: '#FFFFFF', letterSpacing: '-0.02em', lineHeight: 1.15 }}>
-          Le réseau qui révèle <span style={{ color: '#FFB800' }}>les talents</span> sportifs.
-        </h1>
-        <p className="text-base max-w-md mb-10" style={{ color: 'rgba(255,255,255,0.6)', lineHeight: 1.5 }}>
-          Publie tes meilleures actions. Sois repéré par des recruteurs du monde entier.
-        </p>
-
-        {/* CTA principal */}
-        <button onClick={() => onStart('signup')}
-          className="w-full max-w-sm py-4 rounded-full font-extrabold text-base mb-4"
-          style={{
-            backgroundColor: '#FFB800', color: '#080F20',
-            letterSpacing: '0.01em',
-          }}>
-          Commencer gratuitement
-        </button>
-        <p className="text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>
-          C'est rapide, sans engagement.
-        </p>
-      </div>
-
-      {/* Features (3 colonnes) */}
-      <div className="px-6 py-10">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
-          {[
-            { icon: '🎬', title: 'Publie tes vidéos', desc: 'Films de match, entraînements, performances — tout en un seul endroit.' },
-            { icon: '🎯', title: 'Sois repéré', desc: 'Les recruteurs cherchent ton sport, ton poste, ton niveau. Apparais dans leur radar.' },
-            { icon: '🏆', title: 'Signe avec un club', desc: 'Discute directement avec des recruteurs vérifiés et décroche ton contrat.' },
-          ].map(f => (
-            <div key={f.title} className="rounded-2xl p-5"
-              style={{ backgroundColor: '#0F172A', border: '1px solid rgba(255,255,255,0.06)' }}>
-              <div className="text-3xl mb-2">{f.icon}</div>
-              <div className="text-sm font-extrabold mb-1" style={{ color: '#FFFFFF' }}>{f.title}</div>
-              <p className="text-xs leading-relaxed" style={{ color: 'rgba(255,255,255,0.55)' }}>{f.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* Footer */}
-      <div className="px-6 py-6 text-center text-[11px]" style={{ color: 'rgba(255,255,255,0.35)' }}>
-        © Yatsai · Le talent sportif, sans intermédiaire.
-      </div>
-    </div>
-  );
-}
 
 // La liste des postes par sport vivait ici en dur, en double avec une
 // copie dans Auth.jsx dont le commentaire demandait qu'elle « reste en
@@ -503,114 +310,9 @@ function isLevelDisplayable(profile) {
   return profile.level_proof_status === 'approved';
 }
 
-const CURRENT_RECRUITER = {
-  firstName: 'Marc', lastName: 'Dubois',
-  email: 'marc.dubois@psg.fr',
-  organization: 'Paris Saint-Germain', role: 'Head Scout',
-  sports: ['Football'], verified: true,
-  followers: 1842, following: 87,
-  stats: { contacted: 47, responses: 32, signed: 8 },
-};
 
-// ─── CHATBOT NLP (filtres simples) ─────────────────────────────────
-// Mots-clés → sport. NB : l'ordre compte (on s'arrête au 1er sport qui matche),
-// donc les sports « composés » passent avant ceux dont le mot est inclus dedans
-// (ex. Kitesurf avant Surf pour que « kitesurf » ne soit pas pris pour « surf »).
-// Limité aux 15 sports détectables (voir SPORTS).
-const SPORT_KEYWORDS = {
-  Football: ['foot', 'football', 'soccer'],
-  Basketball: ['basket', 'basketball', 'nba', 'bball'],
-  Rugby: ['rugby', 'rugbyman', 'ovalie'],
-  Handball: ['hand', 'handball'],
-  Volleyball: ['volley', 'volleyball', 'beach volley'],
-  'Football américain': ['football americain', 'foot us', 'foot americain', 'nfl'],
-  Tennis: ['tennis'],
-  Baseball: ['baseball', 'mlb'],
-  Cyclisme: ['cyclo', 'cyclisme', 'cycliste', 'velo', 'bmx', 'vtt'],
-  Kitesurf: ['kitesurf', 'kite surf', 'kite', 'kiteboard'],
-  Surf: ['surf', 'surfeur', 'surfeuse', 'surfing'],
-  Skateboard: ['skate', 'skateboard', 'skateur', 'skateboarding'],
-  Snowboard: ['snowboard', 'snowboardeur', 'snow'],
-  Ski: ['ski', 'skieur', 'skieuse', 'ski alpin', 'slalom'],
-  Ultimate: ['ultimate', 'frisbee'],
-};
 
-// Synonymes de POSTE (argot recruteur) \u2192 termes canoniques cherch\u00e9s dans le
-// profil (position / bio / titres de vid\u00e9os). Permet \u00e0 \u00ab buteur \u00bb de retrouver
-// un \u00ab Avant-centre \u00bb, \u00ab goal \u00bb un \u00ab Gardien \u00bb, etc.
-const POSITION_SYNONYMS = [
-  { label: 'Attaquant', syn: ['attaquant', 'buteur', 'finisseur', 'avant centre', 'avant-centre', 'numero 9', 'goleador', 'pointu', 'sniper', 'renard'], canon: ['attaquant', 'avant-centre', 'avant', 'pointu'] },
-  { label: 'Gardien', syn: ['gardien', 'gardienne', 'goal', 'portier', 'goalkeeper', 'keeper', 'dernier rempart'], canon: ['gardien'] },
-  { label: 'Ailier', syn: ['ailier', 'ailiere', 'winger', 'extreme'], canon: ['ailier'] },
-  { label: 'Milieu', syn: ['milieu', 'midfield', 'box to box', 'sentinelle', 'recuperateur', 'relayeur', 'demi-centre', 'demi centre'], canon: ['milieu', 'demi-centre'] },
-  { label: 'D\u00e9fenseur', syn: ['defenseur', 'defenseuse', 'arriere', 'stoppeur', 'lateral', 'libero', 'central'], canon: ['defenseur', 'arriere', 'lateral', 'central', 'libero'] },
-  { label: 'Meneur', syn: ['meneur', 'playmaker', 'numero 10', 'distributeur', 'passeur', 'demi de melee', 'quarterback'], canon: ['meneur', 'passeur', 'demi de melee', 'quarterback'] },
-  { label: 'Pivot', syn: ['pivot', 'interieur'], canon: ['pivot'] },
-];
-// Synonymes d'ATTRIBUT (pied fort, profil physique) \u2192 cherch\u00e9s dans la bio.
-const ATTR_SYNONYMS = [
-  { label: 'Gaucher', syn: ['gaucher', 'pied gauche', 'left footed'], canon: ['gaucher', 'gauche'] },
-  { label: 'Droitier', syn: ['droitier', 'pied droit', 'right footed'], canon: ['droitier'] },
-  { label: 'Rapide', syn: ['rapide', 'vitesse', 'explosif', 'fusee'], canon: ['rapide', 'vitesse', 'explosif'] },
-  { label: 'Puissant', syn: ['puissant', 'puissance', 'costaud'], canon: ['puissant', 'puissance', 'physique'] },
-];
 
-function stripAccents(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
-function parseQuery(text) {
-  const q = stripAccents(text.toLowerCase());
-  const filters = {}; const matched = [];
-  for (const [sport, kws] of Object.entries(SPORT_KEYWORDS)) {
-    if (kws.some(k => q.includes(k))) { filters.sport = sport; matched.push(`Sport : ${sport}`); break; }
-  }
-  const u = q.match(/\bu(\d{1,2})\b/);
-  if (u) {
-    const cap = Number(u[1]);
-    filters.ageMin = Math.max(14, cap - 3); filters.ageMax = cap;
-    matched.push(`Catégorie U${cap}`);
-  } else {
-    const range = q.match(/(\d{2})\s*(?:a|-)\s*(\d{2})\s*ans?/);
-    if (range) { filters.ageMin = +range[1]; filters.ageMax = +range[2]; matched.push(`Âge : ${filters.ageMin}-${filters.ageMax} ans`); }
-  }
-  const score = q.match(/(?:score|note)\s*(?:>=?|sup(?:e|é)rieur(?:e)?(?: a)?)?\s*(\d(?:[.,]\d)?)/);
-  if (score) { filters.minRating = parseFloat(score[1].replace(',', '.')); matched.push(`Score IA ≥ ${filters.minRating}`); }
-  else if (/excellent|elite|top/.test(q)) { filters.minRating = 8.5; matched.push('Score IA ≥ 8.5'); }
-
-  // Gender — restreint aux mots explicitement genrés pour éviter
-  // les faux positifs ("joueur" est trop générique en français)
-  if (/\b(femme|feminin|feminine|fille|joueuse|sportive)\b/.test(q)) {
-    filters.gender = 'F'; matched.push('Genre : Femme');
-  } else if (/\b(homme|garcon|masculin)\b/.test(q)) {
-    filters.gender = 'M'; matched.push('Genre : Homme');
-  }
-
-  return { filters, matched };
-}
-
-// ═══ ATOMS ═════════════════════════════════════════════════════════
-function Logo({ size = 'lg' }) {
-  const cls = size === 'sm' ? 'text-xl' : 'text-2xl';
-  return (
-    <div className={`font-extrabold tracking-tight ${cls}`} style={{ color: C.text }}>
-      Yat<span style={{ color: C.gold }}>sai</span>
-    </div>
-  );
-}
-
-function GoldButton({ children, variant = 'solid', icon: Icon, fullWidth, onClick, className = '', disabled }) {
-  const styles = variant === 'solid'
-    ? { backgroundColor: C.gold, color: C.bg, border: 'none' }
-    : variant === 'outline'
-      ? { backgroundColor: 'transparent', color: C.gold, border: `1px solid ${C.borderGold}` }
-      : { backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` };
-  return (
-    <button onClick={onClick} disabled={disabled}
-      className={`gold-tap rounded-xl py-3 px-4 font-semibold flex items-center justify-center gap-2 text-sm transition-all active:scale-95 ${fullWidth ? 'w-full' : ''} ${disabled ? 'opacity-50' : ''} ${className}`}
-      style={styles}>
-      {Icon && <Icon size={16} strokeWidth={2.4} />}
-      {children}
-    </button>
-  );
-}
 
 // ─── MicButton (dictée vocale via Web Speech API) ────────────────
 // Capture la voix de l'utilisateur et appelle onTranscript avec le texte
@@ -672,13 +374,14 @@ function MicButton({ onTranscript, lang = 'fr-FR', size = 38, title = 'Dictée v
 function Avatar({ profile, size = 48, ringColor, ringWidth = 2, className = '' }) {
   const url = profile?.avatar_url;
   const initial = (profile?.full_name || '?').charAt(0).toUpperCase();
-  const fontSize = Math.round(size * 0.45);
+  const fontSize = Math.round(size * 0.4);
   const style = {
     width: size, height: size,
     borderRadius: '50%',
-    backgroundColor: C.surface2,
+    background: url ? C.surface2 : 'linear-gradient(145deg, #323848 0%, #171A23 70%)',
     color: C.text,
-    fontWeight: 800,
+    fontWeight: 700,
+    fontStretch: '122%',
     fontSize,
     border: ringColor ? `${ringWidth}px solid ${ringColor}` : 'none',
     overflow: 'hidden',
@@ -702,21 +405,17 @@ function Avatar({ profile, size = 48, ringColor, ringWidth = 2, className = '' }
 }
 
 function IconButton({ icon: Icon, label, onClick, active, count }) {
-  // Style nu (sans cercle) — l'icône respire directement sur la vidéo,
-  // l'état actif = icône remplie, plus l'ombre portée pour la lisibilité.
-  // Le cœur aimé passe au rouge, les autres à l'icône pleine blanche : sur
-  // la carte, le doré ne sert plus qu'à la coche « vérifié ».
+  // L'icône respire directement sur la vidéo. Actif = icône pleine ; le cœur
+  // aimé passe au rouge.
   const activeColor = Icon === Heart ? C.red : C.text;
-  const iconColor = active ? activeColor : C.text;
   return (
-    <button onClick={onClick} className="flex flex-col items-center gap-1 gold-tap" aria-label={label}>
-      <Icon size={32} strokeWidth={2}
+    <button onClick={onClick} className="flex flex-col items-center gap-1 gold-tap min-w-[44px]" aria-label={label}>
+      <Icon size={28} strokeWidth={1.9}
         fill={active ? activeColor : 'transparent'}
-        style={{ color: iconColor, filter: 'drop-shadow(0 1px 4px rgba(0,0,0,0.7))' }}
+        style={{ color: active ? activeColor : C.text, filter: 'drop-shadow(0 1px 4px rgba(0,0,0,0.6))' }}
         className={active && Icon === Heart ? 'heart-pop' : ''} />
       {count !== undefined && (
-        <span className="text-[11px] font-mono font-bold"
-          style={{ color: C.text, textShadow: '0 1px 3px rgba(0,0,0,0.85)' }}>
+        <span className="text-xs font-semibold" style={{ color: C.text, textShadow: '0 1px 3px rgba(0,0,0,0.7)' }}>
           {count}
         </span>
       )}
@@ -724,79 +423,13 @@ function IconButton({ icon: Icon, label, onClick, active, count }) {
   );
 }
 
-// ═══ FEED ══════════════════════════════════════════════════════════
-function VideoCard({ data, muted, onToggleMute, onSelectAthlete }) {
-  const [liked, setLiked] = useState(false);
-  const [saved, setSaved] = useState(false);
-  const [following, setFollowing] = useState(false);
 
-  return (
-    <div className="relative h-screen snap-start" style={{ backgroundColor: '#000' }}>
-      {data.poster && (
-        <img loading="lazy" decoding="async" src={data.poster} alt={data.name}
-          className="absolute inset-0 w-full h-full object-cover" />
-      )}
-      <div className="absolute inset-0"
-        style={{ background: 'linear-gradient(to top, rgba(8,15,32,0.85) 0%, transparent 50%)' }} />
-
-      <div className="absolute top-12 left-4 right-4 flex items-center justify-between fade-in">
-        <div className="flex items-center gap-1.5 px-2 py-1 rounded-md"
-          style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)', border: `1px solid ${C.borderGold}` }}>
-          <Sparkles size={11} style={{ color: C.gold }} />
-          <span className="font-mono text-[9px] tracking-wider" style={{ color: C.gold }}>
-            SPORT DÉTECTÉ · {data.sport.toUpperCase()} · {data.detection?.confidence ?? 95}%
-          </span>
-        </div>
-        <button onClick={onToggleMute}
-          className="w-8 h-8 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: 'rgba(8,15,32,0.6)', backdropFilter: 'blur(10px)' }}>
-          {muted ? <VolumeX size={14} style={{ color: C.text }} /> : <Volume2 size={14} style={{ color: C.text }} />}
-        </button>
-      </div>
-
-      <div className="absolute right-3 bottom-32 flex flex-col gap-3">
-        <IconButton icon={Heart} label="J'aime" active={liked}
-          onClick={() => setLiked(!liked)} count={liked ? '14.3K' : data.likes} />
-        <IconButton icon={MessageCircle} label="Commentaires" count={data.comments} />
-        <IconButton icon={Bookmark} label="Sauver" active={saved}
-          onClick={() => setSaved(!saved)} />
-        <IconButton icon={Share2} label="Partager" />
-      </div>
-
-      <div className="absolute bottom-24 left-4 right-20 fade-in">
-        <button onClick={() => onSelectAthlete?.(data)}
-          className="flex items-center gap-2.5 mb-2 text-left">
-          <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold"
-            style={{ backgroundColor: C.surface2, color: C.gold, border: `2px solid ${C.gold}` }}>
-            {data.name.charAt(0)}
-          </div>
-          <div>
-            <div className="flex items-center gap-1">
-              <span className="font-bold text-sm" style={{ color: C.text }}>{data.name}</span>
-              {data.verified && <BadgeCheck size={13} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-            </div>
-            <span className="font-mono text-[10px]" style={{ color: C.gold }}>{data.handle}</span>
-          </div>
-        </button>
-
-        <div className="flex items-center gap-2 mb-2">
-          <span className="text-xl">{data.icon}</span>
-          <span className="text-sm font-semibold" style={{ color: C.text }}>{data.position}</span>
-          <span className="text-xs" style={{ color: C.textDim }}>· {data.club}</span>
-        </div>
-
-        <button onClick={() => setFollowing(!following)}
-          className="px-4 py-1.5 rounded-full text-xs font-bold gold-tap"
-          style={{
-            backgroundColor: following ? 'transparent' : C.gold,
-            color: following ? C.gold : C.bg,
-            border: `1.5px solid ${C.gold}`,
-          }}>
-          {following ? 'Suivi' : '+ Suivre'}
-        </button>
-      </div>
-    </div>
-  );
+// « Simple » ou « Joueur » ne veut rien dire seul : on ajoute le sport.
+function posteLisible(x) {
+  const sport = SPORTS.find(s => s.id === x?.sport)?.label;
+  const poste = x?.position;
+  if (!poste) return sport || null;
+  return /^(simple|double|double mixte|joueur|centre)$/i.test(poste) && sport ? `${sport}, ${poste.toLowerCase()}` : poste;
 }
 
 // ─── Helper formatage compteurs ──────────────────────────────────
@@ -925,7 +558,7 @@ async function extractFrameFromVideoFile(file, atTime = 0.5) {
         canvas.toBlob((blob) => {
           if (!blob) { cleanup(); reject(new Error('toBlob a échoué')); return; }
           const dataUrl = canvas.toDataURL('image/jpeg', 0.82);
-          const img = new window.Image();
+          const img = new Image();
           img.onload = () => {
             cleanup();
             resolve({ blob, dataUrl, img, width: w, height: h, duration: video.duration });
@@ -979,7 +612,10 @@ function smoothCentered(pts, win = 1, moveThresh = 0.05) {
 // démarrage d'une accélération, petite à grande vitesse), avec un léger surplus
 // d'anticipation. Résultat : la flèche reste pile sur la tête, sans retard ni
 // dépassement, que tu accélères, recules ou changes de côté.
-const TRACK_LEAD = 0.11; // avance FIXE (s) : compense le retard du lissage sans saut
+// Avance fixe (s) qui compense le retard du lissage. Mesuré sur cinq tracés
+// exacts : 0,03 s laisse moins de 2 px d'écart ; à 0,11 s, le marqueur
+// courait 9 px devant le joueur, jusqu'à 20.
+const TRACK_LEAD = 0.03;
 function trackedDisplayPoint(pts, t, fx, fy, now) {
   // Avance CONSTANTE (pas adaptative) : on lit la position future, ce qui anticipe
   // et compense le retard du filtre, mais comme l'avance ne varie pas, la cible ne
@@ -1031,35 +667,22 @@ function interpTrackingPoint(pts, t) {
   return { x: cr(p0.x, p1.x, p2.x, p3.x), y: cr(p0.y, p1.y, p2.y, p3.y) };
 }
 
-// Triangle rouge pointant vers le bas, placé au-dessus de la tête du joueur.
-function PlayerArrowMarker({ size = 26, color = '#FF3B30' }) {
-  // Contour adapté pour rester visible quelle que soit la couleur (blanc, sauf si
-  // la flèche est blanche -> contour sombre).
-  const stroke = (color || '').toLowerCase() === '#ffffff' ? '#0B1020' : '#fff';
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24"
-      className="player-arrow-bob"
-      style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.65))' }} aria-hidden="true">
-      <polygon points="3,3 21,3 12,20" fill={color} stroke={stroke} strokeWidth="1.6" strokeLinejoin="round" />
-    </svg>
-  );
+// Le halo au-dessus du joueur : suit currentTime en interpolant entre les
+// points relevés à la publication. Conteneur parent `relative`.
+// Les vidéos d'avant portent une forme (flèche, cercle) et une couleur : on
+// ne les lit plus, tout le monde a le même halo — c'est ce qui le rend
+// reconnaissable.
+const LARGEUR_HALO = 0.115;   // part de la largeur affichée de la vidéo
+const tailleHalo = (largeurVideo, echelle = 1) =>
+  Math.round(Math.min(92, Math.max(34, largeurVideo * LARGEUR_HALO)) * (echelle > 0 ? echelle : 1));
+
+function HaloJoueur({ size }) {
+  return <div className="halo-flotte"><Halo size={size} vivant /></div>;
 }
 
-// Cercle (anneau) autour de la tête du joueur.
-function PlayerCircleMarker({ size = 46, color = '#FF3B30' }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 48 48"
-      className="player-circle-pulse"
-      style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.6))' }} aria-hidden="true">
-      <circle cx="24" cy="24" r="19" fill="none" stroke={color} strokeWidth="3.5" />
-    </svg>
-  );
-}
-
-// Superpose le marqueur (flèche au-dessus, ou cercle autour de la tête) sur une
-// vidéo en lecture : suit currentTime en interpolant. Conteneur parent `relative`.
-function VideoTrackingArrow({ videoRef, points, size = 26, color = '#FF3B30', shape = 'arrow', sizeScale = 1 }) {
+function VideoTrackingArrow({ videoRef, points, sizeScale = 1 }) {
   const arrowRef = useRef(null);
+  const [largeur, setLargeur] = useState(390);
   const sorted = useMemo(
     () => (Array.isArray(points)
       ? points.filter(p => p && typeof p.t === 'number').slice().sort((a, b) => a.t - b.t)
@@ -1068,15 +691,16 @@ function VideoTrackingArrow({ videoRef, points, size = 26, color = '#FF3B30', sh
   );
   useEffect(() => {
     if (sorted.length === 0) return;
-    let raf;
+    let raf, derniere = 0;
     const fx = createOneEuroFilter(), fy = createOneEuroFilter();
     const loop = () => {
       const v = videoRef.current, el = arrowRef.current;
       if (v && el && v.videoWidth && v.videoHeight) {
         const cw = v.clientWidth, ch = v.clientHeight;
-        const scale = Math.min(cw / v.videoWidth, ch / v.videoHeight);
+        const scale = echelleVideo(v);
         const dW = v.videoWidth * scale, dH = v.videoHeight * scale;
         const oX = (cw - dW) / 2, oY = (ch - dH) / 2;
+        if (Math.abs(dW - derniere) > 4) { derniere = dW; setLargeur(dW); }
         const disp = trackedDisplayPoint(sorted, v.currentTime || 0, fx, fy, performance.now() / 1000);
         if (disp) {
           el.style.display = 'block';
@@ -1093,18 +717,19 @@ function VideoTrackingArrow({ videoRef, points, size = 26, color = '#FF3B30', sh
   }, [sorted, videoRef]);
 
   if (sorted.length === 0) return null;
-  const isCircle = shape === 'circle';
-  const sc = sizeScale && sizeScale > 0 ? sizeScale : 1;
-  const arrowSize = Math.round(size * sc);
-  const gap = Math.round(arrowSize * 0.6) + 6;   // flèche un peu au-dessus de la tête
   return (
-    <div ref={arrowRef} className="absolute pointer-events-none"
-      style={{ display: 'none',
-        transform: isCircle ? 'translate(-50%, -50%)' : `translate(-50%, calc(-100% - ${gap}px))`,
-        zIndex: 6 }}>
-      {isCircle ? <PlayerCircleMarker size={Math.round(48 * sc)} color={color} /> : <PlayerArrowMarker size={arrowSize} color={color} />}
+    <div ref={arrowRef} data-halo className="absolute pointer-events-none"
+      style={{ display: 'none', transform: 'translate(-50%, -190%)', zIndex: 6 }}>
+      <HaloJoueur size={tailleHalo(largeur, sizeScale)} />
     </div>
   );
+}
+
+// Échelle d'affichage d'une vidéo dans son cadre, selon qu'elle le remplit
+// (« cover ») ou qu'elle y tient entière (« contain »).
+function echelleVideo(v) {
+  const x = v.clientWidth / v.videoWidth, y = v.clientHeight / v.videoHeight;
+  return v.style.objectFit === 'cover' ? Math.max(x, y) : Math.min(x, y);
 }
 
 // Lecteur plein écran « paysage » maison (affiche la flèche de suivi, contrairement
@@ -1183,19 +808,19 @@ function LandscapePlayerOverlay({ src, poster, points, color, shape, sizeScale, 
       {/* Boutons (repère écran, toujours accessibles) */}
       <button onClick={onClose} aria-label="Fermer"
         className="absolute top-4 left-4 w-11 h-11 rounded-full flex items-center justify-center"
-        style={{ zIndex: 10, backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)',
+        style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                  border: '1px solid rgba(255,255,255,0.2)' }}>
         <X size={22} style={{ color: '#fff' }} />
       </button>
       <button onClick={toggleMute} aria-label={muted ? 'Activer le son' : 'Couper le son'}
         className="absolute top-4 right-4 w-11 h-11 rounded-full flex items-center justify-center"
-        style={{ zIndex: 10, backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)',
+        style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                  border: '1px solid rgba(255,255,255,0.2)' }}>
         {muted ? <VolumeX size={20} style={{ color: '#fff' }} /> : <Volume2 size={20} style={{ color: '#fff' }} />}
       </button>
       {portrait && (
         <div className="absolute bottom-5 left-1/2 -translate-x-1/2 px-3 py-1.5 rounded-full text-[11px] font-semibold whitespace-nowrap"
-          style={{ zIndex: 10, backgroundColor: 'rgba(8,15,32,0.7)', color: '#fff', backdropFilter: 'blur(10px)' }}>
+          style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', color: '#fff', backdropFilter: 'blur(10px)' }}>
           ↻ Tourne ton téléphone
         </div>
       )}
@@ -1221,14 +846,12 @@ function FitToggleIcon({ size = 18, color = '#fff' }) {
 
 function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOpenComments, onOpenShare,
                              isRecruiter, canBookmark, shortlistStatus, onAddShortlist, isOwnVideo, onSelectProfile,
-                             onView, isSaved, onToggleSave }) {
-  const [viewCount, setViewCount] = useState(data.views || 0);
+                             onView, isSaved, onToggleSave, onContact }) {
   const viewedRef = useRef(false); // garantit 1 vue comptée par affichage de carte
   const markViewed = () => {
     if (viewedRef.current) return;
     viewedRef.current = true;
     onView?.(data.id);
-    setViewCount(c => c + 1);
   };
   const thumbnailUrl = getVideoThumb(data);
 
@@ -1238,6 +861,10 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
   const [isPaused, setIsPaused] = useState(false);
   const [fsOpen, setFsOpen] = useState(false);   // lecteur plein écran paysage ouvert ?
   const [fsStart, setFsStart] = useState(0);      // instant de reprise en plein écran
+  // Une vidéo verticale remplit l'écran ; une vidéo horizontale y tient
+  // entière, et propose le plein écran.
+  const [paysage, setPaysage] = useState(null);
+  const [details, setDetails] = useState(false);
 
   // Lecture / pause automatique selon la visibilité (façon TikTok)
   useEffect(() => {
@@ -1286,19 +913,21 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
     setTimeout(() => { videoRef.current?.play().catch(() => {}); }, 0);
   };
 
-  const sport = SPORTS.find(s => s.id === data.sport);
-  const authorName = data.profiles?.full_name || 'Athlète';
+  const auteur = data.profiles || {};
+  const authorName = auteur.full_name || 'Athlète';
+  const age = computeAge(auteur.birthdate) ?? auteur.age;
   const stats = engagement || { likes: 0, comments: 0, shares: 0, likedByMe: false };
   const isShortlisted = !!shortlistStatus;
-
-  // Couleur/label selon statut shortlist
-  const STATUS_LABELS = {
-    en_attente: { label: 'En attente', color: C.textDim },
-    essai_en_cours: { label: 'Essai en cours', color: C.gold },
-    essai_termine: { label: 'Essai terminé', color: '#3B82F6' },
-    signe: { label: 'Signé', color: C.green },
-  };
-  const statusInfo = isShortlisted ? STATUS_LABELS[shortlistStatus] : null;
+  // Une ligne sous le nom : tout ce qu'il faut pour situer le joueur.
+  const identite = [posteLisible(data), age ? `${age} ans` : null, data.city || auteur.club].filter(Boolean).join(' · ');
+  // Le contexte de l'action, montré seulement si on le demande.
+  const contexte = [
+    ['Sport', SPORTS.find(x => x.id === data.sport)?.label],
+    ['Type', VIDEO_TYPE_LABELS[data.video_type]?.label],
+    ['Club', auteur.club],
+    ['Date', data.match_date ? new Date(data.match_date + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null],
+    ['Adversaire', data.opponent_level],
+  ].filter(([, v]) => v);
 
   return (
     <div className="relative h-screen snap-start flex flex-col"
@@ -1315,8 +944,9 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
               poster={thumbnailUrl || undefined}
               loop muted playsInline preload="metadata"
               onClick={togglePlay}
-              className="absolute inset-0 w-full h-full object-contain"
-              style={{ backgroundColor: '#000' }} />
+              onLoadedMetadata={(e) => setPaysage(e.currentTarget.videoWidth > e.currentTarget.videoHeight)}
+              className="absolute inset-0 w-full h-full"
+              style={{ objectFit: paysage === false ? 'cover' : 'contain', backgroundColor: '#000' }} />
             {/* Icône play affichée uniquement quand l'utilisateur a mis en pause */}
             {isPaused && (
               <button onClick={togglePlay} aria-label="Lecture"
@@ -1339,44 +969,34 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
 
         {/* Overlay gradient (laisse passer les clics vers la vidéo) */}
         <div className="absolute inset-0 pointer-events-none"
-          style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 50%)' }} />
+          style={{ background: 'linear-gradient(to top, rgba(7,8,12,0.92) 0%, rgba(7,8,12,0.55) 22%, transparent 46%, transparent 82%, rgba(7,8,12,0.5) 100%)' }} />
 
         {/* Flèche de suivi du joueur (si l'athlète l'a marquée à la publication) */}
         {isUpload && <VideoTrackingArrow videoRef={videoRef} points={data.tracking_points} color={data.tracking_color} shape={data.tracking_shape} sizeScale={data.tracking_size} />}
 
-        {/* Boutons flottants (son + plein écran) — vidéos uploadées uniquement */}
+        {/* Son, et plein écran pour les vidéos horizontales */}
         {isUpload && (
-          <div className="absolute top-24 right-3 flex flex-col gap-2 z-10">
-            {/* Son global */}
+          <div className="absolute right-4 z-10 flex flex-col gap-2" style={{ top: 'max(104px, calc(env(safe-area-inset-top, 0px) + 72px))' }}>
             <button onClick={(e) => { e.stopPropagation(); onToggleMute?.(); }}
               aria-label={muted ? 'Activer le son' : 'Couper le son'}
-              className="w-10 h-10 rounded-full flex items-center justify-center"
-              style={{
-                backgroundColor: 'rgba(8,15,32,0.6)',
-                backdropFilter: 'blur(10px)',
-                border: `1px solid rgba(255,255,255,0.15)`,
-              }}>
-              {muted
-                ? <VolumeX size={18} style={{ color: C.text }} strokeWidth={2.2} />
-                : <Volume2 size={18} style={{ color: C.text }} strokeWidth={2.2} />}
+              className="w-11 h-11 rounded-full flex items-center justify-center"
+              style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)', color: C.text }}>
+              {muted ? <VolumeX size={18} strokeWidth={2} /> : <Volume2 size={18} strokeWidth={2} />}
             </button>
-            {/* Plein écran paysage : voir la vidéo en grand, à l'horizontale */}
-            <button onClick={(e) => { e.stopPropagation(); openFullscreen(); }}
-              aria-label="Plein écran paysage"
-              className="w-10 h-10 rounded-full flex items-center justify-center"
-              style={{
-                backgroundColor: 'rgba(8,15,32,0.6)',
-                backdropFilter: 'blur(10px)',
-                border: `1px solid rgba(255,255,255,0.15)`,
-              }}>
-              <FitToggleIcon size={18} color={C.text} />
-            </button>
+            {paysage && (
+              <button onClick={(e) => { e.stopPropagation(); openFullscreen(); }}
+                aria-label="Plein écran paysage"
+                className="w-11 h-11 rounded-full flex items-center justify-center"
+                style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)' }}>
+                <FitToggleIcon size={18} color={C.text} />
+              </button>
+            )}
           </div>
         )}
       </div>
 
-      {/* Colonne droite : actions like/commentaire/partage + shortlist + menu options */}
-      <div className="absolute right-3 bottom-32 flex flex-col gap-3 z-10">
+      {/* À droite : ce qu'on peut faire de cette vidéo */}
+      <div className="absolute right-3 z-10 flex flex-col gap-4" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
         <IconButton icon={Heart} label="J'aime" active={stats.likedByMe}
           onClick={(e) => { e?.stopPropagation?.(); onLike?.(data.id); }}
           count={formatCount(stats.likes)} />
@@ -1384,125 +1004,58 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
           onClick={(e) => { e?.stopPropagation?.(); onOpenComments?.(data); }}
           count={formatCount(stats.comments)} />
         <IconButton icon={Share2} label="Partager"
-          onClick={(e) => { e?.stopPropagation?.(); onOpenShare?.(data); }}
-          count={formatCount(stats.shares)} />
-        {/* Bouton enregistrer (favoris) — recruteurs + observateurs */}
-        {canBookmark && !isOwnVideo && (
+          onClick={(e) => { e?.stopPropagation?.(); onOpenShare?.(data); }} />
+        {/* Garder : un seul geste. Pour un recruteur c'est sa sélection,
+            pour les autres une vidéo mise de côté. */}
+        {isRecruiter && !isOwnVideo ? (
+          <IconButton icon={Bookmark} label={isShortlisted ? 'Dans ma sélection' : 'Ajouter à ma sélection'} active={isShortlisted}
+            onClick={(e) => { e?.stopPropagation?.(); onAddShortlist?.(data); }} />
+        ) : canBookmark && !isOwnVideo ? (
           <IconButton icon={Bookmark} label="Enregistrer" active={isSaved}
             onClick={(e) => { e?.stopPropagation?.(); onToggleSave?.(data.id); }} />
-        )}
-        {isRecruiter && !isOwnVideo && (
-          <button
-            onClick={(e) => { e.stopPropagation(); onAddShortlist?.(data); }}
-            aria-label={isShortlisted ? `Shortlist: ${statusInfo?.label}` : 'Ajouter à la shortlist'}
-            className="flex flex-col items-center gap-1 gold-tap">
-            <div className="w-11 h-11 rounded-full flex items-center justify-center"
-              style={{
-                backgroundColor: isShortlisted ? C.text : 'rgba(8,15,32,0.5)',
-                backdropFilter: 'blur(10px)',
-                border: `1px solid ${isShortlisted ? C.text : 'rgba(255,255,255,0.15)'}`,
-              }}>
-              <Star size={20} strokeWidth={2.2}
-                fill={isShortlisted ? C.bg : 'transparent'}
-                style={{ color: isShortlisted ? C.bg : C.text }} />
-            </div>
-            <span className="text-[10px] font-mono font-bold inline-flex items-center gap-1"
-              style={{ color: C.text, textShadow: '0 1px 2px rgba(0,0,0,0.6)' }}>
-              {isShortlisted ? statusInfo?.label : 'Shortlist'}
-              {shortlistStatus === 'essai_en_cours' && (
-                <span className="dot-jump" aria-hidden="true"><span /><span /><span /></span>
-              )}
-            </span>
-          </button>
-        )}
-
+        ) : null}
       </div>
 
-      {/* Infos en bas (masquables) */}
-      <div className="absolute bottom-24 left-4 right-20 fade-in z-10">
-        <div className="flex items-center gap-2 mb-2 flex-wrap">
-          <button onClick={(e) => { e.stopPropagation(); data.profiles && onSelectProfile?.(data.profiles); }}
-            aria-label="Voir le profil"
-            className="flex-shrink-0">
-            <Avatar profile={data.profiles} size={48} ringColor={C.ring} />
-          </button>
-          {data.profiles?.level && <LevelChip level={data.profiles.level} />}
-          {data.video_type && <VideoTypeBadge type={data.video_type} />}
-          {data.position && (
-            <span className="inline-flex items-center gap-1 rounded-full font-semibold px-2.5 py-1 text-[11px]"
-              style={{
-                backgroundColor: 'rgba(8,15,32,0.65)', color: C.text,
-                border: `1px solid rgba(255,255,255,0.15)`, backdropFilter: 'blur(6px)',
-                textShadow: '0 1px 2px rgba(0,0,0,0.5)',
-              }}>
-              <Target size={11} strokeWidth={2.4} /> {data.position}
+      {/* En bas : qui, en deux lignes. Le reste se déplie. */}
+      <div className="absolute left-5 right-20 z-10 fade-in" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
+        <button onClick={(e) => { e.stopPropagation(); if (data.profiles) onSelectProfile?.(data.profiles); }}
+          aria-label={`Voir le profil de ${authorName}`} className="flex items-center gap-3 text-left max-w-full">
+          <Avatar profile={auteur} size={46} />
+          <span className="min-w-0">
+            <span className="flex items-center gap-1.5">
+              <span className="etendu text-[19px] font-extrabold leading-tight truncate" style={{ color: C.text }}>{authorName}</span>
+              {auteur.verified && <BadgeCheck size={17} fill={C.gold} stroke={C.bg} strokeWidth={2.4} className="flex-shrink-0" />}
             </span>
-          )}
-        </div>
+            {identite && <span className="block text-sm truncate" style={{ color: 'rgba(255,255,255,0.82)' }}>{identite}</span>}
+          </span>
+        </button>
 
-        {(
-          <>
-            <h2 className="text-lg font-extrabold mb-1" style={{ color: C.text }}>
-              {data.title}
-            </h2>
+        <button onClick={(e) => { e.stopPropagation(); setDetails(d => !d); }} aria-expanded={details}
+          className="mt-3 flex items-center gap-1.5 text-left max-w-full text-sm" style={{ color: C.text }}>
+          <span className="truncate">{data.title}</span>
+          <ChevronDown size={16} strokeWidth={2.2} className="flex-shrink-0"
+            style={{ color: C.textDim, transform: details ? 'none' : 'rotate(180deg)', transition: 'transform .2s ease' }} />
+        </button>
+        {details && (
+          <div className="mt-2 rounded-xl p-3.5 fade-in" style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(18px)' }}>
+            {data.description && <p className="text-[13px] leading-snug mb-2.5 line-clamp-3" style={{ color: C.text }}>{data.description}</p>}
+            <dl className="grid gap-x-4 gap-y-1 text-[13px]" style={{ gridTemplateColumns: 'auto 1fr' }}>
+              {contexte.map(([nom, valeur]) => (
+                <React.Fragment key={nom}>
+                  <dt style={{ color: C.textDim }}>{nom}</dt>
+                  <dd className="truncate" style={{ color: C.text }}>{valeur}</dd>
+                </React.Fragment>
+              ))}
+            </dl>
+          </div>
+        )}
 
-            {/* Nombre de vues */}
-            <div className="text-xs mb-1 flex items-center gap-1.5" style={{ color: C.textDim }}>
-              <Eye size={13} strokeWidth={2.2} /> {formatCount(viewCount)} vue{viewCount > 1 ? 's' : ''}
-            </div>
-
-            {/* Ligne meta : âge de l'athlète · catégorie d'âge de la compétition.
-                Le niveau de la vidéo n'y figure plus : il se lisait à côté du
-                badge Match/Entraînement comme une contradiction — « Match »
-                d'un côté, « Entraînement » de l'autre — alors que ce sont deux
-                notions distinctes, le type de séquence et son niveau de jeu. */}
-            {(() => {
-              const authorAge = computeAge(data.profiles?.birthdate) ?? data.profiles?.age;
-              const items = [];
-              if (authorAge) items.push(`${authorAge} ans`);
-              if (data.age_category) items.push(data.age_category);
-              // Le championnat descend ici plutôt que d'occuper sa propre
-              // ligne en doré : c'est du texte libre, souvent vide, et la
-              // couleur d'accent lui donnait un poids qu'il n'a pas.
-              if (data.championship) items.push(data.championship);
-              if (items.length === 0) return null;
-              return (
-                <div className="text-xs mb-1" style={{ color: C.textDim }}>
-                  {items.join(' · ')}
-                </div>
-              );
-            })()}
-
-            {/* Contexte du match — ce qui permet au recruteur de situer
-                la performance : contre qui, quand, à quel poste. */}
-            {(() => {
-              const chips = [];
-              if (data.opponent_level) chips.push({ Icon: Swords, texte: data.opponent_level });
-              if (data.match_date) {
-                chips.push({
-                  Icon: CalendarDays,
-                  texte: new Date(data.match_date + 'T00:00:00').toLocaleDateString('fr-FR'),
-                });
-              }
-              if (chips.length === 0) return null;
-              return (
-                <div className="flex flex-wrap gap-1.5 mb-1.5">
-                  {chips.map(c => (
-                    <span key={c.texte} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium"
-                      style={{ backgroundColor: C.surface, color: C.textDim, border: `1px solid ${C.border}` }}>
-                      <c.Icon size={10} strokeWidth={2.4} /> {c.texte}
-                    </span>
-                  ))}
-                </div>
-              );
-            })()}
-
-            {data.description && (
-              <p className="text-xs line-clamp-2" style={{ color: C.textDim }}>
-                {data.description}
-              </p>
-            )}
-          </>
+        {isRecruiter && !isOwnVideo && onContact && (
+          <button onClick={(e) => { e.stopPropagation(); onContact(data.profiles); }}
+            className="gold-tap mt-4 h-11 px-5 rounded-full text-sm font-bold inline-flex items-center gap-2"
+            style={{ backgroundColor: C.text, color: C.bg }}>
+            <MessageCircle size={16} strokeWidth={2.3} /> Contacter
+          </button>
         )}
       </div>
 
@@ -1652,7 +1205,7 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
         <div className="flex-1 overflow-y-auto px-4 py-3">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : comments.length === 0 ? (
             <div className="text-center py-12">
@@ -1667,31 +1220,31 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
                 const author = c.profiles?.full_name || 'Utilisateur';
                 return (
                   <div key={c.id} className="flex gap-2.5">
-                    <Avatar profile={c.profiles} size={36} ringColor={C.ring} />
+                    <Avatar profile={c.profiles} size={36} />
                     <div className="flex-1 min-w-0">
                       <div className="rounded-xl px-3 py-2"
-                        style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                        style={{ backgroundColor: C.surface }}>
                         <div className="flex items-center gap-1.5 mb-0.5">
                           <span className="text-xs font-bold" style={{ color: C.text }}>{author}</span>
                           {c.profiles?.is_recruiter && (
-                            <span className="px-1.5 py-0.5 rounded-full text-[9px] font-semibold"
+                            <span className="px-1.5 py-0.5 rounded-full text-[11px] font-semibold"
                               style={{ backgroundColor: C.surface2, color: C.textDim }}>Recruteur</span>
                           )}
                         </div>
                         <p className="text-sm leading-relaxed" style={{ color: C.text }}>{c.body}</p>
                       </div>
                       <div className="flex items-center gap-3 mt-1 px-1">
-                        <span className="text-[10px]" style={{ color: C.textMute }}>
+                        <span className="text-[11px]" style={{ color: C.textMute }}>
                           {new Date(c.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })}
                         </span>
                         {isMine ? (
                           <button onClick={() => handleDelete(c.id)}
-                            className="text-[10px]" style={{ color: C.red }}>
+                            className="text-[11px]" style={{ color: C.red }}>
                             Supprimer
                           </button>
                         ) : (
                           <button onClick={() => onReport?.('comment', c.id, c.body)}
-                            className="text-[10px] inline-flex items-center gap-1" style={{ color: C.textDim }}>
+                            className="text-[11px] inline-flex items-center gap-1" style={{ color: C.textDim }}>
                             <Flag size={10} /> Signaler
                           </button>
                         )}
@@ -1709,12 +1262,12 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
             onKeyDown={(e) => { if (e.key === 'Enter') handlePost(); }}
             placeholder="Ajouter un commentaire…" maxLength={500} disabled={posting}
             className="flex-1 px-3.5 py-2.5 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            style={{ backgroundColor: C.surface, color: C.text }} />
           <button onClick={handlePost} disabled={!draft.trim() || posting}
-            className="w-11 h-11 rounded-xl flex items-center justify-center"
+            className="w-11 h-11 rounded-full flex items-center justify-center"
             style={{
-              backgroundColor: draft.trim() && !posting ? C.gold : 'rgba(255,184,0,0.25)',
-              color: draft.trim() && !posting ? C.bg : 'rgba(8,15,32,0.4)',
+              backgroundColor: draft.trim() && !posting ? C.text : C.surface,
+              color: draft.trim() && !posting ? C.bg : 'rgba(7,8,12,0.4)',
             }}>
             {posting ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} strokeWidth={2.4} />}
           </button>
@@ -1817,7 +1370,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
     const { error } = await supabase.from('messages').insert({
       sender_id: currentUserId,
       receiver_id: contactId,
-      content: `📹 Regarde cette vidéo : "${video.title}"`,
+      content: `Regarde cette vidéo : "${video.title}"`,
       video_id: video.id,
     });
     if (error) { console.error('Erreur envoi message:', error); return; }
@@ -1852,8 +1405,8 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
               color: copyState === 'idle' ? C.bg : C.text,
             }}>
             <Share2 size={16} strokeWidth={2.4} />
-            {copyState === 'success' ? '✓ Lien copié !'
-              : copyState === 'failed' ? '⚠️ Copie auto bloquée'
+            {copyState === 'success' ? 'Lien copié'
+              : copyState === 'failed' ? 'Copie bloquée'
               : (typeof navigator !== 'undefined' && navigator.share ? 'Partager via…' : 'Copier le lien')}
           </button>
 
@@ -1865,7 +1418,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
               <input type="text" readOnly value={video.video_url || ''}
                 onFocus={(e) => e.target.select()}
                 className="w-full px-3 py-2 rounded-lg text-xs outline-none font-mono"
-                style={{ backgroundColor: C.surface, color: C.gold, border: `1px solid ${C.borderGold}` }} />
+                style={{ backgroundColor: C.surface, color: C.textDim, border: `1px solid ${C.borderGold}` }} />
             </div>
           )}
         </div>
@@ -1885,7 +1438,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
         )}
 
         <div className="px-4 mt-2">
-          <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
+          <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
             Envoyer à un contact
           </div>
           <div className="relative mb-2">
@@ -1893,14 +1446,14 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
             <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
               placeholder="Rechercher…"
               className="w-full pl-9 pr-3 py-2 rounded-lg text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+              style={{ backgroundColor: C.surface, color: C.text }} />
           </div>
         </div>
 
         <div className="flex-1 overflow-y-auto px-4 pb-4">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : filtered.length === 0 ? (
             <div className="text-center py-8 text-sm" style={{ color: C.textDim }}>
@@ -1913,18 +1466,18 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
                 return (
                   <button key={c.id} onClick={() => sendToContact(c.id)} disabled={sent}
                     className="flex items-center gap-3 p-2 rounded-lg text-left"
-                    style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, opacity: sent ? 0.6 : 1 }}>
-                    <Avatar profile={c} size={40} ringColor={C.ring} />
+                    style={{ backgroundColor: C.surface, opacity: sent ? 0.6 : 1 }}>
+                    <Avatar profile={c} size={40} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
                         {c.full_name || 'Utilisateur'}
                       </div>
                       {c.is_recruiter && (
-                        <div className="text-[10px]" style={{ color: C.textDim }}>Recruteur</div>
+                        <div className="text-[11px]" style={{ color: C.textDim }}>Recruteur</div>
                       )}
                     </div>
                     <span className="text-xs font-bold" style={{ color: sent ? C.green : C.gold }}>
-                      {sent ? '✓ Envoyé' : 'Envoyer'}
+                      {sent ? 'Envoyé' : 'Envoyer'}
                     </span>
                   </button>
                 );
@@ -1937,22 +1490,11 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
   );
 }
 
-// Filtres de période disponibles dans le feed (chips horizontaux)
-const FEED_PERIOD_FILTERS = [
-  { id: 1,   label: '24 h' },
-  { id: 3,   label: '3 jours' },
-  { id: 7,   label: '1 semaine' },
-  { id: 30,  label: '1 mois' },
-  { id: 90,  label: '3 mois' },
-  { id: 180, label: '6 mois' },
-  { id: 365, label: '1 an' },
-];
 
-function FeedView({ videos, onView, periodFilter, onChangePeriodFilter,
-                    typeFilter, onChangeTypeFilter,
+function FeedView({ videos, onView,
                     engagement, currentUserId, isRecruiter, canBookmark, dbShortlist,
                     onLike, onAddComment, onDeleteComment, onShare,
-                    onAddToShortlist, onSelectProfile, onOpenSearch, onReport,
+                    onAddToShortlist, onSelectProfile, onContact, onReport,
                     onOpenNotifications, notifUnreadCount,
                     savedVideoIds, onToggleSaveVideo,
                     onChargerSuite, feedTermine,
@@ -1985,54 +1527,36 @@ function FeedView({ videos, onView, periodFilter, onChangePeriodFilter,
   }, [feedTermine, videos.length]);
 
   const isEmpty = !videos || videos.length === 0;
-  const hasFilter = !!periodFilter;
 
   return (
     <>
-      {/* Chips de filtre type (Tout / Matchs / Entraînements) — flottants en haut */}
-      <div className="fixed top-12 left-28 right-4 z-20 flex gap-1.5 overflow-x-auto scrollbar-none">
-        {[
-          { id: null,       label: 'Tout',           Icon: null },
-          { id: 'match',    label: 'Matchs',         Icon: Trophy },
-          { id: 'training', label: 'Entraînements',  Icon: Dumbbell },
-        ].map(f => {
-          const active = (typeFilter ?? null) === f.id;
-          return (
-            <button key={String(f.id)} onClick={() => onChangeTypeFilter?.(f.id)}
-              className="px-2.5 py-1 rounded-full text-[10px] font-bold flex-shrink-0 whitespace-nowrap inline-flex items-center gap-1"
-              style={{
-                backgroundColor: active ? C.text : 'rgba(8,15,32,0.6)',
-                color: active ? C.bg : C.text,
-                backdropFilter: 'blur(10px)',
-                border: `1px solid ${active ? C.text : 'rgba(255,255,255,0.15)'}`,
-              }}>
-              {f.Icon && <f.Icon size={11} strokeWidth={2.4} />}{f.label}
-            </button>
-          );
-        })}
+      {/* En haut : le nom, et la cloche. La recherche a son onglet. */}
+      <div className="fixed left-0 right-0 top-0 z-20 px-5 flex items-center justify-between pointer-events-none"
+        style={{ paddingTop: 'max(44px, calc(env(safe-area-inset-top, 0px) + 10px))' }}>
+        <Logo size={23} />
+        <button onClick={onOpenNotifications} aria-label="Notifications"
+          className="pointer-events-auto w-11 h-11 -mr-1 rounded-full flex items-center justify-center relative"
+          style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)' }}>
+          <Bell size={19} style={{ color: C.text }} strokeWidth={2} />
+          {notifUnreadCount > 0 && (
+            <span className="absolute top-1.5 right-1.5 min-w-[16px] h-4 rounded-full text-[11px] font-bold flex items-center justify-center px-1"
+              style={{ backgroundColor: C.red, color: C.text }}>
+              {notifUnreadCount > 9 ? '9+' : notifUnreadCount}
+            </span>
+          )}
+        </button>
       </div>
 
       {isEmpty ? (
         <div className="flex flex-col items-center justify-center px-6"
           style={{ backgroundColor: C.bg, height: '100dvh' }}>
-          <div className="text-6xl mb-4">🎬</div>
+          <Halo size={96} vivant className="mb-7" />
           <h2 className="text-xl font-extrabold mb-2 text-center" style={{ color: C.text }}>
-            {hasFilter ? 'Aucune vidéo dans cette période' : 'Aucune vidéo encore'}
+            Aucune vidéo encore
           </h2>
           <p className="text-sm text-center" style={{ color: C.textDim }}>
-            {hasFilter ? (
-              <>Essaie un filtre plus large<br />ou clique sur <strong style={{ color: C.gold }}>Tout</strong> pour voir toutes les vidéos.</>
-            ) : (
-              <>Sois le premier à publier !<br />Clique sur le bouton + en bas.</>
-            )}
+            Le fil se remplit dès la première publication.
           </p>
-          {hasFilter && (
-            <button onClick={() => onChangePeriodFilter?.(null)}
-              className="mt-4 px-4 py-2 rounded-full text-xs font-bold"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
-              Voir tout
-            </button>
-          )}
         </div>
       ) : (
         <div className="overflow-y-auto snap-y snap-mandatory scrollbar-none"
@@ -2052,6 +1576,7 @@ function FeedView({ videos, onView, periodFilter, onChangePeriodFilter,
                 onAddShortlist={(vid) => onAddToShortlist?.(vid)}
                 isOwnVideo={v.user_id === currentUserId}
                 onSelectProfile={onSelectProfile}
+                onContact={onContact}
                 onView={onView}
                 isSaved={savedVideoIds?.has(v.id)}
                 onToggleSave={onToggleSaveVideo} />
@@ -2085,34 +1610,6 @@ function FeedView({ videos, onView, periodFilter, onChangePeriodFilter,
         </button>
       )}
 
-      {/* Loupe Recherche en haut à gauche (overlay fixe) */}
-      <button onClick={onOpenSearch} aria-label="Recherche"
-        className="fixed top-12 left-4 z-20 w-10 h-10 rounded-full flex items-center justify-center"
-        style={{
-          backgroundColor: 'rgba(8,15,32,0.6)',
-          backdropFilter: 'blur(10px)',
-          border: `1px solid rgba(255,255,255,0.15)`,
-        }}>
-        <Search size={18} style={{ color: C.text }} strokeWidth={2.2} />
-      </button>
-
-      {/* Cloche notifications en haut à droite (mais à gauche du menu ... éventuel) */}
-      <button onClick={onOpenNotifications} aria-label="Notifications"
-        className="fixed top-12 left-16 z-20 w-10 h-10 rounded-full flex items-center justify-center relative"
-        style={{
-          backgroundColor: 'rgba(8,15,32,0.6)',
-          backdropFilter: 'blur(10px)',
-          border: `1px solid rgba(255,255,255,0.15)`,
-        }}>
-        <Bell size={18} style={{ color: C.text }} strokeWidth={2.2} />
-        {notifUnreadCount > 0 && (
-          <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] rounded-full text-[10px] font-bold flex items-center justify-center px-1"
-            style={{ backgroundColor: C.red, color: C.text, border: `2px solid ${C.bg}` }}>
-            {notifUnreadCount > 9 ? '9+' : notifUnreadCount}
-          </span>
-        )}
-      </button>
-
       {/* Plus d'overlay plein écran : la vidéo se lit directement dans chaque carte */}
 
       {commentsVideo && (
@@ -2142,8 +1639,10 @@ function loadCocoOnce() {
     try { await tf.setBackend('webgl'); } catch {}
     await tf.ready();
     const cocoSsd = await import('@tensorflow-models/coco-ssd');
-    return await cocoSsd.load({ base: 'lite_mobilenet_v2' });
+    // Le modèle est livré avec l'app (public/modele) : le halo marche sans réseau.
+    return await cocoSsd.load({ base: 'lite_mobilenet_v2', modelUrl: new URL(`${import.meta.env.BASE_URL}modele/model.json`, document.baseURI).href });
   })();
+  _cocoPromise.catch(() => { _cocoPromise = null; }); // un échec ne condamne pas les essais suivants
   return _cocoPromise;
 }
 
@@ -2209,7 +1708,7 @@ function matchTemplate(frame, tmpl, tw, th, cx, cy, R) {
 
 // Éditeur de flèche avec SUIVI AUTOMATIQUE : un clic sur la tête du joueur, la
 // vidéo joue et la flèche suit le joueur (analyse d'image image par image).
-function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, shape, onShapeChange, sizeScale, onSizeChange }) {
+function PlayerTrackingEditor({ src, points, onChange }) {
   const vref = useRef(null);
   const arrowRef = useRef(null);
   const canvasRef = useRef(null);
@@ -2219,20 +1718,22 @@ function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, sha
   const [dragging, setDragging] = useState(false);
   const dragRef = useRef({ active: false, lastRecT: -1 });
   const [cur, setCur] = useState(0);
+  const [format, setFormat] = useState(16 / 9);          // largeur / hauteur de la vidéo
+  const [largeurVue, setLargeurVue] = useState(300);     // largeur affichée, pour la taille du halo
   const [dur, setDur] = useState(0);
   const [warn, setWarn] = useState('');
   const [analyzing, setAnalyzing] = useState(false);   // analyse IA de la tête en cours
   const [progress, setProgress] = useState(0);
   const analyzeRef = useRef(false);
+  const imagesRef = useRef([]);     // personnes vues image par image : analysées une seule fois
+  const touchesRef = useRef([]);    // endroits où l'athlète s'est touché
+  const manuelRef = useRef([]);     // trajet guidé au doigt, prioritaire
+  useEffect(() => { imagesRef.current = []; touchesRef.current = []; manuelRef.current = []; }, [src]);
 
   const AW = 300;          // largeur d'analyse (plus fin = meilleur suivi)
   const TW = 30, TH = 30;  // taille du modèle (couleur)
   const SEARCH = 24;       // rayon de recherche
   const ADAPT = 26;        // seuil d'adaptation du modèle (score SAD par px)
-  const arrowColor = color || '#FF3B30';
-  const markerShape = shape || 'arrow';
-  const isCircle = markerShape === 'circle';
-  const mScale = sizeScale && sizeScale > 0 ? sizeScale : 1;
 
   // Garde pointsRef synchro quand on n'édite pas (ni glissement, ni suivi auto)
   useEffect(() => {
@@ -2297,7 +1798,7 @@ function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, sha
     const v = vref.current; if (!v || !v.videoWidth) return;
     const frame = grabFrame();
     if (frame === 'tainted') {
-      setWarn('Suivi auto indisponible sur cette vidéo — point ajouté manuellement.');
+      setWarn('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.');
       const t = v.currentTime || 0;
       pointsRef.current = [...pointsRef.current.filter(p => Math.abs(p.t - t) > 0.25), { t, x: fx, y: fy }].sort((a, b) => a.t - b.t);
       onChange(pointsRef.current.slice());
@@ -2374,6 +1875,7 @@ function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, sha
     if (dr.pending && (Math.abs(e.clientX - dr.downX) > 8 || Math.abs(e.clientY - dr.downY) > 8)) {
       dr.pending = false; dr.dragging = true;
       setDragging(true);
+      manuelRef.current = [];
       const v = vref.current; v.play().catch(() => {});
     }
     if (!dr.dragging) return;
@@ -2392,6 +1894,7 @@ function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, sha
     }
     if (dr.lastRecT < 0 || t - dr.lastRecT >= 0.05) {
       dr.lastRecT = t;
+      manuelRef.current = [...manuelRef.current.filter(p => Math.abs(p.t - t) > 0.04), { t, x: fr.fx, y: fr.fy }].sort((a, b) => a.t - b.t);
       pointsRef.current = [...pointsRef.current.filter(p => Math.abs(p.t - t) > 0.04), { t, x: fr.fx, y: fr.fy }].sort((a, b) => a.t - b.t);
       if (dr.lastSyncT === undefined || t - dr.lastSyncT >= 0.25) { dr.lastSyncT = t; onChange(pointsRef.current.slice()); }
     }
@@ -2412,219 +1915,176 @@ function PlayerTrackingEditor({ src, points, onChange, color, onColorChange, sha
     }
   };
 
-  // Relance le suivi automatique de la tête depuis la position actuelle
-  const runAutoFromHere = () => {
-    const v = vref.current; if (!v || !v.videoWidth) return;
-    const p = interpTrackingPoint(pointsRef.current.slice().sort((a, b) => a.t - b.t), v.currentTime || 0);
-    if (!p) { setWarn('Tape d\'abord sur le joueur pour démarrer.'); return; }
-    runHeadTrack(v.currentTime || 0, p.x, p.y);
+  useEffect(() => () => { analyzeRef.current = false; }, []);
+  const cancelAnalyze = () => { analyzeRef.current = false; imagesRef.current = []; setAnalyzing(false); };
+
+  // Trajet complet : le suivi automatique, sauf là où le doigt a guidé.
+  const composer = () => {
+    const v = vref.current;
+    const m = manuelRef.current;
+    const auto = smoothCentered(suivre(imagesRef.current, touchesRef.current, v.videoHeight / v.videoWidth), 1);
+    const [de, a] = m.length ? [m[0].t, m[m.length - 1].t] : [Infinity, -Infinity];
+    pointsRef.current = [...auto.filter(p => p.t < de || p.t > a), ...m].sort((p, q) => p.t - q.t);
+    onChange(pointsRef.current.slice());
+    return auto.length;
   };
 
-  const cancelAnalyze = () => { analyzeRef.current = false; setAnalyzing(false); };
-
-  // ── SUIVI AUTOMATIQUE DE LA TÊTE (IA) ──
-  // Détecte les personnes (COCO-SSD) image par image à partir de startT, suit
-  // celle la plus proche du point choisi, et place le marqueur sur sa tête
-  // (haut de la boîte englobante). Interpolation -> rendu fluide à la lecture.
+  // ── SUIVI AUTOMATIQUE (IA, sur le téléphone) ──
+  // Le premier toucher lance l'analyse de toute la vidéo ; les suivants la
+  // réutilisent et corrigent le trajet aussitôt. La méthode est dans suivi.js.
   const runHeadTrack = async (startT, fx, fy) => {
     const v = vref.current; if (!v || !v.videoWidth) return;
     if (trackRef.current.active) stopTrack();
-    setWarn(''); setAnalyzing(true); setProgress(0); analyzeRef.current = true;
-    try { v.pause(); } catch {}
+    try { v.pause(); } catch { /* déjà arrêtée */ }
+    setWarn('');
+    const introuvable = 'On ne te voit pas bien ici. Choisis un autre moment et touche-toi de nouveau.';
+    const touche = { t: startT, x: fx, y: fy };
+    const avant = touchesRef.current;
+    touchesRef.current = [...avant.filter(p => Math.abs(p.t - startT) > 0.3), touche];
+    const total = v.duration || 0, pas = 0.1;
+    if (imagesRef.current.complete) {
+      if (!composer()) { touchesRef.current = avant; composer(); setWarn(introuvable); }
+      return;
+    }
+
+    // Un nouveau toucher remplace l'analyse en cours : chacune a son jeton.
+    const jeton = {};
+    const active = () => analyzeRef.current === jeton;
+    setAnalyzing(true); setProgress(0); analyzeRef.current = jeton;
     let model;
     try { model = await loadCocoOnce(); }
     catch {
+      if (!active()) return;
       analyzeRef.current = false; setAnalyzing(false);
-      setWarn('Détection IA indisponible — suivi classique utilisé.');
       startTrack(fx, fy);   // repli sur le suivi par image
       return;
     }
-    if (!analyzeRef.current) { setAnalyzing(false); return; }
+    if (!active() || !vref.current) return;
 
     const c = canvasRef.current;
     const CW = 480, CH = Math.max(1, Math.round(CW * v.videoHeight / v.videoWidth));
     c.width = CW; c.height = CH;
     const ctx = c.getContext('2d', { willReadFrequently: true });
-
-    const total = v.duration || 0;
-    const step = 0.1;    // pas fin → capte les mouvements rapides (saut, accroupissement, changement de côté)
-    let lastFx = fx, lastFy = fy;
-    const kept = pointsRef.current.filter(p => p.t < startT - 0.01);
-    const newPts = [{ t: startT, x: fx, y: fy }];
-
-    for (let t = startT + step; t <= total && analyzeRef.current; t += step) {
-      await seekVideoTo(v, t);
-      if (!analyzeRef.current) break;
-      let dets = [];
-      try { ctx.drawImage(v, 0, 0, CW, CH); dets = await model.detect(c, 12); } catch {}
-      const persons = (dets || []).filter(d => d.class === 'person' && d.score > 0.33);
-      if (persons.length) {
-        let bx = lastFx, by = lastFy, bestD = Infinity;
-        for (const p of persons) {
-          const hx = (p.bbox[0] + p.bbox[2] / 2) / CW;
-          const hy = (p.bbox[1] + p.bbox[3] * 0.12) / CH;  // ~tête (haut de la boîte)
-          const d = Math.hypot(hx - lastFx, hy - lastFy);
-          if (d < bestD) { bestD = d; bx = hx; by = hy; }
-        }
-        // accepte si proche du joueur suivi (position BRUTE ; le lissage centré
-        // SANS retard est appliqué au commit → reste pile sur la tête).
-        if (bestD < 0.32) { lastFx = bx; lastFy = by; }
+    const images = [];
+    imagesRef.current = images;
+    try {
+      for (let t = 0; t < total - 0.02 && active(); t += pas) {
+        await seekVideoTo(v, t + 0.0005);
+        if (!active()) break;
+        ctx.drawImage(v, 0, 0, CW, CH);
+        const { data } = ctx.getImageData(0, 0, CW, CH);
+        const dets = await model.detect(c, 20, 0.15);
+        if (!active()) break;
+        images.push({
+          t,
+          dets: dets.filter(d => d.class === 'person').map(({ bbox: [x, y, l, h], score }) => ({
+            b: [x / CW, y / CH, l / CW, h / CH], s: score, f: couleurs(data, CW, CH, [x, y, l, h]),
+          })),
+        });
+        setProgress(t / total);
+        if (t >= startT + pas && images.length % 5 === 0) composer();   // le halo apparaît pendant l'analyse
       }
-      newPts.push({ t, x: lastFx, y: lastFy });
-      setProgress(total > startT ? (t - startT) / (total - startT) : 1);
-      pointsRef.current = [...kept, ...smoothCentered(newPts, 1)].sort((a, b) => a.t - b.t);
-      onChange(pointsRef.current.slice());
+    } catch (e) {
+      console.error('Suivi automatique:', e);
+      if (!active()) return;
+      analyzeRef.current = false; setAnalyzing(false); imagesRef.current = []; touchesRef.current = [];
+      setWarn('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.');
+      return;
     }
+    if (!active() || !vref.current) return;
     analyzeRef.current = false;
     setAnalyzing(false);
-    try { await seekVideoTo(v, startT); } catch {}
+    images.complete = true;
+    if (!composer()) { touchesRef.current = []; setWarn(introuvable); }
+    try { await seekVideoTo(v, startT); } catch { /* l'aperçu reste où il est */ }
   };
 
-  const nb = (points || []).length;
+  const suivi = (points || []).length > 0;
+  const enCours = tracking || dragging || analyzing;
+  const lireOuArreter = () => {
+    const v = vref.current; if (!v) return;
+    if (analyzing) cancelAnalyze();
+    else if (tracking) stopTrack();
+    else if (v.paused) v.play().catch(() => {});
+    else v.pause();
+  };
 
   return (
     <div>
       <canvas ref={canvasRef} style={{ display: 'none' }} />
-      <div className="relative rounded-xl overflow-hidden"
-        style={{ aspectRatio: '16/9', backgroundColor: '#000' }}>
-        <video ref={vref} src={src} playsInline preload="metadata" crossOrigin="anonymous"
+      <div className="relative rounded-2xl overflow-hidden mx-auto"
+        style={{ aspectRatio: String(format), maxHeight: '54dvh', maxWidth: '100%', backgroundColor: '#000' }}>
+        <video ref={vref} src={src} playsInline muted loop={!enCours} preload="metadata" crossOrigin="anonymous"
           onTimeUpdate={(e) => setCur(e.target.currentTime || 0)}
-          onLoadedMetadata={(e) => setDur(e.target.duration || 0)}
+          onLoadedMetadata={(e) => {
+            const v = e.target;
+            setDur(v.duration || 0);
+            if (v.videoWidth) setFormat(v.videoWidth / v.videoHeight);
+            requestAnimationFrame(() => setLargeurVue(v.clientWidth || 300));
+          }}
           className="absolute inset-0 w-full h-full object-contain" />
-        {/* Couche de capture du doigt : maintenir + glisser pour suivre le joueur */}
+        {/* Toucher : le halo suit tout seul. Glisser : on le guide du doigt. */}
         <div className="absolute inset-0" style={{ touchAction: 'none', zIndex: 4, cursor: 'crosshair' }}
           onPointerDown={onDragStart} onPointerMove={onDragMove}
           onPointerUp={onDragEnd} onPointerCancel={onDragEnd} />
         <div ref={arrowRef} className="absolute pointer-events-none"
-          style={{ display: 'none', transform: isCircle ? 'translate(-50%, -50%)' : `translate(-50%, calc(-100% - ${Math.round(26 * mScale * 0.6) + 6}px))`, zIndex: 6 }}>
-          {isCircle ? <PlayerCircleMarker size={Math.round(48 * mScale)} color={arrowColor} /> : <PlayerArrowMarker size={Math.round(26 * mScale)} color={arrowColor} />}
+          style={{ display: 'none', transform: 'translate(-50%, -190%)', zIndex: 6 }}>
+          <HaloJoueur size={tailleHalo(largeurVue)} />
         </div>
-        {(tracking || dragging || analyzing) && (
-          <div className="absolute top-2 left-2 px-2.5 py-1 rounded-full text-[10px] font-bold flex items-center gap-1.5"
-            style={{ zIndex: 5, backgroundColor: dragging ? 'rgba(34,197,94,0.92)' : 'rgba(255,59,48,0.9)', color: '#fff' }}>
-            <span className="dot-jump" aria-hidden="true"><span /><span /><span /></span>
-            {analyzing ? `Détection de la tête… ${Math.round(progress * 100)}%` : dragging ? 'Placement manuel…' : 'Suivi auto…'}
+        {!suivi && !enCours && (
+          <div className="absolute inset-x-0 bottom-4 flex justify-center pointer-events-none" style={{ zIndex: 5 }}>
+            <span className="h-11 px-5 rounded-full text-[15px] font-bold inline-flex items-center"
+              style={{ backgroundColor: C.text, color: C.bg }}>Touche-toi sur la vidéo</span>
+          </div>
+        )}
+        {analyzing && (
+          <div className="absolute inset-x-0 bottom-0 pointer-events-none" style={{ zIndex: 5, height: 4, backgroundColor: 'rgba(255,255,255,0.2)' }}>
+            <div className="h-full" style={{ width: `${Math.round(progress * 100)}%`, backgroundColor: C.gold, transition: 'width .2s linear' }} />
           </div>
         )}
       </div>
 
-      {/* Contrôles */}
-      <div className="flex items-center gap-2 mt-2">
-        <button type="button"
-          onClick={() => { const v = vref.current; if (!v) return; if (analyzing) { cancelAnalyze(); } else if (tracking) { stopTrack(); } else if (v.paused) { v.play().catch(() => {}); } else { v.pause(); } }}
-          className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: (tracking || analyzing) ? C.red : C.gold, color: (tracking || analyzing) ? '#fff' : C.bg }}>
-          {(tracking || analyzing) ? <Pause size={16} /> : <Play size={16} fill={C.bg} stroke={C.bg} />}
+      <div className="flex items-center gap-3 mt-3">
+        <button type="button" onClick={lireOuArreter} aria-label={enCours ? 'Arrêter le suivi' : 'Lire ou mettre en pause'}
+          className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface2, color: C.text }}>
+          {enCours ? <Pause size={17} /> : <Play size={17} fill={C.text} />}
         </button>
-        <input type="range" min={0} max={dur || 0} step={0.05} value={cur}
+        <input type="range" min={0} max={dur || 0} step={0.05} value={cur} aria-label="Position dans la vidéo"
           onChange={(e) => { const v = vref.current; const val = Number(e.target.value); if (v) { v.currentTime = val; } setCur(val); }}
-          className="flex-1" style={{ accentColor: C.gold }} />
-        <span className="text-[10px] font-mono flex-shrink-0" style={{ color: C.textDim }}>{cur.toFixed(1)}s</span>
-      </div>
-
-      {/* Choix de la forme du marqueur */}
-      <div className="flex items-center gap-2 mt-2">
-        <span className="text-[11px] flex-shrink-0" style={{ color: C.textDim }}>Forme :</span>
-        {[{ id: 'arrow', label: '▼ Flèche' }, { id: 'circle', label: '◯ Cercle' }].map(s => {
-          const active = markerShape === s.id;
-          return (
-            <button key={s.id} type="button" onClick={() => onShapeChange?.(s.id)}
-              className="px-3 py-1 rounded-full text-[11px] font-bold"
-              style={{ backgroundColor: active ? C.gold : C.surface, color: active ? C.bg : C.text,
-                       border: `1px solid ${active ? C.gold : C.border}` }}>
-              {s.label}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Choix de la couleur du marqueur */}
-      <div className="flex items-center gap-2 mt-2 flex-wrap">
-        <span className="text-[11px] flex-shrink-0" style={{ color: C.textDim }}>Couleur :</span>
-        {['#FF3B30', '#FFB800', '#3B82F6', '#22C55E', '#FFFFFF', '#EC4899', '#000000'].map(col => {
-          const active = arrowColor.toLowerCase() === col.toLowerCase();
-          return (
-            <button key={col} type="button" onClick={() => onColorChange?.(col)}
-              aria-label={`Couleur ${col}`}
-              className="w-6 h-6 rounded-full flex-shrink-0"
-              style={{ backgroundColor: col, border: `1px solid rgba(255,255,255,0.25)`,
-                       boxShadow: active ? `0 0 0 2px ${C.bg}, 0 0 0 4px ${C.gold}` : 'none' }} />
-          );
-        })}
-      </div>
-
-      {/* Taille du marqueur */}
-      <div className="flex items-center gap-2 mt-2">
-        <span className="text-[11px] flex-shrink-0" style={{ color: C.textDim }}>Taille :</span>
-        <input type="range" min={0.6} max={2.2} step={0.1} value={mScale}
-          onChange={(e) => onSizeChange?.(Number(e.target.value))}
-          className="flex-1" style={{ accentColor: C.gold }} />
-        <span className="text-[10px] font-mono flex-shrink-0" style={{ color: C.textDim }}>{Math.round(mScale * 100)}%</span>
-      </div>
-
-      {/* Aide + actions */}
-      <div className="flex items-center justify-between mt-2 gap-2">
-        <p className="text-[11px] flex-1" style={{ color: C.textMute }}>
-          {dragging
-            ? 'Placement manuel… relâche pour valider.'
-            : analyzing
-              ? `Détection de la tête… ${Math.round(progress * 100)}% (⏸ pour arrêter)`
-              : tracking
-                ? 'Suivi en cours… ⏸ pour arrêter.'
-                : 'Tape une fois sur le joueur : l’IA détecte sa tête et le suit tout seul. (Ou glisse le doigt.)'}
-        </p>
-        <div className="flex items-center gap-1.5 flex-shrink-0">
-          <button type="button" onClick={runAutoFromHere}
-            className="text-[10px] font-bold px-2 py-0.5 rounded"
-            style={{ color: C.text, border: `1px solid ${C.border}` }}>
-            🤖 Auto
+          className="flex-1" />
+        {suivi && !enCours && (
+          <button type="button" onClick={() => { stopTrack(); pointsRef.current = []; touchesRef.current = []; manuelRef.current = []; onChange([]); }}
+            className="h-11 px-3 text-sm font-semibold flex-shrink-0" style={{ color: C.textDim }}>
+            Refaire
           </button>
-          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full"
-            style={{ backgroundColor: C.surface2, color: C.textDim }}>{nb} pt{nb > 1 ? 's' : ''}</span>
-          {nb > 0 && (
-            <button type="button" onClick={() => { stopTrack(); pointsRef.current = []; onChange([]); }}
-              className="text-[10px] font-bold px-2 py-0.5 rounded"
-              style={{ color: C.red, border: `1px solid ${C.red}` }}>
-              Effacer
-            </button>
-          )}
-        </div>
+        )}
       </div>
-      {warn && <p className="text-[10px] mt-1" style={{ color: C.gold }}>{warn}</p>}
+      <p className="text-sm mt-2 min-h-[2.6em] leading-snug" style={{ color: warn ? C.text : C.textDim }} aria-live="polite">
+        {warn || (analyzing ? `Le halo te suit… ${Math.round(progress * 100)} %`
+          : dragging ? 'Garde ton doigt sur toi, puis relâche.'
+            : tracking ? 'Le halo te suit…'
+              : suivi ? 'Relis la vidéo. S\'il te perd, mets en pause à cet endroit et touche-toi de nouveau.'
+                : 'Choisis un moment où l\'on te voit bien.')}
+      </p>
     </div>
   );
 }
 
-// ─── Bloc du formulaire de publication ────────────────────────────
-// Douze champs à la file demandaient de tout lire avant de comprendre
-// lesquels étaient obligatoires. Ils sont regroupés en trois blocs, dont
-// le dernier — tout l'optionnel — reste fermé tant qu'on ne l'ouvre pas.
-function BlocPublication({ titre, resume, repliable, defautOuvert = true, children }) {
+// ─── Bloc repliable du formulaire de publication ──────────────────
+function BlocPublication({ titre, resume, defautOuvert = false, children }) {
   const [ouvert, setOuvert] = useState(defautOuvert);
-  const entete = (
-    <div className="min-w-0 text-left">
-      <div className="text-sm font-bold" style={{ color: C.text }}>{titre}</div>
-      {resume && <div className="text-[11px] mt-0.5" style={{ color: C.textDim }}>{resume}</div>}
-    </div>
-  );
   return (
-    <section className="rounded-2xl" style={{ border: `1px solid ${C.border}` }}>
-      {repliable ? (
-        <button type="button" onClick={() => setOuvert(o => !o)}
-          aria-expanded={ouvert}
-          className="w-full px-4 py-3 flex items-center justify-between gap-3">
-          {entete}
-          <ChevronDown size={18} strokeWidth={2.4} className="flex-shrink-0"
-            style={{
-              color: C.textMute,
-              transform: ouvert ? 'rotate(180deg)' : 'none',
-              transition: 'transform 0.2s ease',
-            }} />
-        </button>
-      ) : (
-        <div className="px-4 pt-3 pb-1">{entete}</div>
-      )}
-      {ouvert && <div className="px-4 pt-2 pb-4 space-y-4">{children}</div>}
+    <section className="rounded-2xl" style={{ backgroundColor: C.surface }}>
+      <button type="button" onClick={() => setOuvert(o => !o)} aria-expanded={ouvert}
+        className="w-full px-4 py-4 flex items-center justify-between gap-3 text-left">
+        <span className="min-w-0">
+          <span className="block text-[15px] font-semibold" style={{ color: C.text }}>{titre}</span>
+          {resume && <span className="block text-[13px] mt-0.5" style={{ color: C.textDim }}>{resume}</span>}
+        </span>
+        <ChevronDown size={18} strokeWidth={2.2} className="flex-shrink-0"
+          style={{ color: C.textDim, transform: ouvert ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s ease' }} />
+      </button>
+      {ouvert && <div className="px-4 pb-5 pt-1 space-y-4">{children}</div>}
     </section>
   );
 }
@@ -2655,11 +2115,7 @@ function PublishView({ userProfile, setTab }) {
   const [thumbBlob, setThumbBlob] = useState(null); // Blob JPEG (pour Storage)
   const [videoDuration, setVideoDuration] = useState(null);
   const [uploadProgress, setUploadProgress] = useState(0); // 0..100
-  const [trackingOn, setTrackingOn] = useState(false);       // flèche de suivi activée ?
   const [trackingPoints, setTrackingPoints] = useState([]);  // [{ t, x, y }]
-  const [trackingColor, setTrackingColor] = useState('#FF3B30'); // couleur du marqueur
-  const [trackingShape, setTrackingShape] = useState('arrow');   // 'arrow' | 'circle'
-  const [trackingSize, setTrackingSize] = useState(1);           // multiplicateur de taille
   const fileInputRef = useRef(null);
   const captureInputRef = useRef(null);
   // Compression lancée dès le choix de la vidéo, pendant que la personne
@@ -2668,17 +2124,12 @@ function PublishView({ userProfile, setTab }) {
   const compressionRef = useRef(null);                   // { fichier, promesse, controleur }
 
   const [title, setTitle] = useState('');
-  const [sport, setSport] = useState('foot');
+  const [sport, setSport] = useState(userProfile?.sport || 'foot');
   const [positionId, setPositionId] = useState(null);
   const [description, setDescription] = useState('');
-  const [videoType, setVideoType] = useState(null); // 'match' | 'training'
-  // Nouveaux champs vidéo
-  const [championship, setChampionship] = useState('');
-  const [ageCategoryId, setAgeCategoryId] = useState(null);
-  const [seasonId, setSeasonId] = useState(null);
+  const [videoType, setVideoType] = useState('match'); // 'match' | 'training'
   const [matchDate, setMatchDate] = useState('');
   const [opponentLevelId, setOpponentLevelId] = useState(null);
-  const [jerseyNumber, setJerseyNumber] = useState('');
   const refs = useReferentiels();
   // Un poste n'a de sens que pour son sport : après un changement de
   // sport, le choix précédent cesse d'être valide et la clé étrangère
@@ -2687,10 +2138,9 @@ function PublishView({ userProfile, setTab }) {
   // la liste du sport courant.
   const postesDuSport = refs.postesParSport[sport] ?? [];
   const posteChoisi = postesDuSport.some(o => o.id === positionId) ? positionId : null;
-  const [videoLevel, setVideoLevel] = useState(''); // amateur | semi_pro | pro | entrainement
-  const [city, setCity] = useState(userProfile?.city || '');
-  const [region, setRegion] = useState(userProfile?.region || '');
-  const [country, setCountry] = useState(userProfile?.country || '');
+  // 1 Filmer · 2 Halo · 3 Raconter. La première étape dure tant qu'aucune
+  // vidéo n'est choisie.
+  const [etape, setEtape] = useState(2);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState(false);
@@ -2759,6 +2209,8 @@ function PublishView({ userProfile, setTab }) {
     }
     // Reset preview précédente
     if (videoPreviewUrl) { try { URL.revokeObjectURL(videoPreviewUrl); } catch {} }
+    setEtape(2);
+    setTrackingPoints([]);
     setVideoFile(file);
     setVideoPreviewUrl(URL.createObjectURL(file));
     lancerCompression(file);
@@ -2789,11 +2241,7 @@ function PublishView({ userProfile, setTab }) {
     setThumbBlob(null);
     setVideoDuration(null);
     setUploadProgress(0);
-    setTrackingOn(false);
     setTrackingPoints([]);
-    setTrackingColor('#FF3B30');
-    setTrackingShape('arrow');
-    setTrackingSize(1);
     if (fileInputRef.current) fileInputRef.current.value = '';
     if (captureInputRef.current) captureInputRef.current.value = '';
   };
@@ -2849,23 +2297,17 @@ function PublishView({ userProfile, setTab }) {
       thumbnail_url: extra.thumbnail_url ?? null,
       duration_seconds: extra.duration_seconds ?? null,
       needs_review: extra.needs_review || false,
-      championship: championship.trim() || null,
-      age_category_id: ageCategoryId || null,
-      season_id: seasonId || null,
       match_date: matchDate || null,
       opponent_level_id: opponentLevelId || null,
-      // La base refuse un numéro sur un sport qui n'en utilise pas ;
-      // on ne l'envoie donc que là où il a un sens.
-      jersey_number: (refs.sportsAvecMaillot.has(sport) && jerseyNumber !== '')
-        ? Number(jerseyNumber) : null,
-      level: videoLevel || null,
-      city: city.trim() || null,
-      region: region.trim() || null,
-      country: country.trim() || null,
-      tracking_points: (trackingOn && trackingPoints.length) ? trackingPoints : null,
-      tracking_color: (trackingOn && trackingPoints.length) ? trackingColor : null,
-      tracking_shape: (trackingOn && trackingPoints.length) ? trackingShape : null,
-      tracking_size: (trackingOn && trackingPoints.length) ? trackingSize : null,
+      // Le lieu vient du profil : inutile de le redemander à chaque vidéo.
+      city: userProfile?.city || null,
+      region: userProfile?.region || null,
+      country: userProfile?.country || null,
+      // Un seul marqueur, le halo : la forme et la couleur sont fixes.
+      tracking_points: trackingPoints.length ? trackingPoints : null,
+      tracking_color: trackingPoints.length ? C.gold : null,
+      tracking_shape: trackingPoints.length ? 'circle' : null,
+      tracking_size: trackingPoints.length ? 1 : null,
     };
     const { error: insertError } = await supabase.from('videos').insert(row);
     if (insertError) {
@@ -2913,11 +2355,7 @@ function PublishView({ userProfile, setTab }) {
     setTimeout(() => {
       setSuccess(false);
       setTitle(''); setPositionId(null); setDescription('');
-      setAgeCategoryId(null); setSeasonId(null); setMatchDate('');
-      setOpponentLevelId(null); setJerseyNumber('');
-      setVideoType(null);
-      setChampionship(''); setVideoLevel('');
-      setCity(userProfile?.city || ''); setRegion(userProfile?.region || ''); setCountry(userProfile?.country || '');
+      setMatchDate(''); setOpponentLevelId(null);
       clearUpload();
       setTab('feed');
     }, 2200);
@@ -2929,10 +2367,6 @@ function PublishView({ userProfile, setTab }) {
 
     if (!title.trim()) {
       setError('Donne un titre à ta vidéo.');
-      return;
-    }
-    if (!videoType) {
-      setError('Choisis le type de la vidéo (Match ou Entraînement / divertissement).');
       return;
     }
     if (!videoFile) {
@@ -2951,394 +2385,147 @@ function PublishView({ userProfile, setTab }) {
     await doPublish();
   };
 
+  const lourde = compression?.etat === 'en_cours' && videoFile?.size > 10 * 1024 * 1024;
+  const libelleEnvoi = !loading ? (quotaEpuise ? 'Reviens demain' : 'Publier')
+    : uploadProgress > 0 && uploadProgress < 100 ? `Envoi ${uploadProgress} %`
+      : lourde ? `Préparation ${Math.round((compression.progression || 0) * 100)} %` : 'Publication…';
+
   if (success) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center px-6"
-        style={{ backgroundColor: C.bg }}>
-        <CheckCircle2 size={64} style={{ color: C.green }} />
-        <h2 className="text-2xl font-extrabold mt-4" style={{ color: C.text }}>
-          Vidéo publiée !
-        </h2>
-        <p className="text-sm mt-2" style={{ color: C.textDim }}>
-          Redirection vers le feed...
-        </p>
+      <div className="flex flex-col items-center justify-center px-6 text-center" style={{ height: '100dvh', backgroundColor: C.bg }}>
+        <Halo size={120} vivant className="mb-9" />
+        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>C'est en ligne</h1>
+        <p className="text-base mt-3" style={{ color: C.textDim }}>Les recruteurs peuvent te voir.</p>
       </div>
     );
   }
 
+  const numero = !videoFile ? 1 : etape;
+  const champ = { backgroundColor: C.surface, color: C.text };
+  const classeChamp = 'w-full h-14 px-4 rounded-xl text-base outline-none';
+
   return (
-    <div className="min-h-screen pb-24" style={{ backgroundColor: C.bg }}>
-      <div className="px-5 pt-6 pb-4">
-        <h1 className="text-2xl font-extrabold" style={{ color: C.text }}>
-          Publier une vidéo
-        </h1>
-        <p className="text-sm mt-1" style={{ color: C.textDim }}>
-          30 secondes au plus
-          {restantes != null && !quotaEpuise && (
-            <> · {restantes} publication{restantes > 1 ? 's' : ''} restante{restantes > 1 ? 's' : ''} aujourd'hui</>
-          )}
-        </p>
-        {quotaEpuise && (
-          <div className="mt-3 rounded-xl px-3 py-2.5 flex items-start gap-2"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <Clock size={15} strokeWidth={2.2} className="flex-shrink-0 mt-0.5" style={{ color: C.textDim }} />
-            <p className="text-xs leading-relaxed" style={{ color: C.textDim }}>
-              Tu as publié tes vidéos du jour. Tu pourras publier à nouveau demain, à partir de minuit.
-            </p>
-          </div>
-        )}
-      </div>
+    <div className="pb-36 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+      <input ref={fileInputRef} type="file" accept="video/*" className="hidden"
+        onChange={(e) => onPickFile(e.target.files?.[0])} />
+      <input ref={captureInputRef} type="file" accept="video/*" capture="environment" className="hidden"
+        onChange={(e) => onPickFile(e.target.files?.[0])} />
 
-      <form onSubmit={handlePublish} className="px-5 space-y-4">
-        <BlocPublication titre="La vidéo" resume="Filme-la, ou choisis-la sur ton téléphone.">
-        {/* Vidéo filmée ou importée — le seul mode de publication */}
-        <div>
-            <LibelleChamp icon={Video} obligatoire>Vidéo · 30 s max</LibelleChamp>
-
-            {/* Inputs cachés */}
-            <input ref={fileInputRef} type="file" accept="video/*" className="hidden"
-              onChange={(e) => onPickFile(e.target.files?.[0])} />
-            <input ref={captureInputRef} type="file" accept="video/*" capture="environment" className="hidden"
-              onChange={(e) => onPickFile(e.target.files?.[0])} />
-
-            {!videoFile ? (
-              <div className="rounded-xl py-8 px-4 text-center"
-                style={{ backgroundColor: C.surface, border: `1.5px dashed ${C.border}` }}>
-                <Video size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
-                <p className="text-xs mb-3" style={{ color: C.textDim }}>
-                  Filme directement avec ta caméra, ou choisis un fichier sur ton appareil.
-                </p>
-                <div className="grid grid-cols-2 gap-2">
-                  {/* Le doré de cet écran est réservé au bouton « Publier ma
-                      vidéo » en bas : ces deux-là restent neutres. */}
-                  <button type="button" onClick={() => captureInputRef.current?.click()}
-                    className="py-2.5 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-                    style={{ backgroundColor: C.surface2, color: C.text, border: `1px solid ${C.border}` }}>
-                    <Camera size={14} /> Filmer
-                  </button>
-                  <button type="button" onClick={() => fileInputRef.current?.click()}
-                    className="py-2.5 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-                    style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}>
-                    <Plus size={14} /> Choisir un fichier
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <div className="rounded-xl overflow-hidden"
-                style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-                <div className="relative" style={{ aspectRatio: '16/9', backgroundColor: '#000' }}>
-                  {videoPreviewUrl && (
-                    <video src={videoPreviewUrl} controls playsInline
-                      className="absolute inset-0 w-full h-full object-contain" />
-                  )}
-                </div>
-                <div className="p-3 flex items-center justify-between gap-3">
-                  <div className="min-w-0 flex-1">
-                    <div className="text-xs font-bold truncate" style={{ color: C.text }}>
-                      {videoFile.name}
-                    </div>
-                    <div className="text-[11px]" style={{ color: C.textDim }}>
-                      {compression?.etat === 'fini' && compression.resultat
-                        ? `${(compression.resultat.size / (1024 * 1024)).toFixed(1)} Mo · allégée (${(videoFile.size / (1024 * 1024)).toFixed(0)} Mo à l'origine)`
-                        : `${(videoFile.size / (1024 * 1024)).toFixed(1)} Mo`}
-                      {videoDuration ? ` · ${Math.round(videoDuration)} s` : ''}
-                      {thumbDataUrl ? ' · miniature ✓' : ''}
-                    </div>
-                    {compression?.etat === 'en_cours' && videoFile.size > 10 * 1024 * 1024 && (
-                      <div className="text-[11px] mt-0.5 flex items-center gap-1" style={{ color: C.textDim }}>
-                        <Loader2 size={11} className="animate-spin" />
-                        Allègement de la vidéo… {Math.round((compression.progression || 0) * 100)} %
-                      </div>
-                    )}
-                  </div>
-                  <button type="button" onClick={clearUpload}
-                    className="px-3 py-1.5 rounded-lg text-xs font-bold"
-                    style={{ backgroundColor: 'transparent', color: C.red, border: `1px solid ${C.red}` }}>
-                    Retirer
-                  </button>
-                </div>
-                {/* Progress bar */}
-                {uploadProgress > 0 && uploadProgress < 100 && (
-                  <div className="h-1 w-full" style={{ backgroundColor: C.border }}>
-                    <div className="h-full transition-all"
-                      style={{ width: `${uploadProgress}%`, backgroundColor: C.gold }} />
-                  </div>
-                )}
-              </div>
-            )}
-          </div>
-
-        {/* FLÈCHE DE SUIVI (quand une vidéo est choisie) */}
-        {videoFile && videoPreviewUrl && (
-          <div className="rounded-xl p-3" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <div className="flex items-center justify-between gap-3">
-              <div className="min-w-0">
-                <div className="text-xs font-bold flex items-center gap-1.5" style={{ color: C.text }}>
-                  <Target size={12} strokeWidth={2.4} style={{ color: C.textMute }} />
-                  Flèche de suivi
-                  <span className="text-[10px]" style={{ color: C.textMute, fontWeight: 400 }}>optionnel</span>
-                </div>
-                <div className="text-[11px] mt-0.5" style={{ color: C.textDim }}>
-                  Affiche une flèche au-dessus de toi tout au long de la vidéo pour qu'on te suive.
-                </div>
-              </div>
-              {/* Switch d'activation */}
-              <button type="button"
-                onClick={() => { const v = !trackingOn; setTrackingOn(v); if (!v) setTrackingPoints([]); }}
-                aria-label={trackingOn ? 'Désactiver la flèche' : 'Activer la flèche'}
-                className="rounded-full relative flex-shrink-0"
-                style={{ width: 44, height: 26, backgroundColor: trackingOn ? C.gold : C.surface2,
-                         transition: 'background-color 0.25s ease' }}>
-                <span className="absolute rounded-full" style={{ top: 3, left: 3, width: 20, height: 20,
-                  backgroundColor: trackingOn ? C.bg : C.text,
-                  transform: trackingOn ? 'translateX(18px)' : 'translateX(0)',
-                  transition: 'transform 0.25s cubic-bezier(0.22, 1, 0.36, 1)',
-                  boxShadow: '0 1px 3px rgba(0,0,0,0.3)' }} />
-              </button>
-            </div>
-            {trackingOn && (
-              <div className="mt-3">
-                <PlayerTrackingEditor src={videoPreviewUrl} points={trackingPoints} onChange={setTrackingPoints}
-                  color={trackingColor} onColorChange={setTrackingColor}
-                  shape={trackingShape} onShapeChange={setTrackingShape}
-                  sizeScale={trackingSize} onSizeChange={setTrackingSize} />
-              </div>
-            )}
-          </div>
-        )}
-
-        </BlocPublication>
-
-        <BlocPublication titre="L'essentiel" resume="Les trois champs obligatoires.">
-        {/* Titre */}
-        <div>
-          <LibelleChamp icon={Edit3} obligatoire>Titre</LibelleChamp>
-          <input type="text" value={title} onChange={(e) => setTitle(e.target.value)}
-            placeholder="Ex : Mes 5 meilleurs buts saison 2025" required maxLength={80}
-            className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-        </div>
-
-        {/* Sport */}
-        <div>
-          <LibelleChamp icon={Trophy} obligatoire>Sport</LibelleChamp>
-          <select value={sport} onChange={(e) => setSport(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
-            {SPORTS.map(s => (
-              <option key={s.id} value={s.id}>{s.icon} {s.label}</option>
+      <form onSubmit={handlePublish} className="px-5 max-w-lg mx-auto flex flex-col" style={{ minHeight: 'calc(100% - 8px)' }}>
+        <div className="flex items-center justify-between h-11 mb-4">
+          <ol className="flex gap-1.5" aria-label={`Étape ${numero} sur 3`}>
+            {[1, 2, 3].map(n => (
+              <li key={n} className="h-1.5 rounded-full" style={{ width: n === numero ? 34 : 14, backgroundColor: n <= numero ? C.gold : C.surface2, transition: 'width .3s ease' }} />
             ))}
-          </select>
+          </ol>
+          {videoFile && !loading && (
+            <button type="button" onClick={etape === 3 ? () => setEtape(2) : clearUpload}
+              className="h-11 px-2 -mr-2 text-sm font-semibold" style={{ color: C.textDim }}>
+              {etape === 3 ? 'Retour' : 'Changer de vidéo'}
+            </button>
+          )}
         </div>
 
-        {/* Type de vidéo : Match / Entraînement */}
-        <div>
-          <LibelleChamp icon={Video} obligatoire>Type de vidéo</LibelleChamp>
-          <div className="grid grid-cols-2 gap-2">
-            {[
-              { id: 'match',    label: 'Match',    Icon: Trophy, desc: 'Compétition officielle' },
-              { id: 'training', label: 'Entraînement', Icon: Dumbbell, desc: 'Entraînement / divertissement' },
-            ].map(opt => {
-              const active = videoType === opt.id;
-              return (
-                <button key={opt.id} type="button" onClick={() => setVideoType(opt.id)}
-                  className="px-3 py-3 rounded-xl text-left transition-colors"
-                  style={{
-                    backgroundColor: active ? C.surface2 : C.surface,
-                    color: C.text,
-                    border: `1px solid ${active ? C.text : C.border}`,
-                  }}>
-                  <div className="flex items-center gap-2">
-                    <opt.Icon size={16} strokeWidth={2.4} />
-                    <span className="text-sm font-bold">{opt.label}</span>
-                  </div>
-                  <div className="text-[10px] mt-0.5" style={{ color: C.textMute }}>{opt.desc}</div>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        </BlocPublication>
-
-        {/* Tout ce qui suit est facultatif : le bloc reste fermé par défaut,
-            mais c'est là que se trouve ce qui fait la différence pour un
-            recruteur — contre qui, quand, à quel niveau. */}
-        <BlocPublication titre="Le contexte" repliable defautOuvert={false}
-          resume="Facultatif — c'est pourtant ce que regardent les recruteurs.">
-        {/* Poste — proposé selon le sport choisi */}
-        <ChampSelect
-          label="Poste" icon={Target} optionnel
-          value={posteChoisi}
-          onChange={setPositionId}
-          options={postesDuSport}
-          placeholder={postesDuSport.length ? 'Choisir un poste' : 'Aucun poste pour ce sport'}
-          disabled={!postesDuSport.length} />
-
-        {/* Description */}
-        <div>
-          <LibelleChamp icon={FileText} optionnel>Description</LibelleChamp>
-          <textarea value={description} onChange={(e) => setDescription(e.target.value)}
-            placeholder="Quelques mots sur cette vidéo..." rows={3} maxLength={300}
-            className="w-full px-4 py-3 rounded-xl text-sm outline-none resize-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-          <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>
-            {description.length}/300
-          </div>
-        </div>
-
-        {/* Championnat */}
-        <div>
-          <LibelleChamp icon={Trophy} optionnel>Championnat</LibelleChamp>
-          <input type="text" value={championship} onChange={(e) => setChampionship(e.target.value)}
-            placeholder="Ex : National 2, Championnat de France, Ligue 1…" maxLength={80}
-            className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-        </div>
-
-        {/* Catégorie d'âge */}
-        <ChampSelect
-          label="Catégorie d'âge" icon={Cake} optionnel
-          value={ageCategoryId}
-          onChange={setAgeCategoryId}
-          options={refs.categoriesAge}
-          placeholder="Choisir une catégorie" />
-
-        {/* Saison */}
-        <ChampSelect
-          label="Saison" icon={Calendar} optionnel
-          value={seasonId}
-          onChange={setSeasonId}
-          options={refs.saisons}
-          placeholder="Choisir une saison" />
-
-        {/* Date du match */}
-        <div>
-          <LibelleChamp icon={CalendarDays} optionnel>Date du match</LibelleChamp>
-          <input type="date" value={matchDate} max={new Date().toISOString().slice(0, 10)}
-            onChange={(e) => setMatchDate(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-        </div>
-
-        {/* Niveau de l'adversaire — ce qui donne sa valeur à la performance */}
-        <div>
-          <ChampSelect
-            label="Niveau de l'adversaire" icon={Swords} optionnel
-            value={opponentLevelId}
-            onChange={setOpponentLevelId}
-            options={refs.niveauxCompetition}
-            placeholder="Choisir un niveau" />
-          <div className="text-[10px] mt-1" style={{ color: C.textMute }}>
-            Un but contre une équipe nationale ne vaut pas un but contre une équipe de district :
-            ce champ permet aux recruteurs de faire la différence.
-          </div>
-        </div>
-
-        {/* Numéro de maillot — seulement pour les sports qui en portent */}
-        {refs.sportsAvecMaillot.has(sport) && (
-          <div>
-            <LibelleChamp icon={Shirt} optionnel>Numéro de maillot</LibelleChamp>
-            <input type="number" inputMode="numeric" min={0} max={99}
-              value={jerseyNumber}
-              onChange={(e) => {
-                const v = e.target.value;
-                if (v === '') return setJerseyNumber('');
-                const n = Number(v);
-                if (Number.isInteger(n) && n >= 0 && n <= 99) setJerseyNumber(v);
-              }}
-              placeholder="Ex : 10"
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <div className="text-[10px] mt-1" style={{ color: C.textMute }}>
-              Aide le recruteur à te repérer dans la vidéo.
-            </div>
+        {numero === 1 && (
+          <div className="flex-1 flex flex-col">
+            <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>Ta meilleure action</h1>
+            <p className="text-base mt-3" style={{ color: C.textDim }}>
+              30 secondes au plus.
+              {restantes != null && !quotaEpuise && ` Encore ${restantes} publication${restantes > 1 ? 's' : ''} aujourd'hui.`}
+              {quotaEpuise && " Tu as publié tes vidéos du jour : reviens demain."}
+            </p>
+            <div className="flex-1 flex items-center justify-center py-12"><Halo size={150} vivant /></div>
+            <button type="button" disabled={quotaEpuise} onClick={() => captureInputRef.current?.click()}
+              className="gold-tap w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2.5"
+              style={{ backgroundColor: C.text, color: C.bg, opacity: quotaEpuise ? 0.4 : 1 }}>
+              <Camera size={19} strokeWidth={2.2} /> Filmer
+            </button>
+            <button type="button" disabled={quotaEpuise} onClick={() => fileInputRef.current?.click()}
+              className="gold-tap w-full h-14 mt-2.5 rounded-full text-base font-bold"
+              style={{ backgroundColor: C.surface, color: C.text, opacity: quotaEpuise ? 0.4 : 1 }}>
+              Choisir dans mes vidéos
+            </button>
           </div>
         )}
 
-        {/* Niveau de la vidéo */}
-        <div>
-          <LibelleChamp icon={Medal} optionnel>Niveau de la vidéo</LibelleChamp>
-          <div className="grid grid-cols-2 gap-2">
-            {[
-              { id: 'amateur', label: 'Amateur' },
-              { id: 'semi_pro', label: 'Semi-pro' },
-              { id: 'pro', label: 'Pro' },
-              { id: 'entrainement', label: 'Entraînement' },
-            ].map(opt => {
-              const active = videoLevel === opt.id;
-              return (
-                <button key={opt.id} type="button"
-                  onClick={() => setVideoLevel(active ? '' : opt.id)}
-                  className="py-2.5 rounded-xl text-xs font-semibold"
-                  style={{
-                    backgroundColor: active ? C.goldSoft : C.surface,
-                    color: active ? C.gold : C.text,
-                    border: `1px solid ${active ? C.gold : C.border}`,
-                  }}>
-                  {opt.label}
-                </button>
-              );
-            })}
+        {numero === 2 && (
+          <div className="flex-1 flex flex-col">
+            <h1 className="text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>
+              {trackingPoints.length ? 'On ne voit que toi' : 'C\'est lequel, toi\u00a0?'}
+            </h1>
+            <PlayerTrackingEditor src={videoPreviewUrl} points={trackingPoints} onChange={setTrackingPoints} />
+            <button type="button" onClick={() => setEtape(3)}
+              className="gold-tap w-full h-14 mt-auto rounded-full text-base font-bold"
+              style={trackingPoints.length ? { backgroundColor: C.text, color: C.bg } : { backgroundColor: C.surface, color: C.text }}>
+              {trackingPoints.length ? 'Continuer' : 'Continuer sans halo'}
+            </button>
           </div>
-        </div>
+        )}
 
-        {/* Localisation (pré-remplie depuis le profil) */}
-        <div>
-          <LibelleChamp icon={PinIcon}>
-            Localisation
-            <span className="text-[10px] font-normal ml-1.5" style={{ color: C.textMute }}>
-              pré-remplie depuis tes paramètres
-            </span>
-          </LibelleChamp>
-          <div className="grid grid-cols-3 gap-2">
-            <div>
-              <label className="text-[10px] mb-1 block" style={{ color: C.textMute }}>Pays</label>
-              <input type="text" value={country} onChange={(e) => setCountry(e.target.value)}
-                placeholder="France" maxLength={60}
-                className="w-full px-3 py-2.5 rounded-lg text-xs outline-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+        {numero === 3 && (
+          <div className="flex-1 flex flex-col gap-5">
+            <div className="flex items-center gap-4">
+              {thumbDataUrl && <img src={thumbDataUrl} alt="" className="w-16 h-20 rounded-xl object-cover flex-shrink-0" />}
+              <div className="min-w-0">
+                <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>Raconte</h1>
+                <p className="text-sm mt-2" style={{ color: C.textDim }}>
+                  {videoDuration ? `${Math.round(videoDuration)} s` : ''}
+                  {trackingPoints.length ? ' · halo activé' : ' · sans halo'}
+                  {lourde ? ` · préparation ${Math.round((compression.progression || 0) * 100)} %`
+                    : compression?.resultat ? ` · allégée à ${(compression.resultat.size / 1048576).toFixed(1).replace('.', ',')} Mo` : ''}
+                </p>
+              </div>
             </div>
-            <div>
-              <label className="text-[10px] mb-1 block" style={{ color: C.textMute }}>Région</label>
-              <input type="text" value={region} onChange={(e) => setRegion(e.target.value)}
-                placeholder="Île-de-France" maxLength={60}
-                className="w-full px-3 py-2.5 rounded-lg text-xs outline-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+
+            <label className="block">
+              <LibelleChamp>Titre</LibelleChamp>
+              <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} required maxLength={80}
+                placeholder="But du gauche en demi-finale" className={classeChamp} style={champ} />
+            </label>
+
+            <div className="flex gap-2" role="group" aria-label="Type de vidéo">
+              {[{ id: 'match', label: 'Match' }, { id: 'training', label: 'Entraînement' }].map(o => (
+                <button key={o.id} type="button" aria-pressed={videoType === o.id} onClick={() => setVideoType(o.id)}
+                  className="h-12 flex-1 rounded-full text-[15px] font-semibold" style={styleChoix(videoType === o.id)}>{o.label}</button>
+              ))}
             </div>
-            <div>
-              <label className="text-[10px] mb-1 block" style={{ color: C.textMute }}>Ville</label>
-              <input type="text" value={city} onChange={(e) => setCity(e.target.value)}
-                placeholder="Paris" maxLength={60}
-                className="w-full px-3 py-2.5 rounded-lg text-xs outline-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            </div>
+
+            <label className="block">
+              <LibelleChamp>Sport</LibelleChamp>
+              <select value={sport} onChange={(e) => setSport(e.target.value)} className={classeChamp} style={champ}>
+                {SPORTS.map(x => <option key={x.id} value={x.id}>{x.label}</option>)}
+              </select>
+            </label>
+
+            <BlocPublication titre="Ajouter des détails" resume="Poste, adversaire, date : ce que regarde un recruteur.">
+              {postesDuSport.length > 0 && (
+                <ChampSelect label="Poste" value={posteChoisi} onChange={setPositionId} options={postesDuSport} placeholder="Choisir un poste" />
+              )}
+              <ChampSelect label="Niveau de l'adversaire" value={opponentLevelId} onChange={setOpponentLevelId}
+                options={refs.niveauxCompetition} placeholder="Choisir un niveau" />
+              <label className="block">
+                <LibelleChamp>Date du match</LibelleChamp>
+                <input type="date" value={matchDate} max={new Date().toISOString().slice(0, 10)}
+                  onChange={(e) => setMatchDate(e.target.value)} className={classeChamp} style={{ ...champ, backgroundColor: C.surface2 }} />
+              </label>
+              <label className="block">
+                <LibelleChamp>Quelques mots</LibelleChamp>
+                <textarea value={description} onChange={(e) => setDescription(e.target.value)} rows={3} maxLength={300}
+                  className="w-full px-4 py-3 rounded-xl text-base outline-none resize-none" style={{ ...champ, backgroundColor: C.surface2 }} />
+              </label>
+            </BlocPublication>
+
+            <button type="submit" disabled={loading || quotaEpuise}
+              className="gold-tap w-full h-14 mt-auto rounded-full text-base font-bold flex items-center justify-center gap-2"
+              style={{ backgroundColor: C.gold, color: C.bg, opacity: (loading || quotaEpuise) ? 0.6 : 1 }}>
+              {loading && <Loader2 size={18} className="animate-spin" />}{libelleEnvoi}
+            </button>
           </div>
-        </div>
+        )}
 
-        </BlocPublication>
-
-        {/* Erreur */}
         {error && (
-          <div className="px-4 py-3 rounded-xl text-sm"
-            style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
-            {error}
-          </div>
+          <p role="alert" className="mt-4 px-4 py-3 rounded-xl text-sm" style={{ backgroundColor: 'rgba(255,90,95,0.14)', color: '#FFB3B5' }}>{error}</p>
         )}
-
-        {/* Bouton Publier */}
-        <button type="submit" disabled={loading || quotaEpuise}
-          className="w-full py-4 rounded-xl text-sm font-extrabold mt-6 flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: (loading || quotaEpuise) ? 0.5 : 1 }}>
-          {loading ? <Loader2 size={18} className="animate-spin" /> : <Plus size={18} />}
-          {loading
-            ? (uploadProgress > 0 && uploadProgress < 100
-                ? `Envoi ${uploadProgress} %…`
-                : compression?.etat === 'en_cours' && videoFile?.size > 10 * 1024 * 1024
-                  ? `Allègement ${Math.round((compression.progression || 0) * 100)} %…`
-                  : 'Publication…')
-            : quotaEpuise ? 'Reviens demain' : 'Publier ma vidéo'}
-        </button>
       </form>
     </div>
   );
@@ -3382,7 +2569,7 @@ function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, 
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
-            <Bell size={16} style={{ color: C.gold }} />
+            <Bell size={16} style={{ color: C.textDim }} />
             <div className="text-base font-extrabold" style={{ color: C.text }}>Notifications</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
@@ -3408,7 +2595,7 @@ function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, 
                   <div key={n.id} className="px-4 py-3 flex items-start gap-3"
                     style={{
                       borderBottom: `1px solid ${C.border}`,
-                      backgroundColor: n.read ? 'transparent' : 'rgba(255,184,0,0.04)',
+                      backgroundColor: n.read ? 'transparent' : 'rgba(255,219,122,0.04)',
                     }}>
                     <button onClick={() => n.actor && onSelectProfile?.(n.actor)} className="flex-shrink-0">
                       <Avatar profile={n.actor} size={40} ringColor={n.read ? C.border : C.red} ringWidth={1.5} />
@@ -3420,7 +2607,7 @@ function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, 
                           {n.body}
                         </p>
                       </div>
-                      <div className="text-[10px] mt-1.5" style={{ color: C.textMute }}>
+                      <div className="text-[11px] mt-1.5" style={{ color: C.textMute }}>
                         {timeAgo(n.created_at)}
                       </div>
                     </div>
@@ -3440,1054 +2627,82 @@ function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, 
   );
 }
 
-// ═══ PROFILE CARD (carte d'un utilisateur Supabase) ═══════════════
+// Un résultat de recherche : une ligne par personne. Le nom, puis de quoi
+// la situer. Avant : une grille de grands carrés dont l'essentiel de la
+// surface montrait une initiale.
 function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) {
-  const sport = SPORTS.find(s => s.id === profile.sport);
-  const isShortlisted = !!shortlistStatus;
-  const STATUS_LABELS = {
-    en_attente: 'En attente', essai_en_cours: 'Essai', essai_termine: 'Terminé', signe: 'Signé',
-  };
+  const garde = !!shortlistStatus;
+  const age = profile.hide_age ? null : (computeAge(profile.birthdate) ?? profile.age);
+  const l1 = profile.is_recruiter ? ['Recruteur', profile.organization]
+    : [posteLisible(profile), age ? `${age} ans` : null];
+  const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club, lieuCourt(profile)?.split(',')[0]];
+  const ligne = (parts) => parts.filter(Boolean).join(' · ');
   return (
-    <div onClick={onSelect}
-      className="rounded-xl overflow-hidden flex flex-col fade-in cursor-pointer"
-      style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-      <div className="relative flex items-center justify-center"
-        style={{ aspectRatio: '1', backgroundColor: C.surface2 }}>
-        <Avatar profile={profile} size={80} ringColor={C.ring} />
-
-        {profile.is_recruiter && (
-          <div className="absolute top-2 left-2 px-2 py-1 rounded-full text-[10px] font-semibold flex items-center gap-1"
-            style={{ backgroundColor: 'rgba(8,15,32,0.85)', color: C.text, backdropFilter: 'blur(8px)' }}>
-            <Briefcase size={10} strokeWidth={2.4} />
-            Recruteur
-          </div>
-        )}
-
-        {onToggleShortlist && (
-          <button onClick={(e) => { e.stopPropagation(); onToggleShortlist(); }}
-            aria-label={isShortlisted ? 'Retirer de la shortlist' : 'Ajouter à la shortlist'}
-            className="absolute top-2 right-2 px-2 h-8 rounded-full flex items-center gap-1"
-            style={{
-              backgroundColor: isShortlisted ? C.text : 'rgba(8,15,32,0.7)',
-              border: `1px solid ${isShortlisted ? C.text : 'rgba(255,255,255,0.2)'}`,
-              backdropFilter: 'blur(10px)',
-              color: isShortlisted ? C.bg : '#fff',
-            }}>
-            <Star size={12} fill={isShortlisted ? C.bg : 'transparent'} strokeWidth={2.4} />
-            {isShortlisted && (
-              <span className="text-[9px] font-bold">{STATUS_LABELS[shortlistStatus]}</span>
-            )}
-          </button>
-        )}
-      </div>
-
-      <div className="p-2.5 flex flex-col gap-1">
-        <div className="flex items-center gap-1">
-          <span className="text-sm font-bold truncate" style={{ color: C.text }}>
-            {profile.full_name || 'Utilisateur'}
+    <li className="flex items-center gap-1 fade-in">
+      <button onClick={onSelect} className="flex-1 min-w-0 flex items-center gap-3.5 py-3 text-left active:opacity-70">
+        <Avatar profile={profile} size={58} />
+        <span className="min-w-0">
+          <span className="flex items-center gap-1.5">
+            <span className="etendu text-[16px] font-bold truncate" style={{ color: C.text }}>{profile.full_name || 'Utilisateur'}</span>
+            {profile.verified && <BadgeCheck size={15} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
           </span>
-          {profile.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-        </div>
-        <span className="text-[10px] truncate" style={{ color: C.textDim }}>
-          {sport?.icon || '🏆'} {sport?.label || 'Sport'}
-          {profile.position && ` · ${profile.position}`}
+          <span className="block text-sm truncate mt-0.5" style={{ color: C.text }}>{ligne(l1)}</span>
+          <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{ligne(l2)}</span>
         </span>
-        <span className="text-[10px] truncate" style={{ color: C.textDim }}>
-          {profile.is_recruiter
-            ? (profile.organization || '—')
-            : (profile.club || ((computeAge(profile.birthdate) ?? profile.age) ? `${computeAge(profile.birthdate) ?? profile.age} ans` : '—'))}
-        </span>
-        {profile.level && (
-          <div className="mt-1">
-            <LevelChip level={profile.level} />
-          </div>
-        )}
-        {(profile.city || profile.country) && (
-          <span className="text-[9px] truncate" style={{ color: C.textMute }}>
-            <PinIcon size={9} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{[profile.city, profile.country].filter(Boolean).join(', ')}
-          </span>
-        )}
-      </div>
-    </div>
+      </button>
+      {onToggleShortlist && (
+        <button onClick={onToggleShortlist} aria-label={garde ? 'Retirer de ma sélection' : 'Ajouter à ma sélection'}
+          aria-pressed={garde} className="w-11 h-11 flex items-center justify-center flex-shrink-0 active:opacity-70">
+          <Bookmark size={21} strokeWidth={1.9} fill={garde ? C.text : 'transparent'} style={{ color: garde ? C.text : C.textDim }} />
+        </button>
+      )}
+    </li>
   );
 }
 
 
-// ═══ CHATBOT — Recherche intelligente 100% locale ══════════════════
-// Parse la question en mots-clés et score chaque profil en croisant :
-// - filtres structurés (sport, âge, niveau, ville, pays)
-// - texte libre dans bio, titres/descriptions vidéos, légendes signed_posts
-
-const LEVEL_KW_LIST = [
-  { id: 'amateur', terms: ['amateur', 'loisir'] },
-  { id: 'young_pro', terms: ['young pro', 'espoir', 'jeune pro'] },
-  { id: 'senior_amateur', terms: ['senior amateur'] },
-  { id: 'senior_semi_pro', terms: ['semi pro', 'semipro', 'semi-pro'] },
-  { id: 'senior_pro', terms: ['pro', 'professionnel', 'elite'] },
-  { id: 'no_club', terms: ['sans club', 'libre', 'free agent'] },
+// ═══ RECHERCHE ═════════════════════════════════════════════════════
+// Un seul champ : on y écrit un nom, ou qui l'on cherche, comme on le
+// dirait (« un attaquant de moins de 18 ans à Bordeaux »). La phrase est
+// comprise sur le téléphone (src/comprendreRecherche.js), affichée telle
+// que comprise, puis envoyée au serveur sous forme de critères.
+const EXEMPLES_RECHERCHE = [
+  'Un attaquant de moins de 18 ans',
+  'Une gardienne à Rennes',
+  'Un meneur de basket',
 ];
-
-// Plus de listes hardcodées : on extrait dynamiquement depuis les profils existants.
-// Comme ça toute nouvelle ville/pays qu'un utilisateur renseigne devient automatiquement reconnu.
-
-const STOP_WORDS = new Set([
-  'le', 'la', 'les', 'un', 'une', 'des', 'du', 'de', 'au', 'aux',
-  'et', 'ou', 'pour', 'avec', 'sans', 'qui', 'que', 'dans', 'sur',
-  'cherche', 'trouve', 'aimerais', 'voudrais', 'mon', 'ton', 'son',
-  'ans', 'an', 'sport', 'joueur', 'joueuse', 'athlete', 'recruteur',
-]);
-
-// Extrait les valeurs uniques d'un champ depuis une liste de profils
-function uniqueValues(profiles, field) {
-  const set = new Set();
-  for (let i = 0; i < profiles.length; i++) {
-    const v = profiles[i][field];
-    if (v && typeof v === 'string' && v.trim()) {
-      set.add(v.trim());
-    }
-  }
-  return Array.from(set);
-}
-
-function parseSmartQuery(text, vocab) {
-  // vocab = { countries, regions, cities, nationalities } extraits dynamiquement
-  const raw = (text || '').trim();
-  const q = stripAccents(raw.toLowerCase());
-  const filters = {
-    sport: null, country: '', region: '', city: '', nationality: '',
-    ageMin: 14, ageMax: 35, levels: [],
-  };
-  const matched = [];
-  let working = ' ' + q + ' ';
-
-  const sportEntries = Object.entries(SPORT_KEYWORDS);
-  for (let i = 0; i < sportEntries.length; i++) {
-    const sportLabel = sportEntries[i][0];
-    const kws = sportEntries[i][1];
-    if (kws.some(k => q.indexOf(k) >= 0)) {
-      const sportObj = SPORTS.find(s => s.label === sportLabel);
-      if (sportObj) {
-        filters.sport = sportObj.id;
-        matched.push('Sport : ' + sportLabel);
-        kws.forEach(k => { working = working.split(k).join(' '); });
-      }
-      break;
-    }
-  }
-  for (let i = 0; i < LEVEL_KW_LIST.length; i++) {
-    const lv = LEVEL_KW_LIST[i];
-    if (lv.terms.some(t => q.indexOf(t) >= 0)) {
-      filters.levels.push(lv.id);
-      matched.push('Niveau : ' + lv.id);
-      lv.terms.forEach(t => { working = working.split(t).join(' '); });
-    }
-  }
-  // Catégorie U18, U21 — = "moins de N ans"
-  const uMatch = q.match(/\bu\s*(\d{1,2})\b/);
-  if (uMatch) {
-    const cap = Number(uMatch[1]);
-    filters.ageMin = 10;
-    filters.ageMax = cap;
-    matched.push('Moins de ' + cap + ' ans');
-    working = working.split(uMatch[0]).join(' ');
-  }
-  // "moins de N ans"
-  const lessMatch = q.match(/moins\s+de\s+(\d{1,2})\s*ans?/);
-  if (!uMatch && lessMatch) {
-    filters.ageMin = 10;
-    filters.ageMax = Number(lessMatch[1]);
-    matched.push('Moins de ' + lessMatch[1] + ' ans');
-    working = working.split(lessMatch[0]).join(' ');
-  }
-  // "plus de N ans"
-  const moreMatch = q.match(/plus\s+de\s+(\d{1,2})\s*ans?/);
-  if (moreMatch) {
-    filters.ageMin = Number(moreMatch[1]);
-    filters.ageMax = 100;
-    matched.push('Plus de ' + moreMatch[1] + ' ans');
-    working = working.split(moreMatch[0]).join(' ');
-  }
-  // "N-M ans"
-  const rangeMatch = q.match(/(\d{2})\s*[-a]\s*(\d{2})\s*ans?/);
-  if (rangeMatch) {
-    filters.ageMin = Number(rangeMatch[1]);
-    filters.ageMax = Number(rangeMatch[2]);
-    matched.push('Âge ' + filters.ageMin + '-' + filters.ageMax + ' ans');
-    working = working.split(rangeMatch[0]).join(' ');
-  }
-
-  // Pays / régions / villes / nationalités : dictionnaires DYNAMIQUES depuis les profils en DB.
-  // Plus la longue valeur en premier (pour éviter "Aix" qui match dans "Aix-en-Provence").
-  const matchDynamic = (list, label, key) => {
-    if (filters[key]) return; // déjà trouvé
-    const sorted = [...list].sort((a, b) => b.length - a.length);
-    for (let i = 0; i < sorted.length; i++) {
-      const val = sorted[i];
-      const valNorm = stripAccents(val.toLowerCase());
-      if (valNorm.length >= 3 && q.indexOf(valNorm) >= 0) {
-        filters[key] = val;
-        matched.push(label + ' : ' + val);
-        working = working.split(valNorm).join(' ');
-        return;
-      }
-    }
-  };
-  matchDynamic(vocab.cities, 'Ville', 'city');
-  matchDynamic(vocab.regions, 'Région', 'region');
-  matchDynamic(vocab.countries, 'Pays', 'country');
-  matchDynamic(vocab.nationalities, 'Nationalité', 'nationality');
-
-  // Mots-clés résiduels pour text search. On garde les mots ≥ 3 lettres ET les
-  // codes courts de championnat/division (R2, N3, D1, K1…) souvent présents dans
-  // les titres/descriptions, qui seraient sinon perdus.
-  const keywords = working
-    .split(/[^a-z0-9]+/i)
-    .map(w => w.trim())
-    .filter(w => (w.length >= 3 || /^[a-z]\d{1,2}$/.test(w)) && !STOP_WORDS.has(w));
-
-  // Synonymes de poste / attributs → on injecte les termes canoniques dans les
-  // mots-clés (cherchés ensuite dans position/bio/titres) et on les affiche.
-  const kwSet = new Set(keywords);
-  for (const grp of POSITION_SYNONYMS) {
-    if (grp.syn.some(t => q.indexOf(t) >= 0)) {
-      grp.canon.forEach(c => kwSet.add(c));
-      const tag = 'Poste : ' + grp.label;
-      if (!matched.includes(tag)) matched.push(tag);
-    }
-  }
-  for (const grp of ATTR_SYNONYMS) {
-    if (grp.syn.some(t => q.indexOf(t) >= 0)) {
-      grp.canon.forEach(c => kwSet.add(c));
-      const tag = 'Profil : ' + grp.label;
-      if (!matched.includes(tag)) matched.push(tag);
-    }
-  }
-
-  return { filters, matched, keywords: Array.from(kwSet) };
-}
-
-function scoreProfile(profile, profileVideos, profileSignedPosts, filters, keywords) {
-  let score = 0;
-  if (filters.sport && profile.sport === filters.sport) score += 5;
-  if (filters.levels.length > 0 && filters.levels.indexOf(profile.level) >= 0) score += 4;
-  if (profile.age != null && profile.age >= filters.ageMin && profile.age <= filters.ageMax) score += 2;
-  if (filters.country) {
-    const pc = stripAccents((profile.country || '').toLowerCase());
-    if (pc.indexOf(stripAccents(filters.country.toLowerCase())) >= 0) score += 3;
-  }
-  if (filters.city) {
-    const pc = stripAccents((profile.city || '').toLowerCase());
-    if (pc.indexOf(stripAccents(filters.city.toLowerCase())) >= 0) score += 3;
-  }
-  const texts = [];
-  texts.push(profile.full_name || '');
-  texts.push(profile.bio || '');
-  texts.push(profile.position || '');
-  texts.push(profile.organization || '');
-  texts.push(profile.club || '');
-  for (let i = 0; i < profileVideos.length; i++) {
-    texts.push((profileVideos[i].title || '') + ' ' + (profileVideos[i].description || ''));
-  }
-  for (let i = 0; i < profileSignedPosts.length; i++) {
-    texts.push(profileSignedPosts[i].caption || '');
-  }
-  const haystack = stripAccents(texts.join(' ').toLowerCase());
-  for (let i = 0; i < keywords.length; i++) {
-    if (haystack.indexOf(keywords[i]) >= 0) score += 2;
-  }
-  // Bonus de pertinence : un athlète qui a publié des vidéos (donc « scoutable »)
-  // et dont le profil est complet remonte dans les résultats.
-  score += Math.min(profileVideos.length, 3);
-  if (profile.avatar_url) score += 0.5;
-  if (profile.bio) score += 0.5;
-  return score;
-}
-
-// ─── Score une vidéo selon les filtres extraits du chatbot ──────────
-function scoreVideo(video, author, filters, keywords) {
-  let score = 0;
-  if (filters.sport && video.sport === filters.sport) score += 5;
-  if (filters.levels && filters.levels.length > 0 && author?.level && filters.levels.includes(author.level)) score += 3;
-  if (filters.country) {
-    const vc = stripAccents((video.country || '').toLowerCase());
-    if (vc.includes(stripAccents(filters.country.toLowerCase()))) score += 3;
-  }
-  if (filters.city) {
-    const vc = stripAccents((video.city || '').toLowerCase());
-    if (vc.includes(stripAccents(filters.city.toLowerCase()))) score += 3;
-  }
-  if (filters.region) {
-    const vr = stripAccents((video.region || '').toLowerCase());
-    if (vr.includes(stripAccents(filters.region.toLowerCase()))) score += 2;
-  }
-  // Championship & age_category : match flou
-  const haystack = stripAccents([
-    video.title || '', video.description || '',
-    video.championship || '', video.age_category || '',
-    video.sport || '', video.position || '',
-    author?.full_name || '', author?.club || '',
-  ].join(' ').toLowerCase());
-  for (let i = 0; i < keywords.length; i++) {
-    if (haystack.includes(keywords[i])) score += 2;
-  }
-  // Bonus si le mot-clé matche exactement le championnat ou la catégorie d'âge
-  for (let i = 0; i < keywords.length; i++) {
-    const ch = stripAccents((video.championship || '').toLowerCase());
-    const ac = stripAccents((video.age_category || '').toLowerCase());
-    if (ch.includes(keywords[i]) || ac.includes(keywords[i])) score += 3;
-  }
-  return score;
-}
-
-// ─── Capacités chatbot : recherche par nom, résumé, comptage ──────────
-// Trouve des athlètes dont le NOM contient les mots de la requête (ex.
-// « parle-moi de Kylian » → l'athlète nommé Kylian). Ignore les mots de liaison.
-const NAME_STOP = new Set([
-  'parle', 'moi', 'de', 'du', 'des', 'sur', 'le', 'la', 'les', 'qui', 'est',
-  'que', 'resume', 'profil', 'fiche', 'info', 'infos', 'presente', 'presentation',
-  'montre', 'athlete', 'joueur', 'joueuse', 'sportif', 'sportive', 'parlemoi',
-]);
-function findAthletesByName(athletes, query) {
-  const tokens = stripAccents((query || '').toLowerCase())
-    .split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !NAME_STOP.has(w));
-  if (tokens.length === 0) return [];
-  const scored = [];
-  for (const a of athletes) {
-    const name = stripAccents((a.full_name || '').toLowerCase());
-    if (!name) continue;
-    let s = 0;
-    for (const t of tokens) if (name.indexOf(t) >= 0) s += t.length;
-    if (s > 0) scored.push({ a, s });
-  }
-  scored.sort((x, y) => y.s - x.s);
-  return scored.map(x => x.a);
-}
-
-// Fiche-résumé texte d'un athlète (affichée + sa carte cliquable).
-function buildAthleteSummary(a, vids) {
-  const sport = SPORTS.find(s => s.id === a.sport);
-  const lvl = LEVEL_LABELS[a.level];
-  const role = a.role || (a.is_recruiter ? 'recruiter' : 'athlete');
-  const roleLabel = role === 'recruiter' ? '💼 Recruteur' : role === 'observer' ? '👁️ Observateur' : '🏃 Athlète';
-  const lines = [];
-  lines.push('👤 **' + (a.full_name || 'Utilisateur') + '**' + (a.verified ? ' ✅' : '') + (a.is_private ? ' 🔒' : ''));
-  lines.push(roleLabel);
-  const l2 = [];
-  if (sport) l2.push(sport.icon + ' ' + sport.label);
-  if (a.position) l2.push(a.position);
-  if (lvl) l2.push(lvl.icon + ' ' + lvl.label);
-  if (l2.length) lines.push(l2.join(' · '));
-  const l3 = [];
-  if (a.age != null) l3.push('🎂 ' + a.age + ' ans');
-  if (a.gender) l3.push(a.gender === 'F' ? '♀ Féminin' : '♂ Masculin');
-  if (!a.hide_location) {
-    const loc = [a.city, a.region, a.country].filter(Boolean).join(', ');
-    if (loc) l3.push('📍 ' + loc);
-  }
-  if (l3.length) lines.push(l3.join(' · '));
-  if (a.club) lines.push('🏟️ ' + a.club);
-  lines.push('🎬 ' + vids.length + ' vidéo' + (vids.length > 1 ? 's' : '') + ' publiée' + (vids.length > 1 ? 's' : ''));
-  if (a.bio) lines.push('\n« ' + a.bio.trim() + ' »');
-  return lines.join('\n');
-}
-
-// Correspondance STRICTE aux critères structurés (pour le comptage « combien… »).
-function strictMatchProfile(p, filters, gender, keywords, extraText) {
-  if (filters.sport && p.sport !== filters.sport) return false;
-  if (gender && p.gender !== gender) return false;
-  if (filters.levels.length && filters.levels.indexOf(p.level) < 0) return false;
-  // On ne filtre l'âge QUE si une tranche a été explicitement demandée
-  // (sinon la plage par défaut 14-35 exclurait à tort des athlètes plus âgés).
-  const ageSpecified = !(filters.ageMin === 14 && filters.ageMax === 35);
-  if (ageSpecified && p.age != null && (p.age < filters.ageMin || p.age > filters.ageMax)) return false;
-  const locOk = (field, val) => !val || stripAccents((p[field] || '').toLowerCase()).indexOf(stripAccents(val.toLowerCase())) >= 0;
-  if (!locOk('city', filters.city) || !locOk('region', filters.region) || !locOk('country', filters.country)) return false;
-  if (keywords && keywords.length) {
-    // Cherche les mots-clés dans le profil ET dans les titres/descriptions de ses vidéos.
-    const hay = stripAccents([p.position, p.bio, p.full_name, p.club, extraText || ''].filter(Boolean).join(' ').toLowerCase());
-    if (!keywords.some(k => hay.indexOf(k) >= 0)) return false;
-  }
-  return true;
-}
-
-// ─── Base de connaissances Yatsai (le chatbot peut expliquer l'app) ──
-const KB_ENTRIES = [
-  {
-    triggers: ['but', 'sert', 'concept', 'cest quoi', 'c est quoi', 'definition', 'app fait quoi', 'application fait', 'principe'],
-    answer:
-      "Yatsai est le réseau social qui connecte les athlètes et les recruteurs sportifs.\n\n" +
-      "👤 Les athlètes publient leurs vidéos pour se faire remarquer, postulent auprès des recruteurs, et se connectent entre eux.\n\n" +
-      "💼 Les recruteurs (clubs, scouts, coachs) cherchent de nouveaux talents, gèrent une shortlist avec différents statuts (en attente, essai, signé), et peuvent confirmer une signature de façon sécurisée.\n\n" +
-      "L'objectif : démocratiser le recrutement sportif pour que le talent compte plus que les réseaux personnels.",
-  },
-  {
-    triggers: ['publier video', 'publier une video', 'comment publier', 'mettre une video', 'poster une video', 'ajouter une video', 'partager video'],
-    answer: ({ isAthlete } = {}) => isAthlete
-      ? ("Pour publier une vidéo :\n\n" +
-         "1. Tape sur le bouton ➕ doré au centre de la barre du bas\n" +
-         "2. Filme ta vidéo, ou choisis-la sur ton téléphone\n" +
-         "3. Donne un titre, choisis ton sport, ton poste, le type (match ou entraînement) et une description\n" +
-         "4. Tape « Publier ma vidéo »\n\n" +
-         "Ta vidéo apparaîtra immédiatement dans le feed des autres utilisateurs et sur ton profil. Tu peux la supprimer à tout moment depuis ton profil (bouton ⋮ sur la miniature).")
-      : ("La publication de vidéos est réservée aux athlètes. Voici comment ils alimentent le feed que tu peux explorer :\n\n" +
-         "1. Ils tapent sur le bouton ➕ doré au centre de la barre du bas\n" +
-         "2. Ils filment leur vidéo, ou la choisissent sur leur téléphone\n" +
-         "3. Ils renseignent titre, sport, poste, type (match ou entraînement) et description — autant d'infos qui te permettent de les retrouver depuis Recherche."),
-  },
-  {
-    triggers: ['shortlist', 'short-list', 'short list', 'gerer joueurs', 'statut joueurs', 'recruter'],
-    answer: ({ isAthlete } = {}) => isAthlete
-      // Vu côté athlète : on parle des recruteurs à la 3e personne
-      ? ("La shortlist est une fonctionnalité réservée aux recruteurs. Elle leur permet de suivre les athlètes qui les intéressent en 4 catégories :\n\n" +
-         "⏳ En attente d'un essai\n" +
-         "🏃 Essai en cours\n" +
-         "✅ Essai terminé\n" +
-         "🏆 Signés\n\n" +
-         "Les recruteurs t'ajoutent à leur shortlist depuis ton profil (étoile ⭐) ou directement depuis le feed. Tu n'as rien à faire de ton côté — sauf quand un recruteur te passe en « Signé », auquel cas tu reçois une demande de confirmation par message.\n\n" +
-         "⚠️ Tant que tu n'as pas confirmé, l'athlète apparaît côté recruteur avec un badge « En attente ». C'est ce qui protège contre les fausses déclarations.")
-      // Vu côté recruteur : on s'adresse au recruteur directement
-      : ("La shortlist te permet de suivre tes prospects en 4 catégories :\n\n" +
-         "⏳ En attente d'un essai\n" +
-         "🏃 Essai en cours\n" +
-         "✅ Essai terminé\n" +
-         "🏆 Signés\n\n" +
-         "Tu ajoutes un athlète depuis son profil (étoile ⭐) ou directement depuis le feed. Tu changes le statut via le menu ▾ de chaque ligne.\n\n" +
-         "⚠️ Spécial « Signés » : quand tu passes un athlète en signé, il reçoit une demande de confirmation par message. Tant qu'il n'a pas confirmé, il apparaît avec un badge « En attente ». Cela protège des fausses déclarations."),
-  },
-  {
-    triggers: ['candidature', 'postuler', 'envoyer ma candidature', 'contacter recruteur', 'envoyer cv'],
-    answer: ({ isAthlete } = {}) => isAthlete
-      // Athlète : on s'adresse à lui directement
-      ? ("Pour envoyer une candidature :\n\n" +
-         "1. Va dans l'onglet 📨 Messages\n" +
-         "2. Tape sur le gros bouton doré « 📨 Envoyer ma candidature »\n" +
-         "3. Filtre les recruteurs par localisation (pays/région/ville) ou niveau recruté\n" +
-         "4. Sélectionne ceux à contacter\n" +
-         "5. Écris ton message et joins des vidéos avec le bouton « ➕ Ajouter une vidéo »\n" +
-         "6. Tape « Envoyer à N recruteurs »\n\n" +
-         "Chaque recruteur reçoit ta candidature dans sa boîte de messages avec les liens des vidéos jointes. Tu ne peux contacter qu'une seule fois chaque recruteur (anti-spam).")
-      // Recruteur : la candidature est une fonctionnalité athlète, on en parle à la 3e personne
-      : ("La candidature est une fonctionnalité réservée aux athlètes. Concrètement, voici comment ils te contactent :\n\n" +
-         "1. Depuis leur onglet 📨 Messages, ils tapent sur « 📨 Envoyer ma candidature »\n" +
-         "2. Ils filtrent les recruteurs par localisation et niveau recruté (donc tes critères de recrutement comptent)\n" +
-         "3. Ils sélectionnent ceux à contacter, écrivent un message et joignent leurs vidéos\n" +
-         "4. Tu reçois leur candidature dans ta boîte de messages avec les liens des vidéos\n\n" +
-         "Un athlète ne peut te contacter qu'une seule fois (anti-spam)."),
-  },
-  {
-    triggers: ['parametres', 'paramètres', 'reglages', 'compte', 'mot de passe', 'changer mdp', 'supprimer compte'],
-    answer:
-      "Les paramètres (⚙️ en haut à droite de ton profil) :\n\n" +
-      "• Compte — modifier ton email/mot de passe\n" +
-      "• Confidentialité — compte privé, qui peut te contacter, masquer ton âge/localisation, comptes bloqués\n" +
-      "• Notifications — gérer les alertes (likes, commentaires, messages, abonnés)\n" +
-      "• Données — télécharger tes données (RGPD)\n" +
-      "• Zone sensible — se déconnecter ou supprimer définitivement son compte (irréversible)\n\n" +
-      "Tous tes choix sont sauvegardés automatiquement.",
-  },
-  {
-    triggers: ['signaler', 'signalement', 'reporter', 'bloquer', 'abus'],
-    answer:
-      "Pour signaler un contenu :\n\n" +
-      "• Une vidéo : bouton ⋮ en haut à droite de la vidéo dans le feed → \"Signaler\"\n" +
-      "• Un compte : sur son profil, bouton ⋯ en haut à droite → \"Signaler ce profil\"\n\n" +
-      "Choisis un motif (spam, harcèlement, contenu inapproprié, fake, violence) et ajoute des détails si besoin. Notre équipe examine chaque signalement. Un signalement abusif peut entraîner des restrictions sur ton compte.\n\n" +
-      "Pour bloquer quelqu'un : sur son profil, bouton ⋯ → \"Bloquer ce compte\". Il ne pourra plus te suivre ni t'écrire, et vous ne verrez plus vos vidéos, commentaires et messages respectifs. Il n'est pas prévenu. Pour débloquer : Paramètres → Confidentialité → Comptes bloqués.",
-  },
-  {
-    triggers: ['abonnement', 'abonner', 'follow', 'suivre', 'abonne'],
-    answer:
-      "Pour t'abonner à quelqu'un :\n\n" +
-      "1. Ouvre son profil (clic sur son avatar ou son nom)\n" +
-      "2. Tape \"+ Suivre\" (devient \"✓ Suivi\")\n\n" +
-      "Sur n'importe quel profil, tape sur les compteurs \"Abonnés\" ou \"Abonnements\" pour voir la liste complète. Tu peux aussi suivre/désuivre depuis cette liste.",
-  },
-  {
-    triggers: ['championnat', 'niveau de jeu', 'division', 'ligue', 'r1', 'r2', 'r3', 'national 2', 'national 3'],
-    answer:
-      "🏆 **À propos des championnats** :\n\n" +
-      "L'app n'a pas de champ structuré pour le championnat (varie trop selon sport/pays). À toi de l'indiquer toi-même dans :\n" +
-      "• Le **titre** de tes vidéos (ex : « Mes meilleurs buts en R2 — Saison 2026 »)\n" +
-      "• La **description** des vidéos\n" +
-      "• Ta **bio** sur ton profil\n\n" +
-      "💡 **À chaque début de saison (août/septembre)**, pense à mettre à jour ces infos !\n\n" +
-      "Les recruteurs pourront alors te trouver via la recherche (filtre mot-clé) ou via le chatbot en posant des questions comme « Joueurs en N2 » ou « Régional 1 Île-de-France ».",
-  },
-  {
-    triggers: ['notes', 'note', 'observations', 'editeur', 'ecrire sur un joueur'],
-    answer:
-      "📓 **Les Notes** (recruteurs uniquement) sont des documents Word-like pour chaque joueur de ta shortlist :\n\n" +
-      "• **Toolbar complète** : gras, italique, souligné, couleurs, surligneur\n" +
-      "• **Titres** H1/H2/H3, listes à puces et numérotées, citations, tableaux\n" +
-      "• **Insérer** images, sauts de page, encadrés\n" +
-      "• **Menu Fichier** : exporter en HTML, texte, ou PDF (via Imprimer)\n" +
-      "• **Compteur de mots** en bas\n" +
-      "• 🔍 **Recherche** dans le document\n" +
-      "• 🔒 **Privées par défaut** — personne d'autre que toi ne les voit\n" +
-      "• 📤 **Partage** : possibilité de collaborer entre recruteurs (édition à plusieurs sur le même joueur)\n\n" +
-      "Pour y accéder : Shortlist → bouton 📓 sur la ligne d'un athlète.",
-  },
-  {
-    triggers: ['certification', 'certifier', 'certifie', 'badge bleu', 'verifie', 'vérifié'],
-    answer:
-      "✅ **Demande de certification** (recruteurs uniquement) :\n\n" +
-      "Va dans Paramètres ⚙️ → section \"Demander une certification\".\n" +
-      "Une fois certifié, ton profil affichera un badge officiel qui rassure les athlètes (anti-fake recruteur).\n" +
-      "Notre équipe vérifie ton identité et ton organisation avant validation.",
-  },
-];
-
-function findKBAnswer(query, context = {}) {
-  const q = stripAccents((query || '').toLowerCase());
-  for (let i = 0; i < KB_ENTRIES.length; i++) {
-    const entry = KB_ENTRIES[i];
-    for (let j = 0; j < entry.triggers.length; j++) {
-      if (q.indexOf(entry.triggers[j]) >= 0) {
-        // Si entry.answer est une fonction, on l'invoque avec le contexte (rôle)
-        // pour adapter les pronoms selon le lecteur.
-        return typeof entry.answer === 'function' ? entry.answer(context) : entry.answer;
-      }
-    }
-  }
-  return null;
-}
-
-// Garde-fous : refuse les questions sur des données sensibles
-function checkSensitive(query) {
-  const q = stripAccents((query || '').toLowerCase());
-  if (/(message|messages)\s+(prive|priv)/.test(q) || /messages?\s+entre/.test(q) || /conversation\s+entre/.test(q)) {
-    return "🔒 Je n'ai pas accès aux messages privés entre utilisateurs — ils sont protégés par les politiques de sécurité Supabase et ne sortent jamais de votre boîte de réception. Personne d'autre que les deux interlocuteurs ne peut les voir, pas même moi.";
-  }
-  if (/mot\s*de\s*passe|password|mdp/.test(q)) {
-    return "🔒 Je n'ai pas accès aux mots de passe — ils sont stockés sous forme hachée et sécurisée, jamais en clair. Personne (ni l'équipe, ni moi) ne peut les voir. Si tu veux le changer, va dans Paramètres ⚙️ → Changer mon mot de passe.";
-  }
-  if (/code\s*source|source\s*code|comment.*(es|est).*code|ton\s+code/.test(q)) {
-    return "🔒 Je ne dévoile pas le code source de l'application. Pour toute question technique, contacte l'équipe de développement directement.";
-  }
-  if (/(note|notes)\s+(prive|priv|recruteur|du recruteur|des recruteurs)/.test(q) || /lire\s+les?\s+notes/.test(q)) {
-    return "🔒 Les notes des recruteurs sont **strictement privées**. Je n'y ai pas accès et ne les utilise jamais dans mes recherches. Seuls le recruteur propriétaire et les personnes avec qui il a explicitement partagé une note peuvent y accéder.";
-  }
-  if (/que\s+cherche|recherche\s+des?\s+autres|historique.*recherche|ce qu(e|')\s*on\s+cherche|ce\s+qu['e]\s+(ils?|elle)\s+cherche/.test(q)) {
-    return "🔒 Je ne vois jamais ce que les autres utilisateurs recherchent. Chaque session est privée.";
-  }
-  return null;
-}
-
-// Détecte un genre recherché dans la requête ('M' | 'F' | null)
-function detectGender(q) {
-  const s = stripAccents((q || '').toLowerCase());
-  if (/\b(feminin|feminine|femme|femmes|fille|filles|joueuse|joueuses)\b/.test(s)) return 'F';
-  if (/\b(masculin|masculine|homme|hommes|garcon|garcons|joueur|joueurs)\b/.test(s)) return 'M';
-  return null;
-}
-
-// Assistant de recrutement Yatsai — local (sans API), réservé aux recruteurs.
-// Comprend une phrase ("attaquant gaucher U18 à Lyon, niveau national"), en
-// extrait les critères, et renvoie de VRAIS athlètes cliquables + de l'aide.
-function ScoutAIChatbot({ currentUserId, onClose, onSelectProfile, onApplyFilters,
-                          dbShortlist, onAddToShortlist, onPlayVideo }) {
-  const intro = "👋 Je suis ton assistant de recrutement Yatsai.\n\nJe peux :\n🔎 Trouver des **athlètes** (« buteur gaucher U18 à Lyon »)\n🎬 Trouver des **vidéos** (« vidéos de match foot »)\n💡 **Suggérer** des talents pour ta shortlist\n📊 **Compter** (« combien de gardiens à Paris ? »)\n📇 **Résumer** un athlète (« parle-moi de [nom] »)\n❓ Répondre sur l'**app** (« comment marche la shortlist ? »)";
-  const SUGGESTIONS = [
-    'Buteur gaucher U18 à Lyon',
-    'Suggère-moi des talents',
-    'Combien de gardiens à Paris ?',
-    'Comment marche la shortlist ?',
-  ];
-
-  const [messages, setMessages] = useState([{ role: 'assistant', content: intro }]);
-  const [input, setInput] = useState('');
-  const [loading, setLoading] = useState(false);
-  const endRef = useRef(null);
-
-  useEffect(() => { endRef.current && endRef.current.scrollIntoView({ behavior: 'smooth' }); }, [messages, loading]);
-
-  const push = (msg) => setMessages(prev => prev.concat([msg]));
-
-  const send = async (text) => {
-    const q = (text == null ? input : text).trim();
-    if (!q || loading) return;
-    setLoading(true);
-    push({ role: 'user', content: q });
-    setInput('');
-
-    // 1) Garde-fou données sensibles
-    const sensitiveAnswer = checkSensitive(q);
-    if (sensitiveAnswer) { push({ role: 'assistant', content: sensitiveAnswer }); setLoading(false); return; }
-
-    try {
-      // Le chatbot raisonne sur l'ensemble des comptes et des vidéos : son
-      // rapprochement en langage naturel construit son vocabulaire (villes,
-      // régions, nationalités) à partir des valeurs réellement présentes, et
-      // tronquer le jeu lui ferait répondre « personne ne correspond » à tort.
-      // On ne réduit donc pas le nombre de lignes — on réduit ce que chaque
-      // ligne pèse.
-      //
-      // Deux économies sans aucun changement de comportement :
-      //  · la jointure `profiles!videos_user_id_fkey` recopiait l'auteur sur
-      //    CHAQUE vidéo, alors que tous les profils sont déjà chargés juste
-      //    au-dessus. On résout l'auteur localement par un index.
-      //  · `bio` et `banner_url` étaient chargées et jamais lues.
-      const [profilesRes, videosRes, signedRes] = await Promise.all([
-        supabase.from('profiles')
-          .select('id, full_name, role, is_recruiter, gender, age, nationality, sport, position, club, level, country, region, city, verified, avatar_url, level_proof_status, is_private, hide_location')
-          .limit(10000),
-        supabase.from('videos')
-          .select('id, user_id, title, description, sport, position, video_type, thumbnail_url, video_url, created_at')
-          .not('video_url', 'is', null)
-          .limit(10000),
-        supabase.from('signed_posts').select('id, athlete_id, caption').limit(10000),
-      ]);
-      const tousProfils = profilesRes.data || [];
-      const signedPosts = signedRes.data || [];
-      // L'exclusion de soi-même était faite par la requête. Elle se fait
-      // maintenant sur les listes de résultats, pour que l'index des auteurs
-      // reste complet : sans sa propre ligne, une de ses propres vidéos
-      // n'aurait plus d'auteur résolvable.
-      const allProfiles = tousProfils.filter(p => p.id !== currentUserId);
-      const profilsParId = new Map(tousProfils.map(p => [p.id, p]));
-      const videos = (videosRes.data || []).map(v => ({
-        ...v,
-        profiles: profilsParId.get(v.user_id) || null,
-      }));
-      const roleOf = (p) => (p && p.role) ? p.role : (p && p.is_recruiter ? 'recruiter' : 'athlete');
-      // Athlètes « découvrables » pour la recherche/suggestion de recrutement :
-      // on respecte le réglage « compte privé » choisi par chaque utilisateur.
-      const athletes = allProfiles.filter(p => roleOf(p) === 'athlete' && !p.is_private);
-
-      // Vocabulaire (villes / régions / pays / nationalités) construit sur TOUS les comptes.
-      const vocab = {
-        cities: uniqueValues(allProfiles, 'city'),
-        regions: uniqueValues(allProfiles, 'region'),
-        countries: uniqueValues(allProfiles, 'country'),
-        nationalities: uniqueValues(allProfiles, 'nationality'),
-      };
-      const parsed = parseSmartQuery(q, vocab);
-      const { filters, matched, keywords } = parsed;
-      const gender = detectGender(q);
-      if (gender) matched.push('Genre : ' + (gender === 'F' ? 'féminin' : 'masculin'));
-
-      const lq = stripAccents(q.toLowerCase());
-      // Rôle ciblé par la question (par défaut : athlètes, cible du recrutement)
-      const roleWanted = /\b(recruteur|recruteurs|club|clubs|scout|scouts|agent|agents)\b/.test(lq) ? 'recruiter'
-        : /\b(observateur|observateurs|spectateur|spectateurs)\b/.test(lq) ? 'observer' : null;
-      const roleNoun = roleWanted === 'recruiter' ? 'recruteur' : roleWanted === 'observer' ? 'observateur' : 'athlète';
-      // Intention vidéo ?
-      const videoIntent = /\b(video|videos|clip|clips|extrait|extraits|sequence|sequences|replay|images|montre|highlight|highlights)\b/.test(lq);
-      // Type de vidéo demandé
-      const videoType = /\bmatchs?\b/.test(lq) ? 'match'
-        : /\b(entrainement|entrainements|training|entraine)\b/.test(lq) ? 'training' : null;
-      if (videoType) matched.push('Type : ' + (videoType === 'match' ? 'match' : 'entraînement'));
-
-      // Critères STRUCTURÉS (sport, lieu, niveau, âge, genre)
-      const hasStructured = !!filters.sport || !!filters.city || !!filters.region
-        || !!filters.country || filters.levels.length > 0
-        || filters.ageMin !== 14 || filters.ageMax !== 35 || !!gender;
-      const athleteHint = /\b(athlete|joueur|joueuse|attaquant|buteur|defenseur|defenseuse|gardien|gardienne|milieu|ailier|meneur|pivot|arriere|avant|lateral|ailiere|passeur|libero|talent|profil)\b/.test(lq);
-
-      // ─── CAPACITÉ : RÉSUMER UN ATHLÈTE PAR SON NOM ───
-      // « parle-moi de X », « qui est X », « résume le profil de X »
-      const describeIntent = /(parle[- ]?moi|qui est|c'?est qui|presente|resume|fiche de|profil de|info[s]? sur)/.test(lq);
-      if (describeIntent) {
-        const named = findAthletesByName(allProfiles, q);
-        if (named.length > 0) {
-          const a = named[0];
-          const av = videos.filter(v => v.user_id === a.id);
-          const others = named.slice(1, 4);
-          let content = buildAthleteSummary(a, av);
-          if (others.length) content += '\n\n_Autres profils à ce nom : ' + others.map(o => o.full_name).filter(Boolean).join(', ') + '_';
-          push({ role: 'assistant', content, results: [a].concat(others) });
-          setLoading(false);
-          return;
-        }
-        // Aucun nom reconnu → on laisse filer (c'est peut-être une question FAQ).
-      }
-
-      // ─── CAPACITÉ : SUGGÉRER DES PROSPECTS POUR LA SHORTLIST ───
-      // « qui ajouter à ma shortlist ? », « suggère-moi des talents »
-      const suggestIntent = /\b(qui (ajouter|recruter|suivre|signer)|suggere|suggestion|suggestions|recommande|recommandation|conseille|prospects?|pepite|pepites|talents? a suivre|qui suivre)\b/.test(lq);
-      if (suggestIntent) {
-        let pool = athletes.filter(p => !dbShortlist?.has?.(p.id));
-        if (gender) pool = pool.filter(p => p.gender === gender);
-        const scored = pool.map(p => {
-          const pv = videos.filter(v => v.user_id === p.id);
-          const ps = signedPosts.filter(s => s.athlete_id === p.id);
-          let s = scoreProfile(p, pv, ps, filters, keywords);
-          s += Math.min(pv.length, 3) * 2; // du contenu = signal fort de « scoutabilité »
-          return { p, s, n: pv.length };
-        }).filter(x => x.s > 0).sort((a, b) => (b.s - a.s) || (b.n - a.n));
-        const top = scored.slice(0, 6).map(x => x.p);
-        const crit = matched.length ? ' (' + matched.join(' · ') + ')' : '';
-        if (top.length === 0) {
-          push({ role: 'assistant', content: '💡 Aucun nouveau prospect à suggérer' + crit + ' : soit ils sont déjà dans ta shortlist, soit aucun athlète ne correspond pour le moment.' });
-        } else {
-          push({
-            role: 'assistant',
-            content: '💡 Suggestions à ajouter à ta shortlist' + crit + ' — athlètes actifs, pas encore dans ta liste :',
-            results: top,
-            filters: hasStructured ? filters : undefined,
-          });
-        }
-        setLoading(false);
-        return;
-      }
-
-      // ─── CAPACITÉ : COMPTER ───
-      // « combien d'attaquants U18 à Lyon ? », « combien de vidéos foot ? »
-      const countIntent = /\b(combien|nombre de|y a-?t-?il|y a t il)\b/.test(lq);
-      if (countIntent) {
-        if (videoIntent) {
-          const n = videos.filter(v => {
-            if (filters.sport && v.sport !== filters.sport) return false;
-            if (gender && (v.profiles?.gender) !== gender) return false;
-            if (videoType && v.video_type !== videoType) return false;
-            return true;
-          }).length;
-          push({ role: 'assistant', content: '📊 **' + n + '** vidéo' + (n > 1 ? 's' : '') + (matched.length ? ' (' + matched.join(' · ') + ')' : '') + ' sur Yatsai.' });
-          setLoading(false);
-          return;
-        }
-        const base = roleWanted === 'recruiter' ? allProfiles.filter(p => roleOf(p) === 'recruiter' && !p.is_private)
-                   : roleWanted === 'observer' ? allProfiles.filter(p => roleOf(p) === 'observer' && !p.is_private)
-                   : athletes;
-        const pool = base.filter(p => {
-          const extra = videos.filter(v => v.user_id === p.id).map(v => (v.title || '') + ' ' + (v.description || '')).join(' ');
-          return strictMatchProfile(p, filters, gender, keywords, extra);
-        });
-        const n = pool.length;
-        const crit = matched.length ? ' (' + matched.join(' · ') + ')' : '';
-        const preview = pool.map(p => ({ p, n: videos.filter(v => v.user_id === p.id).length }))
-          .sort((a, b) => b.n - a.n).slice(0, 3).map(x => x.p);
-        push({
-          role: 'assistant',
-          content: '📊 **' + n + '** ' + roleNoun + (n > 1 ? 's' : '') + crit + (n > 3 ? '. Les 3 plus actifs :' : (n > 0 ? ' :' : '.')),
-          results: preview,
-          filters: hasStructured ? filters : undefined,
-        });
-        setLoading(false);
-        return;
-      }
-
-      // ─── BRANCHE VIDÉO ───
-      if (videoIntent) {
-        // Mots-clés sans les termes "vidéo" eux-mêmes
-        const vkw = keywords.filter(k => !/^(video|videos|clip|clips|extrait|extraits|sequence|replay|images|montre|highlight|highlights|match|matchs|entrainement|entrainements|training)$/.test(k));
-        const scoredV = [];
-        for (const v of videos) {
-          const author = v.profiles || null;
-          let s = 1 + scoreVideo(v, author, filters, vkw); // base 1 → "vidéos" seul = vidéos récentes
-          if (videoType && v.video_type === videoType) s += 4;
-          if (gender && author?.gender === gender) s += 2;
-          scoredV.push({ video: v, score: s, t: v.created_at || '' });
-        }
-        scoredV.sort((a, b) => (b.score - a.score) || (a.t < b.t ? 1 : -1));
-        const topV = scoredV.slice(0, 8).map(s => s.video);
-        const headV = matched.length > 0 ? '🎬 ' + matched.join(' · ') : '🎬 Vidéos';
-        if (topV.length === 0) {
-          push({ role: 'assistant', content: headV + '\n\nAucune vidéo ne correspond. Essaie d\'élargir tes critères.' });
-        } else {
-          push({
-            role: 'assistant',
-            content: headV + `\n\n${topV.length} vidéo${topV.length > 1 ? 's' : ''} :`,
-            videoResults: topV,
-          });
-        }
-        setLoading(false);
-        return;
-      }
-
-      const isSearch = hasStructured || athleteHint || !!roleWanted;
-
-      // ─── PAS DE RECHERCHE → AIDE (FAQ) ───
-      if (!isSearch) {
-        const kbAnswer = findKBAnswer(q, { isAthlete: false });
-        push({ role: 'assistant', content: kbAnswer
-          || "Je peux t'aider à 3 choses :\n\n🔎 **Athlètes** — « ailier U19 à Paris », « gardienne niveau national »\n🎬 **Vidéos** — « vidéos de match basket », « extraits U17 foot »\n❓ **L'app** — shortlist, signature, messages…" });
-        setLoading(false);
-        return;
-      }
-
-      // ─── BRANCHE RECHERCHE DE COMPTES ───
-      // Par défaut : athlètes (cible du recrutement). Si la question vise
-      // explicitement les recruteurs/observateurs, on cherche dans ce rôle.
-      let pool = roleWanted === 'recruiter' ? allProfiles.filter(p => roleOf(p) === 'recruiter' && !p.is_private)
-               : roleWanted === 'observer' ? allProfiles.filter(p => roleOf(p) === 'observer' && !p.is_private)
-               : athletes;
-      if (gender) pool = pool.filter(p => p.gender === gender);
-
-      const scored = [];
-      for (const p of pool) {
-        const pv = videos.filter(v => v.user_id === p.id);
-        const ps = signedPosts.filter(s => s.athlete_id === p.id);
-        const s = scoreProfile(p, pv, ps, filters, keywords);
-        if (s > 0) scored.push({ profile: p, score: s });
-      }
-      scored.sort((a, b) => b.score - a.score);
-      const top = scored.slice(0, 8).map(s => s.profile);
-
-      const head = matched.length > 0 ? '🔎 ' + matched.join(' · ') : 'Voici les meilleurs résultats';
-      if (top.length === 0) {
-        push({ role: 'assistant', content: head + `\n\nAucun ${roleNoun} ne correspond pour le moment. Essaie d'élargir (retire la ville ou le niveau).` });
-      } else {
-        push({
-          role: 'assistant',
-          content: head + `\n\n${top.length} ${roleNoun}${top.length > 1 ? 's' : ''} trouvé${top.length > 1 ? 's' : ''} :`,
-          results: top,
-          filters,
-        });
-      }
-    } catch (err) {
-      console.error('Chatbot error:', err);
-      push({ role: 'assistant', content: 'Erreur : ' + (err.message || String(err)) });
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  return (
-    <div className="fixed inset-0 z-[88] flex items-end" style={{ backgroundColor: 'rgba(0,0,0,0.6)' }}
-      onClick={onClose}>
-      <div className="w-full rounded-t-2xl flex flex-col"
-        style={{ backgroundColor: C.bg, height: '88dvh', border: '1px solid ' + C.border }}
-        onClick={(e) => e.stopPropagation()}>
-
-        <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: C.goldSoft, border: '1px solid ' + C.borderGold }}>
-              <Bot size={16} style={{ color: C.gold }} />
-            </div>
-            <div>
-              <div className="text-sm font-extrabold" style={{ color: C.text }}>Assistant recrutement</div>
-              <div className="text-[10px]" style={{ color: C.textDim }}>IA locale · 100% privée</div>
-            </div>
-          </div>
-          <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
-            style={{ backgroundColor: C.surface }}>
-            <X size={16} style={{ color: C.text }} />
-          </button>
-        </div>
-
-        <div className="flex-1 overflow-y-auto px-4 py-3 flex flex-col gap-3">
-          {messages.map((m, i) => (
-            <div key={i} className="fade-in">
-              <div className={'flex ' + (m.role === 'user' ? 'justify-end' : 'justify-start')}>
-                <div className="max-w-[88%]">
-                  <div className="px-3.5 py-2 rounded-2xl text-sm leading-relaxed whitespace-pre-wrap"
-                    style={{
-                      backgroundColor: m.role === 'user' ? C.gold : C.surface,
-                      color: m.role === 'user' ? C.bg : C.text,
-                      borderBottomRightRadius: m.role === 'user' ? 4 : undefined,
-                      borderBottomLeftRadius: m.role === 'assistant' ? 4 : undefined,
-                      border: m.role === 'assistant' ? '1px solid ' + C.border : 'none',
-                    }}>
-                    {m.content}
-                  </div>
-                </div>
-              </div>
-
-              {/* Cartes d'athlètes (résultats cliquables) */}
-              {m.results && m.results.length > 0 && (
-                <div className="mt-2 flex flex-col gap-2">
-                  {m.results.map(a => {
-                    const sport = SPORTS.find(s => s.id === a.sport);
-                    const inShortlist = !!dbShortlist?.get?.(a.id);
-                    return (
-                      <div key={a.id} className="rounded-xl p-2.5 flex items-center gap-3"
-                        style={{ backgroundColor: C.surface, border: '1px solid ' + C.border }}>
-                        <button onClick={() => onSelectProfile?.(a)} className="flex items-center gap-3 flex-1 min-w-0 text-left">
-                          <Avatar profile={a} size={42} ringColor={C.ring} />
-                          <div className="flex-1 min-w-0">
-                            <div className="flex items-center gap-1 min-w-0">
-                              <span className="text-sm font-bold truncate" style={{ color: C.text }}>
-                                {a.full_name || 'Athlète'}
-                              </span>
-                              {a.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-                            </div>
-                            <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                              {sport ? `${sport.icon} ${sport.label}` : ''}{a.position ? ` · ${a.position}` : ''}
-                              {(!a.hide_location && a.city) ? ` · 📍 ${a.city}` : ''}
-                            </div>
-                            {isLevelDisplayable(a) && (
-                              <div className="mt-1"><LevelChip level={a.level} /></div>
-                            )}
-                          </div>
-                        </button>
-                        {onAddToShortlist && (
-                          <button onClick={() => onAddToShortlist(a.id)} disabled={inShortlist}
-                            aria-label="Ajouter à la shortlist"
-                            className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-                            style={{
-                              backgroundColor: inShortlist ? C.gold : C.goldSoft,
-                              border: '1px solid ' + C.borderGold,
-                              color: inShortlist ? C.bg : C.gold,
-                            }}>
-                            <Star size={15} fill={inShortlist ? C.bg : 'transparent'} strokeWidth={2.2} />
-                          </button>
-                        )}
-                      </div>
-                    );
-                  })}
-                  {onApplyFilters && m.filters && (
-                    <button onClick={() => onApplyFilters(m.filters)}
-                      className="mt-1 w-full py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2"
-                      style={{ backgroundColor: 'transparent', color: C.gold, border: '1px solid ' + C.borderGold }}>
-                      <SlidersHorizontal size={13} /> Voir tous les résultats dans la recherche
-                    </button>
-                  )}
-                </div>
-              )}
-
-              {/* Vignettes vidéo (résultats cliquables → lecture) */}
-              {m.videoResults && m.videoResults.length > 0 && (
-                <div className="mt-2 grid grid-cols-2 gap-2">
-                  {m.videoResults.map(v => {
-                    const thumb = getVideoThumb(v);
-                    const vsport = SPORTS.find(s => s.id === v.sport);
-                    return (
-                      <button key={v.id} onClick={() => onPlayVideo?.(v)}
-                        className="rounded-xl overflow-hidden text-left"
-                        style={{ backgroundColor: C.surface, border: '1px solid ' + C.border }}>
-                        <div className="relative" style={{ aspectRatio: '16/10', backgroundColor: '#000' }}>
-                          {thumb
-                            ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-cover" />
-                            : <div className="w-full h-full flex items-center justify-center"><Video size={20} style={{ color: C.textMute }} /></div>}
-                          <div className="absolute inset-0 flex items-center justify-center"
-                            style={{ background: 'linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.55) 100%)' }}>
-                            <div className="w-8 h-8 rounded-full flex items-center justify-center"
-                              style={{ backgroundColor: 'rgba(255,184,0,0.92)' }}>
-                              <Play size={13} fill={C.bg} stroke={C.bg} />
-                            </div>
-                          </div>
-                          {v.video_type && (
-                            <div className="absolute top-1.5 left-1.5">
-                              <VideoTypeBadge type={v.video_type} />
-                            </div>
-                          )}
-                        </div>
-                        <div className="p-2">
-                          <div className="text-[11px] font-bold truncate" style={{ color: C.text }}>{v.title || 'Vidéo'}</div>
-                          <div className="text-[10px] truncate" style={{ color: C.textDim }}>
-                            {vsport ? `${vsport.icon} ${vsport.label}` : ''}{v.profiles?.full_name ? ` · ${v.profiles.full_name}` : ''}
-                          </div>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-          ))}
-
-          {/* Suggestions cliquables (uniquement au début) */}
-          {messages.length === 1 && !loading && (
-            <div className="flex flex-wrap gap-2 mt-1">
-              {SUGGESTIONS.map(s => (
-                <button key={s} onClick={() => send(s)}
-                  className="px-3 py-1.5 rounded-full text-xs font-medium"
-                  style={{ backgroundColor: C.surface, color: C.gold, border: '1px solid ' + C.borderGold }}>
-                  {s}
-                </button>
-              ))}
-            </div>
-          )}
-
-          {loading && (
-            <div className="flex justify-start fade-in">
-              <div className="px-3.5 py-2.5 rounded-2xl flex items-center gap-2"
-                style={{ backgroundColor: C.surface, border: '1px solid ' + C.border }}>
-                <Loader2 size={14} className="animate-spin" style={{ color: C.gold }} />
-                <span className="text-xs" style={{ color: C.textDim }}>Analyse…</span>
-              </div>
-            </div>
-          )}
-          <div ref={endRef} />
-        </div>
-
-        <div className="px-3 py-3 flex gap-2" style={{ borderTop: '1px solid ' + C.border }}>
-          <input type="text" value={input} onChange={(e) => setInput(e.target.value)}
-            onKeyDown={(e) => { if (e.key === 'Enter') send(); }}
-            placeholder="Ex : attaquant gaucher U18 à Lyon…" disabled={loading}
-            className="flex-1 px-3.5 py-2.5 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: '1px solid ' + C.border }} />
-          <button onClick={() => send()} disabled={!input.trim() || loading}
-            className="w-11 h-11 rounded-xl flex items-center justify-center"
-            style={{
-              backgroundColor: input.trim() && !loading ? C.gold : 'rgba(255,184,0,0.25)',
-              color: input.trim() && !loading ? C.bg : 'rgba(8,15,32,0.4)',
-            }}>
-            {loading ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} strokeWidth={2.4} />}
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-// ═══ SEARCH (Supabase — tous profils ou athlètes uniquement) ═══════
-// Délais de publication (filtre vidéos) en millisecondes.
-const PERIODES_RECHERCHE = [
-  { id: '24h', label: '24 h' }, { id: '1w', label: '1 semaine' }, { id: '1m', label: '1 mois' },
-  { id: '3m', label: '3 mois' }, { id: '6m', label: '6 mois' }, { id: '1y', label: '1 an' },
-];
-
-const RECENCY_MS = {
-  '24h': 24 * 3600e3,
-  '1w': 7 * 24 * 3600e3,
-  '1m': 30 * 24 * 3600e3,
-  '3m': 90 * 24 * 3600e3,
-  '6m': 180 * 24 * 3600e3,
-  '1y': 365 * 24 * 3600e3,
-};
+const FILTRES_VIDES = { sport: null, positionId: null, levels: [], ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
+const TAILLE_PAGE_PROFILS = 20;
 
 function SearchView({ currentUserId, onSelectProfile, athletesOnly,
-                      dbShortlist, onAddToShortlist, onRemoveFromShortlist, headerBadge,
-                      onClose, onPlayVideo }) {
+                      dbShortlist, onAddToShortlist, onRemoveFromShortlist }) {
   const [query, setQuery] = useState('');
-  const [activeTab, setActiveTab] = useState('profiles'); // 'profiles' | 'videos'
-  const DEFAULT_FILTERS = {
-    sport: null, gender: null, ageMin: 14, ageMax: 35,
-    country: '', region: '', city: '', nationality: '',
-    levels: [], positionId: null,
-    championship: '',
-    ageCategoryId: null,
-    opponentLevelId: null,
-    recency: null,
-  };
-  const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  const [filters, setFilters] = useState(FILTRES_VIDES);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const refs = useReferentiels();
-  // Le poste dépend du sport : après un changement de sport l'ancien choix
-  // rendrait le filtre impossible à satisfaire. On ne le retient donc que
-  // tant qu'il appartient à la liste du sport sélectionné.
   const postesDuSport = useMemo(
     () => (filters.sport ? (refs.postesParSport[filters.sport] ?? []) : []),
     [filters.sport, refs.postesParSport]);
+  // Le poste dépend du sport : on ne retient l'ancien choix que tant qu'il
+  // appartient à la liste du sport sélectionné.
   const posteFiltre = postesDuSport.some(o => o.id === filters.positionId) ? filters.positionId : null;
   const [profiles, setProfiles] = useState([]);
-  const [videos, setVideos] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [videosLoading, setVideosLoading] = useState(true);
   const [pageProfils, setPageProfils] = useState(0);
   const [finProfils, setFinProfils] = useState(false);
+  const [ignore, setIgnore] = useState('');   // mots de la phrase sans résultat
 
-  // ─── Recherche de profils, côté serveur ───────────────────────
-  // Avant : toute la table `profiles` était téléchargée, puis filtrée et
-  // classée en JavaScript. Deux défauts, dont le second est le vrai.
-  //
-  // 1. Le volume — sans `.limit()`, la requête grandit avec la
-  //    plateforme.
-  // 2. Surtout : filtrer APRÈS avoir paginé donne un résultat FAUX. Le
-  //    serveur rendrait vingt lignes, le navigateur en écarterait
-  //    dix-sept, l'écran en montrerait trois — en laissant croire qu'il
-  //    n'y en a pas d'autres. `search_athletes` applique donc tous les
-  //    filtres avant le `limit`.
-  const TAILLE_PAGE_PROFILS = 20;
-  // Sous trois caractères, aucun trigramme complet n'est extractible :
-  // l'index ne peut pas filtrer et la requête retomberait en parcours
-  // séquentiel. On attend donc, plutôt que de faire travailler la base
-  // pour une saisie qui n'a pas encore de sens.
-  const requeteTexte = query.trim();
-  const texteUtilisable = requeteTexte.length === 0 || requeteTexte.length >= 3;
+  const phrase = query.trim();
+  const lu = useMemo(() => comprendreRecherche(phrase, { postesParSport: refs.postesParSport }), [phrase, refs.postesParSport]);
+  // Sous trois caractères, l'index de texte ne peut pas servir : on attend.
+  const texteUtilisable = phrase.length === 0 || phrase.length >= 3;
+
+  // Ce que dit la phrase l'emporte sur les filtres du panneau.
+  const criteres = useMemo(() => {
+    const c = { ...filters, positionIds: posteFiltre ? [posteFiltre] : [null], ...lu.filtres };
+    if (lu.filtres.sport && !lu.filtres.positionIds) c.positionIds = [null];
+    return c;
+  }, [filters, posteFiltre, lu]);
 
   useEffect(() => {
     if (!texteUtilisable) return;
@@ -4495,669 +2710,295 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
     // Délai de grâce : sans lui, chaque frappe lancerait une requête.
     const minuteur = setTimeout(async () => {
       setLoading(true);
-      const { data, error } = await supabase.rpc('search_athletes', {
-        p_query: requeteTexte || null,
-        p_sport: filters.sport || null,
-        p_gender: filters.gender || null,
-        p_age_min: filters.ageMin,
-        p_age_max: filters.ageMax,
-        p_limit: TAILLE_PAGE_PROFILS,
-        p_offset: pageProfils * TAILLE_PAGE_PROFILS,
-        p_country: filters.country || null,
-        p_region: filters.region || null,
-        p_city: filters.city || null,
-        p_nationality: filters.nationality || null,
-        p_levels: filters.levels.length ? filters.levels : null,
-        p_position_id: posteFiltre || null,
-        // L'écran sert deux usages : la recherche d'athlètes du recruteur,
-        // et la recherche générale, qui montre aussi recruteurs et
-        // observateurs.
-        p_include_recruiters: !athletesOnly,
-      });
+      // Tous les critères sont appliqués par le serveur AVANT la pagination.
+      // Un mot large (« un milieu ») couvre plusieurs postes : un appel par
+      // poste, puis on réunit.
+      const chercher = async (texte) => {
+        const reponses = await Promise.all(criteres.positionIds.map(poste => supabase.rpc('search_athletes', {
+          p_query: texte || null,
+          p_sport: criteres.sport || null,
+          p_gender: criteres.gender || null,
+          p_age_min: criteres.ageMin,
+          p_age_max: criteres.ageMax,
+          p_limit: TAILLE_PAGE_PROFILS,
+          p_offset: pageProfils * TAILLE_PAGE_PROFILS,
+          p_country: criteres.country || null,
+          p_region: null,
+          p_city: criteres.city || null,
+          p_nationality: null,
+          p_levels: criteres.levels.length ? criteres.levels : null,
+          p_position_id: poste || null,
+          // Le recruteur ne cherche que des athlètes ; les autres trouvent
+          // aussi les recruteurs, sauf quand leur phrase décrit un joueur.
+          p_include_recruiters: !athletesOnly && !lu.aCompris,
+        })));
+        for (const { error } of reponses) if (error) console.error('Erreur recherche de profils:', error);
+        return { lignes: reponses.flatMap(r => r.data || []), fini: reponses.every(r => (r.data || []).length < TAILLE_PAGE_PROFILS) };
+      };
+      let res = await chercher(lu.aCompris ? lu.reste : phrase);
+      let oublie = '';
+      if (lu.reste && pageProfils === 0 && res.lignes.length === 0) {
+        res = await chercher('');
+        oublie = lu.reste;
+      }
       if (annule) return;
-      if (error) console.error('Erreur recherche de profils:', error);
-      const page = (data || []).filter(p => p.id !== currentUserId);
+      const page = res.lignes.filter(p => p.id !== currentUserId);
+      if (pageProfils === 0) setIgnore(oublie);
       setProfiles(prev => (pageProfils === 0 ? page : [...prev, ...page]));
-      setFinProfils((data || []).length < TAILLE_PAGE_PROFILS);
+      setFinProfils(res.fini || !!oublie);
       setLoading(false);
     }, 300);
     return () => { annule = true; clearTimeout(minuteur); };
-  }, [requeteTexte, texteUtilisable, filters, posteFiltre, pageProfils,
-      athletesOnly, currentUserId]);
+  }, [phrase, lu, criteres, texteUtilisable, pageProfils, athletesOnly, currentUserId]);
 
-  // Toute modification de la recherche ou des filtres repart de la page 1.
-  useEffect(() => { setPageProfils(0); }, [requeteTexte, filters, posteFiltre, athletesOnly]);
+  // Toute modification repart de la première page.
+  useEffect(() => { setPageProfils(0); }, [phrase, filters, athletesOnly]);
 
-  // Charge les vidéos pour l'onglet vidéos
-  useEffect(() => {
-    let cancel = false;
-    setVideosLoading(true);
-    (async () => {
-      const { data, error } = await supabase
-        .from('videos')
-        .select(`*, profiles!videos_user_id_fkey(id, full_name, avatar_url, sport, level, age, gender, is_recruiter, city, region, country)`)
-        .not('video_url', 'is', null)
-        .order('created_at', { ascending: false })
-        .limit(200);
-      if (cancel) return;
-      if (error) console.error('Erreur chargement vidéos:', error);
-      setVideos(data || []);
-      setVideosLoading(false);
-    })();
-    return () => { cancel = true; };
-  }, []);
-
-  // (filtre période supprimé de l'onglet Profils)
-
-  // L'abonnement Realtime sur toute la table `profiles` a été retiré. Il
-  // réveillait chaque appareil ayant l'écran de recherche ouvert à chaque
-  // modification ou création de profil, de qui que ce soit — et insérait
-  // dans la liste des profils qui ne correspondaient pas forcément à la
-  // recherche en cours. La liste se rafraîchit au prochain appel, c'est-
-  // à-dire dès que la personne touche à sa recherche.
-
-  const norm = (s) => (s || '').toLowerCase().trim();
-
-  // Le rapprochement du poste par LIBELLÉ a disparu : `search_athletes`
-  // filtre sur `position_id`. Ce que cela coûte : un profil créé avant les
-  // référentiels, qui n'a qu'un poste en texte libre, ne ressort plus d'un
-  // filtre par poste. Relevé en base, un seul profil est dans ce cas, et
-  // son sport est `null` — il ne pouvait de toute façon pas satisfaire un
-  // filtre de poste, qui est toujours attaché à un sport.
-
-  // Rang d'un niveau de compétition (1 = loisir … 10 = international).
-  const rangNiveau = useCallback((id) => {
-    if (!id) return null;
-    return refs.niveauxCompetition.find(n => n.id === id)?.rank ?? null;
-  }, [refs.niveauxCompetition]);
-
-  // Le tri et le filtrage sont désormais faits par `search_athletes`,
-  // AVANT la pagination. Refiltrer ici reviendrait à écarter des lignes
-  // déjà comptées dans la page, et à retrouver le défaut qu'on corrige.
-  // L'ordre renvoyé est déjà le bon : pertinence, puis popularité.
-  const filtered = profiles;
-
-  // Vidéos filtrées (onglet vidéos)
-  const filteredVideos = useMemo(() => {
-    const needle = (query || '').toLowerCase().trim();
-    return videos.filter(v => {
-      if (needle) {
-        const hay = `${v.title || ''} ${v.description || ''} ${v.sport || ''} ${v.position || ''} ${v.championship || ''} ${v.age_category || ''} ${v.season || ''} ${v.opponent_level || ''} ${v.city || ''} ${v.region || ''} ${v.country || ''} ${v.profiles?.full_name || ''}`.toLowerCase();
-        if (!hay.includes(needle)) return false;
-      }
-      if (filters.sport && v.sport !== filters.sport) return false;
-      if (filters.gender && v.profiles?.gender !== filters.gender) return false;
-      if (filters.recency) {
-        const ms = RECENCY_MS[filters.recency];
-        if (ms && (Date.now() - new Date(v.created_at).getTime()) > ms) return false;
-      }
-      if (filters.championship && !norm(v.championship).includes(norm(filters.championship))) return false;
-      if (posteFiltre && v.position_id !== posteFiltre) return false;
-      if (filters.ageCategoryId && v.age_category_id !== filters.ageCategoryId) return false;
-      // « Ce niveau ou mieux » : on compare les rangs, pas les libellés.
-      if (filters.opponentLevelId) {
-        const attendu = rangNiveau(filters.opponentLevelId);
-        const obtenu = rangNiveau(v.opponent_level_id);
-        if (obtenu === null || attendu === null || obtenu < attendu) return false;
-      }
-      if (filters.country && !norm(v.country).includes(norm(filters.country))) return false;
-      if (filters.region && !norm(v.region).includes(norm(filters.region))) return false;
-      if (filters.city && !norm(v.city).includes(norm(filters.city))) return false;
-      if (filters.levels.length > 0) {
-        const lvl = v.profiles?.level;
-        if (!lvl || !filters.levels.includes(lvl)) return false;
-      }
-      return true;
-    });
-  }, [videos, query, filters, rangNiveau, posteFiltre]);
-
-  const resetFilters = () => setFilters(DEFAULT_FILTERS);
-  const toggleLevel = (id) => setFilters(f => ({
-    ...f,
-    levels: f.levels.includes(id) ? f.levels.filter(l => l !== id) : [...f.levels, id],
-  }));
-
-  // ─── Filtres actifs, en pastilles retirables ──────────────────────
-  // Chaque filtre en cours s'affiche au-dessus des résultats, avec sa croix :
-  // on voit ce qui restreint la liste, et on le retire d'un geste, sans
-  // rouvrir le panneau. Les filtres propres aux vidéos (championnat,
-  // période, catégorie, adversaire) n'apparaissent que sur l'onglet Vidéos,
-  // le seul où ils s'appliquent.
-  const surVideos = activeTab === 'videos';
   const maj = (champs) => setFilters(f => ({ ...f, ...champs }));
-  const pastillesActives = [];
-  {
-    const sp = SPORTS.find(x => x.id === filters.sport);
-    if (sp) pastillesActives.push({ cle: 'sport', texte: `${sp.icon} ${sp.label}`, retirer: () => maj({ sport: null, positionId: null }) });
-    const poste = postesDuSport.find(o => o.id === posteFiltre);
-    if (poste) pastillesActives.push({ cle: 'poste', texte: poste.label, retirer: () => maj({ positionId: null }) });
-    for (const lv of filters.levels) {
-      pastillesActives.push({ cle: `niveau-${lv}`, texte: LEVEL_LABELS[lv]?.label || lv, retirer: () => toggleLevel(lv) });
-    }
-    if (filters.ageMin !== DEFAULT_FILTERS.ageMin || filters.ageMax !== DEFAULT_FILTERS.ageMax) {
-      pastillesActives.push({ cle: 'age', texte: `${filters.ageMin} à ${filters.ageMax} ans`,
-        retirer: () => maj({ ageMin: DEFAULT_FILTERS.ageMin, ageMax: DEFAULT_FILTERS.ageMax }) });
-    }
-    for (const [champ, cle] of [['city', 'ville'], ['region', 'region'], ['country', 'pays']]) {
-      if (filters[champ].trim()) pastillesActives.push({ cle, texte: filters[champ].trim(), retirer: () => maj({ [champ]: '' }) });
-    }
-    if (filters.gender) pastillesActives.push({ cle: 'genre', texte: GENRES_RECHERCHES[filters.gender] || filters.gender, retirer: () => maj({ gender: null }) });
-    if (filters.nationality.trim()) pastillesActives.push({ cle: 'nationalite', texte: filters.nationality.trim(), retirer: () => maj({ nationality: '' }) });
-    if (surVideos) {
-      if (filters.championship.trim()) pastillesActives.push({ cle: 'championnat', texte: filters.championship.trim(), retirer: () => maj({ championship: '' }) });
-      if (filters.recency) pastillesActives.push({ cle: 'periode', texte: `Depuis ${PERIODES_RECHERCHE.find(r => r.id === filters.recency)?.label}`, retirer: () => maj({ recency: null }) });
-      const cat = refs.categoriesAge.find(o => o.id === filters.ageCategoryId);
-      if (cat) pastillesActives.push({ cle: 'categorie', texte: cat.label, retirer: () => maj({ ageCategoryId: null }) });
-      const adv = refs.niveauxCompetition.find(o => o.id === filters.opponentLevelId);
-      if (adv) pastillesActives.push({ cle: 'adversaire', texte: `Adversaire ≥ ${adv.label}`, retirer: () => maj({ opponentLevelId: null }) });
-    }
+  const resetFilters = () => setFilters(FILTRES_VIDES);
+  const toggleLevel = (id) => maj({ levels: filters.levels.includes(id) ? filters.levels.filter(l => l !== id) : [...filters.levels, id] });
+
+  // Filtres du panneau, retirables d'un geste. Ceux que la phrase remplace
+  // n'apparaissent pas deux fois.
+  const pastilles = [];
+  const sp = SPORTS.find(x => x.id === filters.sport);
+  if (sp && !lu.filtres.sport) pastilles.push({ cle: 'sport', texte: sp.label, retirer: () => maj({ sport: null, positionId: null }) });
+  const poste = postesDuSport.find(o => o.id === posteFiltre);
+  if (poste && !lu.filtres.positionIds) pastilles.push({ cle: 'poste', texte: poste.label, retirer: () => maj({ positionId: null }) });
+  if (!lu.filtres.levels) for (const lv of filters.levels) pastilles.push({ cle: `niveau-${lv}`, texte: LEVEL_LABELS[lv]?.label || lv, retirer: () => toggleLevel(lv) });
+  if (lu.filtres.ageMin == null && (filters.ageMin !== FILTRES_VIDES.ageMin || filters.ageMax !== FILTRES_VIDES.ageMax)) {
+    pastilles.push({ cle: 'age', texte: `${filters.ageMin} à ${filters.ageMax} ans`, retirer: () => maj({ ageMin: FILTRES_VIDES.ageMin, ageMax: FILTRES_VIDES.ageMax }) });
   }
-  const activeFilters = pastillesActives.length;
-  // « Plus de filtres » s'ouvre de lui-même quand l'un de ses réglages est actif.
-  const [plusOuvert, setPlusOuvert] = useState(false);
-  const plusActifs = (filters.gender ? 1 : 0) + (filters.nationality.trim() ? 1 : 0)
-    + (surVideos ? ((filters.championship.trim() ? 1 : 0) + (filters.recency ? 1 : 0)
-      + (filters.ageCategoryId ? 1 : 0) + (filters.opponentLevelId ? 1 : 0)) : 0);
+  if (filters.city.trim() && !lu.filtres.city) pastilles.push({ cle: 'ville', texte: filters.city.trim(), retirer: () => maj({ city: '' }) });
+  if (filters.country.trim()) pastilles.push({ cle: 'pays', texte: filters.country.trim(), retirer: () => maj({ country: '' }) });
+  if (filters.gender && !lu.filtres.gender) pastilles.push({ cle: 'genre', texte: GENRES_RECHERCHES[filters.gender], retirer: () => maj({ gender: null }) });
 
-  // Chatbot IA (recruteurs uniquement)
-  const [chatbotOpen, setChatbotOpen] = useState(false);
-  const applyAIFilters = (aiFilters) => {
-    if (!aiFilters) return;
-    setFilters(prev => ({
-      ...prev,
-      sport: aiFilters.sport ?? prev.sport,
-      country: aiFilters.country ?? prev.country,
-      region: aiFilters.region ?? prev.region,
-      city: aiFilters.city ?? prev.city,
-      nationality: aiFilters.nationality ?? prev.nationality,
-      ageMin: aiFilters.ageMin ?? prev.ageMin,
-      ageMax: aiFilters.ageMax ?? prev.ageMax,
-      levels: Array.isArray(aiFilters.levels) ? aiFilters.levels : prev.levels,
-    }));
-    setFiltersOpen(true);
-    setChatbotOpen(false);
-  };
-
-  const labelKind = athletesOnly ? 'athlète' : 'utilisateur';
+  const nomSport = lu.filtres.sport && SPORTS.find(x => x.id === lu.filtres.sport)?.label;
+  const compris = [...lu.compris, nomSport].filter(Boolean);
+  const labelKind = athletesOnly || lu.aCompris ? 'athlète' : 'profil';
+  const pluriel = profiles.length > 1 ? 's' : '';
+  const champ = { backgroundColor: C.surface, color: C.text };
 
   return (
-    <div className="pt-12 pb-32 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg }}>
-      <div className="px-4 mb-4">
-        {headerBadge && !onClose && (
-          <div className="flex items-center justify-between mb-3">
-            <Logo />
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full"
-              style={{ backgroundColor: C.surface2 }}>
-              <Briefcase size={12} style={{ color: C.textDim }} />
-              <span className="text-xs font-semibold" style={{ color: C.textDim }}>Recruteur</span>
-            </div>
+    <div className="pb-36 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+      <div className="px-5">
+        <h1 className="text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>
+          {athletesOnly ? 'Qui cherches-tu ?' : 'Rechercher'}
+        </h1>
+
+        <div className="rounded-2xl p-2 pl-4" style={{ backgroundColor: C.surface }}>
+          <textarea value={query} onChange={(e) => setQuery(e.target.value.replace(/\n/g, ' '))} rows={2}
+            aria-label="Décris qui tu cherches"
+            placeholder={athletesOnly ? 'Décris le joueur, comme tu le dirais à voix haute' : 'Un nom, un club, ou qui tu cherches'}
+            className="recherche w-full pt-2.5 pr-2 bg-transparent text-[17px] leading-snug outline-none resize-none"
+            style={{ color: C.text }} />
+          <div className="flex items-center justify-end gap-1.5">
+            {query && (
+              <button onClick={() => setQuery('')} aria-label="Effacer"
+                className="w-11 h-11 rounded-full flex items-center justify-center" style={{ color: C.textDim }}>
+                <X size={19} />
+              </button>
+            )}
+            <button onClick={() => setFiltersOpen(true)} aria-label={`Filtres${pastilles.length ? `, ${pastilles.length} actif${pastilles.length > 1 ? 's' : ''}` : ''}`}
+              className="h-11 px-4 rounded-full flex items-center gap-2 text-sm font-semibold"
+              style={{ backgroundColor: C.surface2, color: C.text }}>
+              <SlidersHorizontal size={16} strokeWidth={2.1} /> Filtres
+            </button>
+            <MicButton onTranscript={(text) => setQuery(text)} size={44} title="Dicter ma recherche" />
+          </div>
+        </div>
+
+        {/* Ce que l'application a compris de la phrase */}
+        {lu.aCompris && (
+          <p className="mt-4 text-sm leading-relaxed" style={{ color: C.textDim }} aria-live="polite">
+            Je cherche{' '}
+            {compris.map((c, i) => (
+              <React.Fragment key={c}>
+                {i > 0 && ', '}<strong className="font-semibold" style={{ color: C.gold }}>{c}</strong>
+              </React.Fragment>
+            ))}
+            {ignore && <>. Rien pour « {ignore} » : voici les plus proches.</>}
+          </p>
+        )}
+
+        {athletesOnly && !phrase && pastilles.length === 0 && (
+          <ul className="mt-4 flex flex-col items-start gap-2">
+            {EXEMPLES_RECHERCHE.map(ex => (
+              <li key={ex}>
+                <button onClick={() => setQuery(ex)} className="h-11 px-4 rounded-full text-sm active:opacity-70"
+                  style={{ border: `1px solid rgba(255,255,255,0.16)`, color: C.text }}>
+                  {ex}
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {pastilles.length > 0 && (
+          <div className="mt-4 flex flex-wrap gap-2">
+            {pastilles.map(pa => (
+              <button key={pa.cle} onClick={pa.retirer} aria-label={`Retirer le filtre ${pa.texte}`}
+                className="h-9 pl-3.5 pr-2.5 rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5"
+                style={{ backgroundColor: C.surface2, color: C.text }}>
+                {pa.texte} <X size={13} strokeWidth={2.4} style={{ color: C.textDim }} />
+              </button>
+            ))}
           </div>
         )}
-        <div className="flex items-center justify-between mb-1">
-          <h1 className="text-3xl font-extrabold" style={{ color: C.text }}>Recherche</h1>
-          {onClose && (
-            <button onClick={onClose} aria-label="Fermer"
-              className="w-10 h-10 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-              <X size={18} style={{ color: C.text }} />
-            </button>
-          )}
-        </div>
-        <p className="text-sm" style={{ color: C.textDim }}>
-          {activeTab === 'profiles'
-            // « affichés » et non « trouvés » : la liste est paginée, le
-            // compte à l'écran n'est pas le total. Annoncer un total qu'on
-            // n'a pas serait exactement le genre d'approximation que la
-            // recherche côté serveur sert à éliminer.
-            ? (loading && filtered.length === 0
-                ? 'Chargement…'
-                : `${filtered.length}${finProfils ? '' : '+'} ${labelKind}${filtered.length > 1 ? 's' : ''} affiché${filtered.length > 1 ? 's' : ''}`)
-            : (videosLoading ? 'Chargement…' : `${filteredVideos.length} vidéo${filteredVideos.length > 1 ? 's' : ''} trouvée${filteredVideos.length > 1 ? 's' : ''}`)}
+
+        <p className="mt-6 mb-1 text-[13px]" style={{ color: C.textDim }}>
+          {/* « affichés », pas « trouvés » : la liste est paginée, le compte à
+              l'écran n'est pas le total. */}
+          {!texteUtilisable ? 'Encore une lettre ou deux…'
+            : loading && profiles.length === 0 ? 'Recherche…'
+              : `${profiles.length}${finProfils ? '' : '+'} ${labelKind}${pluriel} affiché${pluriel}`}
         </p>
-      </div>
 
-      {/* Onglets Profils / Vidéos */}
-      <div className="px-4 mb-3">
-        <div className="grid grid-cols-2 gap-1 p-1 rounded-xl"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          {[
-            { id: 'profiles', label: 'Profils', Icon: User },
-            { id: 'videos', label: 'Vidéos', Icon: Video },
-          ].map(tab => (
-            <button key={tab.id} onClick={() => setActiveTab(tab.id)}
-              className="py-2.5 rounded-lg text-xs font-bold transition-colors flex items-center justify-center gap-1.5"
-              style={{
-                backgroundColor: activeTab === tab.id ? C.text : 'transparent',
-                color: activeTab === tab.id ? C.bg : C.textDim,
-              }}>
-              <tab.Icon size={12} strokeWidth={2.4} /> {tab.label}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div className="px-4 mb-3 flex gap-2">
-        <div className="relative flex-1">
-          <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textMute }} />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)}
-            placeholder={activeTab === 'videos'
-              ? "Titre, championnat, catégorie, ville…"
-              : (athletesOnly ? "Rechercher un athlète, un club, un poste…" : "Rechercher un utilisateur, un club, une organisation…")}
-            className="w-full pl-10 pr-10 py-3 rounded-xl text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-          {query && (
-            <button onClick={() => setQuery('')}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: C.surface2 }} aria-label="Effacer">
-              <X size={11} style={{ color: C.textDim }} />
-            </button>
-          )}
-        </div>
-        <MicButton onTranscript={(text) => setQuery(text)} size={46} title="Recherche vocale" />
-      </div>
-
-      <div className="px-4 mb-3 flex gap-2">
-        <button onClick={() => setFiltersOpen(true)}
-          className="flex-1 flex items-center justify-between px-4 py-3 rounded-xl"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
-          <span className="flex items-center gap-2 text-sm font-semibold">
-            <SlidersHorizontal size={15} strokeWidth={2.4} />
-            Filtres
-            {activeFilters > 0 && (
-              <span className="ml-1 min-w-[18px] h-[18px] rounded-full text-[10px] font-bold flex items-center justify-center px-1"
-                style={{ backgroundColor: C.text, color: C.bg }}>
-                {activeFilters}
-              </span>
+        {texteUtilisable && !loading && profiles.length === 0 ? (
+          <div className="py-10">
+            <p className="text-base font-semibold" style={{ color: C.text }}>Personne ne correspond pour l'instant.</p>
+            <p className="text-sm mt-1" style={{ color: C.textDim }}>Enlève un critère : une ville, un âge ou un niveau.</p>
+            {(phrase || pastilles.length > 0) && (
+              <button onClick={() => { setQuery(''); resetFilters(); }} className="h-11 mt-4 px-5 rounded-full text-sm font-bold"
+                style={{ backgroundColor: C.surface2, color: C.text }}>
+                Tout effacer
+              </button>
             )}
-          </span>
-          <ChevronDown size={16} strokeWidth={2.4} style={{ color: C.textDim }} />
-        </button>
-
-        {/* Assistant IA — recruteurs uniquement (athletesOnly = vue recruteur) */}
-        {athletesOnly && (
-          <button onClick={() => setChatbotOpen(true)}
-            className="flex items-center gap-1.5 px-3 py-3 rounded-xl"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}
-            aria-label="Assistant IA">
-            <Bot size={16} strokeWidth={2.4} />
-            <span className="text-sm font-semibold">IA</span>
+          </div>
+        ) : (
+          <ul style={{ opacity: loading ? 0.5 : 1, transition: 'opacity .2s ease' }}>
+            {profiles.map(p => {
+              const status = dbShortlist?.get(p.id)?.status;
+              return (
+                <ProfileCard key={p.id} profile={p}
+                  onSelect={() => onSelectProfile?.(p)}
+                  shortlistStatus={status}
+                  onToggleShortlist={onAddToShortlist && !p.is_recruiter
+                    ? () => (status ? onRemoveFromShortlist?.(p.id) : onAddToShortlist?.(p.id))
+                    : undefined} />
+              );
+            })}
+          </ul>
+        )}
+        {!finProfils && profiles.length > 0 && (
+          <button onClick={() => setPageProfils(n => n + 1)} disabled={loading}
+            className="w-full h-12 mt-4 rounded-full text-sm font-semibold"
+            style={{ backgroundColor: C.surface, color: C.text, opacity: loading ? 0.5 : 1 }}>
+            {loading ? 'Recherche…' : 'Voir plus'}
           </button>
         )}
       </div>
 
-      {/* Filtres actifs : ce qui restreint la liste, retirable d'un geste */}
-      {pastillesActives.length > 0 && (
-        <div className="px-4 mb-3 flex flex-wrap gap-1.5">
-          {pastillesActives.map(pa => (
-            <button key={pa.cle} onClick={pa.retirer} aria-label={`Retirer le filtre ${pa.texte}`}
-              className="pl-3 pr-2 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1.5"
-              style={{ backgroundColor: C.surface2, color: C.text, border: `1px solid ${C.border}` }}>
-              {pa.texte}
-              <X size={12} strokeWidth={2.6} style={{ color: C.textDim }} />
-            </button>
-          ))}
-          <button onClick={resetFilters} className="px-2 py-1.5 text-xs font-semibold underline"
-            style={{ color: C.textDim }}>
-            Tout effacer
-          </button>
-        </div>
-      )}
-
-      {chatbotOpen && athletesOnly && (
-        <ScoutAIChatbot
-          currentUserId={currentUserId}
-          onApplyFilters={applyAIFilters}
-          onClose={() => setChatbotOpen(false)}
-          onSelectProfile={(p) => { setChatbotOpen(false); onSelectProfile?.(p); }}
-          dbShortlist={dbShortlist}
-          onAddToShortlist={onAddToShortlist}
-          onPlayVideo={(v) => { setChatbotOpen(false); onPlayVideo?.(v); }}
-        />
-      )}
-
-      {/* ─── Panneau des filtres, monté du bas ────────────────────────
-          Cinq filtres en vue — sport, poste, niveau, âge, lieu — et le reste
-          replié dans « Plus de filtres ». Avant : treize réglages empilés
-          dans un bloc ouvert au milieu de l'écran, et un filtre de niveau
-          prévu dans le code mais jamais affiché. Les résultats se mettent à
-          jour derrière le panneau ; son bouton en annonce le nombre. */}
       {filtersOpen && createPortal(
         <div className="fixed inset-0 z-[90] flex items-end fade-in"
-          style={{ backgroundColor: 'rgba(0,0,0,0.55)' }} onClick={() => setFiltersOpen(false)}>
-          <div className="w-full rounded-t-2xl flex flex-col" onClick={(e) => e.stopPropagation()}
-            style={{ backgroundColor: C.bg, maxHeight: '88dvh', borderTop: `1px solid ${C.border}` }}>
-            <div className="flex items-center justify-between px-4 pt-4 pb-3">
-              <div className="text-lg font-extrabold" style={{ color: C.text }}>Filtres</div>
+          style={{ backgroundColor: 'rgba(0,0,0,0.6)' }} onClick={() => setFiltersOpen(false)}>
+          <div className="w-full rounded-t-2xl flex flex-col monte" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Filtres"
+            style={{ backgroundColor: C.surface, maxHeight: '88dvh' }}>
+            <div className="flex items-center justify-between px-5 pt-5 pb-3">
+              <h2 className="text-xl font-extrabold" style={{ color: C.text }}>Filtres</h2>
               <div className="flex items-center gap-1">
-                {activeFilters > 0 && (
-                  <button onClick={resetFilters} className="px-2 py-1 text-sm font-semibold"
-                    style={{ color: C.textDim }}>
-                    Réinitialiser
-                  </button>
+                {pastilles.length > 0 && (
+                  <button onClick={resetFilters} className="h-11 px-3 text-sm font-semibold" style={{ color: C.textDim }}>Tout effacer</button>
                 )}
                 <button onClick={() => setFiltersOpen(false)} aria-label="Fermer les filtres"
-                  className="w-9 h-9 rounded-full flex items-center justify-center"
-                  style={{ backgroundColor: C.surface }}>
-                  <X size={16} style={{ color: C.text }} />
+                  className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface2 }}>
+                  <X size={18} style={{ color: C.text }} />
                 </button>
               </div>
             </div>
 
-            <div className="flex-1 overflow-y-auto px-4 pb-4 flex flex-col gap-5">
+            <div className="flex-1 overflow-y-auto px-5 pb-5 flex flex-col gap-6">
               <div>
-                <LibelleChamp compact>Sport</LibelleChamp>
-                {/* Une ligne qui défile : les quinze sports en pastilles
-                    prenaient la moitié du panneau. */}
-                <div className="flex gap-2 overflow-x-auto scrollbar-none -mx-4 px-4">
-                  {SPORTS.map(sp => {
-                    const active = filters.sport === sp.id;
+                <LibelleChamp>Sport</LibelleChamp>
+                <div className="flex gap-2 overflow-x-auto scrollbar-none -mx-5 px-5">
+                  {SPORTS.map(x => {
+                    const active = filters.sport === x.id;
                     return (
-                      <button key={sp.id} aria-pressed={active}
-                        onClick={() => maj({ sport: active ? null : sp.id, positionId: null })}
-                        className="flex items-center gap-1.5 px-3 py-2 rounded-full text-sm font-semibold flex-shrink-0 whitespace-nowrap"
+                      <button key={x.id} aria-pressed={active}
+                        onClick={() => maj({ sport: active ? null : x.id, positionId: null })}
+                        className="h-11 px-4 rounded-full text-sm font-semibold flex-shrink-0 whitespace-nowrap"
                         style={styleChoix(active)}>
-                        <span>{sp.icon}</span> {sp.label}
+                        {x.label}
                       </button>
                     );
                   })}
                 </div>
               </div>
 
-              <ChampSelect compact
-                label="Poste" icon={Target}
-                value={posteFiltre}
-                onChange={(id) => maj({ positionId: id })}
-                options={postesDuSport}
-                disabled={!filters.sport}
-                placeholder={filters.sport ? 'Indifférent' : "Choisis d'abord un sport"} />
+              {filters.sport && postesDuSport.length > 0 && (
+                <ChampSelect label="Poste" value={posteFiltre} onChange={(id) => maj({ positionId: id })}
+                  options={postesDuSport} placeholder="Tous les postes" />
+              )}
 
               <div>
-                <LibelleChamp compact>
-                  Niveau
-                  <span className="font-normal ml-1.5" style={{ color: C.textMute }}>plusieurs possibles</span>
-                </LibelleChamp>
-                <div className="flex flex-wrap gap-1.5">
-                  {Object.entries(LEVEL_LABELS).map(([id, lv]) => {
-                    const active = filters.levels.includes(id);
-                    return (
-                      <button key={id} aria-pressed={active} onClick={() => toggleLevel(id)}
-                        className="px-3 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1"
-                        style={styleChoix(active)}>
-                        {active && <CircleCheck size={12} strokeWidth={2.6} />}
-                        {lv.label}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              <div>
-                <LibelleChamp compact>Âge</LibelleChamp>
-                <div className="flex items-center gap-2 text-sm" style={{ color: C.textDim }}>
+                <LibelleChamp>Âge</LibelleChamp>
+                <div className="flex items-center gap-3 text-sm" style={{ color: C.textDim }}>
                   <span>De</span>
-                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMin}
-                    aria-label="Âge minimum"
+                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMin} aria-label="Âge minimum"
                     onChange={(e) => maj({ ageMin: Number(e.target.value) || 10 })}
-                    className="w-20 px-3 py-2.5 rounded-xl text-sm text-center outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    className="w-20 h-12 rounded-xl text-base text-center outline-none" style={{ ...champ, backgroundColor: C.surface2 }} />
                   <span>à</span>
-                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMax}
-                    aria-label="Âge maximum"
+                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMax} aria-label="Âge maximum"
                     onChange={(e) => maj({ ageMax: Number(e.target.value) || 100 })}
-                    className="w-20 px-3 py-2.5 rounded-xl text-sm text-center outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    className="w-20 h-12 rounded-xl text-base text-center outline-none" style={{ ...champ, backgroundColor: C.surface2 }} />
                   <span>ans</span>
                 </div>
               </div>
 
               <div>
-                <LibelleChamp icon={PinIcon} compact>Lieu</LibelleChamp>
-                <div className="grid grid-cols-3 gap-2">
-                  {[
-                    { libelle: 'Pays', champ: 'country', exemple: 'France' },
-                    { libelle: 'Région', champ: 'region', exemple: 'Bretagne' },
-                    { libelle: 'Ville', champ: 'city', exemple: 'Rennes' },
-                  ].map(ch => (
-                    <label key={ch.champ} className="block min-w-0">
-                      <span className="text-[10px] font-semibold mb-1 block" style={{ color: C.textMute }}>{ch.libelle}</span>
-                      <input type="text" value={filters[ch.champ]} placeholder={ch.exemple}
-                        onChange={(e) => maj({ [ch.champ]: e.target.value })}
-                        className="w-full px-2.5 py-2.5 rounded-xl text-sm outline-none"
-                        style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-                    </label>
+                <LibelleChamp>Niveau</LibelleChamp>
+                <div className="flex flex-wrap gap-2">
+                  {Object.entries(LEVEL_LABELS).map(([id, lv]) => (
+                    <button key={id} aria-pressed={filters.levels.includes(id)} onClick={() => toggleLevel(id)}
+                      className="h-11 px-4 rounded-full text-sm font-semibold" style={styleChoix(filters.levels.includes(id))}>
+                      {lv.label}
+                    </button>
                   ))}
                 </div>
               </div>
 
-              {/* Le reste, replié */}
-              <div className="rounded-xl" style={{ border: `1px solid ${C.border}` }}>
-                <button onClick={() => setPlusOuvert(o => !o)} aria-expanded={plusOuvert || plusActifs > 0}
-                  className="w-full px-4 py-3 flex items-center justify-between text-sm font-semibold"
-                  style={{ color: C.text }}>
-                  <span>
-                    Plus de filtres
-                    {plusActifs > 0 && <span className="font-normal ml-1.5" style={{ color: C.textDim }}>{plusActifs} actif{plusActifs > 1 ? 's' : ''}</span>}
-                  </span>
-                  <ChevronDown size={16} strokeWidth={2.4}
-                    style={{ color: C.textMute, transform: (plusOuvert || plusActifs > 0) ? 'rotate(180deg)' : 'none' }} />
-                </button>
-                {(plusOuvert || plusActifs > 0) && (
-                  <div className="px-4 pb-4 flex flex-col gap-4">
-                    <div>
-                      <LibelleChamp compact>Genre</LibelleChamp>
-                      <div className="grid grid-cols-4 gap-2">
-                        {[{ id: null, label: 'Tous' }, { id: 'M', label: 'Hommes' }, { id: 'F', label: 'Femmes' }, { id: 'O', label: 'Autre' }].map(g => {
-                          const active = (filters.gender ?? null) === g.id;
-                          return (
-                            <button key={String(g.id)} aria-pressed={active} onClick={() => maj({ gender: g.id })}
-                              className="py-2 rounded-xl text-xs font-semibold" style={styleChoix(active)}>
-                              {g.label}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
+              <div className="grid grid-cols-2 gap-3">
+                {[{ libelle: 'Ville', champ: 'city', exemple: 'Rennes' }, { libelle: 'Pays', champ: 'country', exemple: 'France' }].map(ch => (
+                  <label key={ch.champ} className="block min-w-0">
+                    <LibelleChamp>{ch.libelle}</LibelleChamp>
+                    <input type="text" value={filters[ch.champ]} placeholder={ch.exemple}
+                      onChange={(e) => maj({ [ch.champ]: e.target.value })}
+                      className="w-full h-12 px-4 rounded-xl text-base outline-none" style={{ ...champ, backgroundColor: C.surface2 }} />
+                  </label>
+                ))}
+              </div>
 
-                    <div>
-                      <LibelleChamp icon={Globe} compact>Nationalité</LibelleChamp>
-                      <input type="text" value={filters.nationality} placeholder="Ex : française, sénégalaise…"
-                        onChange={(e) => maj({ nationality: e.target.value })}
-                        className="w-full px-3 py-2.5 rounded-xl text-sm outline-none"
-                        style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-                    </div>
-
-                    {surVideos && (
-                      <>
-                        <div>
-                          <LibelleChamp icon={Trophy} compact>Championnat</LibelleChamp>
-                          <input type="text" value={filters.championship} placeholder="Ex : National 2, Régional 1…"
-                            onChange={(e) => maj({ championship: e.target.value })}
-                            className="w-full px-3 py-2.5 rounded-xl text-sm outline-none"
-                            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-                        </div>
-
-                        <div>
-                          <LibelleChamp icon={Calendar} compact>Publiées depuis</LibelleChamp>
-                          <div className="flex flex-wrap gap-1.5">
-                            {[{ id: null, label: 'Toujours' }, ...PERIODES_RECHERCHE].map(r => {
-                              const active = (filters.recency ?? null) === r.id;
-                              return (
-                                <button key={String(r.id)} aria-pressed={active} onClick={() => maj({ recency: r.id })}
-                                  className="px-3 py-1.5 rounded-full text-xs font-semibold" style={styleChoix(active)}>
-                                  {r.label}
-                                </button>
-                              );
-                            })}
-                          </div>
-                        </div>
-
-                        <ChampSelect compact
-                          label="Catégorie d'âge" icon={Cake}
-                          value={filters.ageCategoryId}
-                          onChange={(id) => maj({ ageCategoryId: id })}
-                          options={refs.categoriesAge} />
-
-                        <div>
-                          <ChampSelect compact
-                            label="Adversaire d'au moins" icon={Swords}
-                            value={filters.opponentLevelId}
-                            onChange={(id) => maj({ opponentLevelId: id })}
-                            options={refs.niveauxCompetition} />
-                          {filters.opponentLevelId && (
-                            <p className="text-[10px] mt-1" style={{ color: C.textMute }}>
-                              Ce niveau ou au-dessus. Les vidéos sans niveau d'adversaire sont écartées.
-                            </p>
-                          )}
-                        </div>
-                      </>
-                    )}
-                  </div>
-                )}
+              <div>
+                <LibelleChamp>Genre</LibelleChamp>
+                <div className="flex gap-2">
+                  {[{ id: null, label: 'Tous' }, { id: 'M', label: 'Hommes' }, { id: 'F', label: 'Femmes' }].map(g => {
+                    const active = (filters.gender ?? null) === g.id;
+                    return (
+                      <button key={String(g.id)} aria-pressed={active} onClick={() => maj({ gender: g.id })}
+                        className="h-11 px-4 rounded-full text-sm font-semibold" style={styleChoix(active)}>{g.label}</button>
+                    );
+                  })}
+                </div>
               </div>
             </div>
 
-            <div className="px-4 pt-3 pb-8" style={{ borderTop: `1px solid ${C.border}` }}>
-              <button onClick={() => setFiltersOpen(false)}
-                className="w-full py-3.5 rounded-xl text-sm font-extrabold"
-                style={{ backgroundColor: C.gold, color: C.bg }}>
-                {surVideos
-                  ? (videosLoading ? 'Voir les vidéos'
-                    : `Voir ${filteredVideos.length} vidéo${filteredVideos.length > 1 ? 's' : ''}`)
-                  : (loading ? 'Voir les résultats'
-                    : `Voir ${filtered.length}${finProfils ? '' : '+'} ${labelKind}${filtered.length > 1 ? 's' : ''}`)}
+            <div className="px-5 pt-3" style={{ paddingBottom: 'max(24px, calc(env(safe-area-inset-bottom, 0px) + 12px))' }}>
+              <button onClick={() => setFiltersOpen(false)} className="w-full h-14 rounded-full text-base font-bold"
+                style={{ backgroundColor: C.text, color: C.bg }}>
+                {loading ? 'Voir les résultats' : `Voir ${profiles.length}${finProfils ? '' : '+'} ${labelKind}${pluriel}`}
               </button>
             </div>
           </div>
         </div>,
         document.body,
       )}
-
-      {(activeTab === 'profiles' ? loading : videosLoading) ? (
-        <div className="flex items-center justify-center py-12">
-          <Loader2 size={20} className="animate-spin" style={{ color: C.textMute }} />
-        </div>
-      ) : activeTab === 'profiles' ? (
-        !texteUtilisable ? (
-          <div className="px-4 mt-8 text-center">
-            <Search size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
-            <p className="text-sm" style={{ color: C.textDim }}>
-              Encore {3 - requeteTexte.length} caractère{3 - requeteTexte.length > 1 ? 's' : ''}…
-            </p>
-            <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
-              La recherche démarre à trois caractères.
-            </p>
-          </div>
-        ) : filtered.length === 0 ? (
-          <div className="px-4 mt-8 text-center">
-            <Search size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
-            <p className="text-sm" style={{ color: C.textDim }}>Aucun {labelKind} trouvé.</p>
-            {(query || activeFilters > 0) && (
-              <button onClick={() => { setQuery(''); resetFilters(); }} className="text-sm mt-2 underline" style={{ color: C.text }}>
-                Effacer la recherche et les filtres
-              </button>
-            )}
-          </div>
-        ) : (
-          <>
-            <div className="px-4 grid grid-cols-2 gap-3">
-              {filtered.map(p => {
-                const status = dbShortlist?.get(p.id)?.status;
-                const showShortlistButton = !!onAddToShortlist && !p.is_recruiter;
-                return (
-                  <ProfileCard key={p.id} profile={p}
-                    onSelect={() => onSelectProfile?.(p)}
-                    shortlistStatus={status}
-                    onToggleShortlist={showShortlistButton
-                      ? () => (status ? onRemoveFromShortlist?.(p.id) : onAddToShortlist?.(p.id))
-                      : undefined} />
-                );
-              })}
-            </div>
-            {!finProfils && (
-              <div className="px-4 mt-4">
-                <button onClick={() => setPageProfils(n => n + 1)} disabled={loading}
-                  className="w-full py-3 rounded-xl text-sm font-semibold"
-                  style={{ backgroundColor: 'transparent', color: C.text,
-                           border: `1px solid ${C.border}`, opacity: loading ? 0.5 : 1 }}>
-                  {loading ? 'Chargement…' : 'Voir plus'}
-                </button>
-              </div>
-            )}
-          </>
-        )
-      ) : (
-        /* ─── Onglet Vidéos ─── */
-        filteredVideos.length === 0 ? (
-          <div className="px-4 mt-8 text-center">
-            <Search size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
-            <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo trouvée.</p>
-            {(query || activeFilters > 0) && (
-              <button onClick={() => { setQuery(''); resetFilters(); }} className="text-sm mt-2 underline" style={{ color: C.text }}>
-                Effacer la recherche et les filtres
-              </button>
-            )}
-          </div>
-        ) : (
-          <div className="px-4 grid grid-cols-2 gap-2">
-            {filteredVideos.map(v => {
-              const thumb = v.thumbnail_url;
-              return (
-                <button key={v.id} onClick={() => onPlayVideo?.(v)}
-                  className="rounded-xl overflow-hidden text-left fade-in"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-                  <div className="relative" style={{ aspectRatio: '1', backgroundColor: '#000' }}>
-                    {thumb
-                      ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-cover" />
-                      : v.video_url
-                        ? <video src={`${v.video_url}#t=0.1`} preload="metadata" muted playsInline
-                            className="w-full h-full object-cover" />
-                        : null}
-                    <div className="absolute inset-0 flex items-center justify-center"
-                      style={{ background: 'linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.7) 100%)' }}>
-                      <div className="w-10 h-10 rounded-full flex items-center justify-center"
-                        style={{ backgroundColor: 'rgba(255,255,255,0.92)' }}>
-                        <Play size={16} fill={C.bg} stroke={C.bg} />
-                      </div>
-                    </div>
-                  </div>
-                  <div className="p-2 space-y-0.5">
-                    <div className="text-xs font-bold truncate" style={{ color: C.text }}>{v.title || 'Vidéo'}</div>
-                    <div className="text-[10px] truncate" style={{ color: C.textDim }}>
-                      par {v.profiles?.full_name || 'Athlète'}
-                      {v.profiles?.age ? ` · ${v.profiles.age} ans` : ''}
-                    </div>
-                    {(v.video_type || v.profiles?.level || v.age_category) && (
-                      <div className="text-[10px] truncate" style={{ color: C.textMute }}>
-                        {v.video_type === 'match' ? <><Trophy size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />Match</>
-                               : v.video_type === 'training' ? <><Dumbbell size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />Entraînement</> : ''}
-                        {v.profiles?.level && ` · ${v.profiles.level.replace('_', ' ')}`}
-                        {v.age_category && ` · ${v.age_category}`}
-                      </div>
-                    )}
-                    {v.championship && (
-                      <div className="text-[10px] truncate" style={{ color: C.textDim }}>
-                        <Trophy size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{v.championship}
-                      </div>
-                    )}
-                    {(v.city || v.country) && (
-                      <div className="text-[10px] truncate" style={{ color: C.textMute }}>
-                        <PinIcon size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{[v.city, v.region, v.country].filter(Boolean).join(", ")}
-                      </div>
-                    )}
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-        )
-      )}
     </div>
   );
 }
 
-// DiscoveryView (recruteur) = SearchView avec athletesOnly + bouton shortlist
+// Côté recruteur : la même recherche, limitée aux athlètes.
 function DiscoveryView(props) {
-  return <SearchView {...props} athletesOnly headerBadge />;
+  return <SearchView {...props} athletesOnly />;
 }
 
 // — Le ScoutChatbot (mock NLP) a été retiré : il ciblait des données fictives —
@@ -5220,14 +3061,14 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
             <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
               placeholder="Rechercher un utilisateur…"
               className="w-full pl-9 pr-3 py-2 rounded-lg text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+              style={{ backgroundColor: C.surface, color: C.text }} />
           </div>
         </div>
 
         <div className="flex-1 overflow-y-auto px-4 py-3">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : filtered.length === 0 ? (
             <div className="text-center py-8 text-sm" style={{ color: C.textDim }}>
@@ -5238,17 +3079,17 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
               {filtered.map(u => (
                 <div key={u.id}
                   className="flex items-center gap-3 p-2.5 rounded-lg"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                  style={{ backgroundColor: C.surface }}>
                   {/* Tap sur l'utilisateur → voir son profil complet (avec bannière) */}
                   <button onClick={() => onSelectProfile?.(u)}
                     className="flex items-center gap-3 flex-1 min-w-0 text-left">
-                    <Avatar profile={u} size={44} ringColor={C.ring} />
+                    <Avatar profile={u} size={44} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
                         {u.full_name || 'Utilisateur'}
                       </div>
                       <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                        {u.is_recruiter ? `💼 ${u.organization || 'Recruteur'}` : '⚽ Athlète'}
+                        {u.is_recruiter ? `${u.organization || 'Recruteur'}` : 'Athlète'}
                       </div>
                     </div>
                   </button>
@@ -5256,7 +3097,7 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
                   <button onClick={() => onSelect(u)}
                     aria-label="Envoyer un message"
                     className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
-                    style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}`, color: C.gold }}>
+                    style={{ backgroundColor: C.surface, color: C.text }}>
                     <Send size={16} strokeWidth={2.2} />
                   </button>
                 </div>
@@ -5271,13 +3112,6 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
 
 // ─── CANDIDATURE MODAL (athlète) ────────────────────────────────
 function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }) {
-  const [country, setCountry] = useState('');
-  const [region, setRegion] = useState('');
-  const [city, setCity] = useState('');
-  // Nouveaux filtres : critères du recruteur
-  const [filterRecruitingLevels, setFilterRecruitingLevels] = useState([]); // niveaux recrutés (multi)
-  const [filterMatchMyGender, setFilterMatchMyGender] = useState(true);    // recruteurs qui acceptent mon genre
-  const [filterMatchMyAge, setFilterMatchMyAge] = useState(true);          // recruteurs dont la tranche inclut mon âge
   const [message, setMessage] = useState('');
   const [recruiters, setRecruiters] = useState([]);
   const [alreadyApplied, setAlreadyApplied] = useState(new Set());
@@ -5342,25 +3176,13 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
     return () => { cancel = true; };
   }, [currentUser?.id]);
 
-  // Filtre par localisation (match flou, insensitive) + nouveaux critères
-  const norm = (s) => (s || '').toLowerCase().trim();
+  // Seulement les recruteurs que ton profil peut intéresser : ton sport
+  // (demandé au serveur), et leur genre et tranche d'âge s'ils en ont précisé.
   const filtered = recruiters.filter(r => {
-    if (country && !norm(r.country).includes(norm(country))) return false;
-    if (region && !norm(r.region).includes(norm(region))) return false;
-    if (city && !norm(r.city).includes(norm(city))) return false;
-    // Niveaux recrutés : si filtre actif, le recruteur doit recruter au moins un des niveaux choisis
-    if (filterRecruitingLevels.length > 0) {
-      const rLevels = r.recruiting_levels || [];
-      if (!filterRecruitingLevels.some(lv => rLevels.includes(lv))) return false;
-    }
-    // Match mon genre : recruteur 'all' ou égal à mon genre
-    if (filterMatchMyGender && currentUser?.gender && r.recruiting_gender
-        && r.recruiting_gender !== 'all' && r.recruiting_gender !== currentUser.gender) return false;
-    // Match mon âge : ma valeur doit être dans la tranche du recruteur (si tranche renseignée)
-    if (filterMatchMyAge && currentUser?.age != null
-        && r.recruiting_age_min != null && r.recruiting_age_max != null) {
-      if (currentUser.age < r.recruiting_age_min || currentUser.age > r.recruiting_age_max) return false;
-    }
+    if (currentUser?.gender && r.recruiting_gender && r.recruiting_gender !== 'all'
+      && r.recruiting_gender !== currentUser.gender) return false;
+    if (currentUser?.age != null && r.recruiting_age_min != null && r.recruiting_age_max != null
+      && (currentUser.age < r.recruiting_age_min || currentUser.age > r.recruiting_age_max)) return false;
     return true;
   });
 
@@ -5393,8 +3215,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
-            <Send size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Envoyer ma candidature</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>Me présenter</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -5415,107 +3236,20 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
             )}
             <button onClick={onClose}
               className="mt-6 px-6 py-2.5 rounded-xl text-sm font-bold"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
+              style={{ backgroundColor: C.text, color: C.bg }}>
               Fermer
             </button>
           </div>
         ) : (
           <>
             <div className="flex-1 overflow-y-auto px-4 py-3">
-              {/* Bandeau sport */}
-              <div className="rounded-xl p-3 mb-3 flex items-start gap-2"
-                style={{ backgroundColor: 'rgba(255,184,0,0.08)', border: `1px solid ${C.borderGold}` }}>
-                <AlertTriangle size={14} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
-                <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-                  Les candidatures sont automatiquement filtrées par <strong style={{ color: C.text }}>
-                  ton sport</strong>{currentUser?.sport
-                    ? ` (${SPORTS.find(s => s.id === currentUser.sport)?.label || currentUser.sport})`
-                    : ' — défini ton sport dans ton profil pour mieux cibler'}.
-                  Tu ne peux contacter qu'<strong style={{ color: C.text }}>une fois</strong> chaque recruteur.
-                </p>
-              </div>
-
-              {/* Match auto avec mon profil */}
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
-                Matching automatique
-              </div>
-              <div className="flex flex-col gap-1.5 mb-4">
-                <button onClick={() => setFilterMatchMyGender(v => !v)}
-                  className="flex items-center justify-between px-3 py-2 rounded-lg text-xs"
-                  style={{
-                    backgroundColor: filterMatchMyGender ? C.goldSoft : C.surface,
-                    color: filterMatchMyGender ? C.gold : C.text,
-                    border: `1px solid ${filterMatchMyGender ? C.gold : C.border}`,
-                  }}>
-                  <span>Recruteurs qui recrutent mon genre</span>
-                  <span className="font-mono text-[10px]">{filterMatchMyGender ? '✓ ON' : '✗ OFF'}</span>
-                </button>
-                <button onClick={() => setFilterMatchMyAge(v => !v)}
-                  className="flex items-center justify-between px-3 py-2 rounded-lg text-xs"
-                  style={{
-                    backgroundColor: filterMatchMyAge ? C.goldSoft : C.surface,
-                    color: filterMatchMyAge ? C.gold : C.text,
-                    border: `1px solid ${filterMatchMyAge ? C.gold : C.border}`,
-                  }}>
-                  <span>Recruteurs dont la tranche d'âge m'inclut</span>
-                  <span className="font-mono text-[10px]">{filterMatchMyAge ? '✓ ON' : '✗ OFF'}</span>
-                </button>
-              </div>
-
-              {/* Filtre niveaux recrutés */}
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
-                Niveaux recrutés par le recruteur
-              </div>
-              <div className="flex flex-wrap gap-1.5 mb-4">
-                {[
-                  { id: 'amateur',         label: 'Amateur' },
-                  { id: 'young_pro',       label: 'Young Pro' },
-                  { id: 'senior_amateur',  label: 'Senior Am.' },
-                  { id: 'senior_semi_pro', label: 'Semi-Pro' },
-                  { id: 'senior_pro',      label: 'Pro' },
-                  { id: 'no_club',         label: 'Sans club' },
-                ].map(lv => {
-                  const active = filterRecruitingLevels.includes(lv.id);
-                  return (
-                    <button key={lv.id}
-                      onClick={() => setFilterRecruitingLevels(prev =>
-                        active ? prev.filter(x => x !== lv.id) : [...prev, lv.id]
-                      )}
-                      className="px-2.5 py-1.5 rounded-full text-[11px] font-medium"
-                      style={{
-                        backgroundColor: active ? C.goldSoft : C.surface,
-                        color: active ? C.gold : C.text,
-                        border: `1px solid ${active ? C.gold : C.border}`,
-                      }}>
-                      {lv.label}
-                    </button>
-                  );
-                })}
-              </div>
-
-              {/* Filtres localisation */}
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
-                Filtrer par localisation
-              </div>
-              <div className="grid grid-cols-3 gap-2 mb-4">
-                <input type="text" value={country} onChange={(e) => setCountry(e.target.value)}
-                  placeholder="Pays" className="px-3 py-2.5 rounded-lg text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-                <input type="text" value={region} onChange={(e) => setRegion(e.target.value)}
-                  placeholder="Région" className="px-3 py-2.5 rounded-lg text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-                <input type="text" value={city} onChange={(e) => setCity(e.target.value)}
-                  placeholder="Ville" className="px-3 py-2.5 rounded-lg text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-              </div>
-
               {/* Liste des recruteurs */}
               <div className="flex items-center justify-between mb-2">
-                <div className="text-[10px] font-semibold" style={{ color: C.gold }}>
-                  Recruteurs trouvés ({filtered.length})
+                <div className="text-[11px] font-semibold" style={{ color: C.textDim }}>
+                  À qui ?
                 </div>
                 {eligible.length > 0 && (
-                  <button onClick={toggleAll} className="text-[11px] font-bold" style={{ color: C.gold }}>
+                  <button onClick={toggleAll} className="text-[11px] font-bold" style={{ color: C.textDim }}>
                     {selected.size === eligible.length ? 'Tout désélectionner' : 'Tout sélectionner'}
                   </button>
                 )}
@@ -5523,14 +3257,14 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
 
               {loading ? (
                 <div className="flex items-center justify-center py-12">
-                  <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+                  <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
                 </div>
               ) : filtered.length === 0 ? (
                 <div className="rounded-xl py-10 px-6 text-center"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                  style={{ backgroundColor: C.surface }}>
                   <Briefcase size={28} style={{ color: C.textMute }} className="mx-auto mb-2" />
                   <p className="text-xs" style={{ color: C.textDim }}>
-                    Aucun recruteur ne correspond à ces critères
+                    Aucun recruteur de ton sport ne cherche ton profil pour l'instant.
                   </p>
                 </div>
               ) : (
@@ -5544,30 +3278,29 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                         disabled={isApplied}
                         className="flex items-center gap-3 p-2.5 rounded-xl text-left"
                         style={{
-                          backgroundColor: isSel ? C.goldSoft : C.surface,
-                          border: `1px solid ${isSel ? C.gold : C.border}`,
+                          backgroundColor: isSel ? C.surface2 : C.surface,
                           opacity: isApplied ? 0.5 : 1,
                         }}>
-                        <Avatar profile={r} size={40} ringColor={C.ring} ringWidth={1.5} />
+                        <Avatar profile={r} size={40} ringWidth={1.5} />
                         <div className="flex-1 min-w-0">
                           <div className="text-sm font-semibold truncate flex items-center gap-1" style={{ color: C.text }}>
                             {r.full_name || 'Recruteur'}
                             {r.verified && <BadgeCheck size={11} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                           </div>
-                          <div className="text-[11px] truncate" style={{ color: C.gold }}>
-                            {r.organization || 'Organisation —'}
+                          <div className="text-[11px] truncate" style={{ color: C.textDim }}>
+                            {r.organization || 'Recruteur'}
                           </div>
                           {loc && (
-                            <div className="text-[10px] truncate" style={{ color: C.textMute }}><PinIcon size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{loc}</div>
+                            <div className="text-[11px] truncate" style={{ color: C.textMute }}><PinIcon size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{loc}</div>
                           )}
                         </div>
                         {isApplied ? (
-                          <span className="text-[10px] font-bold flex-shrink-0" style={{ color: C.textMute }}>Déjà contacté</span>
+                          <span className="text-[11px] font-bold flex-shrink-0" style={{ color: C.textMute }}>Déjà contacté</span>
                         ) : (
                           <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
                             style={{
-                              backgroundColor: isSel ? C.gold : 'transparent',
-                              border: `1.5px solid ${isSel ? C.gold : C.textMute}`,
+                              backgroundColor: isSel ? C.text : 'transparent',
+                              border: `1.5px solid ${isSel ? C.text : C.textMute}`,
                             }}>
                             {isSel && <CheckCircle2 size={12} fill={C.bg} stroke={C.bg} strokeWidth={3} />}
                           </div>
@@ -5579,21 +3312,21 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
               )}
 
               {/* Message */}
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
-                Message de candidature
+              <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
+                Ton message
               </div>
               <textarea value={message} onChange={(e) => setMessage(e.target.value)}
                 rows={4} maxLength={1500}
                 placeholder="Présente-toi, parle de tes objectifs, tes disponibilités…"
                 className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-              <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>
+                style={{ backgroundColor: C.surface, color: C.text }} />
+              <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
                 {message.length}/1500
               </div>
 
               {/* Vidéos jointes à la candidature */}
-              <div className="text-[10px] font-semibold mt-4 mb-2" style={{ color: C.gold }}>
-                Vidéos jointes ({attachedVideoIds.size})
+              <div className="text-[11px] font-semibold mt-4 mb-2" style={{ color: C.textDim }}>
+                Tes vidéos{attachedVideoIds.size > 0 ? ` (${attachedVideoIds.size})` : ''}
               </div>
 
               {/* Affichage des vidéos déjà sélectionnées */}
@@ -5609,7 +3342,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                         <div className="w-10 h-10 rounded-md overflow-hidden flex-shrink-0"
                           style={{ backgroundColor: '#000' }}>
                           {thumb ? <img loading="lazy" decoding="async" src={thumb} alt="" className="w-full h-full object-cover" />
-                            : <div className="w-full h-full flex items-center justify-center"><Play size={12} style={{ color: C.gold }} /></div>}
+                            : <div className="w-full h-full flex items-center justify-center"><Play size={12} style={{ color: C.textDim }} /></div>}
                         </div>
                         <div className="flex-1 min-w-0 text-xs font-semibold truncate" style={{ color: C.text }}>
                           {v.title || 'Vidéo'}
@@ -5629,9 +3362,9 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
               <button onClick={() => setVideoPickerOpen(o => !o)}
                 className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold"
                 style={{
-                  backgroundColor: videoPickerOpen ? C.goldSoft : C.surface,
-                  color: C.gold,
-                  border: `1px dashed ${C.borderGold}`,
+                  backgroundColor: C.surface,
+                  color: C.textDim,
+                  
                 }}>
                 <Plus size={14} strokeWidth={2.6} />
                 {videoPickerOpen ? 'Fermer la sélection' : 'Ajouter une vidéo'}
@@ -5646,7 +3379,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                       <Camera size={24} style={{ color: C.textMute }} className="mx-auto mb-1.5" />
                       <p className="text-[11px]" style={{ color: C.textDim }}>
                         Tu n'as encore publié aucune vidéo.<br />
-                        Publie une vidéo depuis l'onglet ➕ pour pouvoir la joindre.
+                        Publie une vidéo avec le bouton + pour pouvoir la joindre.
                       </p>
                     </div>
                   ) : (
@@ -5660,26 +3393,26 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                             className="flex items-center gap-2.5 p-2 rounded-lg text-left"
                             style={{
                               backgroundColor: checked ? C.goldSoft : 'transparent',
-                              border: `1px solid ${checked ? C.gold : 'transparent'}`,
+                              border: `1px solid ${checked ? C.text : 'transparent'}`,
                             }}>
                             <div className="w-12 h-12 rounded-md overflow-hidden flex-shrink-0"
                               style={{ backgroundColor: '#000' }}>
                               {thumb ? <img loading="lazy" decoding="async" src={thumb} alt="" className="w-full h-full object-cover" />
-                                : <div className="w-full h-full flex items-center justify-center"><Play size={14} style={{ color: C.gold }} /></div>}
+                                : <div className="w-full h-full flex items-center justify-center"><Play size={14} style={{ color: C.textDim }} /></div>}
                             </div>
                             <div className="flex-1 min-w-0">
                               <div className="text-xs font-semibold truncate" style={{ color: C.text }}>
                                 {v.title || 'Vidéo'}
                               </div>
                               {vsport && (
-                                <div className="text-[10px] truncate" style={{ color: C.textDim }}>
+                                <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                                   {vsport.icon} {vsport.label}
                                 </div>
                               )}
                             </div>
                             <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
                               style={{
-                                backgroundColor: checked ? C.gold : 'transparent',
+                                backgroundColor: checked ? C.text : 'transparent',
                                 border: `1.5px solid ${checked ? C.gold : C.textMute}`,
                               }}>
                               {checked && <CheckCircle2 size={12} fill={C.bg} stroke={C.bg} strokeWidth={3} />}
@@ -5694,7 +3427,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
 
               {error && (
                 <div className="mt-3 px-3 py-2 rounded-lg text-xs"
-                  style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
+                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
                   {error}
                 </div>
               )}
@@ -5704,7 +3437,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
               <button onClick={handleSend} disabled={submitting || selected.size === 0}
                 className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: submitting || selected.size === 0 ? 'rgba(255,184,0,0.4)' : C.gold,
+                  backgroundColor: submitting || selected.size === 0 ? 'rgba(255,255,255,0.35)' : C.gold,
                   color: C.bg,
                 }}>
                 {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
@@ -5743,7 +3476,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
       <div className="w-full rounded-t-2xl" style={{ backgroundColor: C.bg, border: '1px solid ' + C.border }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>📩 Faire une proposition</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>Proposer un essai</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -5760,7 +3493,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
           ) : (
             <>
               <div className="flex items-center gap-3">
-                <Avatar profile={athlete} size={44} ringColor={C.ring} />
+                <Avatar profile={athlete} size={44} />
                 <div className="min-w-0">
                   <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
@@ -5774,12 +3507,12 @@ function ProposalModal({ athlete, onClose, onSend }) {
                 style={{ backgroundColor: C.surface, color: C.text, border: '1px solid ' + C.border, outline: 'none' }} />
               {error && (
                 <div className="text-xs px-3 py-2 rounded-lg"
-                  style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: '1px solid ' + C.red }}>{error}</div>
+                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: '1px solid ' + C.red }}>{error}</div>
               )}
               <button onClick={submit} disabled={loading || !message.trim()}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
                 style={{ background: `linear-gradient(135deg, ${C.gold} 0%, ${C.goldDeep} 100%)`, color: C.bg, opacity: (loading || !message.trim()) ? 0.6 : 1 }}>
-                {loading ? <Loader2 size={16} className="animate-spin" /> : '📩'} Envoyer la proposition
+                {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
                 L'athlète recevra ta proposition dans sa messagerie et pourra l'accepter ou la refuser.
@@ -5825,7 +3558,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
       <div className="w-full rounded-t-2xl" style={{ backgroundColor: C.bg, border: '1px solid ' + C.border }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>📅 Proposer un essai</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>Fixer un essai</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -5842,7 +3575,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
           ) : (
             <>
               <div className="flex items-center gap-3">
-                <Avatar profile={athlete} size={44} ringColor={C.ring} />
+                <Avatar profile={athlete} size={44} />
                 <div className="min-w-0">
                   <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
@@ -5876,12 +3609,12 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
               </div>
               {error && (
                 <div className="text-xs px-3 py-2 rounded-lg"
-                  style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: '1px solid ' + C.red }}>{error}</div>
+                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: '1px solid ' + C.red }}>{error}</div>
               )}
               <button onClick={submit} disabled={loading}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
                 style={{ background: `linear-gradient(135deg, ${C.gold} 0%, ${C.goldDeep} 100%)`, color: C.bg, opacity: loading ? 0.6 : 1 }}>
-                {loading ? <Loader2 size={16} className="animate-spin" /> : '📅'} Envoyer l'invitation
+                {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer l'invitation
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
                 L'athlète recevra l'invitation et pourra la confirmer ou la décliner. Le rendez-vous s'ajoutera à ton emploi du temps.
@@ -5895,134 +3628,86 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
   );
 }
 
-// Carte d'un rendez-vous d'essai (onglet Emploi du temps / Essais).
 function AppointmentCard({ item, isRecruiterViewer, onDecide, onSelectProfile, onOpenChat }) {
   const p = item.otherProfile;
   const status = item.status || 'proposed';
   const dt = new Date(item.starts_at);
-  const dateStr = dt.toLocaleDateString('fr-FR', { weekday: 'long', day: '2-digit', month: 'long' });
-  const timeStr = dt.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+  const quand = dt.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const heure = dt.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
   const isPast = dt.getTime() < Date.now();
-  const stMap = {
-    proposed:  { label: 'En attente', Icon: Hourglass,   fg: C.gold },
-    accepted:  { label: 'Confirmé',   Icon: CircleCheck, fg: C.green },
-    declined:  { label: 'Décliné',    Icon: CircleX,     fg: C.red },
-    cancelled: { label: 'Annulé',     Icon: Ban,         fg: C.textDim },
-  };
-  const st = stMap[status] || stMap.proposed;
-  const faded = status === 'cancelled' || status === 'declined' || isPast;
+  const [label, couleur] = {
+    accepted: ['Confirmé', C.green], declined: ['Décliné', C.textDim], cancelled: ['Annulé', C.textDim],
+  }[status] || ['En attente', C.gold];
   return (
-    <div className="rounded-xl p-3 fade-in" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, opacity: faded ? 0.65 : 1 }}>
+    <div className="rounded-2xl p-4 fade-in" style={{ backgroundColor: C.surface }}>
       <div className="flex items-center gap-3">
-        <div className="w-12 h-12 rounded-xl flex flex-col items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: C.surface2, color: C.textDim }}>
-          <span className="text-[8px] font-bold uppercase leading-none">{dt.toLocaleDateString('fr-FR', { month: 'short' })}</span>
-          <span className="text-lg font-extrabold leading-none">{dt.getDate()}</span>
-        </div>
-        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-left" aria-label="Ouvrir la conversation">
-          <div className="text-sm font-bold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</div>
-          <div className="text-[11px] capitalize" style={{ color: C.textDim }}>🗓️ {dateStr} · {timeStr}</div>
+        <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label="Voir le profil">
+          <Avatar profile={p} size={46} />
         </button>
-        <span className="text-[10px] font-bold flex-shrink-0 inline-flex items-center gap-1" style={{ color: st.fg }}>
-          <st.Icon size={11} strokeWidth={2.4} /> {st.label}
-        </span>
+        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-left" aria-label="Ouvrir la conversation">
+          <span className="block text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
+          <span className="block text-[13px]" style={{ color: C.textDim }}>Essai{isPast ? ' passé' : ''}</span>
+        </button>
+        <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: couleur }}>{label}</span>
       </div>
+      <p className="etendu mt-3.5 text-lg font-bold leading-tight first-letter:uppercase" style={{ color: C.text }}>{quand}, {heure}</p>
       {(item.location || item.note) && (
-        <div className="mt-2 text-[11px] space-y-0.5" style={{ color: C.textDim }}>
-          {item.location && <div className="flex items-center gap-1"><PinIcon size={11} strokeWidth={2.4} />{item.location}</div>}
-          {item.note && <div className="flex items-center gap-1"><FileText size={11} strokeWidth={2.4} />{item.note}</div>}
-        </div>
+        <p className="mt-1 text-[15px] leading-snug" style={{ color: C.textDim }}>{[item.location, item.note].filter(Boolean).join(' · ')}</p>
       )}
       {!isRecruiterViewer && status === 'proposed' && onDecide && (
-        <div className="mt-2.5 flex gap-2">
-          <button onClick={() => onDecide(item.id, 'accepted')}
-            className="flex-1 py-2 rounded-xl text-xs font-bold" style={{ backgroundColor: C.green, color: C.bg }}>
-            ✅ Confirmer
-          </button>
-          <button onClick={() => onDecide(item.id, 'declined')}
-            className="flex-1 py-2 rounded-xl text-xs font-bold"
-            style={{ backgroundColor: 'transparent', color: C.red, border: `1px solid ${C.red}` }}>
-            ❌ Décliner
-          </button>
-        </div>
+        <BoutonsReponse oui="J'y serai" non="Décliner" onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'declined')} />
       )}
       {isRecruiterViewer && (status === 'proposed' || status === 'accepted') && !isPast && onDecide && (
-        <button onClick={() => onDecide(item.id, 'cancelled')}
-          className="mt-2.5 w-full py-2 rounded-xl text-xs font-bold"
-          style={{ backgroundColor: 'transparent', color: C.textDim, border: `1px solid ${C.border}` }}>
-          Annuler le rendez-vous
+        <button onClick={() => onDecide(item.id, 'cancelled')} className="h-11 mt-2 text-sm font-semibold" style={{ color: C.textDim }}>
+          Annuler l'essai
         </button>
       )}
     </div>
   );
 }
 
-// Badge de statut réutilisable (candidatures + propositions) : en attente / accepté / refusé.
 function DecisionBadge({ status }) {
-  const map = {
-    sent:     { label: 'En attente', Icon: Hourglass,   bg: C.surface2, fg: C.textDim },
-    pending:  { label: 'En attente', Icon: Hourglass,   bg: C.surface2, fg: C.textDim },
-    accepted: { label: 'Acceptée',   Icon: CircleCheck, bg: 'rgba(34,197,94,0.15)', fg: C.green },
-    refused:  { label: 'Refusée',    Icon: CircleX,     bg: 'rgba(255,71,87,0.15)', fg: C.red },
-  };
-  const s = map[status] || map.sent;
+  const [label, couleur] = {
+    accepted: ['Acceptée', C.green], refused: ['Refusée', C.textDim],
+  }[status] || ['En attente', C.gold];
+  return <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: couleur }}>{label}</span>;
+}
+
+// Accepter ou refuser : mêmes boutons pour une demande ou un essai.
+function BoutonsReponse({ oui, non, onOui, onNon }) {
   return (
-    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold flex-shrink-0 inline-flex items-center gap-1"
-      style={{ backgroundColor: s.bg, color: s.fg }}>
-      <s.Icon size={11} strokeWidth={2.4} /> {s.label}
-    </span>
+    <div className="mt-4 flex gap-2">
+      <button onClick={onOui} className="gold-tap flex-1 h-12 rounded-full text-[15px] font-bold" style={{ backgroundColor: C.text, color: C.bg }}>{oui}</button>
+      <button onClick={onNon} className="gold-tap flex-1 h-12 rounded-full text-[15px] font-semibold" style={{ backgroundColor: C.surface2, color: C.text }}>{non}</button>
+    </div>
   );
 }
 
-// Carte d'une candidature OU d'une proposition (réutilisée dans les 2 onglets).
-// kind: 'application' (le recruteur décide) | 'proposal' (l'athlète décide).
 function RequestCard({ item, isRecruiterViewer, kind, onDecide, onSelectProfile, onOpenChat }) {
   const p = item.otherProfile;
   const status = item.status || 'sent';
   const nVid = Array.isArray(item.video_ids) ? item.video_ids.length : 0;
   const canDecide = (kind === 'application' ? isRecruiterViewer : !isRecruiterViewer) && status === 'sent' && !!onDecide;
+  const qui = p?.is_recruiter ? (p.organization || 'Recruteur')
+    : [posteLisible(p || item), !p?.hide_location && p?.city].filter(Boolean).join(' · ');
   return (
-    <div className="rounded-xl p-3 fade-in" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+    <div className="rounded-2xl p-4 fade-in" style={{ backgroundColor: C.surface }}>
       <div className="flex items-center gap-3">
         <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label="Voir le profil">
-          <Avatar profile={p} size={44} ringColor={C.ring} />
+          <Avatar profile={p} size={46} />
         </button>
         <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-left" aria-label="Ouvrir la conversation">
-          <div className="flex items-center gap-1.5 min-w-0">
-            <span className="font-bold text-sm truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
-            {p?.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-          </div>
-          <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-            {p?.is_recruiter
-              ? (p?.organization || 'Recruteur')
-              : `${SPORTS.find(s => s.id === (p?.sport || item.sport))?.label || item.sport || 'Sport'}${p?.position ? ' · ' + p.position : ''}${(p && !p.hide_location && p.city) ? ' · 📍 ' + p.city : ''}`}
-          </div>
+          <span className="flex items-center gap-1.5">
+            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
+            {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+          </span>
+          <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
         </button>
-        <DecisionBadge status={status} />
+        {canDecide ? <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(item.created_at)}</span> : <DecisionBadge status={status} />}
       </div>
-      {item.message && (
-        <div className="mt-2 text-xs rounded-lg px-3 py-2 whitespace-pre-wrap"
-          style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }}>
-          {item.message}
-        </div>
-      )}
-      <div className="mt-1.5 flex items-center gap-2 text-[10px]" style={{ color: C.textDim }}>
-        {nVid > 0 && <span className="inline-flex items-center gap-1"><Video size={11} strokeWidth={2.4} />{nVid} vidéo{nVid > 1 ? 's' : ''} jointe{nVid > 1 ? 's' : ''}</span>}
-        <span>· {timeAgo(item.created_at)}</span>
-      </div>
-      {canDecide && (
-        <div className="mt-2.5 flex gap-2">
-          <button onClick={() => onDecide(item.id, 'accepted')}
-            className="flex-1 py-2 rounded-xl text-xs font-bold" style={{ backgroundColor: C.green, color: C.bg }}>
-            ✅ Accepter
-          </button>
-          <button onClick={() => onDecide(item.id, 'refused')}
-            className="flex-1 py-2 rounded-xl text-xs font-bold"
-            style={{ backgroundColor: 'transparent', color: C.red, border: `1px solid ${C.red}` }}>
-            ❌ Refuser
-          </button>
-        </div>
-      )}
+      {item.message && <p className="mt-3.5 text-[15px] leading-snug whitespace-pre-wrap" style={{ color: C.text }}>{item.message}</p>}
+      {nVid > 0 && <p className="mt-2 text-[13px]" style={{ color: C.textDim }}>{nVid} vidéo{nVid > 1 ? 's' : ''} jointe{nVid > 1 ? 's' : ''}</p>}
+      {canDecide && <BoutonsReponse oui="Accepter" non="Refuser" onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'refused')} />}
     </div>
   );
 }
@@ -6030,16 +3715,28 @@ function RequestCard({ item, isRecruiterViewer, kind, onDecide, onSelectProfile,
 function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversation, onSelectProfile,
                         isRecruiter, isAthlete, onOpenCandidature, applications = [], onDecideApplication,
                         proposals = [], onDecideProposal, appointments = [], onDecideAppointment }) {
-  const hasApps = isRecruiter || isAthlete;
-  const [tab, setTab] = useState('messages');
-  // Badges « à traiter » : recruteur = candidatures reçues en attente ;
-  // athlète = propositions reçues + essais proposés en attente.
-  const pendingCount = isRecruiter ? applications.filter(a => (a.status || 'sent') === 'sent').length : 0;
-  const propPendingCount = isAthlete ? proposals.filter(p => (p.status || 'sent') === 'sent').length : 0;
-  const apptPendingCount = isAthlete ? appointments.filter(a => (a.status || 'proposed') === 'proposed').length : 0;
+  // Avant : quatre onglets (Messages, Candidatures, Propositions, Essais) à
+  // ouvrir un par un pour savoir s'il s'y passait quelque chose. Tout tient
+  // dans une liste : ce qui attend une réponse d'abord, puis les échanges.
+  const demandes = [
+    ...applications.map(x => ({ genre: 'application', x, attente: (x.status || 'sent') === 'sent' })),
+    ...proposals.map(x => ({ genre: 'proposal', x, attente: (x.status || 'sent') === 'sent' })),
+    ...appointments.map(x => ({ genre: 'appointment', x, attente: (x.status || 'proposed') === 'proposed' })),
+  ].sort((a, b) => new Date(b.x.created_at || 0) - new Date(a.x.created_at || 0));
+  const enAttente = demandes.filter(d => d.attente);
+  const traitees = demandes.filter(d => !d.attente);
+  const [voirTraitees, setVoirTraitees] = useState(false);
+  const carteDemande = ({ genre, x }) => genre === 'appointment' ? (
+    <AppointmentCard key={`rdv-${x.id}`} item={x} isRecruiterViewer={isRecruiter}
+      onDecide={onDecideAppointment} onSelectProfile={onSelectProfile}
+      onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
+  ) : (
+    <RequestCard key={`${genre}-${x.id}`} item={x} isRecruiterViewer={isRecruiter} kind={genre}
+      onDecide={genre === 'application' ? onDecideApplication : onDecideProposal} onSelectProfile={onSelectProfile}
+      onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
+  );
 
-  // Statut de la candidature/proposition liée à un interlocuteur (affiché à droite
-  // dans la liste des conversations, comme dans les onglets dédiés). On privilégie
+  // Statut de la demande liée à un interlocuteur, affiché à droite de l'échange. On privilégie
   // une décision (acceptée/refusée) sur « en attente », puis le plus récent.
   const requestStatusFor = (otherId) => {
     const rel = [...applications, ...proposals].filter(r => r.otherProfile?.id === otherId);
@@ -6053,206 +3750,87 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
     return rel[0].status || 'sent';
   };
 
-  const TabBtn = ({ id, label, badge, icon: Icon }) => (
-    <button onClick={() => setTab(id)}
-      className="px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 whitespace-nowrap flex-shrink-0"
-      style={{
-        backgroundColor: tab === id ? C.text : 'transparent',
-        color: tab === id ? C.bg : C.textDim,
-        border: `1px solid ${tab === id ? C.text : C.border}`,
-      }}>
-      {Icon && <Icon size={13} strokeWidth={2.4} />}
-      {label}
-      {badge > 0 && (
-        <span className="min-w-[16px] h-4 px-1 rounded-full text-[9px] font-extrabold flex items-center justify-center"
-          style={{ backgroundColor: C.red, color: C.text }}>
-          {badge}
-        </span>
-      )}
-    </button>
-  );
+  const vide = conversations.length === 0 && demandes.length === 0;
+  const titreSection = (t) => <h2 className="text-[13px] font-semibold mt-7 mb-2" style={{ color: C.textDim, fontStretch: '100%', letterSpacing: 0 }}>{t}</h2>;
 
   return (
-    <div className="pt-12 pb-32 px-4 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg }}>
-      <div className="flex items-center justify-between mb-3">
-        <h1 className="text-3xl font-extrabold" style={{ color: C.text }}>Messages</h1>
-        {/* Même glyphe que le « + » de la barre du bas, à dix centimètres
-            de lui, et doré comme lui : deux actions différentes portant le
-            même signal. Celui-ci, propre à l'écran, reste en contour. */}
-        <button onClick={onNewConversation}
-          className="w-10 h-10 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}
-          aria-label="Nouvelle conversation">
-          <Plus size={18} strokeWidth={2.6} />
+    <div className="pb-36 px-5 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+      <div className="flex items-center justify-between">
+        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>Messages</h1>
+        <button onClick={onNewConversation} aria-label="Nouvelle conversation"
+          className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface, color: C.text }}>
+          <Edit3 size={18} strokeWidth={2.1} />
         </button>
       </div>
 
-      {/* Onglets : visibles pour athlètes et recruteurs (scroll horizontal) */}
-      {hasApps && (
-        <div className="flex gap-2 mb-4 overflow-x-auto no-scrollbar" style={{ scrollbarWidth: 'none' }}>
-          {/* Le sens de la flèche dit qui reçoit : le recruteur reçoit les
-              candidatures et envoie les propositions, l'athlète l'inverse. */}
-          <TabBtn id="messages" icon={MessageCircle} label="Messages" />
-          <TabBtn id="apps" icon={isRecruiter ? Download : Send} label="Candidatures" badge={pendingCount} />
-          <TabBtn id="props" icon={isRecruiter ? Send : Download} label="Propositions" badge={propPendingCount} />
-          <TabBtn id="agenda" icon={Calendar} label={isRecruiter ? 'Emploi du temps' : 'Essais'} badge={apptPendingCount} />
+      {vide && (
+        <div className="flex flex-col items-center text-center pt-24">
+          <Halo size={84} vivant className="mb-7" />
+          <p className="etendu text-lg font-bold" style={{ color: C.text }}>
+            {isRecruiter ? 'Contacte un athlète' : 'Personne ne t\'a encore écrit'}
+          </p>
+          <p className="text-sm mt-1.5 max-w-[30ch]" style={{ color: C.textDim }}>
+            {isRecruiter ? 'Ouvre un profil et touche « Contacter ». Vos échanges arriveront ici.'
+              : isAthlete ? 'Une vidéo de plus, c\'est une chance de plus. Tu peux aussi faire le premier pas.'
+                : 'Ouvre un profil et écris-lui.'}
+          </p>
         </div>
       )}
 
-      {/* ───────── ONGLET MESSAGES ───────── */}
-      {tab === 'messages' && (
-        conversations.length === 0 ? (
-          <div className="rounded-2xl py-16 px-6 text-center"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <Inbox size={36} style={{ color: C.textMute }} className="mx-auto mb-3" />
-            <h3 className="text-base font-bold mb-1" style={{ color: C.text }}>Boîte vide</h3>
-            <p className="text-xs mb-4" style={{ color: C.textDim }}>
-              Démarre une nouvelle conversation pour commencer.
-            </p>
-            {/* Le « + » de l'en-tête est déjà le bouton doré de cet écran :
-                celui-ci répète la même action, il reste donc en contour. */}
-            <button onClick={onNewConversation}
-              className="px-4 py-2 rounded-xl text-xs font-bold inline-flex items-center gap-1.5"
-              style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}>
-              <Plus size={14} strokeWidth={2.6} />
-              Nouvelle conversation
-            </button>
-          </div>
-        ) : (
-          <div className="flex flex-col gap-2">
-            {conversations.map(c => {
-              const lastFromMe = c.lastMessage.sender_id === currentUserId;
-              const preview = (lastFromMe ? 'Vous : ' : '') + (c.lastMessage.content || '');
-              const reqStatus = requestStatusFor(c.otherId);
-              return (
-                <div key={c.otherId}
-                  className="flex items-center gap-3 p-3 rounded-xl fade-in"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-                  <button onClick={(e) => { e.stopPropagation(); onSelectProfile?.(c.otherProfile); }}
-                    className="flex-shrink-0">
-                    <Avatar profile={c.otherProfile} size={48} ringColor={C.ring} />
-                  </button>
-                  <button onClick={() => onOpenChat(c)} className="flex-1 min-w-0 text-left">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-semibold text-sm truncate flex items-center gap-1.5" style={{ color: C.text }}>
-                        {c.otherProfile.full_name || 'Utilisateur'}
-                        {c.otherProfile.is_recruiter && (
-                          <span className="px-1.5 py-0.5 rounded-full text-[9px] font-semibold"
-                            style={{ backgroundColor: C.surface2, color: C.textDim }}>Recruteur</span>
-                        )}
-                      </span>
-                      <span className="text-[10px] flex-shrink-0" style={{ color: C.textDim }}>
-                        {timeAgo(c.lastMessage.created_at)}
-                      </span>
-                    </div>
-                    <div className="text-xs truncate mt-0.5" style={{ color: c.unreadCount > 0 ? C.text : C.textDim }}>
-                      {preview}
-                    </div>
-                  </button>
-                  <div className="flex flex-col items-end gap-1 flex-shrink-0">
-                    {reqStatus && <DecisionBadge status={reqStatus} />}
-                    {/* Pastille de non-lus : rouge, comme partout ailleurs.
-                        En doré, elle se répétait à chaque ligne de la liste
-                        et entrait en concurrence avec le bouton d'action. */}
-                    {c.unreadCount > 0 && (
-                      <button onClick={() => onOpenChat(c)}
-                        className="min-w-[20px] h-5 rounded-full flex items-center justify-center text-[10px] font-bold px-1.5"
-                        style={{ backgroundColor: C.red, color: C.text }}>
-                        {c.unreadCount}
-                      </button>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )
+      {isAthlete && (
+        <button onClick={onOpenCandidature}
+          className={`w-full h-14 rounded-full text-[15px] font-bold flex items-center justify-center gap-2 ${vide ? 'mt-7' : 'mt-6'}`}
+          style={{ backgroundColor: vide ? C.text : C.surface, color: vide ? C.bg : C.text }}>
+          <Send size={17} strokeWidth={2.2} /> Me présenter à un recruteur
+        </button>
       )}
 
-      {/* ───────── ONGLET CANDIDATURES ───────── */}
-      {tab === 'apps' && (
-        <div className="flex flex-col gap-2">
-          {/* Athlète : CTA pour envoyer une nouvelle candidature */}
-          {isAthlete && (
-            <button onClick={onOpenCandidature}
-              className="w-full mb-1 rounded-xl px-4 py-3 flex items-center gap-3 fade-in"
-              style={{ background: `linear-gradient(135deg, ${C.gold} 0%, ${C.goldDeep} 100%)`, color: C.bg }}>
-              <div className="w-9 h-9 rounded-full flex items-center justify-center text-base"
-                style={{ backgroundColor: 'rgba(8,15,32,0.18)' }}>📨</div>
-              <div className="flex-1 min-w-0 text-left">
-                <div className="text-sm font-extrabold">Envoyer ma candidature</div>
-                <div className="text-[11px] opacity-80">Postule auprès des recruteurs de ton sport</div>
-              </div>
-              <ChevronDown size={16} strokeWidth={2.6} style={{ transform: 'rotate(-90deg)' }} />
-            </button>
-          )}
+      {enAttente.length > 0 && (<>
+        {titreSection('En attente de réponse')}
+        <div className="flex flex-col gap-2">{enAttente.map(carteDemande)}</div>
+      </>)}
 
-          {applications.length === 0 ? (
-            <div className="rounded-2xl py-14 px-6 text-center"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-              <Inbox size={34} style={{ color: C.textMute }} className="mx-auto mb-3" />
-              <h3 className="text-sm font-bold mb-1" style={{ color: C.text }}>
-                {isRecruiter ? 'Aucune candidature reçue' : 'Aucune candidature envoyée'}
-              </h3>
-              <p className="text-xs" style={{ color: C.textDim }}>
-                {isRecruiter
-                  ? 'Les athlètes qui postulent chez toi apparaîtront ici.'
-                  : 'Postule auprès des recruteurs avec le bouton ci-dessus.'}
-              </p>
-            </div>
-          ) : applications.map(app => (
-            <RequestCard key={app.id} item={app} isRecruiterViewer={isRecruiter}
-              kind="application" onDecide={onDecideApplication} onSelectProfile={onSelectProfile}
-              onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
-          ))}
-        </div>
-      )}
+      {conversations.length > 0 && (<>
+        {demandes.length > 0 ? titreSection('Conversations') : <div className="h-4" />}
+        <ul>
+          {conversations.map(c => {
+            const lastFromMe = c.lastMessage.sender_id === currentUserId;
+            const preview = (lastFromMe ? 'Toi : ' : '') + (c.lastMessage.content || '');
+            const reqStatus = requestStatusFor(c.otherId);
+            const nonLu = c.unreadCount > 0;
+            return (
+              <li key={c.otherId} className="flex items-center gap-3.5 fade-in">
+                <button onClick={() => onSelectProfile?.(c.otherProfile)} className="flex-shrink-0"
+                  aria-label={`Voir le profil de ${c.otherProfile.full_name || 'cette personne'}`}>
+                  <Avatar profile={c.otherProfile} size={54} />
+                </button>
+                <button onClick={() => onOpenChat(c)} className="flex-1 min-w-0 text-left py-3.5">
+                  <span className="flex items-baseline justify-between gap-2">
+                    <span className="text-base font-semibold truncate" style={{ color: C.text }}>{c.otherProfile.full_name || 'Utilisateur'}</span>
+                    <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(c.lastMessage.created_at)}</span>
+                  </span>
+                  <span className="flex items-center justify-between gap-2 mt-0.5">
+                    <span className="text-sm truncate" style={{ color: nonLu ? C.text : C.textDim, fontWeight: nonLu ? 600 : 400 }}>{preview}</span>
+                    {nonLu ? (
+                      <span className="min-w-[22px] h-[22px] px-1.5 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0"
+                        style={{ backgroundColor: C.gold, color: C.bg }}>{c.unreadCount}</span>
+                    ) : reqStatus ? <DecisionBadge status={reqStatus} /> : null}
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </>)}
 
-      {/* ───────── ONGLET PROPOSITIONS ───────── */}
-      {tab === 'props' && (
-        <div className="flex flex-col gap-2">
-          {proposals.length === 0 ? (
-            <div className="rounded-2xl py-14 px-6 text-center"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-              <Inbox size={34} style={{ color: C.textMute }} className="mx-auto mb-3" />
-              <h3 className="text-sm font-bold mb-1" style={{ color: C.text }}>
-                {isRecruiter ? 'Aucune proposition envoyée' : 'Aucune proposition reçue'}
-              </h3>
-              <p className="text-xs" style={{ color: C.textDim }}>
-                {isRecruiter
-                  ? "Va sur le profil d'un athlète et tape « Faire une proposition »."
-                  : 'Les propositions des recruteurs apparaîtront ici.'}
-              </p>
-            </div>
-          ) : proposals.map(prop => (
-            <RequestCard key={prop.id} item={prop} isRecruiterViewer={isRecruiter}
-              kind="proposal" onDecide={onDecideProposal} onSelectProfile={onSelectProfile}
-              onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
-          ))}
-        </div>
-      )}
-
-      {/* ───────── ONGLET AGENDA (Emploi du temps / Essais) ───────── */}
-      {tab === 'agenda' && (
-        <div className="flex flex-col gap-2">
-          {appointments.length === 0 ? (
-            <div className="rounded-2xl py-14 px-6 text-center"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-              <Calendar size={34} style={{ color: C.textMute }} className="mx-auto mb-3" />
-              <h3 className="text-sm font-bold mb-1" style={{ color: C.text }}>
-                {isRecruiter ? 'Aucun rendez-vous' : 'Aucun essai proposé'}
-              </h3>
-              <p className="text-xs" style={{ color: C.textDim }}>
-                {isRecruiter
-                  ? "Depuis une conversation avec un athlète, tape l'icône 📅 pour proposer un essai."
-                  : 'Les invitations à un essai apparaîtront ici.'}
-              </p>
-            </div>
-          ) : appointments.map(appt => (
-            <AppointmentCard key={appt.id} item={appt} isRecruiterViewer={isRecruiter}
-              onDecide={onDecideAppointment} onSelectProfile={onSelectProfile}
-              onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
-          ))}
+      {traitees.length > 0 && (
+        <div className="mt-6">
+          <button onClick={() => setVoirTraitees(v => !v)} aria-expanded={voirTraitees}
+            className="h-11 flex items-center gap-1.5 text-sm font-semibold" style={{ color: C.textDim }}>
+            Demandes terminées ({traitees.length})
+            <ChevronDown size={16} style={{ transform: voirTraitees ? 'rotate(180deg)' : 'none' }} />
+          </button>
+          {voirTraitees && <div className="flex flex-col gap-2 mt-1">{traitees.map(carteDemande)}</div>}
         </div>
       )}
     </div>
@@ -6261,27 +3839,12 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
 
 // Bandeau d'action en haut de la conversation (accepter/refuser une candidature,
 // proposition ou un essai en attente, directement depuis le chat).
-function ActionBanner({ icon, title, subtitle, onAccept, onRefuse, acceptLabel, refuseLabel }) {
+function ActionBanner({ title, subtitle, onAccept, onRefuse, acceptLabel, refuseLabel }) {
   return (
-    <div className="rounded-xl p-3" style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-      <div className="flex items-start gap-2">
-        <span className="text-base leading-none mt-0.5">{icon}</span>
-        <div className="flex-1 min-w-0">
-          <div className="text-sm font-bold" style={{ color: C.text }}>{title}</div>
-          {subtitle && (
-            <div className="text-[11px] mt-0.5" style={{ color: C.textDim,
-              display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
-              {subtitle}
-            </div>
-          )}
-        </div>
-      </div>
-      <div className="mt-2.5 flex gap-2">
-        <button onClick={onAccept} className="flex-1 py-2 rounded-xl text-xs font-bold"
-          style={{ backgroundColor: C.green, color: C.bg }}>✅ {acceptLabel}</button>
-        <button onClick={onRefuse} className="flex-1 py-2 rounded-xl text-xs font-bold"
-          style={{ backgroundColor: 'transparent', color: C.red, border: `1px solid ${C.red}` }}>❌ {refuseLabel}</button>
-      </div>
+    <div className="rounded-2xl p-4" style={{ backgroundColor: C.surface }}>
+      <div className="text-[15px] font-semibold" style={{ color: C.text }}>{title}</div>
+      {subtitle && <div className="text-sm mt-0.5 line-clamp-2" style={{ color: C.textDim }}>{subtitle}</div>}
+      <BoutonsReponse oui={acceptLabel} non={refuseLabel} onOui={onAccept} onNon={onRefuse} />
     </div>
   );
 }
@@ -6442,7 +4005,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     ? (otherProfile.organization || 'Recruteur')
     : (() => {
         const sp = SPORTS.find(s => s.id === otherProfile.sport);
-        return sp ? `${sp.icon} ${sp.label}` : 'Athlète';
+        return posteLisible(otherProfile) || sp?.label || 'Athlète';
       })();
 
   // Éléments EN ATTENTE avec cet interlocuteur → actions directes dans le chat.
@@ -6456,7 +4019,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     const d = new Date(a.starts_at);
     return d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'long' }) + ' à '
       + d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
-      + (a.location ? ' · 📍 ' + a.location : '');
+      + (a.location ? ' · ' + a.location : '');
   };
 
   return (
@@ -6464,17 +4027,17 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       <div className="px-4 pt-3 pb-3 flex items-center gap-3" style={{ borderBottom: `1px solid ${C.border}` }}>
         <button onClick={onBack}
           className="w-9 h-9 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, color: C.text }}>
+          style={{ backgroundColor: C.surface, color: C.text }}>
           <ArrowLeft size={17} strokeWidth={2.2} />
         </button>
         <button onClick={() => onSelectProfile?.(otherProfile)}
           className="flex items-center gap-3 flex-1 min-w-0 text-left">
-          <Avatar profile={otherProfile} size={40} ringColor={C.ring} />
+          <Avatar profile={otherProfile} size={40} />
           <div className="flex-1 min-w-0">
             <div className="text-sm font-bold truncate flex items-center gap-1.5" style={{ color: C.text }}>
               {otherProfile.full_name || 'Utilisateur'}
               {otherProfile.is_recruiter && (
-                <span className="px-1.5 py-0.5 rounded-full text-[9px] font-semibold"
+                <span className="px-1.5 py-0.5 rounded-full text-[11px] font-semibold"
                   style={{ backgroundColor: C.surface2, color: C.textDim }}>Recruteur</span>
               )}
             </div>
@@ -6486,7 +4049,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
           && (otherProfile.role ? otherProfile.role === 'athlete' : !otherProfile.is_recruiter) && (
           <button onClick={() => onProposeTrial(otherProfile)} aria-label="Proposer un essai"
             className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-            style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}`, color: C.gold }}>
+            style={{ backgroundColor: C.surface, color: C.text }}>
             <Calendar size={16} strokeWidth={2.2} />
           </button>
         )}
@@ -6496,19 +4059,19 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       {(pendingApp || pendingProp || pendingAppts.length > 0) && (
         <div className="px-4 pt-3 flex flex-col gap-2">
           {pendingApp && (
-            <ActionBanner icon="📨" title="Candidature reçue" subtitle={pendingApp.message}
+            <ActionBanner title="Candidature reçue" subtitle={pendingApp.message}
               acceptLabel="Accepter" refuseLabel="Refuser"
               onAccept={() => onDecideApplication?.(pendingApp.id, 'accepted')}
               onRefuse={() => onDecideApplication?.(pendingApp.id, 'refused')} />
           )}
           {pendingProp && (
-            <ActionBanner icon="📩" title="Proposition reçue" subtitle={pendingProp.message}
+            <ActionBanner title="Proposition reçue" subtitle={pendingProp.message}
               acceptLabel="Accepter" refuseLabel="Refuser"
               onAccept={() => onDecideProposal?.(pendingProp.id, 'accepted')}
               onRefuse={() => onDecideProposal?.(pendingProp.id, 'refused')} />
           )}
           {pendingAppts.map(appt => (
-            <ActionBanner key={appt.id} icon="📅" title="Essai proposé" subtitle={apptLabel(appt)}
+            <ActionBanner key={appt.id} title="Essai proposé" subtitle={apptLabel(appt)}
               acceptLabel="Confirmer" refuseLabel="Décliner"
               onAccept={() => onDecideAppointment?.(appt.id, 'accepted')}
               onRefuse={() => onDecideAppointment?.(appt.id, 'declined')} />
@@ -6519,7 +4082,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       <div ref={scrollRef} className="flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-2">
         {loading ? (
           <div className="flex items-center justify-center py-12">
-            <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+            <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
           </div>
         ) : messages.length === 0 ? (
           <div className="text-center mt-12">
@@ -6535,19 +4098,19 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
             <div key={m.id} className={`flex ${me ? 'justify-end' : 'justify-start'}`}>
               <div className="max-w-[80%] flex flex-col" style={{ alignItems: me ? 'flex-end' : 'flex-start' }}>
                 <button onClick={() => setSelectedMsgId(prev => prev === m.id ? null : m.id)}
-                  className="px-3.5 py-2 rounded-2xl text-sm leading-relaxed whitespace-pre-wrap break-words text-left"
+                  className="px-4 py-2.5 rounded-2xl text-[15px] leading-snug whitespace-pre-wrap break-words text-left"
                   style={{
-                    backgroundColor: me ? C.gold : C.surface,
+                    backgroundColor: me ? C.text : C.surface,
                     color: me ? C.bg : C.text,
-                    borderBottomRightRadius: me ? 4 : undefined,
-                    borderBottomLeftRadius: !me ? 4 : undefined,
+                    borderBottomRightRadius: me ? 6 : undefined,
+                    borderBottomLeftRadius: !me ? 6 : undefined,
                     border: me ? 'none' : `1px solid ${C.border}`,
                     opacity: deleting ? 0.5 : 1,
                     cursor: 'pointer',
                   }}>
                   {m.content}
                 </button>
-                <span className="text-[10px] mt-0.5 px-1"
+                <span className="text-[11px] mt-0.5 px-1"
                   style={{ color: C.textMute }}>
                   {time}
                 </span>
@@ -6555,7 +4118,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                 {/* Menu actions sur message : Supprimer (les miens) / Signaler (reçus) */}
                 {selected && (
                   <div className="mt-1.5 fade-in rounded-xl overflow-hidden flex"
-                    style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                    style={{ backgroundColor: C.surface }}>
                     {me ? (
                       <button onClick={() => handleDeleteMessage(m.id)} disabled={deleting}
                         className="px-3 py-1.5 text-[11px] font-semibold flex items-center gap-1.5"
@@ -6588,7 +4151,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       {canRespond && (
         <div className="px-3 pt-3 fade-in">
           <div className="rounded-xl p-3"
-            style={{ backgroundColor: 'rgba(255,184,0,0.1)', border: `1px solid ${C.borderGold}` }}>
+            style={{ backgroundColor: 'rgba(255,219,122,0.1)', border: `1px solid ${C.borderGold}` }}>
             <div className="flex items-start gap-2">
               <Trophy size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
               <div className="flex-1 min-w-0">
@@ -6616,7 +4179,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                     ? 'Ajoute un message (facultatif)…'
                     : 'Précise la raison du refus (facultatif)…'}
                   className="w-full px-2.5 py-2 rounded-lg text-[12px] outline-none resize-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                  style={{ backgroundColor: C.surface, color: C.text }} />
                 <div className="flex gap-2 mt-2">
                   <button onClick={() => { setSignResponseOpen(null); setSignReply(''); }}
                     className="flex-1 py-2 rounded-lg text-xs font-semibold"
@@ -6659,14 +4222,14 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
           onKeyDown={(e) => { if (e.key === 'Enter') send(); }}
           placeholder="Écrire un message…" disabled={sending}
           className="flex-1 px-3.5 py-2.5 rounded-xl text-sm outline-none"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+          style={{ backgroundColor: C.surface, color: C.text }} />
         <MicButton size={44} title="Dictée vocale"
           onTranscript={(text) => setDraft(prev => prev ? `${prev} ${text}` : text)} />
         <button onClick={send} disabled={!draft.trim() || sending}
-          className="w-11 h-11 rounded-xl flex items-center justify-center"
+          className="w-11 h-11 rounded-full flex items-center justify-center"
           style={{
-            backgroundColor: draft.trim() && !sending ? C.gold : 'rgba(255,184,0,0.25)',
-            color: draft.trim() && !sending ? C.bg : 'rgba(8,15,32,0.4)',
+            backgroundColor: draft.trim() && !sending ? C.text : C.surface,
+            color: draft.trim() && !sending ? C.bg : C.textMute,
           }}>
           {sending ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} strokeWidth={2.4} />}
         </button>
@@ -6675,152 +4238,13 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
   );
 }
 
-// ═══ SHORTLIST + NOTES INLINE (recruteur) ══════════════════════════
-function ShortlistRow({ athlete, notes, onSelectAthlete, onOpenChat, onRemove, onAddNote, onUpdateNote, onDeleteNote }) {
-  const [draft, setDraft] = useState('');
-  const [editingId, setEditingId] = useState(null);
-  const [editingDraft, setEditingDraft] = useState('');
-
-  const startEdit = (n) => { setEditingId(n.id); setEditingDraft(n.body); };
-  const saveEdit = () => {
-    if (editingDraft.trim() && editingId) onUpdateNote?.(athlete.id, editingId, editingDraft.trim());
-    setEditingId(null); setEditingDraft('');
-  };
-  const handleAdd = () => {
-    if (draft.trim()) { onAddNote?.(athlete.id, draft.trim()); setDraft(''); }
-  };
-
-  return (
-    <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-      <div className="flex items-center gap-3 p-3">
-        <button onClick={() => onSelectAthlete?.(athlete)} className="relative flex-shrink-0">
-          <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold"
-            style={{ backgroundColor: C.surface2, color: C.gold, border: `2px solid ${C.gold}` }}>
-            {athlete.name.charAt(0)}
-          </div>
-          {athlete.verified && (
-            <div className="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: C.gold, border: `2px solid ${C.surface}` }}>
-              <BadgeCheck size={9} style={{ color: C.bg }} fill={C.bg} strokeWidth={0} />
-            </div>
-          )}
-        </button>
-
-        <button onClick={() => onSelectAthlete?.(athlete)} className="flex-1 min-w-0 text-left">
-          <div className="font-semibold text-sm truncate" style={{ color: C.text }}>{athlete.name}</div>
-          <div className="text-xs" style={{ color: C.textDim }}>
-            {athlete.icon} {athlete.sport} · {athlete.club}
-          </div>
-        </button>
-
-        <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
-          <span className="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold"
-            style={{ backgroundColor: C.gold, color: C.bg }}>
-            {athlete.rating}
-          </span>
-          <button onClick={() => onOpenChat?.(athlete)}
-            className="w-8 h-8 rounded-full flex items-center justify-center"
-            style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}`, color: C.gold }}>
-            <MessageCircle size={14} strokeWidth={2.4} />
-          </button>
-          <button onClick={onRemove} className="text-[10px]" style={{ color: C.textMute }}>
-            Retirer
-          </button>
-        </div>
-      </div>
-
-      {/* Inline notes editor */}
-      <div className="px-3 pb-3">
-        <div className="rounded-lg p-2.5" style={{ backgroundColor: C.bg, border: `1px solid ${C.borderGold}` }}>
-          <div className="flex items-center gap-1.5 mb-2">
-            <NotebookPen size={11} style={{ color: C.gold }} />
-            <span className="text-[9px] font-semibold" style={{ color: C.gold }}>
-              Notes privées ({notes.length})
-            </span>
-          </div>
-
-          {notes.length > 0 && (
-            <div className="flex flex-col gap-1.5 mb-2">
-              {notes.map(n => (
-                <div key={n.id} className="rounded-md p-2"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-                  {editingId === n.id ? (
-                    <>
-                      <textarea value={editingDraft} onChange={(e) => setEditingDraft(e.target.value)}
-                        autoFocus rows={3} maxLength={500}
-                        className="w-full px-2 py-1.5 rounded text-[11px] outline-none resize-none"
-                        style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.gold}` }} />
-                      <div className="flex gap-1.5 mt-1.5">
-                        <button onClick={saveEdit} disabled={!editingDraft.trim()}
-                          className="flex-1 py-1 rounded text-[10px] font-bold flex items-center justify-center gap-1"
-                          style={{
-                            backgroundColor: editingDraft.trim() ? C.gold : 'rgba(255,184,0,0.25)',
-                            color: editingDraft.trim() ? C.bg : 'rgba(8,15,32,0.4)',
-                          }}>
-                          <Save size={10} /> Enregistrer
-                        </button>
-                        <button onClick={() => { setEditingId(null); setEditingDraft(''); }}
-                          className="px-2 py-1 rounded text-[10px]"
-                          style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-                          Annuler
-                        </button>
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      <div className="flex items-center justify-between mb-0.5">
-                        <span className="text-[9px]" style={{ color: C.textMute }}>
-                          {new Date(n.createdAt).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short' })}
-                          {n.updatedAt && <span style={{ color: C.gold }}> · modifié</span>}
-                        </span>
-                        <div className="flex gap-2">
-                          <button onClick={() => startEdit(n)}
-                            className="text-[9px] flex items-center gap-0.5" style={{ color: C.gold }}>
-                            <Edit3 size={9} /> Modifier
-                          </button>
-                          <button onClick={() => onDeleteNote?.(athlete.id, n.id)}
-                            className="text-[9px]" style={{ color: C.textMute }}>
-                            Supprimer
-                          </button>
-                        </div>
-                      </div>
-                      <p className="text-[11px] leading-relaxed" style={{ color: C.text }}>
-                        {n.body}
-                      </p>
-                    </>
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-
-          <div className="flex gap-1.5">
-            <input type="text" value={draft} onChange={(e) => setDraft(e.target.value)}
-              onKeyDown={(e) => { if (e.key === 'Enter') handleAdd(); }}
-              placeholder="Ajouter une note…" maxLength={500}
-              className="flex-1 px-2 py-1.5 rounded text-[11px] outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <button onClick={handleAdd} disabled={!draft.trim()}
-              className="px-3 rounded text-[10px] font-bold"
-              style={{
-                backgroundColor: draft.trim() ? C.gold : 'rgba(255,184,0,0.25)',
-                color: draft.trim() ? C.bg : 'rgba(8,15,32,0.4)',
-              }}>
-              +
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
 
 // ─── SHORTLIST SUPABASE (recruteur) ─────────────────────────────
 const SHORTLIST_TABS = [
-  { id: 'en_attente', label: 'En attente', Icon: Hourglass, color: 'rgba(255,255,255,0.6)' },
-  { id: 'essai_en_cours', label: 'Essai en cours', Icon: Clock, color: '#FFB800' },
-  { id: 'essai_termine', label: 'Essai terminé', Icon: CircleCheck, color: '#3B82F6' },
-  { id: 'signe', label: 'Signés', Icon: Trophy, color: '#22C55E' },
+  { id: 'en_attente', label: 'Repérés' },
+  { id: 'essai_en_cours', label: "À l'essai" },
+  { id: 'essai_termine', label: 'Essai terminé' },
+  { id: 'signe', label: 'Signés' },
 ];
 
 // ─── SIGN REQUEST MODAL (recruteur déclare une signature) ────────
@@ -6855,11 +4279,11 @@ function SignRequestModal({ athlete, onClose, onConfirm }) {
 
         <div className="px-4 py-4 flex-1 overflow-y-auto">
           <div className="rounded-xl p-3 mb-4 flex items-start gap-2"
-            style={{ backgroundColor: 'rgba(255,184,0,0.08)', border: `1px solid ${C.borderGold}` }}>
-            <AlertTriangle size={14} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
+            style={{ backgroundColor: 'rgba(255,219,122,0.08)', border: `1px solid ${C.borderGold}` }}>
+            <AlertTriangle size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
               <strong style={{ color: C.text }}>{athlete?.full_name || 'Ce joueur'}</strong> recevra une demande de
-              confirmation. Le statut <strong style={{ color: C.gold }}>« Signé »</strong> ne sera officiel
+              confirmation. Le statut <strong style={{ color: C.textDim }}>« Signé »</strong> ne sera officiel
               qu'après sa validation.
             </p>
           </div>
@@ -6871,14 +4295,14 @@ function SignRequestModal({ athlete, onClose, onConfirm }) {
             rows={4} maxLength={1000}
             placeholder="Ex : Contrat 2 ans avec ton club, à compter de juillet 2026…"
             className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-          <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>
+            style={{ backgroundColor: C.surface, color: C.text }} />
+          <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
             {message.length}/1000
           </div>
 
           {error && (
             <div className="mt-3 px-3 py-2 rounded-lg text-xs"
-              style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
+              style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
               {error}
             </div>
           )}
@@ -6950,17 +4374,18 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
       .filter(Boolean);
   }, [activeTab, athleteIds, profiles, dbShortlist]);
 
+  const entete = (
+    <h1 className="px-5 text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>Ma sélection</h1>
+  );
   if (athleteIds.length === 0) {
     return (
-      <div className="pt-12 pb-32 px-4" style={{ height: '100dvh', backgroundColor: C.bg }}>
-        <h1 className="text-3xl font-extrabold mb-1" style={{ color: C.text }}>Short-list</h1>
-        <p className="text-sm mb-6" style={{ color: C.textDim }}>Vos athlètes favoris</p>
-        <div className="rounded-2xl py-16 px-6 text-center"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <Star size={36} style={{ color: C.textMute }} className="mx-auto mb-3" />
-          <h3 className="text-base font-bold mb-1" style={{ color: C.text }}>Short-list vide</h3>
-          <p className="text-xs" style={{ color: C.textDim }}>
-            Tape sur ⭐ depuis le feed pour ajouter un athlète.
+      <div className="pb-36" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+        {entete}
+        <div className="flex flex-col items-center text-center pt-20 px-5">
+          <Halo size={84} vivant className="mb-7" />
+          <p className="etendu text-lg font-bold" style={{ color: C.text }}>Garde ceux qui te plaisent</p>
+          <p className="text-sm mt-1.5 max-w-[30ch]" style={{ color: C.textDim }}>
+            Touche le signet sur une vidéo ou un profil : tu les retrouveras ici, de l'essai à la signature.
           </p>
         </div>
       </div>
@@ -6968,62 +4393,27 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
   }
 
   return (
-    <div className="pt-12 pb-32 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg }}>
-      <div className="px-4 mb-4">
-        <div className="flex items-baseline justify-between mb-1">
-          <h1 className="text-3xl font-extrabold" style={{ color: C.text }}>Short-list</h1>
-          <span className="font-mono text-[12px]" style={{ color: C.gold }}>{athleteIds.length} athlète{athleteIds.length > 1 ? 's' : ''}</span>
-        </div>
-        <p className="text-sm" style={{ color: C.textDim }}>Suivi de vos prospects</p>
-      </div>
+    <div className="pb-36 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+      {entete}
 
-      {/* Onglets de statut */}
-      <div className="px-4 mb-4 overflow-x-auto scrollbar-none">
-        <div className="flex gap-2 min-w-max">
-          {SHORTLIST_TABS.map(tab => {
-            const active = activeTab === tab.id;
-            return (
-              <button key={tab.id} onClick={() => setActiveTab(tab.id)}
-                className="flex items-center gap-1.5 px-3 py-2 rounded-full text-sm font-semibold whitespace-nowrap"
-                style={{
-                  backgroundColor: active ? tab.color : C.surface,
-                  color: active ? C.bg : C.text,
-                  border: `1px solid ${active ? tab.color : C.border}`,
-                }}>
-                <tab.Icon size={13} strokeWidth={2.4} />
-                <span>{tab.label}</span>
-                {/* Trois points qui sautent pour "Essai en cours" (visuel d'activité) */}
-                {tab.id === 'essai_en_cours' && counts[tab.id] > 0 && (
-                  <span className="dot-jump" aria-hidden="true">
-                    <span /><span /><span />
-                  </span>
-                )}
-                <span className="font-mono text-[11px] px-1.5 rounded"
-                  style={{
-                    backgroundColor: active ? 'rgba(8,15,32,0.2)' : C.bg,
-                    color: active ? C.bg : tab.color,
-                  }}>
-                  {counts[tab.id]}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+      {/* Où en est chacun */}
+      <div className="px-5 mb-3 flex gap-2 overflow-x-auto scrollbar-none">
+        {SHORTLIST_TABS.map(tab => (
+          <button key={tab.id} onClick={() => setActiveTab(tab.id)} aria-pressed={activeTab === tab.id}
+            className="h-11 px-4 rounded-full text-sm font-semibold whitespace-nowrap flex-shrink-0" style={styleChoix(activeTab === tab.id)}>
+            {tab.label}{counts[tab.id] > 0 && <span className="ml-1.5" style={{ opacity: 0.6 }}>{counts[tab.id]}</span>}
+          </button>
+        ))}
       </div>
 
       {/* Liste des athlètes */}
-      <div className="px-4">
+      <div className="px-5">
         {loading ? (
           <div className="flex items-center justify-center py-12">
-            <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+            <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
           </div>
         ) : filteredAthletes.length === 0 ? (
-          <div className="rounded-2xl py-12 px-6 text-center"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <p className="text-sm" style={{ color: C.textDim }}>
-              Aucun athlète dans cette catégorie
-            </p>
-          </div>
+          <p className="py-8 text-sm" style={{ color: C.textDim }}>Personne à cette étape.</p>
         ) : (
           <div className="flex flex-col gap-2">
             {filteredAthletes.map(athlete => {
@@ -7046,538 +4436,6 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
   );
 }
 
-// ═══ ÉDITEUR DE NOTES (Word/Pages-like, basé sur TipTap) ══════════
-const FONT_FAMILIES = [
-  { label: 'Outfit (défaut)', value: '' },
-  { label: 'Helvetica', value: 'Helvetica, Arial, sans-serif' },
-  { label: 'Georgia (serif)', value: 'Georgia, serif' },
-  { label: 'Times', value: '"Times New Roman", Times, serif' },
-  { label: 'Courier (mono)', value: '"Courier New", Courier, monospace' },
-  { label: 'Verdana', value: 'Verdana, sans-serif' },
-];
-const FONT_SIZES = [10, 12, 14, 16, 18, 20, 24, 30, 36];
-const TEXT_COLORS = ['#FFFFFF', '#FFB800', '#FF4757', '#22C55E', '#3B82F6', '#A78BFA', '#000000'];
-const HIGHLIGHT_COLORS = ['#FFB800', '#FF4757', '#22C55E', '#3B82F6', '#A78BFA'];
-
-function RichTextEditor({ initialContent, onChange, placeholder }) {
-  const editor = useEditor({
-    extensions: [
-      StarterKit.configure({ heading: { levels: [1, 2, 3] } }),
-      Underline,
-      Placeholder.configure({ placeholder: placeholder || 'Tape ici…' }),
-      TextAlign.configure({ types: ['heading', 'paragraph'] }),
-      TextStyle,
-      Color,
-      FontSize,
-      Highlight.configure({ multicolor: true }),
-      Link.configure({ openOnClick: false, autolink: true }),
-      FontFamily,
-      Table.configure({ resizable: true }),
-      TableRow, TableCell, TableHeader,
-      Image.configure({ inline: false, allowBase64: true }),
-      CharacterCount,
-    ],
-    content: initialContent || '',
-    editorProps: {
-      attributes: { class: 'tiptap-editor' },
-    },
-    onUpdate: ({ editor }) => { onChange?.(editor.getHTML()); },
-  });
-
-  // États locaux : menu fichier, barre de recherche, fichier image, prompt de lien
-  const [fileMenuOpen, setFileMenuOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [searchTerm, setSearchTerm] = useState('');
-  const [linkPromptOpen, setLinkPromptOpen] = useState(false);
-  const [linkUrl, setLinkUrl] = useState('');
-  const imageInputRef = useRef(null);
-
-  if (!editor) return null;
-
-  // Compteurs (Character Count)
-  const wordsCount = editor.storage.characterCount?.words?.() || 0;
-  const charsCount = editor.storage.characterCount?.characters?.() || 0;
-
-  // Bouton toolbar simple
-  const ToolBtn = ({ active, onClick, title, children, disabled, wide }) => (
-    <button type="button" onClick={onClick} disabled={disabled} title={title}
-      className={`${wide ? 'px-2' : 'w-8'} h-8 rounded-md flex items-center justify-center text-sm font-bold transition-colors`}
-      style={{
-        backgroundColor: active ? C.goldSoft : 'transparent',
-        color: active ? C.gold : (disabled ? C.textMute : C.text),
-        border: `1px solid ${active ? C.gold : 'transparent'}`,
-      }}>
-      {children}
-    </button>
-  );
-
-  const Sep = () => <div className="w-px h-6 mx-1" style={{ backgroundColor: C.border }} />;
-
-  // Ouvre la mini-modal de saisie de lien (avec valeur courante)
-  const handleLink = () => {
-    const prev = editor.getAttributes('link').href || '';
-    setLinkUrl(prev);
-    setLinkPromptOpen(true);
-  };
-
-  const applyLink = () => {
-    const url = linkUrl.trim();
-    if (url === '') {
-      editor.chain().focus().extendMarkRange('link').unsetLink().run();
-    } else {
-      // Préfixer https:// si pas de protocole
-      const finalUrl = /^https?:\/\//i.test(url) ? url : 'https://' + url;
-      editor.chain().focus().extendMarkRange('link').setLink({ href: finalUrl }).run();
-    }
-    setLinkPromptOpen(false);
-    setLinkUrl('');
-  };
-
-  // Insertion image : upload local converti en base64
-  const handlePickImage = (e) => {
-    const file = e.target.files?.[0];
-    e.target.value = '';
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      editor.chain().focus().setImage({ src: reader.result, alt: file.name }).run();
-    };
-    reader.readAsDataURL(file);
-  };
-
-  // Insertion d'une boîte de texte (encadré) — utilise blockquote avec marqueur
-  const insertCallout = () => {
-    editor.chain().focus().setNode('paragraph')
-      .insertContent('<div data-callout="true" style="border: 2px solid #FFB800; background: #FFF8E6; padding: 12px 16px; border-radius: 8px; margin: 0.6em 0;"><strong>📌 Encadré</strong><br>Tape ici…</div>')
-      .run();
-  };
-
-  // Saut de page (hr stylé + class spéciale)
-  const insertPageBreak = () => {
-    editor.chain().focus()
-      .insertContent('<hr data-page-break="true" />')
-      .run();
-  };
-
-  // Export HTML : télécharge un .html
-  const exportHtml = () => {
-    const html = editor.getHTML();
-    const fullDoc = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Notes Yatsai</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;}
-h1{font-size:1.8em;}h2{font-size:1.4em;}h3{font-size:1.15em;}
-blockquote{border-left:3px solid #FFB800;padding-left:1em;color:#555;font-style:italic;}
-mark{background:#FFEB3B;}
-table{border-collapse:collapse;width:100%;}
-th,td{border:1px solid #D0D0D0;padding:6px 10px;}
-th{background:#F5F5F5;font-weight:700;}
-hr[data-page-break]{page-break-after:always;border:0;}
-img{max-width:100%;height:auto;}
-</style></head><body>${html}</body></html>`;
-    const blob = new Blob([fullDoc], { type: 'text/html' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url; a.download = 'notes-yatsai.html';
-    document.body.appendChild(a); a.click();
-    document.body.removeChild(a); URL.revokeObjectURL(url);
-    setFileMenuOpen(false);
-  };
-
-  // Export texte brut
-  const exportText = () => {
-    const text = editor.getText();
-    const blob = new Blob([text], { type: 'text/plain' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url; a.download = 'notes-yatsai.txt';
-    document.body.appendChild(a); a.click();
-    document.body.removeChild(a); URL.revokeObjectURL(url);
-    setFileMenuOpen(false);
-  };
-
-  // Imprimer / sauvegarder en PDF (via navigateur)
-  const handlePrint = () => {
-    const html = editor.getHTML();
-    const w = window.open('', '_blank');
-    if (!w) return;
-    w.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>Notes Yatsai</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;}
-h1{font-size:1.8em;}h2{font-size:1.4em;}h3{font-size:1.15em;}
-blockquote{border-left:3px solid #FFB800;padding-left:1em;color:#555;font-style:italic;}
-mark{background:#FFEB3B;}
-table{border-collapse:collapse;width:100%;}
-th,td{border:1px solid #D0D0D0;padding:6px 10px;}
-th{background:#F5F5F5;font-weight:700;}
-hr[data-page-break]{page-break-after:always;border:0;}
-img{max-width:100%;height:auto;}
-@media print{body{margin:0;}}
-</style></head><body>${html}<script>window.onload=()=>window.print();</script></body></html>`);
-    w.document.close();
-    setFileMenuOpen(false);
-  };
-
-  // Recherche dans le document : surligne et scrolle
-  const performSearch = (term) => {
-    if (!term || !term.trim()) {
-      // Effacer le surlignage
-      document.querySelectorAll('.tiptap-search-highlight').forEach(el => {
-        const parent = el.parentNode;
-        parent.replaceChild(document.createTextNode(el.textContent), el);
-        parent.normalize();
-      });
-      return;
-    }
-    const container = document.querySelector('.tiptap-editor');
-    if (!container) return;
-    // Highlight via la sélection du navigateur (simplifié — fait un find puis scroll)
-    const text = container.textContent.toLowerCase();
-    const idx = text.indexOf(term.toLowerCase());
-    if (idx === -1) {
-      alert('Aucune occurrence trouvée pour : ' + term);
-      return;
-    }
-    // Utilise window.find natif (pas idéal mais sans plugin)
-    if (window.find) window.find(term, false, false, true, false, false, false);
-  };
-
-  return (
-    <div className="flex flex-col h-full">
-      {/* Toolbar (style ruban Pages/Word) */}
-      <div className="sticky top-0 z-10 flex flex-col"
-        style={{ backgroundColor: C.surface, borderBottom: `1px solid ${C.border}` }}>
-
-        {/* Barre menu (Fichier, Affichage, Recherche…) */}
-        <div className="flex items-center gap-1 px-3 py-1.5"
-          style={{ borderBottom: `1px solid ${C.border}` }}>
-          {/* Menu Fichier */}
-          <div className="relative">
-            <button onClick={() => setFileMenuOpen(o => !o)}
-              className="px-2.5 py-1 rounded text-xs font-semibold"
-              style={{
-                backgroundColor: fileMenuOpen ? C.goldSoft : 'transparent',
-                color: fileMenuOpen ? C.gold : C.text,
-              }}>
-              📄 Fichier ▾
-            </button>
-            {fileMenuOpen && (
-              <>
-                <div className="fixed inset-0 z-10" onClick={() => setFileMenuOpen(false)} />
-                <div className="absolute left-0 top-9 z-20 rounded-lg overflow-hidden fade-in"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, minWidth: 220, boxShadow: '0 6px 20px rgba(0,0,0,0.4)' }}>
-                  <button onClick={exportHtml}
-                    className="w-full flex items-center gap-2 px-3 py-2.5 text-left text-xs"
-                    style={{ color: C.text }}>
-                    <ArrowDown size={12} />
-                    Enregistrer en HTML
-                  </button>
-                  <button onClick={exportText}
-                    className="w-full flex items-center gap-2 px-3 py-2.5 text-left text-xs"
-                    style={{ color: C.text }}>
-                    <ArrowDown size={12} />
-                    Enregistrer en texte brut
-                  </button>
-                  <div className="h-px mx-3" style={{ backgroundColor: C.border }} />
-                  <button onClick={handlePrint}
-                    className="w-full flex items-center gap-2 px-3 py-2.5 text-left text-xs"
-                    style={{ color: C.text }}>
-                    🖨 Imprimer / Enregistrer en PDF
-                  </button>
-                </div>
-              </>
-            )}
-          </div>
-
-          {/* Insérer image */}
-          <button onClick={() => imageInputRef.current?.click()}
-            className="px-2.5 py-1 rounded text-xs font-semibold flex items-center gap-1"
-            style={{ color: C.text }}>
-            🖼 Image
-          </button>
-          <input ref={imageInputRef} type="file" accept="image/*" hidden onChange={handlePickImage} />
-
-          {/* Saut de page */}
-          <button onClick={insertPageBreak}
-            className="px-2.5 py-1 rounded text-xs font-semibold flex items-center gap-1"
-            style={{ color: C.text }} title="Insérer un saut de page">
-            📑 Nouvelle page
-          </button>
-
-          {/* Boîte de texte (encadré) */}
-          <button onClick={insertCallout}
-            className="px-2.5 py-1 rounded text-xs font-semibold flex items-center gap-1"
-            style={{ color: C.text }} title="Insérer une boîte de texte">
-            🔲 Encadré
-          </button>
-
-          <div className="flex-1" />
-
-          {/* Recherche */}
-          <button onClick={() => setSearchOpen(o => !o)}
-            className="px-2.5 py-1 rounded text-xs font-semibold flex items-center gap-1"
-            style={{
-              backgroundColor: searchOpen ? C.goldSoft : 'transparent',
-              color: searchOpen ? C.gold : C.text,
-            }}>
-            🔍 Rechercher
-          </button>
-        </div>
-
-        {/* Barre de recherche déroulable */}
-        {searchOpen && (
-          <div className="px-3 py-2 flex gap-2 fade-in"
-            style={{ borderBottom: `1px solid ${C.border}` }}>
-            <input type="text" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)}
-              onKeyDown={(e) => { if (e.key === 'Enter') performSearch(searchTerm); }}
-              placeholder="Mot-clé à rechercher dans le document…"
-              autoFocus
-              className="flex-1 px-3 py-1.5 rounded text-xs outline-none"
-              style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-            <button onClick={() => performSearch(searchTerm)}
-              className="px-3 py-1.5 rounded text-xs font-bold"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
-              Rechercher
-            </button>
-          </div>
-        )}
-
-        {/* Ligne 1 : police, taille, style */}
-        <div className="flex flex-wrap items-center gap-1 px-3 py-2">
-          {/* Police */}
-          <select
-            onChange={(e) => {
-              if (e.target.value) editor.chain().focus().setFontFamily(e.target.value).run();
-              else editor.chain().focus().unsetFontFamily().run();
-            }}
-            className="h-8 px-2 rounded-md text-xs outline-none"
-            style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}`, minWidth: 110 }}>
-            {FONT_FAMILIES.map(f => <option key={f.label} value={f.value}>{f.label}</option>)}
-          </select>
-
-          {/* Taille */}
-          <select
-            onChange={(e) => {
-              if (e.target.value) editor.chain().focus().setFontSize(e.target.value + 'px').run();
-              else editor.chain().focus().unsetFontSize().run();
-            }}
-            defaultValue=""
-            className="h-8 px-2 rounded-md text-xs outline-none"
-            style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}`, width: 70 }}
-            title="Taille du texte">
-            <option value="">Taille</option>
-            {FONT_SIZES.map(s => <option key={s} value={s}>{s} px</option>)}
-          </select>
-
-          <Sep />
-
-          {/* Style basique */}
-          <ToolBtn active={editor.isActive('bold')}
-            onClick={() => editor.chain().focus().toggleBold().run()} title="Gras (Cmd+B)">
-            <strong>B</strong>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('italic')}
-            onClick={() => editor.chain().focus().toggleItalic().run()} title="Italique (Cmd+I)">
-            <em>I</em>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('underline')}
-            onClick={() => editor.chain().focus().toggleUnderline().run()} title="Souligné (Cmd+U)">
-            <u>U</u>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('strike')}
-            onClick={() => editor.chain().focus().toggleStrike().run()} title="Barré">
-            <s>S</s>
-          </ToolBtn>
-
-          <Sep />
-
-          {/* Couleur du texte */}
-          <div className="flex items-center gap-0.5">
-            <span className="text-[10px] mr-1" style={{ color: C.textDim }}>A</span>
-            {TEXT_COLORS.map(c => (
-              <button key={c} type="button" title={`Couleur ${c}`}
-                onClick={() => editor.chain().focus().setColor(c).run()}
-                className="w-5 h-5 rounded-full"
-                style={{ backgroundColor: c, border: `1px solid ${C.border}` }} />
-            ))}
-            <button type="button" title="Effacer la couleur"
-              onClick={() => editor.chain().focus().unsetColor().run()}
-              className="w-5 h-5 rounded-full text-[9px] flex items-center justify-center"
-              style={{ backgroundColor: 'transparent', color: C.textDim, border: `1px solid ${C.border}` }}>
-              ✕
-            </button>
-          </div>
-
-          <Sep />
-
-          {/* Surligneur */}
-          <div className="flex items-center gap-0.5">
-            <span className="text-[10px] mr-1" style={{ color: C.textDim }}>🖍</span>
-            {HIGHLIGHT_COLORS.map(c => (
-              <button key={c} type="button" title={`Surligner ${c}`}
-                onClick={() => editor.chain().focus().toggleHighlight({ color: c }).run()}
-                className="w-5 h-5 rounded-sm"
-                style={{ backgroundColor: c, opacity: 0.6, border: `1px solid ${C.border}` }} />
-            ))}
-            <button type="button" title="Effacer surlignage"
-              onClick={() => editor.chain().focus().unsetHighlight().run()}
-              className="w-5 h-5 rounded-sm text-[9px] flex items-center justify-center"
-              style={{ backgroundColor: 'transparent', color: C.textDim, border: `1px solid ${C.border}` }}>
-              ✕
-            </button>
-          </div>
-        </div>
-
-        {/* Ligne 2 : titres, listes, alignement, lien, tableau, undo */}
-        <div className="flex flex-wrap items-center gap-1 px-3 py-1.5"
-          style={{ borderTop: `1px solid ${C.border}` }}>
-          <ToolBtn active={editor.isActive('heading', { level: 1 })}
-            onClick={() => editor.chain().focus().toggleHeading({ level: 1 }).run()} title="Titre 1">
-            <span className="text-[11px]">H1</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('heading', { level: 2 })}
-            onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()} title="Titre 2">
-            <span className="text-[11px]">H2</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('heading', { level: 3 })}
-            onClick={() => editor.chain().focus().toggleHeading({ level: 3 }).run()} title="Titre 3">
-            <span className="text-[11px]">H3</span>
-          </ToolBtn>
-
-          <Sep />
-
-          <ToolBtn active={editor.isActive('bulletList')}
-            onClick={() => editor.chain().focus().toggleBulletList().run()} title="Liste à puces">
-            •
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('orderedList')}
-            onClick={() => editor.chain().focus().toggleOrderedList().run()} title="Liste numérotée">
-            <span className="text-[10px]">1.</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('blockquote')}
-            onClick={() => editor.chain().focus().toggleBlockquote().run()} title="Citation">
-            "
-          </ToolBtn>
-          <ToolBtn active={editor.isActive('codeBlock')}
-            onClick={() => editor.chain().focus().toggleCodeBlock().run()} title="Bloc de code">
-            <span className="text-[9px] font-mono">{'</>'}</span>
-          </ToolBtn>
-
-          <Sep />
-
-          <ToolBtn active={editor.isActive({ textAlign: 'left' })}
-            onClick={() => editor.chain().focus().setTextAlign('left').run()} title="Aligner à gauche">
-            <span className="text-[11px]">⬅</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive({ textAlign: 'center' })}
-            onClick={() => editor.chain().focus().setTextAlign('center').run()} title="Centrer">
-            <span className="text-[11px]">↔</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive({ textAlign: 'right' })}
-            onClick={() => editor.chain().focus().setTextAlign('right').run()} title="Aligner à droite">
-            <span className="text-[11px]">➡</span>
-          </ToolBtn>
-          <ToolBtn active={editor.isActive({ textAlign: 'justify' })}
-            onClick={() => editor.chain().focus().setTextAlign('justify').run()} title="Justifier">
-            <span className="text-[11px]">≡</span>
-          </ToolBtn>
-
-          <Sep />
-
-          <ToolBtn active={editor.isActive('link')} onClick={handleLink} title="Lien" wide>
-            <span className="text-[11px]">🔗</span>
-          </ToolBtn>
-
-          <Sep />
-
-          <ToolBtn onClick={() => editor.chain().focus().insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run()}
-            title="Insérer un tableau" wide>
-            <span className="text-[10px]">⊞ Tableau</span>
-          </ToolBtn>
-          {editor.isActive('table') && (
-            <>
-              <ToolBtn onClick={() => editor.chain().focus().addColumnAfter().run()} title="+ colonne">
-                <span className="text-[10px]">+col</span>
-              </ToolBtn>
-              <ToolBtn onClick={() => editor.chain().focus().addRowAfter().run()} title="+ ligne">
-                <span className="text-[10px]">+lig</span>
-              </ToolBtn>
-              <ToolBtn onClick={() => editor.chain().focus().deleteTable().run()} title="Supprimer le tableau">
-                <span className="text-[10px]" style={{ color: C.red }}>🗑</span>
-              </ToolBtn>
-            </>
-          )}
-
-          <div className="flex-1" />
-
-          <ToolBtn onClick={() => editor.chain().focus().undo().run()}
-            disabled={!editor.can().undo()} title="Annuler (Cmd+Z)">↶</ToolBtn>
-          <ToolBtn onClick={() => editor.chain().focus().redo().run()}
-            disabled={!editor.can().redo()} title="Refaire (Cmd+Shift+Z)">↷</ToolBtn>
-        </div>
-      </div>
-
-      {/* Zone d'édition style "page Word" : fond sombre, page blanche centrée */}
-      <div className="flex-1 overflow-y-auto px-4 py-6"
-        style={{ backgroundColor: '#2A2D35' }}>
-        <div className="mx-auto rounded-sm"
-          style={{
-            maxWidth: 760,
-            minHeight: '70vh',
-            backgroundColor: '#FFFFFF',
-            color: '#1A1A1A',
-            padding: '60px 80px',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.4)',
-          }}>
-          <EditorContent editor={editor} />
-        </div>
-      </div>
-
-      {/* Footer : statistiques document */}
-      <div className="flex items-center justify-between px-4 py-2 text-[11px]"
-        style={{ backgroundColor: C.surface, color: C.textDim, borderTop: `1px solid ${C.border}` }}>
-        <span>📝 {wordsCount} mot{wordsCount > 1 ? 's' : ''} · {charsCount} caractère{charsCount > 1 ? 's' : ''}</span>
-        <span>🟢 Sauvegarde manuelle</span>
-      </div>
-
-      {/* Mini-modal pour saisir une URL de lien */}
-      {linkPromptOpen && (
-        <div className="fixed inset-0 z-[105] flex items-center justify-center px-4"
-          style={{ backgroundColor: 'rgba(0,0,0,0.6)' }}
-          onClick={() => setLinkPromptOpen(false)}>
-          <div className="w-full max-w-sm rounded-2xl p-4 fade-in"
-            style={{ backgroundColor: C.bg, border: `1px solid ${C.borderGold}` }}
-            onClick={(e) => e.stopPropagation()}>
-            <div className="flex items-center gap-2 mb-3">
-              <span className="text-lg">🔗</span>
-              <div className="text-sm font-extrabold" style={{ color: C.text }}>
-                {linkUrl ? 'Modifier le lien' : 'Ajouter un lien'}
-              </div>
-            </div>
-            <input type="url" value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)}
-              onKeyDown={(e) => { if (e.key === 'Enter') applyLink(); if (e.key === 'Escape') setLinkPromptOpen(false); }}
-              placeholder="https://exemple.com"
-              autoFocus
-              className="w-full px-3 py-2.5 rounded-lg text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <p className="text-[11px] mt-2" style={{ color: C.textMute }}>
-              Laisse vide et clique "OK" pour retirer le lien.
-            </p>
-            <div className="flex gap-2 mt-4">
-              <button onClick={() => setLinkPromptOpen(false)}
-                className="flex-1 py-2 rounded-lg text-xs font-semibold"
-                style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-                Annuler
-              </button>
-              <button onClick={applyLink}
-                className="flex-1 py-2 rounded-lg text-xs font-bold"
-                style={{ backgroundColor: C.gold, color: C.bg }}>
-                OK
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-    </div>
-  );
-}
 
 // Modal de partage de note avec d'autres users
 function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onUpdate }) {
@@ -7628,7 +4486,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
-            <Share2 size={16} style={{ color: C.gold }} />
+            <Share2 size={16} style={{ color: C.textDim }} />
             <div className="text-base font-extrabold" style={{ color: C.text }}>Partager cette note</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
@@ -7640,7 +4498,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
         <div className="px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="rounded-lg p-2.5 flex items-start gap-2 mb-3"
             style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-            <AlertTriangle size={12} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
+            <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
               Les utilisateurs sélectionnés pourront <strong style={{ color: C.text }}>lire ET modifier</strong> cette note.
               Idéal pour collaborer entre recruteurs sur un même joueur.
@@ -7649,13 +4507,13 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
           <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
             placeholder="Rechercher un utilisateur…"
             className="w-full px-3 py-2 rounded-lg text-sm outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            style={{ backgroundColor: C.surface, color: C.text }} />
         </div>
 
         <div className="flex-1 overflow-y-auto px-4 py-3">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : filtered.length === 0 ? (
             <p className="text-center text-sm py-8" style={{ color: C.textDim }}>Aucun utilisateur trouvé</p>
@@ -7667,21 +4525,21 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
                   <button key={u.id} onClick={() => toggle(u.id)}
                     className="flex items-center gap-3 p-2.5 rounded-xl text-left"
                     style={{
-                      backgroundColor: isSel ? C.goldSoft : C.surface,
-                      border: `1px solid ${isSel ? C.gold : C.border}`,
+                      backgroundColor: isSel ? C.surface2 : C.surface,
+                      border: `1px solid ${isSel ? C.text : C.border}`,
                     }}>
-                    <Avatar profile={u} size={40} ringColor={C.ring} ringWidth={1.5} />
+                    <Avatar profile={u} size={40} ringWidth={1.5} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
                         {u.full_name || 'Utilisateur'}
                       </div>
                       <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                        {u.is_recruiter ? `💼 ${u.organization || 'Recruteur'}` : '⚽ Athlète'}
+                        {u.is_recruiter ? `${u.organization || 'Recruteur'}` : 'Athlète'}
                       </div>
                     </div>
                     <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
                       style={{
-                        backgroundColor: isSel ? C.gold : 'transparent',
+                        backgroundColor: isSel ? C.text : 'transparent',
                         border: `1.5px solid ${isSel ? C.gold : C.textMute}`,
                       }}>
                       {isSel && <CheckCircle2 size={12} fill={C.bg} stroke={C.bg} strokeWidth={3} />}
@@ -7696,7 +4554,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
         <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
           <button onClick={handleSave} disabled={saving}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
-            style={{ backgroundColor: saving ? 'rgba(255,184,0,0.4)' : C.gold, color: C.bg }}>
+            style={{ backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.gold, color: C.bg }}>
             {saving ? <Loader2 size={16} className="animate-spin" /> : <Share2 size={14} />}
             {saving ? 'Sauvegarde…' : `Partager avec ${selected.size} utilisateur${selected.size > 1 ? 's' : ''}`}
           </button>
@@ -7712,7 +4570,7 @@ function AthleteNotesEditor({ athlete, currentUserId, onClose, onLoad, onSave, o
   const [body, setBody] = useState('');
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [status, setStatus] = useState('idle'); // 'idle' | 'dirty' | 'saved'
+  const [modifie, setModifie] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
 
   useEffect(() => {
@@ -7722,71 +4580,40 @@ function AthleteNotesEditor({ athlete, currentUserId, onClose, onLoad, onSave, o
       const n = await onLoad(athlete.id);
       if (cancel) return;
       setNote(n);
-      setBody(n?.body || '');
+      // D'anciennes notes ont été mises en forme (HTML) : on en garde le texte.
+      const brut = n?.body || '';
+      setBody(/<[a-z][^>]*>/i.test(brut)
+        ? new DOMParser().parseFromString(brut.replace(/<\/(p|h[1-6]|li|div|tr)>|<br\s*\/?>/gi, '$&\n'), 'text/html').body.textContent.trim()
+        : brut);
       setLoading(false);
     })();
     return () => { cancel = true; };
   }, [athlete?.id, currentUserId]);
 
-  const handleChange = (html) => {
-    setBody(html);
-    setStatus('dirty');
-  };
-
   const handleSave = async () => {
     setSaving(true);
     const res = await onSave(athlete.id, body, note?.id);
     setSaving(false);
-    if (res?.data) {
-      setNote(res.data);
-      setStatus('saved');
-      setTimeout(() => setStatus('idle'), 2500);
-    }
+    if (res?.data) { setNote(res.data); setModifie(false); }
   };
 
   return (
-    <div className="fixed inset-0 z-[95] flex flex-col" style={{ backgroundColor: C.bg }}>
-      {/* Header */}
-      <div className="px-4 py-3 flex items-center gap-3"
-        style={{ borderBottom: `1px solid ${C.border}` }}>
-        <button onClick={onClose}
-          className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+    <div className="fixed inset-0 z-[95] flex flex-col px-5" style={{ backgroundColor: C.bg, paddingTop: 'max(20px, calc(env(safe-area-inset-top, 0px) + 12px))' }}>
+      <div className="flex items-center justify-between gap-2">
+        <button onClick={onClose} aria-label="Retour" className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface }}>
           <ArrowLeft size={18} style={{ color: C.text }} />
         </button>
-        <div className="flex-1 min-w-0">
-          <div className="text-[10px]" style={{ color: C.textDim }}>Notes privées sur</div>
-          <div className="text-base font-extrabold truncate" style={{ color: C.text }}>
-            {athlete?.full_name || 'Athlète'}
-          </div>
-        </div>
-        {status === 'dirty' && (
-          <span className="text-[11px]" style={{ color: C.gold }}>Modifications…</span>
-        )}
-        {status === 'saved' && (
-          <span className="text-[11px]" style={{ color: C.green }}>✓ Enregistré</span>
-        )}
-        {/* Bouton Partager (visible uniquement si owner et note existe) */}
         {note?.id && note.recruiter_id === currentUserId && (
-          <button onClick={() => setShareOpen(true)}
-            className="px-3 py-2 rounded-lg font-bold text-xs flex items-center gap-1.5"
-            style={{ backgroundColor: C.surface, color: C.gold, border: `1px solid ${C.borderGold}` }}>
-            <Share2 size={12} />
-            {note.shared_with?.length > 0 ? `Partagée (${note.shared_with.length})` : 'Partager'}
+          <button onClick={() => setShareOpen(true)} className="h-11 px-4 rounded-full text-sm font-semibold" style={{ backgroundColor: C.surface, color: C.text }}>
+            {note.shared_with?.length > 0 ? `Partagée avec ${note.shared_with.length}` : 'Partager'}
           </button>
         )}
-        <button onClick={handleSave} disabled={saving || status === 'idle'}
-          className="px-4 py-2 rounded-lg font-bold text-xs flex items-center gap-1.5"
-          style={{
-            backgroundColor: saving || status === 'idle' ? 'rgba(255,184,0,0.4)' : C.gold,
-            color: C.bg,
-          }}>
-          {saving ? <Loader2 size={12} className="animate-spin" /> : <Save size={12} />}
-          {saving ? 'Sauve…' : 'Enregistrer'}
-        </button>
       </div>
+      <h1 className="text-[28px] font-extrabold leading-none mt-6" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</h1>
+      <p className="text-sm mt-2 mb-4" style={{ color: C.textDim }}>
+        {note?.shared_with?.length > 0 ? 'Visible par toi et les personnes choisies.' : 'Tes notes. Toi seul peux les lire.'}
+      </p>
 
-      {/* Modal partage */}
       {shareOpen && note?.id && (
         <NoteShareModal
           noteId={note.id}
@@ -7795,25 +4622,25 @@ function AthleteNotesEditor({ athlete, currentUserId, onClose, onLoad, onSave, o
           onClose={() => setShareOpen(false)}
           onUpdate={async (noteId, sharedWith) => {
             const res = await onUpdateShare(noteId, sharedWith);
-            if (!res.error) {
-              setNote(prev => prev ? { ...prev, shared_with: sharedWith } : prev);
-            }
+            if (!res.error) setNote(prev => prev ? { ...prev, shared_with: sharedWith } : prev);
             return res;
           }}
         />
       )}
 
-      {/* Éditeur */}
       {loading ? (
-        <div className="flex-1 flex items-center justify-center">
-          <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
-        </div>
+        <div className="flex-1 flex items-center justify-center"><Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} /></div>
       ) : (
-        <RichTextEditor
-          initialContent={note?.body || ''}
-          onChange={handleChange}
-          placeholder="Note sur le joueur : forces, points à travailler, observations terrain, conditions…" />
+        <textarea value={body} onChange={(e) => { setBody(e.target.value); setModifie(true); }} aria-label="Mes notes"
+          placeholder="Ses points forts, ce qu'il doit travailler, ce que tu as vu sur le terrain"
+          className="flex-1 w-full p-4 rounded-2xl text-base leading-relaxed outline-none resize-none" style={{ backgroundColor: C.surface, color: C.text }} />
       )}
+      <div className="py-4">
+        <button onClick={handleSave} disabled={saving || !modifie} className="w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
+          style={{ backgroundColor: modifie ? C.text : C.surface, color: modifie ? C.bg : C.textDim }}>
+          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? 'Enregistrement…' : modifie ? 'Enregistrer' : note ? 'Enregistré' : 'Écris ta première note'}
+        </button>
+      </div>
     </div>
   );
 }
@@ -7830,10 +4657,10 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
 
   return (
     <div className="rounded-xl overflow-hidden relative"
-      style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+      style={{ backgroundColor: C.surface }}>
       <div className="flex items-center gap-3 p-3">
         <button onClick={() => onSelectProfile?.(athlete)} className="flex-shrink-0">
-          <Avatar profile={athlete} size={48} ringColor={C.ring} />
+          <Avatar profile={athlete} size={48} />
         </button>
 
         <button onClick={() => onSelectProfile?.(athlete)} className="flex-1 min-w-0 text-left">
@@ -7843,30 +4670,29 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
             </div>
             {athlete.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
             {isPendingSign && (
-              <span className="px-1.5 py-0.5 rounded text-[8px] font-bold font-mono inline-flex items-center gap-1"
-                style={{ backgroundColor: C.surface2, color: C.textDim, border: `1px solid ${C.border}` }}>
+              <span className="px-1.5 py-0.5 rounded text-[11px] font-bold font-mono inline-flex items-center gap-1"
+                style={{ backgroundColor: C.surface2, color: C.textDim }}>
                 <Hourglass size={8} strokeWidth={2.6} /> EN ATTENTE
               </span>
             )}
           </div>
           <div className="text-xs truncate" style={{ color: C.textDim }}>
-            {sport?.icon || '🏆'} {sport?.label || athlete.sport || 'Sport'}
-            {athlete.position && ` · ${athlete.position}`}
+            {athlete.position || sport?.label || 'Sport'}
             {athlete.club && ` · ${athlete.club}`}
           </div>
         </button>
 
         {onOpenNotes && (
           <button onClick={() => onOpenNotes(athlete)} aria-label="Notes"
-            className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-            style={{ backgroundColor: C.surface2, border: `1px solid ${C.border}`, color: C.gold }}>
+            className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0"
+            style={{ backgroundColor: C.surface2, color: C.text }}>
             <NotebookPen size={14} strokeWidth={2.2} />
           </button>
         )}
 
         <button onClick={() => setMenuOpen(o => !o)}
-          className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}`, color: C.gold }}>
+          className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0"
+          style={{ backgroundColor: C.surface2, color: C.text }}>
           <ChevronDown size={16} strokeWidth={2.4}
             style={{ transform: menuOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s' }} />
         </button>
@@ -7876,8 +4702,8 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
         <div className="px-3 pb-3 fade-in">
           <div className="rounded-lg p-2 flex flex-col gap-1"
             style={{ backgroundColor: C.bg, border: `1px solid ${C.border}` }}>
-            <div className="text-[9px] font-semibold mb-1 px-1"
-              style={{ color: C.gold }}>
+            <div className="text-[11px] font-semibold mb-1 px-1"
+              style={{ color: C.textDim }}>
               Changer le statut
             </div>
             {otherStatuses.map(t => {
@@ -7893,10 +4719,9 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
                   }}
                   className="flex items-center gap-2 px-2 py-2 rounded text-left text-sm"
                   style={{ color: C.text, backgroundColor: 'transparent', opacity: disabled ? 0.5 : 1 }}>
-                  <span>{t.icon}</span>
-                  <span style={{ color: t.color }} className="font-semibold">{t.label}</span>
+                  <span style={{ color: C.text }} className="font-semibold">{t.label}</span>
                   {isSign && (
-                    <span className="ml-auto text-[9px] font-mono" style={{ color: C.textMute }}>
+                    <span className="ml-auto text-[11px] font-mono" style={{ color: C.textMute }}>
                       {disabled ? 'demande déjà envoyée' : 'demande la confirmation'}
                     </span>
                   )}
@@ -7922,7 +4747,7 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
                 className="flex items-center gap-2 px-2 py-2 rounded text-left text-sm"
                 style={{ color: C.red }}>
                 <Trash2 size={14} />
-                <span className="font-semibold">Retirer de la shortlist</span>
+                <span className="font-semibold">Retirer de ma sélection</span>
               </button>
             )}
           </div>
@@ -7994,13 +4819,13 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
               <>
                 <img loading="lazy" decoding="async" src={previewUrl} alt="Aperçu" className="w-full h-full object-cover" />
                 <div className="absolute top-2 right-2 px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1"
-                  style={{ backgroundColor: 'rgba(8,15,32,0.85)', color: C.gold, backdropFilter: 'blur(10px)' }}>
+                  style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.textDim, backdropFilter: 'blur(10px)' }}>
                   <Camera size={11} /> Changer
                 </div>
               </>
             ) : (
               <div className="w-full h-full flex flex-col items-center justify-center gap-2">
-                <Camera size={28} style={{ color: C.gold }} />
+                <Camera size={28} style={{ color: C.textDim }} />
                 <span className="text-sm font-semibold" style={{ color: C.text }}>Ajouter une photo</span>
                 <span className="text-[11px]" style={{ color: C.textDim }}>JPG, PNG, WebP — max 10 Mo</span>
               </div>
@@ -8020,7 +4845,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
             ) : (
               <select value={taggedAthleteId} onChange={(e) => setTaggedAthleteId(e.target.value)}
                 className="w-full px-3 py-2.5 rounded-xl text-sm outline-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
+                style={{ backgroundColor: C.surface, color: C.text }}>
                 <option value="">— Aucun tag —</option>
                 {athletes.map(a => (
                   <option key={a.id} value={a.id}>
@@ -8040,13 +4865,13 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
               rows={3} maxLength={500}
               placeholder="Ex : Signature officielle avec [Nom], saison 2026/27 !"
               className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>{caption.length}/500</div>
+              style={{ backgroundColor: C.surface, color: C.text }} />
+            <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>{caption.length}/500</div>
           </div>
 
           {error && (
             <div className="px-3 py-2 rounded-lg text-xs"
-              style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
+              style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
               {error}
             </div>
           )}
@@ -8056,7 +4881,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
           <button onClick={handleSubmit} disabled={submitting || !file}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{
-              backgroundColor: submitting || !file ? 'rgba(255,184,0,0.4)' : C.gold,
+              backgroundColor: submitting || !file ? 'rgba(255,255,255,0.35)' : C.gold,
               color: C.bg,
             }}>
             {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
@@ -8096,7 +4921,7 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
     }
   };
 
-  if (!recruiterId) return null;
+  if (!recruiterId || (!isOwn && (loading || posts.length === 0))) return null;
 
   return (
     <div>
@@ -8116,21 +4941,15 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
 
       {loading ? (
         <div className="flex items-center justify-center py-8">
-          <Loader2 size={18} className="animate-spin" style={{ color: C.gold }} />
+          <Loader2 size={18} className="animate-spin" style={{ color: C.textDim }} />
         </div>
       ) : posts.length === 0 ? (
-        <div className="rounded-xl py-8 px-6 text-center"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <Camera size={24} style={{ color: C.textMute }} className="mx-auto mb-2" />
-          <p className="text-xs" style={{ color: C.textDim }}>
-            {isOwn ? 'Publie ta première photo de signature !' : 'Aucune publication pour le moment'}
-          </p>
-        </div>
+        <p className="text-sm" style={{ color: C.textDim }}>Annonce ici les athlètes que tu signes.</p>
       ) : (
         <div className="grid grid-cols-2 gap-2">
           {posts.map(p => (
             <div key={p.id} className="rounded-xl overflow-hidden relative fade-in"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+              style={{ backgroundColor: C.surface }}>
               <button onClick={() => setPreviewPost(p)}
                 aria-label="Afficher la photo en grand"
                 className="relative block w-full"
@@ -8143,7 +4962,7 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
                     onKeyDown={(e) => { if (e.key === 'Enter') { e.stopPropagation(); setConfirmDeleteId(p.id); } }}
                     aria-label="Supprimer"
                     className="absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center cursor-pointer"
-                    style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)' }}>
+                    style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)' }}>
                     <Trash2 size={12} style={{ color: C.red }} />
                   </span>
                 )}
@@ -8151,15 +4970,15 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
               <div className="p-2">
                 {p.athlete && (
                   <button onClick={() => onSelectAthlete?.(p.athlete)}
-                    className="flex items-center gap-1.5 text-[10px] font-semibold mb-1 text-left"
-                    style={{ color: C.gold }}>
+                    className="flex items-center gap-1.5 text-[11px] font-semibold mb-1 text-left"
+                    style={{ color: C.textDim }}>
                     <Tag size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{p.athlete.full_name || 'Athlète'}
                   </button>
                 )}
                 {p.caption && (
                   <p className="text-[11px] line-clamp-2" style={{ color: C.text }}>{p.caption}</p>
                 )}
-                <div className="text-[10px] mt-1 flex items-center gap-1" style={{ color: C.gold }}>
+                <div className="text-[11px] mt-1 flex items-center gap-1" style={{ color: C.textDim }}>
                   <Calendar size={10} strokeWidth={2.4} />
                   <span>Signé le {new Date(p.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' })}</span>
                 </div>
@@ -8167,17 +4986,17 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
 
               {confirmDeleteId === p.id && (
                 <div className="absolute inset-0 z-10 flex items-center justify-center p-3"
-                  style={{ backgroundColor: 'rgba(8,15,32,0.92)', backdropFilter: 'blur(4px)' }}>
+                  style={{ backgroundColor: 'rgba(7,8,12,0.92)', backdropFilter: 'blur(4px)' }}>
                   <div className="text-center">
                     <p className="text-xs font-semibold mb-2" style={{ color: C.text }}>Supprimer cette publication ?</p>
                     <div className="flex gap-2 justify-center">
                       <button onClick={() => setConfirmDeleteId(null)}
-                        className="px-3 py-1.5 rounded-lg text-[10px] font-bold"
+                        className="px-3 py-1.5 rounded-lg text-[11px] font-bold"
                         style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
                         Annuler
                       </button>
                       <button onClick={() => handleDelete(p.id)}
-                        className="px-3 py-1.5 rounded-lg text-[10px] font-bold"
+                        className="px-3 py-1.5 rounded-lg text-[11px] font-bold"
                         style={{ backgroundColor: C.red, color: C.text }}>
                         Supprimer
                       </button>
@@ -8230,81 +5049,22 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
 // Couleurs travaillées pour un rendu chaleureux (palette pastel + accents),
 // pas le look "console / code" que donnait l'ancienne version mono.
 const LEVEL_LABELS = {
-  amateur:         { label: 'Amateur',         Icon: Sprout,       color: '#86EFAC' }, // vert tendre
-  young_pro:       { label: 'Young Pro',       Icon: Rocket,       color: '#60A5FA' }, // bleu lumineux
-  senior_amateur:  { label: 'Senior Amateur',  Icon: Sparkles,     color: '#A78BFA' }, // violet doux
-  senior_semi_pro: { label: 'Senior Semi-Pro', Icon: Star,         color: '#FB923C' }, // orange
-  senior_pro:      { label: 'Senior Pro',      Icon: Trophy,       color: '#F472B6' }, // rose élite
-  no_club:         { label: 'Sans club',       Icon: CircleSlash,  color: '#CBD5E1' }, // gris perle
+  amateur:         { label: 'Amateur' },
+  young_pro:       { label: 'Jeune pro' },
+  senior_amateur:  { label: 'Amateur senior' },
+  senior_semi_pro: { label: 'Semi-pro' },
+  senior_pro:      { label: 'Pro' },
+  no_club:         { label: 'Sans club' },
 };
 
-// Convertit un hex en RGBA avec opacité donnée
-function hexToRgba(hex, alpha) {
-  const m = hex?.match(/^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i);
-  if (!m) return `rgba(255,255,255,${alpha})`;
-  return `rgba(${parseInt(m[1], 16)},${parseInt(m[2], 16)},${parseInt(m[3], 16)},${alpha})`;
-}
 
-function LevelChip({ level, size = 'sm' }) {
-  const info = LEVEL_LABELS[level];
-  if (!info) return null;
-  const pad = size === 'lg' ? 'px-3 py-1.5 text-xs' : 'px-2.5 py-1 text-[11px]';
-  return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full font-semibold ${pad}`}
-      style={{
-        backgroundColor: hexToRgba(info.color, 0.18),
-        color: info.color,
-        border: `1px solid ${hexToRgba(info.color, 0.4)}`,
-        backdropFilter: 'blur(6px)',
-        letterSpacing: '0.01em',
-        textShadow: '0 1px 2px rgba(0,0,0,0.4)',
-      }}>
-      <info.Icon size={size === 'lg' ? 13 : 11} strokeWidth={2.4} />
-      <span>{info.label}</span>
-    </span>
-  );
-}
 
 // ─── Labels type vidéo ────────────────────────────────────────────
 const VIDEO_TYPE_LABELS = {
-  match:    { label: 'Match',         Icon: Trophy,   color: '#C4B5FD' },
-  training: { label: 'Entraînement',  Icon: Dumbbell, color: '#60A5FA' },
+  match:    { label: 'Match' },
+  training: { label: 'Entraînement' },
 };
-function VideoTypeBadge({ type, size = 'sm' }) {
-  const info = VIDEO_TYPE_LABELS[type];
-  if (!info) return null;
-  const pad = size === 'lg' ? 'px-3 py-1.5 text-xs' : 'px-2.5 py-1 text-[11px]';
-  return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full font-semibold ${pad}`}
-      style={{
-        backgroundColor: hexToRgba(info.color, 0.18),
-        color: info.color,
-        border: `1px solid ${hexToRgba(info.color, 0.4)}`,
-        backdropFilter: 'blur(6px)',
-        letterSpacing: '0.01em',
-        textShadow: '0 1px 2px rgba(0,0,0,0.4)',
-      }}>
-      <info.Icon size={size === 'lg' ? 13 : 11} strokeWidth={2.4} />
-      <span>{info.label}</span>
-    </span>
-  );
-}
 
-// ═══ RAPPEL ÂGE (banner) ════════════════════════════════════════════
-// Affiché quand >1 an depuis l'inscription ET (jamais rappelé OU >1 an depuis le dernier rappel)
-function shouldShowAgeReminder(userProfile) {
-  if (!userProfile?.created_at) return false;
-  if (userProfile.age == null) return false; // pas d'âge à mettre à jour
-  const YEAR_MS = 365 * 24 * 60 * 60 * 1000;
-  const now = Date.now();
-  const createdAt = new Date(userProfile.created_at).getTime();
-  if (now - createdAt < YEAR_MS) return false;
-  if (userProfile.age_last_reminded_at) {
-    const last = new Date(userProfile.age_last_reminded_at).getTime();
-    if (now - last < YEAR_MS) return false;
-  }
-  return true;
-}
 
 // Banner : rappel saisonnier en août/septembre pour mettre à jour le championnat
 function shouldShowSeasonReminder(userProfile) {
@@ -8351,7 +5111,7 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
             </button>
             <button onClick={onEdit}
               className="flex-1 px-3 py-1.5 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
+              style={{ backgroundColor: C.text, color: C.bg }}>
               <Edit3 size={11} strokeWidth={2.6} />
               Modifier mon profil
             </button>
@@ -8362,49 +5122,6 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
   );
 }
 
-function AgeReminderBanner({ userProfile, onEdit, onDismiss }) {
-  const yearsSinceSignup = Math.floor(
-    (Date.now() - new Date(userProfile.created_at).getTime()) / (365 * 24 * 60 * 60 * 1000)
-  );
-  return (
-    <div className="fixed top-0 left-0 right-0 z-[75] px-3 pt-3 fade-in pointer-events-none">
-      <div className="rounded-xl p-3 flex items-start gap-2.5 pointer-events-auto"
-        style={{
-          backgroundColor: C.surface,
-          backdropFilter: 'blur(10px)',
-          border: `1px solid ${C.borderGold}`,
-          boxShadow: '0 4px 20px rgba(0,0,0,0.4)',
-        }}>
-        <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: C.goldSoft }}>
-          <Cake size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
-        </div>
-        <div className="flex-1 min-w-0">
-          <div className="text-xs font-extrabold mb-0.5" style={{ color: C.text }}>
-            Ton âge est-il toujours à jour ?
-          </div>
-          <p className="text-[11px] leading-relaxed mb-2" style={{ color: C.textDim }}>
-            Tu es inscrit depuis {yearsSinceSignup} an{yearsSinceSignup > 1 ? 's' : ''}. Tu indiques{' '}
-            <strong style={{ color: C.text }}>{userProfile.age} ans</strong> — confirme ou modifie ton âge.
-          </p>
-          <div className="flex gap-2">
-            <button onClick={onDismiss}
-              className="px-3 py-1.5 rounded-lg text-[11px] font-semibold"
-              style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-              Plus tard
-            </button>
-            <button onClick={onEdit}
-              className="flex-1 px-3 py-1.5 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
-              <Edit3 size={11} strokeWidth={2.6} />
-              Mettre à jour
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
 
 // ═══ PERMISSIONS ONBOARDING MODAL ═══════════════════════════════════
 // ═══ SETTINGS VIEW (modale plein écran) ═════════════════════════════
@@ -8450,7 +5167,7 @@ function CertificationSection({ userProfile }) {
       return;
     }
     setRequest(data);
-    setFeedback({ type: 'ok', text: 'Demande envoyée ✓ Notre équipe va te recontacter sous 7 jours.' });
+    setFeedback({ type: 'ok', text: 'Demande envoyée. Notre équipe va te recontacter sous 7 jours.' });
     setOpen(false);
     setMotivation('');
   };
@@ -8462,21 +5179,21 @@ function CertificationSection({ userProfile }) {
 
   return (
     <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-      <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.gold }}>
-        ✅ Certification recruteur
+      <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.textDim }}>
+        Compte vérifié
       </div>
 
       {isVerified ? (
         <div className="px-4 pb-4 flex items-center gap-2.5">
           <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />
           <div className="text-sm" style={{ color: C.text }}>
-            Ton compte est <strong style={{ color: C.gold }}>certifié</strong>. Un badge officiel apparaît sur ton profil.
+            Ton compte est <strong style={{ color: C.textDim }}>certifié</strong>. Un badge officiel apparaît sur ton profil.
           </div>
         </div>
       ) : hasPending ? (
         <div className="px-4 pb-4">
           <div className="flex items-center gap-2 mb-1">
-            <Loader2 size={14} style={{ color: C.gold }} />
+            <Loader2 size={14} style={{ color: C.textDim }} />
             <span className="text-sm font-semibold" style={{ color: C.text }}>Demande en cours d'examen</span>
           </div>
           <p className="text-[11px]" style={{ color: C.textDim }}>
@@ -8487,7 +5204,7 @@ function CertificationSection({ userProfile }) {
         <div className="px-4 pb-4 space-y-3">
           <div className="rounded-lg p-2.5 flex items-start gap-2"
             style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-            <AlertTriangle size={12} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
+            <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
               La certification confirme ton identité de recruteur officiel et rassure les athlètes. Notre équipe vérifie ton profil, ton organisation et tes références.
             </p>
@@ -8500,7 +5217,7 @@ function CertificationSection({ userProfile }) {
           {feedback && (
             <div className="text-xs px-3 py-2 rounded-lg"
               style={{
-                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,71,87,0.12)',
+                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
                 color: feedback.type === 'ok' ? C.green : C.red,
               }}>
               {feedback.text}
@@ -8514,7 +5231,7 @@ function CertificationSection({ userProfile }) {
             </button>
             <button onClick={submit} disabled={submitting}
               className="flex-1 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-              style={{ backgroundColor: submitting ? 'rgba(255,184,0,0.4)' : C.gold, color: C.bg }}>
+              style={{ backgroundColor: submitting ? 'rgba(255,255,255,0.35)' : C.gold, color: C.bg }}>
               {submitting && <Loader2 size={12} className="animate-spin" />}
               Envoyer la demande
             </button>
@@ -8529,14 +5246,14 @@ function CertificationSection({ userProfile }) {
           </p>
           <button onClick={() => setOpen(true)}
             className="w-full py-2.5 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-            style={{ backgroundColor: C.gold, color: C.bg }}>
+            style={{ backgroundColor: C.text, color: C.bg }}>
             <BadgeCheck size={13} />
             Demander la certification
           </button>
           {feedback && (
             <div className="mt-2 text-xs px-3 py-2 rounded-lg"
               style={{
-                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,71,87,0.12)',
+                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
                 color: feedback.type === 'ok' ? C.green : C.red,
               }}>
               {feedback.text}
@@ -8585,18 +5302,17 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
         <button onClick={onClose} className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <X size={20} style={{ color: C.text }} />
         </button>
-        <div className="text-sm font-bold" style={{ color: C.text }}>🛡️ Modération · à vérifier</div>
+        <div className="text-sm font-bold" style={{ color: C.text }}>Modération</div>
         <button onClick={load} aria-label="Rafraîchir" className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <RotateCcw size={16} style={{ color: C.text }} />
         </button>
       </div>
       <div className="flex-1 overflow-y-auto p-4">
         {loading ? (
-          <div className="flex justify-center py-12"><Loader2 size={20} className="animate-spin" style={{ color: C.gold }} /></div>
+          <div className="flex justify-center py-12"><Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} /></div>
         ) : videos.length === 0 ? (
           <div className="text-center py-16">
-            <div className="text-4xl mb-2">✅</div>
-            <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier. Tout est propre !</p>
+                        <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier. Tout est propre !</p>
           </div>
         ) : (
           <div className="flex flex-col gap-3">
@@ -8606,12 +5322,12 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
             {videos.map(v => {
               const thumb = getVideoThumb(v);
               return (
-                <div key={v.id} className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                <div key={v.id} className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface }}>
                   <button onClick={() => onPlayVideo?.(v)} className="relative w-full" style={{ aspectRatio: '16/9', backgroundColor: '#000' }}>
                     {thumb ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-cover" />
-                      : <div className="w-full h-full flex items-center justify-center"><Play size={24} style={{ color: C.gold }} /></div>}
+                      : <div className="w-full h-full flex items-center justify-center"><Play size={24} style={{ color: C.textDim }} /></div>}
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(255,184,0,0.9)' }}>
+                      <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(255,219,122,0.9)' }}>
                         <Play size={20} fill={C.bg} stroke={C.bg} />
                       </div>
                     </div>
@@ -8626,12 +5342,12 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
                       <button onClick={() => approve(v.id)} disabled={busyId === v.id}
                         className="py-2 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1.5"
                         style={{ backgroundColor: C.green, color: '#fff', opacity: busyId === v.id ? 0.6 : 1 }}>
-                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : '✅'} C'est du sport
+                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : null} C'est du sport
                       </button>
                       <button onClick={() => remove(v.id)} disabled={busyId === v.id}
                         className="py-2 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1.5"
                         style={{ backgroundColor: C.red, color: '#fff', opacity: busyId === v.id ? 0.6 : 1 }}>
-                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : '🗑️'} Supprimer
+                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : null} Supprimer
                       </button>
                     </div>
                   </div>
@@ -8734,7 +5450,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
     const { error } = await supabase.auth.updateUser({ password: newPwd });
     setPwdBusy(false);
     if (error) { setPwdMsg({ type: 'err', text: error.message }); return; }
-    setPwdMsg({ type: 'ok', text: 'Mot de passe mis à jour ✓' });
+    setPwdMsg({ type: 'ok', text: 'Mot de passe mis à jour' });
     setNewPwd(''); setNewPwdConfirm('');
   };
 
@@ -8763,29 +5479,15 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
     catch { return def; }
   };
   const writePref = (k, v) => { try { localStorage.setItem('pref_' + k, v ? '1' : '0'); } catch {} };
-  const readPrefStr = (k, def) => {
-    try { const v = localStorage.getItem('pref_' + k); return v === null ? def : v; }
-    catch { return def; }
-  };
-  const writePrefStr = (k, v) => { try { localStorage.setItem('pref_' + k, v); } catch {} };
 
   const [notifLikes, setNotifLikes] = useState(() => readPref('notif_likes', true));
   const [notifComments, setNotifComments] = useState(() => readPref('notif_comments', true));
   const [notifMessages, setNotifMessages] = useState(() => readPref('notif_messages', true));
   const [notifFollows, setNotifFollows] = useState(() => readPref('notif_follows', true));
-  // Notifications avancées (local)
-  const [notifSounds, setNotifSounds] = useState(() => readPref('notif_sounds', true));
-  const [notifVibrate, setNotifVibrate] = useState(() => readPref('notif_vibrate', true));
-  const [quietStart, setQuietStart] = useState(() => readPrefStr('quiet_start', ''));
-  const [quietEnd, setQuietEnd] = useState(() => readPrefStr('quiet_end', ''));
   useEffect(() => writePref('notif_likes', notifLikes), [notifLikes]);
   useEffect(() => writePref('notif_comments', notifComments), [notifComments]);
   useEffect(() => writePref('notif_messages', notifMessages), [notifMessages]);
   useEffect(() => writePref('notif_follows', notifFollows), [notifFollows]);
-  useEffect(() => writePref('notif_sounds', notifSounds), [notifSounds]);
-  useEffect(() => writePref('notif_vibrate', notifVibrate), [notifVibrate]);
-  useEffect(() => writePrefStr('quiet_start', quietStart), [quietStart]);
-  useEffect(() => writePrefStr('quiet_end', quietEnd), [quietEnd]);
 
   // ─── CONFIDENTIALITÉ (sauvegardée en DB) ─────────────────────
   const [isPrivate, setIsPrivate] = useState(!!userProfile?.is_private);
@@ -8808,7 +5510,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
       if ('hide_age' in updates) setHideAge(!updates.hide_age);
       if ('hide_location' in updates) setHideLocation(!updates.hide_location);
     } else {
-      setPrivacyMsg({ type: 'ok', text: 'Enregistré ✓' });
+      setPrivacyMsg({ type: 'ok', text: 'Enregistré' });
       setTimeout(() => setPrivacyMsg(null), 2000);
     }
   };
@@ -8888,8 +5590,8 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
           border: 'none',
         }}>
         <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: danger ? 'rgba(255,71,87,0.12)' : C.surface2,
-                   color: danger ? C.red : C.gold }}>
+          style={{ backgroundColor: danger ? 'rgba(255,90,95,0.12)' : C.surface2,
+                   color: danger ? C.red : C.text }}>
           <Icon size={16} strokeWidth={2.2} />
         </div>
         <div className="flex-1 min-w-0">
@@ -8908,7 +5610,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
         style={{ backgroundColor: C.bg, borderBottom: `1px solid ${C.border}` }}>
         <button onClick={onClose}
           className="w-10 h-10 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+          style={{ backgroundColor: C.surface }}>
           <ArrowLeft size={18} style={{ color: C.text }} />
         </button>
         <h1 className="text-xl font-extrabold" style={{ color: C.text }}>Paramètres</h1>
@@ -8925,13 +5627,13 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
               <div className="text-sm font-bold" style={{ color: C.text }}>Modération</div>
               <div className="text-[11px]" style={{ color: C.textDim }}>Vidéos « à vérifier » (publiées malgré l'IA)</div>
             </div>
-            <ChevronDown size={14} style={{ color: C.gold, transform: 'rotate(-90deg)' }} />
+            <ChevronDown size={14} style={{ color: C.textDim, transform: 'rotate(-90deg)' }} />
           </button>
         )}
 
         {/* Compte */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.gold }}>Compte</div>
+        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
+          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Compte</div>
           <Row icon={Mail} title="Email" subtitle={userEmail} />
           <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
           <Row icon={Lock} title="Changer le mot de passe"
@@ -8954,14 +5656,14 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
                 style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
               <button onClick={handlePasswordChange} disabled={pwdBusy || !newPwd}
                 className="w-full py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2"
-                style={{ backgroundColor: C.gold, color: C.bg, opacity: pwdBusy || !newPwd ? 0.6 : 1 }}>
+                style={{ backgroundColor: C.text, color: C.bg, opacity: pwdBusy || !newPwd ? 0.6 : 1 }}>
                 {pwdBusy && <Loader2 size={14} className="animate-spin" />}
                 Mettre à jour
               </button>
               {pwdMsg && (
                 <div className="text-xs px-3 py-2 rounded-lg"
                   style={{
-                    backgroundColor: pwdMsg.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,71,87,0.12)',
+                    backgroundColor: pwdMsg.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
                     color: pwdMsg.type === 'ok' ? C.green : C.red,
                   }}>
                   {pwdMsg.text}
@@ -8972,11 +5674,11 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
         </div>
 
         {/* Confidentialité */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
           <div className="px-4 pt-3 pb-2 flex items-center justify-between">
-            <span className="text-xs font-semibold" style={{ color: C.gold }}>Confidentialité</span>
+            <span className="text-[13px] font-semibold" style={{ color: C.textDim }}>Confidentialité</span>
             {privacyMsg && (
-              <span className="text-[10px] font-semibold"
+              <span className="text-[11px] font-semibold"
                 style={{ color: privacyMsg.type === 'ok' ? C.green : C.red }}>
                 {privacyMsg.text}
               </span>
@@ -9008,9 +5710,9 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
                     disabled={privacyBusy}
                     className="py-2 rounded-lg text-xs font-semibold"
                     style={{
-                      backgroundColor: active ? C.goldSoft : C.bg,
-                      color: active ? C.gold : C.text,
-                      border: `1px solid ${active ? C.gold : C.border}`,
+                      backgroundColor: active ? C.text : C.surface2,
+                      color: active ? C.bg : C.text,
+                      
                     }}>
                     {opt.label}
                   </button>
@@ -9023,8 +5725,8 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
         </div>
 
         {/* Notifications */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.gold }}>Notifications</div>
+        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
+          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Notifications</div>
           {/* Likes & commentaires : athlètes uniquement (eux seuls publient des vidéos) */}
           {isAthleteRole(userProfile) && (
             <>
@@ -9041,42 +5743,15 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
           <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
           <Row icon={Users} title="Nouveaux abonnés"
             right={<Toggle on={notifFollows} onChange={setNotifFollows} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Volume2} title="Sons" subtitle="Émettre un son à chaque notification"
-            right={<Toggle on={notifSounds} onChange={setNotifSounds} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Mic} title="Vibrations" subtitle="Vibrer à chaque notification (mobile)"
-            right={<Toggle on={notifVibrate} onChange={setNotifVibrate} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <div className="px-4 py-3">
-            <div className="text-sm font-semibold mb-1" style={{ color: C.text }}>Mode silencieux</div>
-            <div className="text-[11px] mb-2" style={{ color: C.textDim }}>
-              Aucune notification entre ces deux horaires
-            </div>
-            <div className="grid grid-cols-2 gap-2">
-              <div>
-                <label className="text-[10px] block mb-1" style={{ color: C.textDim }}>Début</label>
-                <input type="time" value={quietStart} onChange={(e) => setQuietStart(e.target.value)}
-                  className="w-full px-3 py-2 rounded-lg text-sm outline-none"
-                  style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-              </div>
-              <div>
-                <label className="text-[10px] block mb-1" style={{ color: C.textDim }}>Fin</label>
-                <input type="time" value={quietEnd} onChange={(e) => setQuietEnd(e.target.value)}
-                  className="w-full px-3 py-2 rounded-lg text-sm outline-none"
-                  style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-              </div>
-            </div>
-          </div>
         </div>
 
         {/* Données RGPD */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.gold }}>Mes données</div>
+        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
+          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Mes données</div>
           <Row icon={ArrowDown} title="Télécharger mes données"
-            subtitle="Export JSON conforme RGPD (profil, vidéos, messages envoyés…)"
+            subtitle="Un fichier avec ton profil, tes vidéos et tes messages"
             onClick={exportBusy ? null : handleExport}
-            right={exportBusy ? <Loader2 size={14} className="animate-spin" style={{ color: C.gold }} />
+            right={exportBusy ? <Loader2 size={14} className="animate-spin" style={{ color: C.textDim }} />
               : <ChevronDown size={14} style={{ color: C.textDim, transform: 'rotate(-90deg)' }} />} />
         </div>
 
@@ -9085,15 +5760,9 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
           <CertificationSection userProfile={userProfile} />
         )}
 
-        {/* À propos */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.gold }}>À propos</div>
-          <Row icon={Sparkles} title="Version" subtitle="Yatsai v0.1 (beta)" />
-        </div>
-
         {/* Zone danger */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid rgba(255,71,87,0.3)` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.red }}>Zone sensible</div>
+        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid rgba(255,90,95,0.3)` }}>
+          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.red }}>Compte</div>
           <Row icon={ArrowLeft} title="Se déconnecter" subtitle="Tu pourras te reconnecter à tout moment"
             onClick={onLogout} danger
             right={<ChevronDown size={14} style={{ color: C.red, transform: 'rotate(-90deg)' }} />} />
@@ -9110,7 +5779,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
           {section === 'delete' && (
             <div className="px-4 pb-4 pt-1 fade-in space-y-2">
               <div className="rounded-lg p-2.5 flex items-start gap-2"
-                style={{ backgroundColor: 'rgba(255,71,87,0.08)', border: `1px solid ${C.red}` }}>
+                style={{ backgroundColor: 'rgba(255,90,95,0.08)', border: `1px solid ${C.red}` }}>
                 <AlertTriangle size={12} style={{ color: C.red }} className="mt-0.5 flex-shrink-0" />
                 <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
                   Cette action est <strong style={{ color: C.red }}>irréversible</strong>. Tes vidéos, messages,
@@ -9127,7 +5796,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
               <button onClick={handleAccountDelete} disabled={!canDelete || delBusy}
                 className="w-full py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: canDelete && !delBusy ? C.red : 'rgba(255,71,87,0.3)',
+                  backgroundColor: canDelete && !delBusy ? C.red : 'rgba(255,90,95,0.3)',
                   color: C.text,
                 }}>
                 {delBusy ? <Loader2 size={14} className="animate-spin" /> : <Trash2 size={14} />}
@@ -9135,7 +5804,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
               </button>
               {delError && (
                 <div className="text-xs px-3 py-2 rounded-lg"
-                  style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red }}>
+                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red }}>
                   {delError}
                 </div>
               )}
@@ -9312,22 +5981,22 @@ function PermissionsModal({ onFinish }) {
 
   const StatusBadge = ({ s }) => {
     if (s === 'granted') return (
-      <span className="text-[10px] font-mono font-bold px-2 py-1 rounded-md"
+      <span className="text-[11px] font-mono font-bold px-2 py-1 rounded-md"
         style={{ backgroundColor: 'rgba(34,197,94,0.15)', color: C.green }}>
-        ✓ AUTORISÉ
+        Autorisé
       </span>
     );
     if (s === 'denied') return (
-      <span className="text-[10px] font-mono font-bold px-2 py-1 rounded-md"
-        style={{ backgroundColor: 'rgba(255,71,87,0.15)', color: C.red }}>
-        ✗ REFUSÉ
+      <span className="text-[11px] font-mono font-bold px-2 py-1 rounded-md"
+        style={{ backgroundColor: 'rgba(255,90,95,0.15)', color: C.red }}>
+        Refusé
       </span>
     );
     if (s === 'requesting') return (
-      <Loader2 size={14} className="animate-spin" style={{ color: C.gold }} />
+      <Loader2 size={14} className="animate-spin" style={{ color: C.textDim }} />
     );
     if (s === 'unsupported') return (
-      <span className="text-[10px] font-mono px-2 py-1 rounded-md"
+      <span className="text-[11px] font-mono px-2 py-1 rounded-md"
         style={{ backgroundColor: C.surface2, color: C.textMute }}>
         APP MOBILE
       </span>
@@ -9341,7 +6010,7 @@ function PermissionsModal({ onFinish }) {
       <div className="min-h-screen flex flex-col px-4 py-8 max-w-md mx-auto">
         <div className="text-center mb-6">
           <div className="text-3xl font-extrabold mb-2" style={{ color: C.text }}>
-            Bienvenue sur <span style={{ color: C.gold }}>Yatsai</span> 🎉
+            Bienvenue sur <span style={{ color: C.textDim }}>Yatsai</span>
           </div>
           <p className="text-sm" style={{ color: C.textDim }}>
             Quelques autorisations pour profiter pleinement de l'app.
@@ -9358,7 +6027,7 @@ function PermissionsModal({ onFinish }) {
                 className="flex items-center gap-3 p-3.5 rounded-xl text-left fade-in"
                 style={{
                   backgroundColor: C.surface,
-                  border: `1px solid ${s === 'granted' ? C.green : s === 'denied' ? 'rgba(255,71,87,0.3)' : C.border}`,
+                  border: `1px solid ${s === 'granted' ? C.green : s === 'denied' ? 'rgba(255,90,95,0.3)' : C.border}`,
                   opacity: disabled && s !== 'granted' ? 0.7 : 1,
                 }}>
                 <div className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
@@ -9379,7 +6048,7 @@ function PermissionsModal({ onFinish }) {
 
         <div className="rounded-xl p-3 mb-6 flex items-start gap-2"
           style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
-          <AlertTriangle size={13} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
+          <AlertTriangle size={13} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
           <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
             Tu peux modifier ces choix à tout moment dans les paramètres de ton navigateur.
             Si tu refuses, certaines fonctionnalités (vocal, photo, géolocalisation) ne marcheront pas.
@@ -9388,7 +6057,7 @@ function PermissionsModal({ onFinish }) {
 
         <button onClick={handleFinish} disabled={busy}
           className="w-full py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 mt-auto"
-          style={{ backgroundColor: C.gold, color: C.bg, opacity: busy ? 0.6 : 1 }}>
+          style={{ backgroundColor: C.text, color: C.bg, opacity: busy ? 0.6 : 1 }}>
           {busy ? <Loader2 size={16} className="animate-spin" /> : null}
           Continuer vers l'app
         </button>
@@ -9455,7 +6124,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
         <div className="flex-1 overflow-y-auto px-4 py-3">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : profiles.length === 0 ? (
             <div className="text-center py-12">
@@ -9471,17 +6140,17 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                 const isFollowed = myFollowing.has(p.id);
                 return (
                   <div key={p.id} className="flex items-center gap-3 p-2.5 rounded-xl"
-                    style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                    style={{ backgroundColor: C.surface }}>
                     <button onClick={() => { onSelectProfile(p); onClose(); }}
                       className="flex items-center gap-3 flex-1 min-w-0 text-left">
-                      <Avatar profile={p} size={44} ringColor={C.ring} />
+                      <Avatar profile={p} size={44} />
                       <div className="flex-1 min-w-0">
                         <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
                           {p.full_name || 'Utilisateur'}
                           {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                         </div>
                         <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                          {p.is_recruiter ? `💼 ${p.organization || 'Recruteur'}` : '⚽ Athlète'}
+                          {p.is_recruiter ? `${p.organization || 'Recruteur'}` : 'Athlète'}
                         </div>
                       </div>
                     </button>
@@ -9581,7 +6250,7 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                 </div>
               )}
 
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
+              <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
                 Motif du signalement
               </div>
               <div className="flex flex-col gap-1.5 mb-4">
@@ -9591,9 +6260,9 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                     <button key={r.id} onClick={() => setReason(r.id)}
                       className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-left text-sm"
                       style={{
-                        backgroundColor: active ? C.goldSoft : C.surface,
-                        color: active ? C.gold : C.text,
-                        border: `1px solid ${active ? C.gold : C.border}`,
+                        backgroundColor: active ? C.text : C.surface,
+                        color: active ? C.bg : C.text,
+                        border: `1px solid ${active ? C.text : C.border}`,
                       }}>
                       <span className="text-base">{r.icon}</span>
                       <span className="flex-1 font-medium">{r.label}</span>
@@ -9603,28 +6272,28 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                 })}
               </div>
 
-              <div className="text-[10px] font-semibold mb-2" style={{ color: C.gold }}>
+              <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
                 Détails (facultatif)
               </div>
               <textarea value={description} onChange={(e) => setDescription(e.target.value)}
                 rows={3} maxLength={1000}
                 placeholder="Décris ce qui pose problème…"
                 className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-              <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>
+                style={{ backgroundColor: C.surface, color: C.text }} />
+              <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
                 {description.length}/1000
               </div>
 
               {error && (
                 <div className="mt-3 px-3 py-2 rounded-lg text-xs"
-                  style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
+                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
                   {error}
                 </div>
               )}
 
               <div className="mt-4 flex items-start gap-2 px-3 py-2 rounded-lg"
-                style={{ backgroundColor: 'rgba(255,184,0,0.08)', border: `1px solid ${C.borderGold}` }}>
-                <AlertTriangle size={12} style={{ color: C.gold }} className="mt-0.5 flex-shrink-0" />
+                style={{ backgroundColor: 'rgba(255,219,122,0.08)', border: `1px solid ${C.borderGold}` }}>
+                <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
                 <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
                   Les signalements abusifs peuvent entraîner des restrictions sur ton compte.
                 </p>
@@ -9635,7 +6304,7 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
               <button onClick={handleSubmit} disabled={!reason || submitting}
                 className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
                 style={{
-                  backgroundColor: !reason || submitting ? 'rgba(255,71,87,0.4)' : C.red,
+                  backgroundColor: !reason || submitting ? 'rgba(255,90,95,0.4)' : C.red,
                   color: C.text,
                 }}>
                 {submitting ? <Loader2 size={16} className="animate-spin" /> : <Flag size={14} />}
@@ -9689,7 +6358,7 @@ function SignedAthletesListModal({ recruiterId, onClose, onLoadSignedAthletes, o
         <div className="flex-1 overflow-y-auto px-4 py-3">
           {loading ? (
             <div className="flex items-center justify-center py-8">
-              <Loader2 size={20} className="animate-spin" style={{ color: C.gold }} />
+              <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : profiles.length === 0 ? (
             <div className="text-center py-12">
@@ -9702,19 +6371,19 @@ function SignedAthletesListModal({ recruiterId, onClose, onLoadSignedAthletes, o
                 <button key={p.id} onClick={() => { onSelectProfile(p); onClose(); }}
                   className="flex items-center gap-3 p-2.5 rounded-xl text-left"
                   style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                  <Avatar profile={p} size={44} ringColor={C.ring} ringWidth={1.5} />
+                  <Avatar profile={p} size={44} ringWidth={1.5} />
                   <div className="flex-1 min-w-0">
                     <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
                       {p.full_name || 'Athlète'}
                       {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                     </div>
                     <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                      {SPORTS.find(s => s.id === p.sport)?.icon || '🏆'} {SPORTS.find(s => s.id === p.sport)?.label || p.sport || 'Sport'}
+                      {SPORTS.find(s => s.id === p.sport)?.label || p.sport || 'Sport'}
                     </div>
                   </div>
-                  <span className="text-[10px] font-mono font-bold flex-shrink-0 px-2 py-1 rounded-md"
+                  <span className="text-[11px] font-mono font-bold flex-shrink-0 px-2 py-1 rounded-md"
                     style={{ backgroundColor: 'rgba(34,197,94,0.15)', color: C.green }}>
-                    ✓ SIGNÉ
+                    Signé
                   </span>
                 </button>
               ))}
@@ -9855,7 +6524,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   const isOwn = profile.id === currentUserId;
   const isShortlisted = !!shortlistStatus;
   const STATUS_LABELS = {
-    en_attente: 'En attente',
+    en_attente: 'Dans ma sélection',
     essai_en_cours: 'Essai en cours',
     essai_termine: 'Essai terminé',
     signe: 'Signé',
@@ -9867,12 +6536,12 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
     <div className="fixed inset-0 z-[90] overflow-y-auto slide-in-right"
       style={{ backgroundColor: C.bg }}>
       {/* Sans couverture, la bande ne réserve que la place des boutons fixes */}
-      <BanniereProfil bannerUrl={profile.banner_url} hauteurSansImage={100} />
+      <BanniereProfil bannerUrl={profile.banner_url} hauteurSansImage={112} />
 
       {/* Bouton retour fixe en haut à gauche */}
       <button onClick={onClose}
-        className="fixed top-12 left-4 z-[91] w-10 h-10 rounded-full flex items-center justify-center"
-        style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)', border: `1px solid ${C.border}` }}>
+        className="fixed top-12 left-4 z-[91] w-11 h-11 rounded-full flex items-center justify-center"
+        style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)', border: `1px solid ${C.border}` }}>
         <ArrowLeft size={18} style={{ color: C.text }} />
       </button>
 
@@ -9883,22 +6552,22 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         <div className="fixed top-12 right-4 z-[91] flex items-center gap-2">
           {canShortlist && !bloque && (
             <button onClick={() => isShortlisted ? onRemoveFromShortlist?.(profile.id) : onAddToShortlist?.(profile.id)}
-              className="px-3 h-10 rounded-full flex items-center gap-1.5"
+              className="px-4 h-11 rounded-full flex items-center gap-2"
               style={{
-                backgroundColor: isShortlisted ? C.text : 'rgba(8,15,32,0.7)',
+                backgroundColor: isShortlisted ? C.text : 'rgba(7,8,12,0.7)',
                 backdropFilter: 'blur(10px)',
                 border: `1px solid ${isShortlisted ? C.text : C.border}`,
                 color: isShortlisted ? C.bg : C.text,
               }}>
-              <Star size={16} fill={isShortlisted ? C.bg : 'transparent'} strokeWidth={2.2} />
-              <span className="text-xs font-bold">
-                {isShortlisted ? STATUS_LABELS[shortlistStatus] : 'Shortlist'}
+              <Bookmark size={16} fill={isShortlisted ? C.bg : 'transparent'} strokeWidth={2.2} />
+              <span className="text-sm font-semibold">
+                {isShortlisted ? STATUS_LABELS[shortlistStatus] : 'Garder'}
               </span>
             </button>
           )}
           <button onClick={() => setMenuOuvert(true)} aria-label="Plus d'options"
-            className="w-10 h-10 rounded-full flex items-center justify-center"
-            style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)',
+            className="w-11 h-11 rounded-full flex items-center justify-center"
+            style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <MoreVertical size={16} strokeWidth={2.4} />
           </button>
@@ -9968,34 +6637,21 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
       )}
 
       {/* Ligne avatar + actions */}
-      <div className="px-4 flex items-end justify-between" style={{ marginTop: profile.banner_url ? -44 : 0 }}>
+      <div className="relative px-5 flex items-end justify-between" style={{ marginTop: profile.banner_url ? -48 : 0 }}>
         <AvatarProfil profile={profile} />
 
-        {/* Actions à droite (Message + Suivre), comme sur X */}
         {!isOwn && !bloque && (
-          <div className="flex items-center gap-2 mb-1">
-            <button onClick={onContact}
-              aria-label="Message"
-              className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, color: C.text }}>
-              <MessageCircle size={16} strokeWidth={2.4} />
-            </button>
-            <button onClick={() => isFollowing ? onUnfollow?.(profile.id) : onFollow?.(profile.id)}
-              className="px-4 h-10 rounded-full text-sm font-extrabold"
-              style={{
-                backgroundColor: isFollowing ? 'transparent' : C.text,
-                color: isFollowing ? C.text : C.bg,
-                border: `1.5px solid ${isFollowing ? C.border : C.text}`,
-              }}>
-              {isFollowing ? 'Suivi' : 'Suivre'}
-            </button>
-          </div>
+          <button onClick={() => isFollowing ? onUnfollow?.(profile.id) : onFollow?.(profile.id)}
+            className="px-5 h-11 rounded-full text-sm font-semibold"
+            style={{ backgroundColor: isFollowing ? 'transparent' : C.surface, color: C.text, border: `1px solid ${isFollowing ? 'rgba(255,255,255,0.18)' : 'transparent'}` }}>
+            {isFollowing ? 'Suivi' : 'Suivre'}
+          </button>
         )}
       </div>
 
       <IdentiteProfil profile={profile} />
 
-      <div className="px-4">
+      <div className="px-5">
         {/* Sur le profil d'un athlète, ses abonnements n'aident pas à le
             recruter : on n'affiche que ses abonnés et ses vidéos. */}
         <CompteursProfil items={profile.is_recruiter ? [
@@ -10007,6 +6663,27 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
           { n: videos.length, un: 'vidéo', plusieurs: 'vidéos' },
         ]} />
       </div>
+
+      {/* L'action de l'écran : entrer en contact */}
+      {!isOwn && !bloque && (
+        <div className="px-5 mt-6 flex gap-2.5">
+          <button onClick={onContact} className="gold-tap flex-1 h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
+            style={{ backgroundColor: C.text, color: C.bg }}>
+            <MessageCircle size={18} strokeWidth={2.3} /> {profile.is_recruiter ? 'Écrire' : 'Contacter'}
+          </button>
+          {canPropose && !proposalStatus && (
+            <button onClick={() => onPropose?.(profile)} className="gold-tap flex-1 h-14 rounded-full text-base font-bold"
+              style={{ backgroundColor: C.surface, color: C.text }}>
+              Proposer un essai
+            </button>
+          )}
+        </div>
+      )}
+      {canPropose && !bloque && proposalStatus && (
+        <p className="px-5 mt-3 text-sm" style={{ color: proposalStatus === 'accepted' ? C.green : C.textDim }}>
+          {proposalStatus === 'accepted' ? 'Proposition acceptée' : proposalStatus === 'refused' ? 'Proposition refusée' : 'Proposition envoyée, en attente de réponse'}
+        </p>
+      )}
 
       {/* Liens externes — recruteurs uniquement (les athlètes n'en affichent pas) */}
       {profile.is_recruiter && profile.social_links && Object.keys(profile.social_links).length > 0 && (
@@ -10038,9 +6715,9 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
       )}
 
       {bloque && (
-        <div className="px-4 pb-32">
+        <div className="px-5 pb-32">
           <div className="rounded-2xl p-5 text-center"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+            style={{ backgroundColor: C.surface }}>
             <Ban size={22} strokeWidth={2.2} className="mx-auto mb-2" style={{ color: C.textDim }} />
             <p className="text-sm font-bold mb-1" style={{ color: C.text }}>Tu as bloqué ce compte</p>
             <p className="text-xs mb-4" style={{ color: C.textDim }}>
@@ -10055,31 +6732,8 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         </div>
       )}
 
-      {/* Recruteur regardant un athlète : faire une proposition (Phase 2) */}
-      {canPropose && !bloque && (
-        <div className="px-4 mb-4">
-          {proposalStatus ? (
-            <div className="w-full py-3 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`,
-                color: proposalStatus === 'accepted' ? C.green : proposalStatus === 'refused' ? C.red : C.textDim }}>
-              {proposalStatus === 'accepted' ? <><CircleCheck size={14} strokeWidth={2.4} /> Proposition acceptée</>
-                : proposalStatus === 'refused' ? <><CircleX size={14} strokeWidth={2.4} /> Proposition refusée</>
-                : <><Hourglass size={14} strokeWidth={2.4} /> Proposition envoyée — en attente de réponse</>}
-            </div>
-          ) : (
-            // Le seul doré de l'écran : c'est l'action pour laquelle un
-            // recruteur ouvre ce profil.
-            <button onClick={() => onPropose?.(profile)}
-              className="w-full py-3.5 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
-              style={{ backgroundColor: C.gold, color: C.bg }}>
-              <Send size={16} strokeWidth={2.4} /> Faire une proposition
-            </button>
-          )}
-        </div>
-      )}
-
       {/* Liste des vidéos (athlètes uniquement — recruteurs et observateurs ne publient pas) */}
-      <div className="px-4 pb-32"
+      <div className="px-5 pb-32"
         style={{ display: (profile.is_recruiter || isObserverRole(profile) || bloque) ? 'none' : undefined }}>
         <GalerieVideos videos={videos} loading={loading} onPlay={setPlayingVideo}
           onDelete={isOwn ? onDeleteVideo : null}
@@ -10093,105 +6747,6 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   );
 }
 
-// ═══ ATHLETE PROFILE (slide-in) ═════════════════════════════════════
-function AthleteProfile({ athlete, onClose, isRecruiter, shortlisted, onToggleShortlist, onMessage }) {
-  const [following, setFollowing] = useState(false);
-  if (!athlete) return null;
-
-  return (
-    <div className="fixed inset-0 z-50 overflow-y-auto slide-in-right" style={{ backgroundColor: C.bg }}>
-      <div className="relative" style={{ height: '38vh' }}>
-        {athlete.poster && <img loading="lazy" decoding="async" src={athlete.poster} alt={athlete.name} className="w-full h-full object-cover" />}
-        <div className="absolute inset-0"
-          style={{ background: 'linear-gradient(to top, rgba(8,15,32,1) 0%, rgba(8,15,32,0.3) 50%, rgba(8,15,32,0.5) 100%)' }} />
-        <button onClick={onClose}
-          className="absolute top-12 left-4 w-10 h-10 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(10px)', border: `1px solid ${C.border}` }}>
-          <X size={18} style={{ color: C.text }} />
-        </button>
-
-        {isRecruiter && (
-          <button onClick={onToggleShortlist}
-            className="absolute top-12 right-4 w-10 h-10 rounded-full flex items-center justify-center"
-            style={{
-              backgroundColor: shortlisted ? C.gold : 'rgba(8,15,32,0.7)',
-              backdropFilter: 'blur(10px)',
-              border: `1px solid ${shortlisted ? C.gold : C.border}`,
-            }}>
-            <Star size={18} fill={shortlisted ? C.bg : 'transparent'}
-              style={{ color: shortlisted ? C.bg : C.text }} strokeWidth={2.4} />
-          </button>
-        )}
-
-        <div className="absolute bottom-0 left-4 right-4 pb-4">
-          <div className="flex items-center gap-2 mb-1">
-            <h2 className="text-2xl font-extrabold" style={{ color: C.text }}>{athlete.name}</h2>
-            {athlete.verified && <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-          </div>
-          <span className="font-mono text-xs" style={{ color: C.gold }}>{athlete.handle}</span>
-          <div className="text-sm mt-1" style={{ color: C.text }}>
-            {athlete.icon} {athlete.position} · {athlete.club} · {athlete.age} ans
-          </div>
-        </div>
-      </div>
-
-      <div className="px-4 mt-4 mb-4">
-        <div className="rounded-xl py-2.5 flex items-center justify-around"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-          <div className="text-center">
-            <div className="text-base font-extrabold" style={{ color: C.text }}>2.4K</div>
-            <div className="text-[10px]" style={{ color: C.textDim }}>Abonnés</div>
-          </div>
-          <div className="w-px h-7" style={{ backgroundColor: C.border }} />
-          <div className="text-center">
-            <div className="text-base font-extrabold" style={{ color: C.text }}>186</div>
-            <div className="text-[10px]" style={{ color: C.textDim }}>Abonnements</div>
-          </div>
-          <div className="w-px h-7" style={{ backgroundColor: C.border }} />
-          <div className="text-center">
-            <div className="text-base font-extrabold" style={{ color: C.text }}>{athlete.views}</div>
-            <div className="text-[10px]" style={{ color: C.textDim }}>Vues</div>
-          </div>
-        </div>
-      </div>
-
-      <div className="px-4 grid grid-cols-2 gap-2 mb-4">
-        {athlete.stats?.map((s, i) => (
-          <div key={i} className="rounded-xl p-3 text-center"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <div className="text-lg font-bold" style={{ color: C.gold }}>{s.v}</div>
-            <div className="text-[10px]" style={{ color: C.textDim }}>{s.l}</div>
-          </div>
-        ))}
-      </div>
-
-      <div className="px-4 mb-4">
-        <div className="rounded-xl p-3 flex items-center gap-2.5"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-          <Sparkles size={16} style={{ color: C.gold }} />
-          <div className="flex-1">
-            <div className="text-xs font-semibold" style={{ color: C.text }}>
-              Vérifié par l'IA Yatsai
-            </div>
-            <div className="text-[10px]" style={{ color: C.textDim }}>
-              Score : <span style={{ color: C.gold }}>{athlete.rating}/10</span> · {athlete.detection?.confidence ?? 95}% de confiance
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="px-4 pb-32 flex flex-col gap-2">
-        <GoldButton variant="solid" icon={MessageCircle} fullWidth onClick={onMessage}>
-          Contacter ce joueur
-        </GoldButton>
-        <GoldButton variant={following ? 'solid' : 'outline'} fullWidth
-          onClick={() => setFollowing(!following)}>
-          {following ? 'Suivi' : 'Suivre'}
-        </GoldButton>
-      </div>
-    </div>
-  );
-}
 
 // ─── Helper : upload image vers Supabase Storage ────────────────
 // Redimensionne + compresse une image côté client avant upload.
@@ -10208,7 +6763,7 @@ async function compressImage(file, maxW, quality = 0.82) {
       fr.readAsDataURL(file);
     });
     const img = await new Promise((resolve, reject) => {
-      const i = new window.Image();
+      const i = new Image();
       i.onload = () => resolve(i);
       i.onerror = reject;
       i.src = dataUrl;
@@ -10253,8 +6808,8 @@ function SocialLinksDisplay({ links }) {
   const items = SOCIAL_LINK_PLATFORMS.filter(p => links[p.key] && String(links[p.key]).trim());
   if (items.length === 0) return null;
   return (
-    <div className="rounded-xl p-3 mb-4" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-      <div className="text-[10px] font-mono tracking-widest mb-2" style={{ color: C.gold }}>🔗 LIENS</div>
+    <div className="rounded-xl p-3 mb-4" style={{ backgroundColor: C.surface }}>
+      <div className="text-[11px] font-mono tracking-widest mb-2" style={{ color: C.textDim }}>Liens</div>
       <div className="flex flex-wrap gap-2">
         {items.map(p => {
           const url = String(links[p.key]).trim();
@@ -10337,29 +6892,29 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
                 <Loader2 size={20} className="animate-spin" style={{ color: C.bg }} />
               </div>
             )}
-            <p className="text-xs mt-3 text-center font-semibold" style={{ color: '#080F20' }}>
+            <p className="text-xs mt-3 text-center font-semibold" style={{ color: C.bg }}>
               {autrui ? 'Scanne pour ouvrir ce profil' : 'Scanne pour ouvrir mon profil'}
             </p>
           </div>
 
           {/* Lien à copier */}
           <div>
-            <div className="text-[10px] font-mono tracking-widest mb-2" style={{ color: C.gold }}>
+            <div className="text-[11px] font-mono tracking-widest mb-2" style={{ color: C.textDim }}>
               LIEN DE MON PROFIL
             </div>
             <div className="flex gap-2">
               <input type="text" readOnly value={profileUrl}
                 onFocus={(e) => e.target.select()}
                 className="flex-1 px-3 py-2.5 rounded-lg text-xs outline-none font-mono"
-                style={{ backgroundColor: C.surface, color: C.gold, border: `1px solid ${C.borderGold}` }} />
+                style={{ backgroundColor: C.surface, color: C.textDim, border: `1px solid ${C.borderGold}` }} />
               <button onClick={copyLink}
                 className="px-4 py-2.5 rounded-lg text-xs font-bold flex items-center gap-1"
                 style={{ backgroundColor: copied ? C.green : C.gold, color: C.bg }}>
-                {copied ? '✓ Copié' : 'Copier'}
+                {copied ? 'Copié' : 'Copier'}
               </button>
             </div>
             {!autrui && (
-              <p className="text-[10px] mt-2" style={{ color: C.textMute }}>
+              <p className="text-[11px] mt-2" style={{ color: C.textMute }}>
                 Tu peux coller ce lien dans ta bio Instagram, TikTok, ton message WhatsApp, etc.
               </p>
             )}
@@ -10399,7 +6954,7 @@ function ProfileSeasonReminder({ userProfile, onEdit }) {
   const season = currentSeasonLabel(9);
   return (
     <div className="mx-4 mb-3 rounded-xl p-3 flex items-start gap-2 fade-in"
-      style={{ backgroundColor: 'rgba(255,184,0,0.1)', border: `1px solid ${C.borderGold}` }}>
+      style={{ backgroundColor: 'rgba(255,219,122,0.1)', border: `1px solid ${C.borderGold}` }}>
       <Calendar size={15} strokeWidth={2.2} className="flex-shrink-0" style={{ color: C.textDim }} />
       <div className="flex-1 min-w-0">
         <div className="text-xs font-extrabold mb-0.5" style={{ color: C.text }}>
@@ -10413,7 +6968,7 @@ function ProfileSeasonReminder({ userProfile, onEdit }) {
         </p>
         <button onClick={onEdit}
           className="mt-2 px-3 py-1.5 rounded-full text-[11px] font-bold inline-flex items-center gap-1.5"
-          style={{ backgroundColor: C.gold, color: C.bg }}>
+          style={{ backgroundColor: C.text, color: C.bg }}>
           <Edit3 size={11} strokeWidth={2.6} />
           Mettre à jour
         </button>
@@ -10469,7 +7024,7 @@ function AccountSecuritySection() {
       setPwStatus('error'); setPwMsg(error.message); return;
     }
     setPwStatus('sent');
-    setPwMsg('Mot de passe mis à jour ✅');
+    setPwMsg('Mot de passe mis à jour');
     setNewPassword(''); setConfirmPassword('');
   };
 
@@ -10482,7 +7037,7 @@ function AccountSecuritySection() {
         </label>
         <input type="email" value={currentEmail} readOnly disabled
           className="w-full px-3 py-2.5 rounded-lg text-xs outline-none cursor-not-allowed"
-          style={{ backgroundColor: 'rgba(15,23,42,0.5)', color: C.textDim, border: `1px solid ${C.border}` }} />
+          style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}` }} />
       </div>
 
       {/* Changement email */}
@@ -10494,18 +7049,18 @@ function AccountSecuritySection() {
           <input type="email" value={newEmail} onChange={(e) => setNewEmail(e.target.value)}
             placeholder="nouveau@email.com"
             className="flex-1 px-3 py-2.5 rounded-lg text-xs outline-none"
-            style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+            style={{ backgroundColor: C.surface, color: C.text }} />
           <button onClick={handleChangeEmail} disabled={emailStatus === 'pending' || !newEmail.trim()}
             className="px-3 py-2.5 rounded-lg text-xs font-bold"
             style={{
-              backgroundColor: C.surface2, color: C.text, border: `1px solid ${C.border}`,
+              backgroundColor: C.surface2, color: C.text,
               opacity: emailStatus === 'pending' || !newEmail.trim() ? 0.5 : 1,
             }}>
             {emailStatus === 'pending' ? '...' : 'Changer'}
           </button>
         </div>
         {emailMsg && (
-          <p className="text-[10px] mt-1"
+          <p className="text-[11px] mt-1"
             style={{ color: emailStatus === 'error' ? C.red : C.green }}>{emailMsg}</p>
         )}
       </div>
@@ -10518,21 +7073,21 @@ function AccountSecuritySection() {
         <input type="password" value={newPassword} onChange={(e) => setNewPassword(e.target.value)}
           placeholder="Min. 6 caractères"
           className="w-full px-3 py-2.5 rounded-lg text-xs outline-none mb-2"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+          style={{ backgroundColor: C.surface, color: C.text }} />
         <input type="password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)}
           placeholder="Confirmer le nouveau mot de passe"
           className="w-full px-3 py-2.5 rounded-lg text-xs outline-none"
-          style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+          style={{ backgroundColor: C.surface, color: C.text }} />
         <button onClick={handleChangePassword} disabled={pwStatus === 'pending' || !newPassword || !confirmPassword}
           className="w-full mt-2 py-2.5 rounded-lg text-xs font-bold"
           style={{
-            backgroundColor: C.surface2, color: C.text, border: `1px solid ${C.border}`,
+            backgroundColor: C.surface2, color: C.text,
             opacity: pwStatus === 'pending' || !newPassword ? 0.5 : 1,
           }}>
           {pwStatus === 'pending' ? '...' : 'Changer le mot de passe'}
         </button>
         {pwMsg && (
-          <p className="text-[10px] mt-1"
+          <p className="text-[11px] mt-1"
             style={{ color: pwStatus === 'error' ? C.red : C.green }}>{pwMsg}</p>
         )}
       </div>
@@ -10747,7 +7302,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
           {/* Bannière + Avatar (zone hero) */}
           <div>
             <div className="relative rounded-xl overflow-hidden"
-              style={{ height: 120, backgroundColor: C.surface2, border: `1px solid ${C.border}` }}>
+              style={{ height: 120, backgroundColor: C.surface2 }}>
               {bannerUrl ? (
                 <img loading="lazy" decoding="async" src={bannerUrl} alt="Bannière" className="w-full h-full object-cover" />
               ) : (
@@ -10760,14 +7315,14 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
               <div className="absolute top-2 right-2 flex gap-1">
                 <button type="button" onClick={() => bannerInputRef.current?.click()} disabled={uploadingBanner}
                   className="px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1"
-                  style={{ backgroundColor: 'rgba(8,15,32,0.85)', color: C.gold, backdropFilter: 'blur(10px)' }}>
+                  style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.textDim, backdropFilter: 'blur(10px)' }}>
                   {uploadingBanner ? <Loader2 size={11} className="animate-spin" /> : <Camera size={11} />}
                   {bannerUrl ? 'Changer' : 'Ajouter'}
                 </button>
                 {bannerUrl && (
                   <button type="button" onClick={() => setBannerUrl(null)}
                     className="w-7 h-7 rounded-lg flex items-center justify-center"
-                    style={{ backgroundColor: 'rgba(8,15,32,0.85)', color: C.red }}>
+                    style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.red }}>
                     <X size={12} />
                   </button>
                 )}
@@ -10784,7 +7339,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                     <img loading="lazy" decoding="async" src={avatarUrl} alt="Avatar" className="w-full h-full object-cover" />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-2xl font-extrabold"
-                      style={{ color: C.gold }}>
+                      style={{ color: C.textDim }}>
                       {(fullName || '?').charAt(0).toUpperCase()}
                     </div>
                   )}
@@ -10792,7 +7347,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 <button type="button" onClick={() => avatarInputRef.current?.click()} disabled={uploadingAvatar}
                   aria-label="Changer la photo de profil"
                   className="absolute -bottom-1 -right-1 w-7 h-7 rounded-full flex items-center justify-center"
-                  style={{ backgroundColor: C.gold, color: C.bg, border: `2px solid ${C.bg}` }}>
+                  style={{ backgroundColor: C.text, color: C.bg, border: `2px solid ${C.bg}` }}>
                   {uploadingAvatar ? <Loader2 size={11} className="animate-spin" /> : <Camera size={12} strokeWidth={2.6} />}
                 </button>
                 <input ref={avatarInputRef} type="file" accept="image/*" hidden onChange={handlePickAvatar} />
@@ -10802,22 +7357,22 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
 
           <div>
             <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              Nom complet <span style={{ color: C.gold }}>🔒 non modifiable</span>
+              Nom complet <span style={{ color: C.textDim }}>· non modifiable</span>
             </label>
             <input type="text" value={fullName} readOnly disabled
               className="w-full px-4 py-3 rounded-xl text-sm outline-none cursor-not-allowed"
-              style={{ backgroundColor: 'rgba(15,23,42,0.5)', color: C.textDim, border: `1px solid ${C.border}` }} />
+              style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}` }} />
           </div>
 
           <div>
             <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              Date de naissance <span style={{ color: C.gold }}>🔒 non modifiable</span>
+              Date de naissance <span style={{ color: C.textDim }}>· non modifiable</span>
             </label>
             <input type="date" value={birthdate} readOnly disabled
               className="w-full px-4 py-3 rounded-xl text-sm outline-none cursor-not-allowed"
-              style={{ backgroundColor: 'rgba(15,23,42,0.5)', color: C.textDim, border: `1px solid ${C.border}`, colorScheme: 'dark' }} />
+              style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}`, colorScheme: 'dark' }} />
             {computedAge !== null && (
-              <p className="text-[11px] mt-1.5" style={{ color: C.gold }}>
+              <p className="text-[11px] mt-1.5" style={{ color: C.textDim }}>
                 Âge actuel : {computedAge} ans (mis à jour automatiquement)
               </p>
             )}
@@ -10825,21 +7380,21 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
 
           {/* Téléphone (modifiable) */}
           <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>📞 Téléphone</label>
+            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Téléphone</label>
             <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)}
               placeholder="+33 6 12 34 56 78" maxLength={20}
               className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+              style={{ backgroundColor: C.surface, color: C.text }} />
           </div>
 
           {/* Nom d'utilisateur (modifiable) */}
           <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>@ Nom d'utilisateur</label>
+            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Nom d'utilisateur</label>
             <input type="text" value={username} onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ''))}
               placeholder="ton_pseudo" maxLength={30}
               className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <p className="text-[10px] mt-1" style={{ color: C.textMute }}>
+              style={{ backgroundColor: C.surface, color: C.text }} />
+            <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
               Lettres minuscules, chiffres et _ uniquement
             </p>
           </div>
@@ -10850,11 +7405,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
               <LibelleChamp icon={Calendar}>Début de la saison sportive</LibelleChamp>
               <select value={seasonStartMonth} onChange={(e) => setSeasonStartMonth(Number(e.target.value))}
                 className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }}>
+                style={{ backgroundColor: C.surface, color: C.text }}>
                 <option value={8}>Août</option>
                 <option value={9}>Septembre</option>
               </select>
-              <p className="text-[10px] mt-1" style={{ color: C.textMute }}>
+              <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
                 Sert à calculer ta catégorie d'âge (U17, U18…) par rapport à la saison
               </p>
             </div>
@@ -10873,7 +7428,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 placeholder={postesDuSport.length ? 'Choisir un poste' : 'Aucun poste pour ce sport'}
                 disabled={!postesDuSport.length} />
               {posteHeriteNonRattache && !posteTouche && (
-                <p className="text-[10px] mt-1" style={{ color: C.textMute }}>
+                <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
                   Poste actuellement enregistré : « {posteHeriteNonRattache} ». Il ne fait
                   partie d'aucune liste officielle, donc les recruteurs ne te trouvent pas
                   en filtrant par poste. Choisis l'équivalent ci-dessus pour y remédier.
@@ -10891,7 +7446,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
                   placeholder="Ex : Paris Saint-Germain" maxLength={80}
                   className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                  style={{ backgroundColor: C.surface, color: C.text }} />
               </div>
 
               {/* Critères de recrutement */}
@@ -10971,13 +7526,13 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                     onChange={(e) => setRecruitingAgeMin(e.target.value)}
                     placeholder="15" min={10} max={100} aria-label="Âge minimum"
                     className="w-20 px-3 py-3 rounded-xl text-sm text-center outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    style={{ backgroundColor: C.surface, color: C.text }} />
                   <span>à</span>
                   <input type="number" inputMode="numeric" value={recruitingAgeMax}
                     onChange={(e) => setRecruitingAgeMax(e.target.value)}
                     placeholder="18" min={10} max={100} aria-label="Âge maximum"
                     className="w-20 px-3 py-3 rounded-xl text-sm text-center outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    style={{ backgroundColor: C.surface, color: C.text }} />
                   <span>ans</span>
                 </div>
               </div>
@@ -11018,14 +7573,14 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                   <input type="text" value={club} onChange={(e) => setClub(e.target.value)}
                     placeholder="Ex : OL Centre Formation" maxLength={80}
                     className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    style={{ backgroundColor: C.surface, color: C.text }} />
                 </div>
               )}
 
               {/* Si pas en club : badge "Sans club" */}
               {hasClubLocal === false && (
                 <div className="rounded-xl px-3 py-2.5 flex items-start gap-2"
-                  style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                  style={{ backgroundColor: C.surface }}>
                   <CircleSlash size={15} strokeWidth={2.2} className="flex-shrink-0 mt-0.5" style={{ color: C.textDim }} />
                   <p className="text-[11px]" style={{ color: C.textDim }}>
                     Tu seras affiché comme <strong style={{ color: C.text }}>« sans club »</strong>.
@@ -11057,12 +7612,12 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                           {IconeNiveau && <IconeNiveau size={15} strokeWidth={2.2} style={{ color: C.textDim }} />}
                           <div className="flex-1 min-w-0">
                             <div className="font-bold">{lv.label}</div>
-                            <div className="text-[10px]" style={{ color: C.textMute }}>{lv.desc}</div>
+                            <div className="text-[11px]" style={{ color: C.textMute }}>{lv.desc}</div>
                           </div>
                           {active && <CircleCheck size={16} strokeWidth={2.4} style={{ color: C.text }} />}
                           {levelRequiresProof(lv.id) && (
-                            <span className="text-[9px] px-1.5 py-0.5 rounded font-bold"
-                              style={{ backgroundColor: C.surface2, color: C.textDim, border: `1px solid ${C.border}` }}>
+                            <span className="text-[11px] px-1.5 py-0.5 rounded font-bold"
+                              style={{ backgroundColor: C.surface2, color: C.textDim }}>
                               Preuve
                             </span>
                           )}
@@ -11082,11 +7637,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                   {/* État actuel si on avait déjà un proof identique */}
                   {!levelProofFile && level === initialLevel && initialProofStatus !== 'none' && (
                     <div className="rounded-xl p-3 mb-2 flex items-center gap-2.5"
-                      style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                      style={{ backgroundColor: C.surface }}>
                       <FileCheck2 size={16}
                         style={{ color: initialProofStatus === 'approved' ? C.green : C.gold, flexShrink: 0 }} />
                       <div className="flex-1 min-w-0 text-xs" style={{ color: C.text }}>
-                        {initialProofStatus === 'approved' && 'Preuve validée ✓'}
+                        {initialProofStatus === 'approved' && 'Preuve validée'}
                         {initialProofStatus === 'pending' && 'Preuve en cours de vérification…'}
                         {initialProofStatus === 'rejected' && 'Preuve refusée — joins-en une nouvelle.'}
                       </div>
@@ -11112,23 +7667,23 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                   {!levelProofFile ? (
                     <button type="button" onClick={() => proofInputRef.current?.click()}
                       className="w-full py-2.5 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold"
-                      style={{ backgroundColor: C.surface, color: C.gold, border: `1.5px dashed ${C.borderGold}` }}>
+                      style={{ backgroundColor: C.surface, color: C.textDim, border: `1.5px dashed ${C.borderGold}` }}>
                       <Upload size={14} />
                       {initialProofStatus === 'none' ? 'Joindre la preuve' : 'Remplacer la preuve'}
                     </button>
                   ) : (
                     <div className="rounded-xl p-3 flex items-center gap-2.5"
                       style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                      <FileCheck2 size={16} style={{ color: C.gold, flexShrink: 0 }} />
+                      <FileCheck2 size={16} style={{ color: C.textDim, flexShrink: 0 }} />
                       <div className="flex-1 min-w-0">
                         <div className="text-xs font-bold truncate" style={{ color: C.text }}>{levelProofFile.name}</div>
-                        <div className="text-[10px]" style={{ color: C.textDim }}>
+                        <div className="text-[11px]" style={{ color: C.textDim }}>
                           {(levelProofFile.size / 1024 / 1024).toFixed(2)} Mo · En attente après enregistrement
                         </div>
                       </div>
                       <button type="button"
                         onClick={() => { setLevelProofFile(null); if (proofInputRef.current) proofInputRef.current.value = ''; }}
-                        className="px-2 py-1 rounded text-[10px] font-bold"
+                        className="px-2 py-1 rounded text-[11px] font-bold"
                         style={{ color: C.red, border: `1px solid ${C.red}` }}>
                         Retirer
                       </button>
@@ -11146,15 +7701,15 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
               rows={4} maxLength={300}
               placeholder="Quelques mots sur toi…"
               className="w-full px-4 py-3 rounded-xl text-sm outline-none resize-none"
-              style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
-            <div className="text-[10px] mt-1 text-right" style={{ color: C.textMute }}>{bio.length}/300</div>
+              style={{ backgroundColor: C.surface, color: C.text }} />
+            <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>{bio.length}/300</div>
           </div>
 
           {/* Localisation */}
           <div>
             <LibelleChamp icon={PinIcon}>
               Localisation
-              <span className="text-[10px] font-normal ml-1.5" style={{ color: C.textMute }}>pour le matching recruteurs</span>
+              <span className="text-[11px] font-normal ml-1.5" style={{ color: C.textMute }}>pour le matching recruteurs</span>
             </LibelleChamp>
             {/* Un libellé au-dessus de chaque case : une fois remplies,
                 « espagne / madrid / madrid » ne disaient plus laquelle était
@@ -11166,11 +7721,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
                 { libelle: 'Ville', valeur: city, maj: setCity, exemple: 'Paris' },
               ].map(ch => (
                 <label key={ch.libelle} className="block min-w-0">
-                  <span className="text-[10px] font-semibold mb-1 block" style={{ color: C.textMute }}>{ch.libelle}</span>
+                  <span className="text-[11px] font-semibold mb-1 block" style={{ color: C.textMute }}>{ch.libelle}</span>
                   <input type="text" value={ch.valeur} onChange={(e) => ch.maj(e.target.value)}
                     placeholder={ch.exemple} maxLength={60}
                     className="w-full px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: `1px solid ${C.border}` }} />
+                    style={{ backgroundColor: C.surface, color: C.text }} />
                 </label>
               ))}
             </div>
@@ -11178,7 +7733,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
 
           {/* ─── Section Compte (changement email / mot de passe) ─── */}
           <div className="rounded-xl p-3 mt-4"
-            style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+            style={{ backgroundColor: C.surface }}>
             <div className="text-sm font-bold flex items-center gap-1.5 mb-3" style={{ color: C.text }}>
               <Lock size={14} strokeWidth={2.4} style={{ color: C.textDim }} /> Compte
             </div>
@@ -11187,7 +7742,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
 
           {error && (
             <div className="px-3 py-2 rounded-lg text-xs"
-              style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
+              style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
               {error}
             </div>
           )}
@@ -11197,7 +7752,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave }) {
           <button onClick={handleSave} disabled={saving}
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{
-              backgroundColor: saving ? 'rgba(255,184,0,0.4)' : C.gold,
+              backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.gold,
               color: C.bg,
             }}>
             {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
@@ -11233,7 +7788,7 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
   };
 
   return (
-    <div className="relative fade-in rounded-md overflow-hidden"
+    <div className="relative fade-in rounded-xl overflow-hidden"
       style={{ aspectRatio: '9 / 16', backgroundColor: C.surface2, opacity: deleting ? 0.5 : 1 }}>
       <button onClick={() => onPlay(video)} aria-label={video.title || 'Lire la vidéo'}
         className="absolute inset-0 w-full h-full">
@@ -11249,13 +7804,14 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
           style={{ color: '#fff', textShadow: '0 1px 2px rgba(0,0,0,0.6)' }}>
           <Play size={11} fill="#fff" strokeWidth={0} /> {formatCount(video.views || 0)}
         </div>
+        {video.tracking_points?.length > 0 && <Halo size={26} className="absolute" style={{ top: 9, left: 9, transform: 'rotate(-6deg)' }} />}
       </button>
 
       {onDelete && (
         <button onClick={(e) => { e.stopPropagation(); setMenuOpen(true); }}
           aria-label="Options de la vidéo"
           className="absolute top-1 right-1 w-7 h-7 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: 'rgba(8,15,32,0.55)', backdropFilter: 'blur(6px)' }}>
+          style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(6px)' }}>
           <MoreVertical size={13} style={{ color: C.text }} />
         </button>
       )}
@@ -11295,7 +7851,7 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
                   <button onClick={() => { fermer(); onEditTracking(video); }}
                     className="flex items-center gap-3 py-3 text-sm font-semibold"
                     style={{ color: C.text, borderBottom: `1px solid ${C.border}` }}>
-                    <Target size={16} strokeWidth={2.2} /> Modifier la flèche de suivi
+                    <Target size={16} strokeWidth={2.2} /> Mon halo
                   </button>
                 )}
                 <button onClick={() => setConfirm(true)}
@@ -11317,8 +7873,8 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
 // vidéo. Un titre neutre, et un état vide d'une ligne.
 function GalerieVideos({ videos, loading = false, vide, onPlay, onDelete, onEditTracking }) {
   return (
-    <section className="mt-6">
-      <h3 className="text-sm font-bold mb-2" style={{ color: C.text }}>Vidéos</h3>
+    <section className="mt-8">
+      <h2 className="sr-only">Vidéos</h2>
       {loading ? (
         <div className="flex items-center justify-center py-8">
           <Loader2 size={20} className="animate-spin" style={{ color: C.textMute }} />
@@ -11326,7 +7882,7 @@ function GalerieVideos({ videos, loading = false, vide, onPlay, onDelete, onEdit
       ) : videos.length === 0 ? (
         <p className="text-sm py-3" style={{ color: C.textDim }}>{vide}</p>
       ) : (
-        <div className="grid grid-cols-3 gap-1">
+        <div className="grid grid-cols-3 gap-1.5">
           {videos.map(v => (
             <OwnVideoThumb key={v.id} video={v} onPlay={onPlay} onDelete={onDelete}
               onEditTracking={onEditTracking} />
@@ -11337,100 +7893,62 @@ function GalerieVideos({ videos, loading = false, vide, onPlay, onDelete, onEdit
   );
 }
 
-// Modale d'édition de la flèche de suivi sur une vidéo DÉJÀ publiée (depuis le profil).
+// Poser ou refaire le halo sur une vidéo déjà publiée.
 function TrackingEditorModal({ video, onClose, onSaved }) {
   const [points, setPoints] = useState(Array.isArray(video.tracking_points) ? video.tracking_points : []);
-  const [trackColor, setTrackColor] = useState(video.tracking_color || '#FF3B30');
-  const [trackShape, setTrackShape] = useState(video.tracking_shape || 'arrow');
-  const [trackSize, setTrackSize] = useState(video.tracking_size || 1);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
 
   const handleSave = async () => {
     setSaving(true); setError('');
-    const value = points.length ? points : null;
-    const col = points.length ? trackColor : null;
-    const shp = points.length ? trackShape : null;
-    const sz = points.length ? trackSize : null;
-    const { data, error: err } = await supabase.from('videos')
-      .update({ tracking_points: value, tracking_color: col, tracking_shape: shp, tracking_size: sz }).eq('id', video.id).select('id');
+    const pose = points.length > 0;
+    const champs = {
+      tracking_points: pose ? points : null, tracking_color: pose ? C.gold : null,
+      tracking_shape: pose ? 'circle' : null, tracking_size: pose ? 1 : null,
+    };
+    const { data, error: err } = await supabase.from('videos').update(champs).eq('id', video.id).select('id');
     setSaving(false);
     if (err) { setError(err.message); return; }
     if (!data || data.length === 0) { setError('Modification refusée (autorisation manquante).'); return; }
-    onSaved?.(video.id, value, col, shp, sz);
+    onSaved?.(video.id, champs);
   };
 
   return (
-    <div className="fixed inset-0 z-[70] flex flex-col" style={{ backgroundColor: C.bg }}>
-      <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-        <button onClick={onClose} className="w-10 h-10 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: C.surface }}>
-          <X size={20} style={{ color: C.text }} />
-        </button>
-        <div className="text-sm font-bold truncate flex-1 mx-3 text-center" style={{ color: C.text }}>
-          🎯 Flèche de suivi
+    <div className="fixed inset-0 z-[70] overflow-y-auto" style={{ backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
+      <div className="px-5 pb-10 max-w-lg mx-auto">
+        <div className="flex items-center justify-between mb-5">
+          <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>Mon halo</h1>
+          <button onClick={onClose} aria-label="Fermer" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+            <X size={19} style={{ color: C.text }} />
+          </button>
         </div>
-        <button onClick={handleSave} disabled={saving}
-          className="px-3 py-2 rounded-lg text-xs font-bold flex items-center gap-1.5"
-          style={{ backgroundColor: saving ? 'rgba(255,184,0,0.4)' : C.gold, color: C.bg }}>
-          {saving ? <Loader2 size={14} className="animate-spin" /> : <Save size={14} />}
-          {saving ? 'Enregistrement…' : 'Enregistrer'}
+        <PlayerTrackingEditor src={video.video_url} points={points} onChange={setPoints} />
+        {error && <p role="alert" className="mb-3 px-4 py-3 rounded-xl text-sm" style={{ backgroundColor: 'rgba(255,90,95,0.14)', color: '#FFB3B5' }}>{error}</p>}
+        <button onClick={handleSave} disabled={saving} className="w-full h-14 mt-4 rounded-full text-base font-bold flex items-center justify-center gap-2"
+          style={{ backgroundColor: C.text, color: C.bg, opacity: saving ? 0.6 : 1 }}>
+          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? 'Enregistrement…' : 'Enregistrer'}
         </button>
-      </div>
-      <div className="flex-1 overflow-y-auto p-4">
-        <p className="text-xs mb-3" style={{ color: C.textDim }}>
-          Mets la vidéo en pause et tape sur ta tête à plusieurs moments pour repositionner la flèche.
-          Laisse vide (Effacer) pour retirer complètement la flèche.
-        </p>
-        <PlayerTrackingEditor src={video.video_url} points={points} onChange={setPoints}
-          color={trackColor} onColorChange={setTrackColor}
-          shape={trackShape} onShapeChange={setTrackShape}
-          sizeScale={trackSize} onSizeChange={setTrackSize} />
-        {error && (
-          <div className="mt-3 px-3 py-2 rounded-lg text-xs"
-            style={{ backgroundColor: 'rgba(255,71,87,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
-            {error}
-          </div>
-        )}
       </div>
     </div>
   );
 }
 
-// Avatar de l'utilisateur avec un bouton « + » pour ajouter / changer la photo de profil
-// ═══ EN-TÊTE DE PROFIL (commun aux quatre profils) ══════════════════
-// Sans photo de couverture, la bande de 140 px du haut restait vide : elle
-// ne garde sa hauteur que s'il y a une image à montrer.
-function BanniereProfil({ bannerUrl, hauteurSansImage = 64, children }) {
-  if (!bannerUrl) {
-    return <div className="relative" style={{ height: hauteurSansImage }}>{children}</div>;
-  }
+// Le haut d'un profil : la bannière choisie, sinon un faisceau de lumière.
+function BanniereProfil({ bannerUrl, hauteurSansImage = 92, children }) {
   return (
-    <div className="relative" style={{ height: 140 }}>
-      <img loading="lazy" decoding="async" src={bannerUrl} alt="" className="absolute inset-0 w-full h-full object-cover" />
-      <div className="absolute inset-0"
-        style={{ background: `linear-gradient(180deg, transparent 50%, ${C.bg} 100%)` }} />
+    <div className="relative" style={{ height: bannerUrl ? 180 : hauteurSansImage }}>
+      {bannerUrl
+        ? <img loading="lazy" decoding="async" src={bannerUrl} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        : <div className="absolute inset-x-0 top-0 pointer-events-none" style={{ height: 320,
+            background: 'radial-gradient(90% 100% at 22% 0%, rgba(255,219,122,0.16) 0%, rgba(169,216,255,0.06) 46%, transparent 72%)' }} />}
+      {bannerUrl && <div className="absolute inset-0" style={{ background: `linear-gradient(180deg, rgba(7,8,12,0.35) 0%, transparent 40%, ${C.bg} 100%)` }} />}
       {children}
     </div>
   );
 }
 
-// Avatar de profil en lecture seule (l'initiale n'est plus dorée : le doré
-// de l'écran revient à son action principale).
-function AvatarProfil({ profile, size = 88 }) {
-  const initiale = (profile?.full_name || '?').charAt(0).toUpperCase();
-  return (
-    <div className="rounded-full overflow-hidden fade-in flex-shrink-0"
-      style={{ width: size, height: size, backgroundColor: C.surface2, border: `3px solid ${C.bg}` }}>
-      {profile?.avatar_url ? (
-        <img loading="lazy" decoding="async" src={profile.avatar_url} alt={profile.full_name || ''} className="w-full h-full object-cover" />
-      ) : (
-        <div className="w-full h-full flex items-center justify-center text-3xl font-extrabold" style={{ color: C.text }}>
-          {initiale}
-        </div>
-      )}
-    </div>
-  );
+function AvatarProfil({ profile, size = 96 }) {
+  return <Avatar profile={profile} size={size} className="fade-in" />;
 }
 
 const normaliserTexte = (x) => (x ?? '').toString().trim().toLowerCase();
@@ -11458,17 +7976,15 @@ function LigneIdentite({ parts }) {
   const visibles = parts.map(x => (x ?? '').toString().trim()).filter(Boolean);
   if (!visibles.length) return null;
   return (
-    <div className="text-sm mt-1.5 leading-snug" style={{ color: C.textDim }}>
+    <div className="text-[15px] mt-2.5 leading-snug" style={{ color: C.textDim }}>
       {visibles.join(' · ')}
     </div>
   );
 }
 
-function PastilleProfil({ icon: Icon, children }) {
+function PastilleProfil({ children }) {
   return (
-    <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold inline-flex items-center gap-1"
-      style={{ backgroundColor: C.surface2, color: C.textDim }}>
-      {Icon && <Icon size={10} strokeWidth={2.4} />}
+    <span className="inline-flex items-center h-7 px-3 rounded-full text-[13px] font-medium" style={{ backgroundColor: C.surface2, color: C.text }}>
       {children}
     </span>
   );
@@ -11485,27 +8001,33 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
   const sport = athlete ? SPORTS.find(s => s.id === profile.sport) : null;
   const age = (vuParSoi || !profile.hide_age) ? (computeAge(profile.birthdate) ?? profile.age) : null;
   const lieu = lieuCourt(profile, { ignorerMasquage: vuParSoi });
+  // Un athlète se lit comme une fiche : trois faits, en grand.
+  const faits = athlete ? [
+    [age ? `${age}` : null, 'ans'],
+    [profile.position || sport?.label, profile.position ? sport?.label : 'sport'],
+    [isLevelDisplayable(profile) ? LEVEL_LABELS[profile.level]?.label : null, 'niveau'],
+  ].filter(([v]) => v) : [];
   return (
-    <div className="px-4 mt-3 fade-in">
-      <div className="flex items-center gap-2">
-        <h1 className="text-2xl font-extrabold leading-tight" style={{ color: C.text }}>
-          {profile.full_name || 'Utilisateur'}
-        </h1>
-        {profile.verified && <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
+    <div className="px-5 mt-5 fade-in">
+      <div className="flex items-start gap-2">
+        <h1 className="text-[34px] font-extrabold" style={{ color: C.text, lineHeight: 1 }}>{profile.full_name || 'Utilisateur'}</h1>
+        {profile.verified && <BadgeCheck aria-label="Vérifié" size={24} fill={C.gold} stroke={C.bg} strokeWidth={2.3} className="flex-shrink-0 mt-1" />}
       </div>
 
-      <LigneIdentite parts={athlete ? [profile.position, profile.club, lieu]
-        : recruteur ? [profile.organization, lieu] : [lieu]} />
+      <LigneIdentite parts={athlete ? [profile.club, lieu]
+        : recruteur ? ['Recruteur', profile.organization, lieu] : [lieu]} />
 
-      <div className="flex items-center gap-1.5 flex-wrap mt-2.5">
-        {recruteur && <PastilleProfil icon={Briefcase}>Recruteur</PastilleProfil>}
-        {observateur && <PastilleProfil icon={Eye}>Observateur</PastilleProfil>}
-        {athlete && isLevelDisplayable(profile) && <LevelChip level={profile.level} />}
-        {sport && <PastilleProfil>{sport.icon} {sport.label}</PastilleProfil>}
-        {athlete && age && <PastilleProfil>{age} ans</PastilleProfil>}
-        {profile.nationality && <PastilleProfil icon={Globe}>{profile.nationality}</PastilleProfil>}
-        {extraPastilles}
-      </div>
+      {faits.length > 0 && (
+        <dl className="mt-6 flex gap-7">
+          {faits.map(([valeur, nom]) => (
+            <div key={nom} className="min-w-0">
+              <dd className="etendu text-lg font-bold leading-tight" style={{ color: C.text }}>{valeur}</dd>
+              <dt className="text-[13px] mt-0.5" style={{ color: C.textDim }}>{nom}</dt>
+            </div>
+          ))}
+        </dl>
+      )}
+      {extraPastilles && <div className="flex flex-wrap gap-2 mt-4 empty:hidden">{extraPastilles}</div>}
     </div>
   );
 }
@@ -11528,23 +8050,14 @@ function trancheAge(min, max) {
 function CarteCriteres({ profile }) {
   const genre = GENRES_RECHERCHES[profile?.recruiting_gender] || null;
   const age = trancheAge(profile?.recruiting_age_min, profile?.recruiting_age_max);
-  const niveaux = profile?.recruiting_levels || [];
+  const niveaux = (profile?.recruiting_levels || []).map(lv => LEVEL_LABELS[lv]?.label).filter(Boolean);
   if (!genre && !age && niveaux.length === 0) return null;
   return (
-    <div className="rounded-2xl p-4 mb-4" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-      <div className="text-xs font-semibold flex items-center gap-1.5 mb-1.5" style={{ color: C.textDim }}>
-        <Target size={13} strokeWidth={2.4} /> Ce que je recherche
+    <div className="rounded-2xl px-5 py-4 mb-4" style={{ backgroundColor: C.surface }}>
+      <div className="text-[13px] font-semibold" style={{ color: C.textDim }}>Recherche</div>
+      <div className="text-[17px] font-semibold mt-1 leading-snug" style={{ color: C.text }}>
+        {[genre, age, niveaux.join(', ')].filter(Boolean).join(' · ')}
       </div>
-      {(genre || age) && (
-        <div className="text-sm font-bold" style={{ color: C.text }}>
-          {[genre, age].filter(Boolean).join(' · ')}
-        </div>
-      )}
-      {niveaux.length > 0 && (
-        <div className="flex flex-wrap gap-1.5 mt-2.5">
-          {niveaux.map(lv => <LevelChip key={lv} level={lv} />)}
-        </div>
-      )}
     </div>
   );
 }
@@ -11555,7 +8068,7 @@ function CompteursProfil({ items }) {
   const visibles = items.filter(i => i && i.n > 0);
   if (!visibles.length) return null;
   return (
-    <div className="flex items-center gap-4 mt-3 text-sm flex-wrap">
+    <div className="flex items-center gap-x-5 gap-y-2 mt-5 text-[15px] flex-wrap">
       {visibles.map(i => {
         const contenu = (
           <>
@@ -11659,7 +8172,7 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         {onShareProfile && (
           <button onClick={onShareProfile} aria-label="Partager mon compte"
             className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-            style={{ backgroundColor: 'rgba(8,15,32,0.55)', backdropFilter: 'blur(8px)',
+            style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
           </button>
@@ -11670,20 +8183,19 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
       <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
-      <div className="px-4 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -44 : 0 }}>
+      <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
         <EditableAvatar userProfile={userProfile} onUpdateProfile={onUpdateProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
             <button onClick={onOpenSettings} aria-label="Paramètres"
-              className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, color: C.text }}>
-              <Settings size={16} strokeWidth={2.2} />
+              className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
+              style={{ backgroundColor: C.surface, color: C.text }}>
+              <Settings size={18} strokeWidth={2} />
             </button>
           )}
           <button onClick={onEdit}
-            className="px-4 h-10 rounded-full text-sm font-extrabold flex items-center gap-1.5"
-            style={{ backgroundColor: 'transparent', color: C.text, border: `1.5px solid ${C.border}` }}>
-            <Edit3 size={14} strokeWidth={2.4} />
+            className="px-5 h-11 rounded-full text-sm font-semibold"
+            style={{ backgroundColor: C.surface, color: C.text }}>
             Modifier
           </button>
         </div>
@@ -11696,13 +8208,13 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         )}
         {userProfile?.level && levelRequiresProof(userProfile.level) && userProfile?.level_proof_status === 'rejected' && (
           <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold inline-flex items-center gap-1"
-            style={{ backgroundColor: 'rgba(255,71,87,0.15)', color: C.red }}>
+            style={{ backgroundColor: 'rgba(255,90,95,0.15)', color: C.red }}>
             <CircleX size={10} strokeWidth={2.4} /> Preuve refusée
           </span>
         )}
       </>} />
 
-      <div className="px-4">
+      <div className="px-5">
         <CompteursProfil items={[
           { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
           { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
@@ -11710,10 +8222,10 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         ]} />
       </div>
 
-      <div className="px-4 mb-6">
+      <div className="px-5 mb-6">
         <GalerieVideos videos={myVideos} onPlay={setPlayingVideo} onDelete={onDeleteVideo}
           onEditTracking={setTrackingEditVideo}
-          vide="Pas encore de vidéo. Publie ta première avec le bouton +." />
+          vide="Ta première vidéo apparaîtra ici. Touche + pour filmer." />
       </div>
 
       {playingVideo && (
@@ -11725,8 +8237,8 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         <TrackingEditorModal
           video={trackingEditVideo}
           onClose={() => setTrackingEditVideo(null)}
-          onSaved={(id, pts, col, shp, sz) => {
-            setMyVideos(prev => prev.map(v => v.id === id ? { ...v, tracking_points: pts, tracking_color: col, tracking_shape: shp, tracking_size: sz } : v));
+          onSaved={(id, champs) => {
+            setMyVideos(prev => prev.map(v => v.id === id ? { ...v, ...champs } : v));
             setTrackingEditVideo(null);
           }}
         />
@@ -11764,6 +8276,8 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
   // Aperçu : prend jusqu'à 3 miniatures pour le dossier
   const previews = vids.slice(0, 3).map(v => getVideoThumb(v)).filter(Boolean);
 
+  if (loading || count === 0) return null;
+
   return (
     <div className="mb-6">
       <h3 className="text-sm font-bold mb-2" style={{ color: C.text }}>
@@ -11784,7 +8298,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
       >
         {/* Icône dossier + aperçu miniatures */}
         <div className="relative w-14 h-14 rounded-lg flex items-center justify-center shrink-0"
-          style={{ backgroundColor: C.surface2, border: `1px solid ${C.border}` }}>
+          style={{ backgroundColor: C.surface2 }}>
           {previews.length > 0 ? (
             <div className="grid grid-cols-2 gap-0.5 w-full h-full p-1 overflow-hidden rounded">
               {previews.slice(0, 4).map((p, i) => (
@@ -11792,7 +8306,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
               ))}
               {previews.length < 4 && Array.from({ length: 4 - previews.length }).map((_, i) => (
                 <div key={`ph-${i}`} className="w-full h-full rounded-sm"
-                  style={{ backgroundColor: 'rgba(255,184,0,0.08)' }} />
+                  style={{ backgroundColor: 'rgba(255,219,122,0.08)' }} />
               ))}
             </div>
           ) : (
@@ -11833,7 +8347,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
               onClick={() => setOpen(false)}
               aria-label="Retour"
               className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}
+              style={{ backgroundColor: C.surface }}
             >
               <ArrowLeft size={18} style={{ color: C.text }} />
             </button>
@@ -11854,7 +8368,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
           <div className="flex-1 overflow-y-auto p-3">
             {count === 0 ? (
               <div className="rounded-xl py-12 px-6 text-center mt-6"
-                style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                style={{ backgroundColor: C.surface }}>
                 <Bookmark size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
                 <p className="text-sm font-bold mb-1" style={{ color: C.text }}>
                   Aucune vidéo enregistrée
@@ -11870,7 +8384,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
                   const uploaded = isUploadedVideo(v);
                   return (
                     <div key={v.id} className="rounded-xl overflow-hidden fade-in relative"
-                      style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+                      style={{ backgroundColor: C.surface }}>
                       <button
                         onClick={() => { setOpen(false); onPlay?.(v); }}
                         className="relative w-full text-left"
@@ -11897,13 +8411,13 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
                         }}
                         aria-label="Retirer des favoris"
                         className="absolute top-1.5 right-1.5 w-7 h-7 rounded-full flex items-center justify-center"
-                        style={{ backgroundColor: 'rgba(8,15,32,0.7)', backdropFilter: 'blur(6px)' }}
+                        style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(6px)' }}
                       >
                         <Bookmark size={13} fill={C.text} stroke={C.text} />
                       </button>
                       <div className="p-2">
                         <div className="text-xs font-bold truncate" style={{ color: C.text }}>{v.title}</div>
-                        <div className="text-[10px] truncate" style={{ color: C.textDim }}>
+                        <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                           par {v.profiles?.full_name || 'Athlète'}
                         </div>
                       </div>
@@ -11960,7 +8474,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
         {onShareProfile && (
           <button onClick={onShareProfile} aria-label="Partager mon compte"
             className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-            style={{ backgroundColor: 'rgba(8,15,32,0.55)', backdropFilter: 'blur(8px)',
+            style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
           </button>
@@ -11971,14 +8485,14 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
       <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
-      <div className="px-4 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -44 : 0 }}>
+      <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
         <EditableAvatar userProfile={userProfile} onUpdateProfile={onUpdateProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
             <button onClick={onOpenSettings} aria-label="Paramètres"
-              className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, color: C.text }}>
-              <Settings size={16} strokeWidth={2.2} />
+              className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
+              style={{ backgroundColor: C.surface, color: C.text }}>
+              <Settings size={18} strokeWidth={2} />
             </button>
           )}
           {onEdit && (
@@ -11994,7 +8508,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
 
       <IdentiteProfil profile={userProfile} vuParSoi />
 
-      <div className="px-4">
+      <div className="px-5">
         <CompteursProfil items={[
           { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
           { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
@@ -12011,7 +8525,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
         )}
 
         <div className="rounded-xl p-3 mt-4 flex items-start gap-2.5"
-          style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
+          style={{ backgroundColor: C.surface }}>
           <Lock size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
           <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
             En tant qu'observateur, ton dossier de vidéos enregistrées est <strong style={{ color: C.text }}>privé</strong>.
@@ -12086,7 +8600,7 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
         {onShareProfile && (
           <button onClick={onShareProfile} aria-label="Partager mon compte"
             className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-            style={{ backgroundColor: 'rgba(8,15,32,0.55)', backdropFilter: 'blur(8px)',
+            style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
           </button>
@@ -12097,20 +8611,19 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
       <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
-      <div className="px-4 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -44 : 0 }}>
+      <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
         <AvatarProfil profile={userProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
             <button onClick={onOpenSettings} aria-label="Paramètres"
-              className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
-              style={{ backgroundColor: C.surface, border: `1px solid ${C.border}`, color: C.text }}>
-              <Settings size={16} strokeWidth={2.2} />
+              className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
+              style={{ backgroundColor: C.surface, color: C.text }}>
+              <Settings size={18} strokeWidth={2} />
             </button>
           )}
           <button onClick={onEdit}
-            className="px-4 h-10 rounded-full text-sm font-extrabold flex items-center gap-1.5"
-            style={{ backgroundColor: 'transparent', color: C.text, border: `1.5px solid ${C.border}` }}>
-            <Edit3 size={14} strokeWidth={2.4} />
+            className="px-5 h-11 rounded-full text-sm font-semibold"
+            style={{ backgroundColor: C.surface, color: C.text }}>
             Modifier
           </button>
         </div>
@@ -12118,7 +8631,7 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
 
       <IdentiteProfil profile={userProfile} vuParSoi />
 
-      <div className="px-4">
+      <div className="px-5">
         <CompteursProfil items={[
           { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
           { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
@@ -12126,14 +8639,14 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
         ]} />
       </div>
 
-      <div className="px-4 mt-4">
+      <div className="px-5 mt-6">
 
       <CarteCriteres profile={userProfile} />
 
       {/* Liens externes (recruteurs uniquement) */}
       <SocialLinksDisplay links={userProfile?.social_links} />
 
-      {/* Vidéos sauvegardées (favoris recruteur) */}
+      {/* Vidéos mises de côté : affichées seulement s'il y en a */}
       {onLoadSavedVideos && (
         <SavedVideosSection currentUserId={userProfile?.id}
           onLoad={onLoadSavedVideos}
@@ -12157,65 +8670,47 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
   );
 }
 
-// ═══ BOTTOM NAV ════════════════════════════════════════════════════
+// La barre flotte au-dessus de l'écran. L'onglet actif porte le halo : le
+// même signe que sur les vidéos, « c'est ici qu'il faut regarder ».
 function BottomNav({ tab, setTab, mode }) {
-  // 3 modes : recruiter, athlete, observer
-  const items = mode === 'recruiter' ? [
-    { id: 'feed', icon: Home, label: 'Feed' },
-    { id: 'discover', icon: Search, label: 'Recherche' },
-    { id: 'shortlist', icon: Star, label: 'Short-list' },
-    { id: 'messages', icon: Inbox, label: 'Messages' },
+  const recherche = mode === 'recruiter' ? 'discover' : 'search';
+  const items = [
+    { id: 'feed', icon: Play, label: 'Fil' },
+    { id: recherche, icon: Search, label: 'Chercher' },
+    mode === 'recruiter' ? { id: 'shortlist', icon: Bookmark, label: 'Sélection' }
+      : mode === 'observer' ? null
+        : { id: 'publish', icon: Plus, label: 'Filmer' },
+    { id: 'messages', icon: MessageCircle, label: 'Messages' },
     { id: 'profile', icon: User, label: 'Profil' },
-  ] : mode === 'observer' ? [
-    // Observateur : pas de publish, pas de shortlist
-    { id: 'feed', icon: Home, label: 'Feed' },
-    { id: 'search', icon: Search, label: 'Recherche' },
-    { id: 'messages', icon: Inbox, label: 'Messages' },
-    { id: 'profile', icon: User, label: 'Profil' },
-  ] : [
-    { id: 'feed', icon: Home, label: 'Feed' },
-    { id: 'search', icon: Search, label: 'Recherche' },
-    { id: 'publish', icon: Plus, label: 'Publier' },
-    { id: 'messages', icon: Inbox, label: 'Messages' },
-    { id: 'profile', icon: User, label: 'Profil' },
-  ];
+  ].filter(Boolean);
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-40 px-2 pt-2 pb-3 flex items-center justify-around"
+    <nav className="fixed left-3 right-3 z-40 max-w-md mx-auto h-[68px] px-1.5 rounded-full flex items-center justify-around"
       style={{
-        backgroundColor: 'rgba(8,15,32,0.92)',
-        backdropFilter: 'blur(12px)',
-        borderTop: `1px solid ${C.border}`,
+        bottom: 'max(14px, calc(env(safe-area-inset-bottom, 0px) - 6px))',
+        backgroundColor: 'rgba(24,27,36,0.78)',
+        backdropFilter: 'blur(24px) saturate(1.5)', WebkitBackdropFilter: 'blur(24px) saturate(1.5)',
+        boxShadow: '0 10px 34px rgba(0,0,0,0.5)',
       }}>
       {items.map(item => {
         const active = tab === item.id;
-        const isPublish = item.id === 'publish';
+        if (item.id === 'publish') {
+          return (
+            <button key={item.id} onClick={() => setTab(item.id)} aria-label="Filmer" aria-current={active ? 'page' : undefined}
+              className="gold-tap w-[54px] h-[54px] rounded-full flex items-center justify-center flex-shrink-0"
+              style={{ backgroundColor: C.text }}>
+              <Plus size={26} strokeWidth={2.4} style={{ color: C.bg }} />
+            </button>
+          );
+        }
         return (
-          <button key={item.id} onClick={() => setTab(item.id)}
-            className="flex flex-col items-center gap-0.5 py-1 px-2 gold-tap relative">
-            {isPublish ? (
-              <div className="w-11 h-11 rounded-xl flex items-center justify-center -mt-3"
-                style={{ backgroundColor: C.gold }}>
-                <item.icon size={22} strokeWidth={3} style={{ color: C.bg }} />
-              </div>
-            ) : (
-              /* L'onglet courant se lit au contraste — blanc plein contre gris —
-                 et non à la couleur : quatre libellés dorés en bas de chaque
-                 écran, c'était le doré le plus présent de l'application.
-                 Il ne reste qu'un point de 4 px sous l'onglet actif. */
-              <>
-                <item.icon size={20} strokeWidth={active ? 2.5 : 2}
-                  style={{ color: active ? C.text : C.textDim }} />
-                <span className="text-[9px]"
-                  style={{ color: active ? C.text : C.textDim, fontWeight: active ? 700 : 500 }}>
-                  {item.label}
-                </span>
-                {active && (
-                  <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full"
-                    style={{ backgroundColor: C.gold }} />
-                )}
-              </>
-            )}
+          <button key={item.id} onClick={() => setTab(item.id)} aria-current={active ? 'page' : undefined}
+            className="gold-tap relative flex-1 h-full flex flex-col items-center justify-center gap-1">
+            {active && <Halo size={27} className="absolute" style={{ top: 6, left: '50%', transform: 'translateX(-50%) rotate(-6deg)' }} />}
+            <item.icon size={21} strokeWidth={active ? 2.3 : 1.9} style={{ color: active ? C.text : C.textDim, marginTop: 6 }} />
+            <span className="text-[11px] leading-none" style={{ color: active ? C.text : C.textDim, fontWeight: active ? 650 : 500 }}>
+              {item.label}
+            </span>
           </button>
         );
       })}
@@ -12276,11 +8771,12 @@ export default function App() {
   // se charge plus vite), pour une intro de marque propre.
   const [splashMinElapsed, setSplashMinElapsed] = useState(false);
   useEffect(() => {
-    const t = setTimeout(() => setSplashMinElapsed(true), 3000);
+    const t = setTimeout(() => setSplashMinElapsed(true), 1600);
     return () => clearTimeout(t);
   }, []);
   const [landingDone, setLandingDone] = useState(false);
   const [authInitialMode, setAuthInitialMode] = useState('signup'); // 'signup' | 'login'
+  const [authRole, setAuthRole] = useState('athlete');
   const [permsOnboard, setPermsOnboard] = useState(false); // écran d'autorisations (mobile, 1ère fois)
   const [userProfile, setUserProfile] = useState(null);
   const [videos, setVideos] = useState([]);
@@ -12467,17 +8963,7 @@ export default function App() {
     }
   }, [userProfile]);
   const [tab, setTab] = useState('feed');
-  const [filtered] = useState(() => SportDetectorAI.filter(VIDEOS));
-  const [selectedAthlete, setSelectedAthlete] = useState(null);
   const [activeChat, setActiveChat] = useState(null);
-
-  // Shortlist mock (ancienne — pour DiscoveryView/SearchView qui utilisent encore les mocks)
-  const [shortlistIds, setShortlistIds] = useState(() => new Set([2, 3]));
-  const toggleShortlist = (id) => setShortlistIds(prev => {
-    const next = new Set(prev);
-    if (next.has(id)) next.delete(id); else next.add(id);
-    return next;
-  });
 
   // ─── SHORTLIST SUPABASE (recruteurs uniquement) ────────────────
   // Map<athleteUuid, { status, created_at }>
@@ -13216,7 +9702,7 @@ export default function App() {
       attachedVideos = data || [];
     }
     const videosBlock = attachedVideos.length === 0 ? '' :
-      `\n\n🎬 Vidéos jointes :\n` + attachedVideos.map(v => `• ${v.title || 'Vidéo'} — ${v.video_url}`).join('\n');
+      `\n\nVidéos jointes :\n` + attachedVideos.map(v => `• ${v.title || 'Vidéo'} — ${v.video_url}`).join('\n');
 
     let sent = 0; let skipped = 0; const errors = [];
     for (const rid of recruiterIds) {
@@ -13232,7 +9718,7 @@ export default function App() {
         errors.push(aErr.message); continue;
       }
       // Message visible dans la conversation (inclut les liens vidéos si présents)
-      const body = `📨 Candidature de ${playerName}\n\n${trimmed || '(sans message)'}${videosBlock}`;
+      const body = `${playerName} se présente\n\n${trimmed || '(sans message)'}${videosBlock}`;
       await supabase.from('messages').insert({
         sender_id: userProfile.id, receiver_id: rid, content: body,
       });
@@ -13291,7 +9777,7 @@ export default function App() {
 
     // 3. Envoyer un message au joueur
     const recruiterName = userProfile.full_name || 'Un recruteur';
-    const body = `📝 ${recruiterName} a déclaré t'avoir signé. Confirme ou refuse depuis cette conversation.`
+    const body = `${recruiterName} a déclaré t'avoir signé. Confirme ou refuse depuis cette conversation.`
       + (message?.trim() ? `\n\nMessage : « ${message.trim()} »` : '');
     await supabase.from('messages').insert({
       sender_id: userProfile.id,
@@ -13326,8 +9812,8 @@ export default function App() {
     // Envoyer un message de retour au recruteur
     const playerName = userProfile.full_name || 'Le joueur';
     const body = accepted
-      ? `✅ ${playerName} a confirmé sa signature.` + (reply?.trim() ? `\n\n« ${reply.trim()} »` : '')
-      : `❌ ${playerName} a refusé la déclaration de signature.` + (reply?.trim() ? `\n\nRaison : « ${reply.trim()} »` : '');
+      ? `${playerName} a confirmé sa signature.` + (reply?.trim() ? `\n\n« ${reply.trim()} »` : '')
+      : `${playerName} a refusé la déclaration de signature.` + (reply?.trim() ? `\n\nRaison : « ${reply.trim()} »` : '');
     await supabase.from('messages').insert({
       sender_id: userProfile.id,
       receiver_id: conf.recruiter_id,
@@ -13383,8 +9869,6 @@ export default function App() {
   const [myFollowing, setMyFollowing] = useState(new Set());
 
   // ─── ALGORITHME DE FEED (placé après myFollowing pour éviter ReferenceError) ──
-  const [feedPeriodFilter, setFeedPeriodFilter] = useState(null);
-  const [feedTypeFilter, setFeedTypeFilter] = useState(null); // null | 'match' | 'training'
 
   const scoredVideos = useMemo(() => {
     if (!Array.isArray(videos) || videos.length === 0) return [];
@@ -13408,12 +9892,7 @@ export default function App() {
       .sort((a, b) => b._score - a._score);
   }, [videos, userProfile?.sport, myFollowing]);
 
-  const feedVideos = useMemo(() => {
-    let list = scoredVideos;
-    if (feedPeriodFilter) list = list.filter(v => v._ageDays <= feedPeriodFilter);
-    if (feedTypeFilter) list = list.filter(v => v.video_type === feedTypeFilter);
-    return list;
-  }, [scoredVideos, feedPeriodFilter, feedTypeFilter]);
+  const feedVideos = scoredVideos;
 
   const loadMyFollowing = async (currentId) => {
     if (!currentId) return;
@@ -13517,27 +9996,6 @@ export default function App() {
     }));
   };
 
-  // Notes mock (pour ShortlistView mock — remplacé plus bas par version DB)
-  const [notes, setNotes] = useState({
-    2: [{ id: 'n1', body: 'Sprint impressionnant. À revoir en compétition officielle.', createdAt: '2026-04-20T14:32:00Z' }],
-  });
-  const addNote = (athleteId, body) => setNotes(prev => ({
-    ...prev,
-    [athleteId]: [{ id: `n${Date.now()}`, body, createdAt: new Date().toISOString() }, ...(prev[athleteId] ?? [])],
-  }));
-  const updateNote = (athleteId, noteId, newBody) => setNotes(prev => ({
-    ...prev,
-    [athleteId]: (prev[athleteId] ?? []).map(n =>
-      n.id === noteId ? { ...n, body: newBody, updatedAt: new Date().toISOString() } : n
-    ),
-  }));
-  const deleteNote = (athleteId, noteId) => setNotes(prev => ({
-    ...prev,
-    [athleteId]: (prev[athleteId] ?? []).filter(n => n.id !== noteId),
-  }));
-
-  const switchMode = (newMode) => { setMode(newMode); setTab('feed'); };
-
   // Profile editor modal
   const [profileEditorOpen, setProfileEditorOpen] = useState(false);
   // New conversation modal
@@ -13592,19 +10050,9 @@ export default function App() {
   const [moderationOpen, setModerationOpen] = useState(false);
 
   // Search overlay sur le feed (loupe en haut à gauche)
-  const [feedSearchOpen, setFeedSearchOpen] = useState(false);
   const [searchPlayingVideo, setSearchPlayingVideo] = useState(null);
   // Notifications panel
   const [notifPanelOpen, setNotifPanelOpen] = useState(false);
-
-  // L'AthleteProfile (mocks) appelait openChatWithAthlete — on garde un noop pour ne pas casser
-  // l'UI mock. Pour les vraies conversations, on passe par openChatWithProfile (Supabase).
-  const openChatWithAthlete = (athlete) => {
-    setSelectedAthlete(null);
-    setTab('messages');
-    // L'AthleteProfile mock n'a pas de user_id Supabase → on ne peut pas ouvrir un vrai chat
-    console.warn('Chat avec athlète mock non supporté:', athlete?.name);
-  };
 
   const openChatWithProfile = (profile) => {
     setActiveChat({ otherProfile: profile });
@@ -13635,10 +10083,6 @@ export default function App() {
     nouvellesVideos: feedNouvelles,
     onRechargerFeed: () => chargerFeed({ reprise: true }),
     onView: registerVideoView,
-    periodFilter: feedPeriodFilter,
-    onChangePeriodFilter: setFeedPeriodFilter,
-    typeFilter: feedTypeFilter,
-    onChangeTypeFilter: setFeedTypeFilter,
     engagement,
     currentUserId: userProfile?.id,
     isRecruiter: userProfile?.is_recruiter,
@@ -13650,7 +10094,7 @@ export default function App() {
     onShare: recordShare,
     onAddToShortlist: handleAddToShortlistFromVideo,
     onSelectProfile: openProfile,
-    onOpenSearch: () => setFeedSearchOpen(true),
+    onContact: (p) => { if (p) { setActiveChat({ otherProfile: p }); setTab('messages'); } },
     onReport: openReport,
     savedVideoIds,
     onToggleSaveVideo: toggleSaveVideo,
@@ -13747,21 +10191,8 @@ export default function App() {
 // ET au moins 3 secondes (intro de marque).
   if (authLoading || !splashMinElapsed) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center relative overflow-hidden"
-        style={{ backgroundColor: '#080F20' }}>
-        {/* Halo doré */}
-        <div className="absolute" style={{
-          width: 420, height: 420, borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(255,184,0,0.18) 0%, transparent 70%)',
-          filter: 'blur(20px)',
-        }} />
-        <div className="relative text-5xl font-extrabold fade-in"
-          style={{ color: '#FFFFFF', letterSpacing: '-0.03em' }}>
-          Yat<span style={{ color: '#FFB800' }}>sai</span>
-        </div>
-        <div className="relative mt-6">
-          <Loader2 size={22} className="animate-spin" style={{ color: 'rgba(255,184,0,0.7)' }} />
-        </div>
+      <div className="flex items-center justify-center" style={{ height: '100dvh', backgroundColor: C.bg }}>
+        <div className="fade-in"><Logo size={52} vivant /></div>
       </div>
     );
   }
@@ -13777,9 +10208,9 @@ export default function App() {
   // Pas connecté → Landing page puis écran d'authentification
   if (!session) {
     if (!landingDone) {
-      return <LandingPage onStart={(mode) => { setLandingDone(true); setAuthInitialMode(mode); }} />;
+      return <Accueil onStart={(mode, role) => { setLandingDone(true); setAuthInitialMode(mode); setAuthRole(role); }} />;
     }
-    return <Auth initialMode={authInitialMode} />;
+    return <Auth initialMode={authInitialMode} initialRole={authRole} onRetour={() => setLandingDone(false)} />;
   }
 
   // Conditions d'utilisation non acceptées dans leur version en vigueur :
@@ -14025,19 +10456,6 @@ export default function App() {
           un second écran, FeedSearchInline, qui refaisait tout à sa façon :
           150 vidéos et des profils téléchargés, puis filtrés sur le
           téléphone, avec ses propres filtres. */}
-      {feedSearchOpen && (
-        <div className="fixed inset-0 z-[70]" style={{ backgroundColor: C.bg }}>
-          <SearchView
-            currentUserId={userProfile?.id}
-            athletesOnly={!!userProfile?.is_recruiter}
-            dbShortlist={userProfile?.is_recruiter ? dbShortlist : undefined}
-            onAddToShortlist={userProfile?.is_recruiter ? addToDbShortlist : undefined}
-            onRemoveFromShortlist={userProfile?.is_recruiter ? removeFromDbShortlist : undefined}
-            onSelectProfile={openProfile}
-            onPlayVideo={(v) => setSearchPlayingVideo(v)}
-            onClose={() => setFeedSearchOpen(false)} />
-        </div>
-      )}
 
       {/* Lecteur vidéo overlay — déclenché depuis la recherche du feed */}
       {searchPlayingVideo && (
