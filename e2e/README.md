@@ -97,9 +97,14 @@ serveur ; `fake-supabase.mjs` ne fait que les exposer en HTTP.
 `npm run build:demo` produit, dans `dist-demo/`, une application qui tourne
 seule dans le navigateur, sans aucun serveur : `src/demo/installation.js`
 intercepte chaque appel à Supabase et y répond avec ce même faux Supabase.
-Un bandeau « Démo · données fictives » le rappelle à l'écran. La version
+Un bandeau « Démo, données fictives » le rappelle à l'écran. La version
 normale n'en contient rien : `vite.config.js` remplace ce module par un
 module vide hors du mode `demo`.
 
-Le fil attend cinq courtes vidéos dans `dist-demo/media/clip-0.mp4` à
-`clip-4.mp4` ; sans elles, les cartes montrent leur miniature sans lecture.
+Les cinq séquences animées viennent de `src/demo/media` (scènes 3D de
+`outils/scenes`). `?role=recruteur` ouvre le compte recruteur, `?accueil`
+le premier écran.
+
+`npm run build:presentation` ajoute la page pour investisseurs
+(`outils/presentation`) : les deux téléphones côte à côte, dans
+`dist-demo/index.html` ; l'application y devient `app.html`.

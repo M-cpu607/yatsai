@@ -18,7 +18,19 @@ const videos = import.meta.glob('./media/*.mp4', { eager: true, query: '?url', i
 const images = import.meta.glob('./media/*.jpg', { eager: true, query: '?url', import: 'default' })
 const traces = import.meta.glob('./media/*.json', { eager: true, import: 'default' })
 const absolu = (chemin) => new URL(chemin, document.baseURI).href
-const params = new URLSearchParams(window.location.search)
+// Réglages : ?role=recruteur, ?accueil — ou #role=recruteur, quand la page
+// qui nous affiche ne transmet pas les « ? ».
+const params = new URLSearchParams(window.location.search + '&' + window.location.hash.slice(1))
+
+// La page de présentation affiche deux téléphones côte à côte. Même
+// adresse, donc même stockage : sans cloison, le joueur deviendrait
+// recruteur. Chaque rôle range ses affaires à part.
+const cloison = `demo-${params.get('role') || 'joueur'}:`
+for (const nom of ['getItem', 'setItem', 'removeItem']) {
+  const original = Storage.prototype[nom]
+  Storage.prototype[nom] = function (cle, ...reste) { return original.call(this, cloison + cle, ...reste) }
+}
+try { window.BroadcastChannel = undefined } catch { /* non modifiable : sans gravité */ }
 
 const faux = creerFauxSupabase({
   origine: ORIGINE,
@@ -28,7 +40,7 @@ const faux = creerFauxSupabase({
   points: (sport) => traces[`./media/${sport}.json`],
 })
 
-// Déjà connecté : la démonstration s'ouvre sur le fil. Avec ?accueil, elle
+// Déjà connecté : la démonstration s'ouvre sur le fil. Avec `accueil`, elle
 // s'ouvre sur le premier écran. N'importe quel e-mail et mot de passe
 // connectent.
 try {

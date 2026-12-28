@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:demo": "VITE_SUPABASE_URL=https://yatsai-demo.supabase.co VITE_SUPABASE_ANON_KEY=demo vite build --mode demo --base ./ --outDir dist-demo",
+    "build:presentation": "npm run build:demo && node outils/presentation/assembler.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "mobile:sync": "vite build && cap sync",

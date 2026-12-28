@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Yatsai démo</title>
+<meta name="claude:search" content="Présentation de Yatsai, une application mobile de détection de sportifs. Deux téléphones utilisables côte à côte, celui d'un joueur et celui d'un recruteur, avec des données fictives. Une séquence comparée montre l'anneau de lumière, le halo, qui suit un joueur dans une vidéo. Fond de stade la nuit.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080C">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--nuit:#07080C;--fond2:#12141B;--texte:#fff;--doux:rgba(255,255,255,.7);--lumiere:#FFDB7A;--pelouse:#0d3b27}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nuit);color:var(--texte);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.logo{font-stretch:122%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(28px,4vw,42px)}
+h3{font-size:19px;line-height:1.3;margin:0 0 4px}
+p{margin:0;color:var(--doux);max-width:62ch}
+button{font:600 16px/1 Archivo,system-ui,sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:99px;background:var(--fond2);color:#fff;cursor:pointer}
+button[aria-pressed=true],button.clair{background:#fff;color:var(--nuit)}
+:focus-visible{outline:2px solid var(--lumiere);outline-offset:3px}
+.bande{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px,env(safe-area-inset-left,0px))}
+.dedans{max-width:1120px;margin-inline:auto}
+.haut{padding-top:max(26px,env(safe-area-inset-top,0px));background:radial-gradient(90% 520px at 50% 0,#20283a 0,transparent 100%)}
+.logo{font-size:26px;display:inline-flex}
+.logo span{position:relative}
+.logo svg{position:absolute;left:50%;top:0;width:.62em;transform:translateX(-50%) rotate(-8deg);overflow:visible}
+.intro{display:grid;gap:16px;margin:clamp(30px,5vw,56px) 0 clamp(26px,4vw,44px)}
+
+/* Les deux téléphones */
+.choix{display:none;gap:8px;margin-bottom:18px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,5vw,72px);justify-items:center}
+.cote{width:100%;max-width:400px}
+.tel{position:relative;width:100%;aspect-ratio:390/844;border-radius:46px;overflow:hidden;background:#000 center/cover;box-shadow:0 0 0 2px #2b303d,0 0 0 9px #0f1117,0 0 0 10px #2b303d,0 30px 80px rgba(0,0,0,.6);container-type:inline-size}
+.tel iframe{position:absolute;left:0;top:0;width:390px;height:844px;border:0;transform-origin:0 0;background:var(--nuit)}
+.barre{display:none}
+.cote h2{font-size:clamp(21px,3vw,27px);margin:30px 0 10px}
+.cote ol{margin:0;padding-left:1.25em;color:var(--doux)}
+.cote li{margin-bottom:8px;padding-left:4px}
+.cote li::marker{color:var(--lumiere);font-weight:700}
+.agrandir{margin-top:28px}
+.note{font-size:14px;margin-top:28px}
+.plein{position:fixed;inset:0;z-index:9;max-width:none;background:var(--nuit);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.plein .barre{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 12px}
+.plein .barre button{min-height:44px;padding:0 18px;font-size:15px}
+.plein .tel{flex:1;aspect-ratio:auto;border-radius:0;box-shadow:none}
+.plein .tel iframe{width:100%!important;height:100%!important;transform:none!important}
+.plein .texte{display:none}
+
+/* Sans / avec le halo */
+.pelouse{background:linear-gradient(#0a1a16,var(--pelouse))}
+.avant{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.paire{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{margin:0}
+.ecran{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#000}
+.ecran video,.ecran canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ecran svg{position:absolute;left:0;top:0;width:15%;overflow:visible;visibility:hidden}
+figcaption{margin-top:10px;font-weight:600}
+.faits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:clamp(24px,4vw,40px)}
+.faits p{font-size:16px}
+
+@media(max-width:640px){
+  .choix{display:flex}.choix button{flex:1}
+  .duo{grid-template-columns:minmax(0,1fr)}
+  .cote:not(.montre){display:none}
+  .cote{max-width:330px}.cote.plein{max-width:none}
+  .avant,.faits{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="anneau" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#F5C04A"/><stop offset=".38" stop-color="#FFF6DC"/><stop offset=".62" stop-color="#fff"/><stop offset="1" stop-color="#A9D8FF"/></linearGradient>
+    <symbol id="halo" viewBox="0 0 100 36" overflow="visible">
+      <path fill="#FFDB7A" fill-rule="evenodd" opacity=".35" stroke="#FFDB7A" stroke-width="7" stroke-opacity=".35" d="M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z"/>
+      <path fill="url(#anneau)" fill-rule="evenodd" d="M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+<section class="bande haut"><div class="dedans">
+  <div class="logo" role="img" aria-label="Yatsai">Yatsa<span>ı<svg viewBox="0 0 100 36"><use href="#halo"/></svg></span></div>
+  <div class="intro">
+    <h1>On ne verra que toi.</h1>
+    <p>Un joueur filme son action et se touche à l'écran. Un anneau de lumière le suit jusqu'à la fin. Le recruteur sait tout de suite qui regarder, et lui écrit.</p>
+  </div>
+
+  <div class="choix" role="group" aria-label="Choisir le téléphone">
+    <button type="button" data-voir="joueur" aria-pressed="true">Le joueur</button>
+    <button type="button" data-voir="recruteur" aria-pressed="false">Le recruteur</button>
+  </div>
+  <div class="duo">
+    <section class="cote montre" id="joueur">
+      <div class="barre"><strong>Le joueur</strong><button type="button" class="fermer">Fermer</button></div>
+      <div class="tel"><iframe title="Yatsai, téléphone du joueur" data-src="./app.html#role=joueur" allow="autoplay"></iframe></div>
+      <div class="texte">
+        <button type="button" class="agrandir">Ouvrir en grand</button>
+        <h2>Le joueur se montre</h2>
+        <ol>
+          <li>Regarde le fil : une action, un joueur, un halo.</li>
+          <li>Touche +, choisis une vidéo de match et touche un joueur.</li>
+          <li>Dans Messages, réponds à la proposition d'essai.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="cote" id="recruteur">
+      <div class="barre"><strong>Le recruteur</strong><button type="button" class="fermer">Fermer</button></div>
+      <div class="tel"><iframe title="Yatsai, téléphone du recruteur" data-src="./app.html#role=recruteur" allow="autoplay"></iframe></div>
+      <div class="texte">
+        <button type="button" class="agrandir">Ouvrir en grand</button>
+        <h2>Le recruteur le trouve</h2>
+        <ol>
+          <li>Dans Chercher, écris « un milieu de moins de 20 ans à Nantes ».</li>
+          <li>Ouvre un profil, puis touche Proposer un essai.</li>
+          <li>Retrouve tes joueurs dans Sélection, du repérage à la signature.</li>
+        </ol>
+      </div>
+    </section>
+  </div>
+  <p class="note">Les deux téléphones fonctionnent. Joueurs, messages et chiffres sont fictifs, et les actions sont des séquences animées.</p>
+</div></section>
+
+<section class="bande pelouse"><div class="dedans">
+  <div class="avant">
+    <div>
+      <h2>Lequel faut‑il regarder&nbsp;?</h2>
+      <p style="margin-top:16px">Sur une vidéo de match, tout le monde court et beaucoup portent le même maillot. Il faut deviner. Avec le halo, la question ne se pose plus.</p>
+    </div>
+    <div class="paire">
+      <figure><div class="ecran"><canvas id="sans" width="360" height="640" role="img" aria-label="Action de rugby, sans repère"></canvas></div><figcaption>Sans Yatsai</figcaption></figure>
+      <figure><div class="ecran"><video id="avec" src="./media/rugby.mp4" poster="./media/rugby.jpg" muted loop playsinline preload="auto" aria-label="La même action, un halo au-dessus du joueur"></video><svg id="suit" viewBox="0 0 100 36" aria-hidden="true"><use href="#halo"/></svg></div><figcaption>Avec Yatsai</figcaption></figure>
+    </div>
+  </div>
+  <div class="faits">
+    <div><h3>Un seul geste</h3><p>Le joueur se touche une fois. Si le halo se trompe, il se touche de nouveau et le trajet se corrige aussitôt.</p></div>
+    <div><h3>Tout se passe sur le téléphone</h3><p>L'analyse de la vidéo se fait dans l'application, même sans réseau, et ne coûte rien en serveurs.</p></div>
+    <div><h3>Pensé pour des jeunes</h3><p>Accord d'un parent avant 15&nbsp;ans, blocage et signalement, 30&nbsp;secondes par vidéo et trois publications par jour.</p></div>
+  </div>
+</div></section>
+</main>
+
+<script>
+{
+  const $ = (s, r = document) => [...r.querySelectorAll(s)];
+  const cotes = $('.cote');
+  const etroit = matchMedia('(max-width:640px)');
+
+  // Chaque téléphone ne se charge que lorsqu'il est visible.
+  const charger = () => cotes.forEach(c => {
+    const f = $('iframe', c)[0];
+    if (!f.src && c.offsetParent !== null) f.src = f.dataset.src;
+  });
+  const echelle = () => $('.tel').forEach(t => {
+    if (t.clientWidth) $('iframe', t)[0].style.transform = `scale(${t.clientWidth / 390})`;
+  });
+  const tailles = new ResizeObserver(() => { charger(); echelle(); });
+  $('.tel').forEach(t => tailles.observe(t));
+  etroit.addEventListener('change', charger);
+
+  $('[data-voir]').forEach(b => b.addEventListener('click', () => {
+    cotes.forEach(c => c.classList.toggle('montre', c.id === b.dataset.voir));
+    $('[data-voir]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    charger(); echelle();
+  }));
+
+  const fermer = () => {
+    const c = $('.plein')[0]; if (!c) return;
+    c.classList.remove('plein'); document.body.style.overflow = ''; $('.agrandir', c)[0].focus({ preventScroll: true });
+  };
+  $('.agrandir').forEach(b => b.addEventListener('click', () => {
+    const c = b.closest('.cote'); c.classList.add('plein'); document.body.style.overflow = 'hidden'; $('.fermer', c)[0].focus();
+  }));
+  $('.fermer').forEach(b => b.addEventListener('click', fermer));
+  addEventListener('keydown', e => { if (e.key === 'Escape') fermer(); });
+
+  // La même image des deux côtés ; le halo suit le trajet du joueur.
+  const v = document.getElementById('avec'), halo = document.getElementById('suit');
+  const c = document.getElementById('sans').getContext('2d');
+  let trajet = [];
+  fetch('./media/rugby.json').then(r => r.json()).then(t => { trajet = t; }).catch(() => {});
+  const dessiner = () => {
+    if (v.readyState >= 2) {
+      c.drawImage(v, 0, 0, 360, 640);
+      const i = v.currentTime * 15, a = trajet[Math.min(trajet.length - 1, Math.floor(i))], b = trajet[Math.min(trajet.length - 1, Math.floor(i) + 1)];
+      if (a && b) {
+        const k = i % 1, x = a.x + (b.x - a.x) * k, y = a.y + (b.y - a.y) * k;
+        halo.style.visibility = 'visible';
+        halo.style.transform = `translate(${x * v.clientWidth}px,${y * v.clientHeight}px) translate(-50%,-190%)`;
+      }
+    }
+    requestAnimationFrame(dessiner);
+  };
+  dessiner();
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    const visible = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); });
+    visible.observe(v);
+  }
+}
+</script>
+</body>
+</html>
