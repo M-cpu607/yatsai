@@ -15,7 +15,7 @@ import {
   // couleur et de taille selon l'appareil, et aucun n'est alignable avec
   // le texte. Ceux-ci sont monochromes et suivent la couleur du libellé.
   Trophy, Target, 
-  Hourglass, CircleX, Ban, Tag, FileText, Shield, ChevronRight,
+  Hourglass, CircleX, Ban, Tag, Shield, ChevronRight,
 } from 'lucide-react';
 import { supabase } from './supabase';
 import { suivre, couleurs } from './suivi';
@@ -26,6 +26,7 @@ import { comprendreRecherche } from './comprendreRecherche';
 import { exigePreuve, niveauVisible, centreFormationVisible, niveauxAPartirDe, libelleAPartirDe,
   lireCriteres, ecrireCriteres, libellesCriteres } from './niveaux';
 import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau';
+import { FileDeVerification, chargerFile, nombreEnAttente } from './FileDeVerification';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
 import { EcranConditions } from './EcranConditions';
@@ -5233,11 +5234,14 @@ function CertificationSection({ userProfile }) {
   );
 }
 
-// ─── ÉCRAN DE MODÉRATION (admin) : vidéos forcées « à vérifier » ───
+// ─── ÉCRAN DE MODÉRATION (admin) ───────────────────────────────────
+// Les comptes et les preuves à vérifier d'abord, puis les vidéos publiées
+// malgré l'avis de l'analyse automatique.
 function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
   const [videos, setVideos] = useState([]);
   const [loading, setLoading] = useState(true);
   const [busyId, setBusyId] = useState(null);
+  const [passage, setPassage] = useState(0); // +1 = tout recharger
 
   const load = async () => {
     setLoading(true);
@@ -5265,27 +5269,29 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
   };
 
   return (
-    <div className="fixed inset-0 z-[70] flex flex-col" style={{ backgroundColor: C.bg }}>
-      <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-        <button onClick={onClose} className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+    <div className="fixed inset-0 z-[70] flex flex-col" style={{ backgroundColor: C.bg, paddingTop: 'max(12px, env(safe-area-inset-top, 0px))' }}>
+      <div className="flex items-center justify-between px-5 py-3">
+        <button onClick={onClose} aria-label="Fermer la modération" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <X size={20} style={{ color: C.text }} />
         </button>
-        <div className="text-sm font-bold" style={{ color: C.text }}>Modération</div>
-        <button onClick={load} aria-label="Rafraîchir" className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
-          <RotateCcw size={16} style={{ color: C.text }} />
+        <h1 className="text-base font-bold" style={{ color: C.text }}>Modération</h1>
+        <button onClick={() => { setPassage(n => n + 1); load(); }} aria-label="Rafraîchir" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+          <RotateCcw size={17} style={{ color: C.text }} />
         </button>
       </div>
-      <div className="flex-1 overflow-y-auto p-4">
+      <div className="flex-1 overflow-y-auto px-5 pt-4" style={{ paddingBottom: 'max(32px, env(safe-area-inset-bottom, 0px))' }}>
+        <FileDeVerification key={passage} onSelectProfile={onSelectProfile} sports={SPORTS} />
+        <h2 className="text-xl font-bold mb-3" style={{ color: C.text }}>
+          Vidéos à vérifier{videos.length > 0 && <span className="ml-2" style={{ color: C.gold }}>{videos.length}</span>}
+        </h2>
         {loading ? (
           <div className="flex justify-center py-12"><Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} /></div>
         ) : videos.length === 0 ? (
-          <div className="text-center py-16">
-                        <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier. Tout est propre !</p>
-          </div>
+          <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier.</p>
         ) : (
           <div className="flex flex-col gap-3">
-            <p className="text-[11px]" style={{ color: C.textMute }}>
-              Ces vidéos ont été publiées via « publier quand même » (l'IA les avait refusées). Vérifie et valide ou supprime.
+            <p className="text-sm" style={{ color: C.textDim }}>
+              L'analyse automatique n'y a pas reconnu de sport, et leur auteur les a publiées quand même.
             </p>
             {videos.map(v => {
               const thumb = getVideoThumb(v);
@@ -5397,6 +5403,28 @@ function ComptesBloques({ currentUserId, onUnblock }) {
         </div>
       )}
     </div>
+  );
+}
+
+// Le nombre de dossiers en attente se voit dès les réglages : une demande est
+// déjà restée sans réponse parce que rien ne la signalait.
+function BoutonModeration({ onClick }) {
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    let annule = false;
+    chargerFile().then(f => { if (!annule) setN(nombreEnAttente(f)); }).catch(() => { /* le détail s'affiche dans l'écran */ });
+    return () => { annule = true; };
+  }, []);
+  return (
+    <button onClick={onClick} className="w-full rounded-2xl px-4 py-3.5 flex items-center gap-3 text-left" style={{ backgroundColor: C.surface }}>
+      <Shield size={19} strokeWidth={2} style={{ color: C.textDim }} />
+      <span className="flex-1 min-w-0">
+        <span className="block text-[15px] font-bold" style={{ color: C.text }}>Modération</span>
+        <span className="block text-[13px]" style={{ color: C.textDim }}>Comptes, preuves de niveau, vidéos</span>
+      </span>
+      {n > 0 && <span className="text-sm font-bold" style={{ color: C.gold }}>{n} en attente</span>}
+      <ChevronRight size={18} style={{ color: C.textDim }} />
+    </button>
   );
 }
 
@@ -5586,18 +5614,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
 
       <div className="px-4 py-4 space-y-5 pb-32">
         {/* Modération — admin uniquement */}
-        {userProfile?.is_admin && (
-          <button onClick={onOpenModeration}
-            className="w-full rounded-xl px-4 py-3 flex items-center gap-3 text-left"
-            style={{ backgroundColor: C.surface }}>
-            <Shield size={17} strokeWidth={2.2} style={{ color: C.textDim }} />
-            <div className="flex-1">
-              <div className="text-sm font-bold" style={{ color: C.text }}>Modération</div>
-              <div className="text-[11px]" style={{ color: C.textDim }}>Vidéos « à vérifier » (publiées malgré l'IA)</div>
-            </div>
-            <ChevronDown size={14} style={{ color: C.textDim, transform: 'rotate(-90deg)' }} />
-          </button>
-        )}
+        {userProfile?.is_admin && <BoutonModeration onClick={onOpenModeration} />}
 
         {/* Compte */}
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
@@ -7070,13 +7087,6 @@ const styleChoix = (actif) => ({
   backgroundColor: actif ? C.text : 'transparent',
   color: actif ? C.bg : C.textDim,
   border: `1px solid ${actif ? C.text : C.border}`,
-});
-// Variante pour les choix qui portent une description : un fond blanc la
-// rendrait illisible, on éclaircit le fond et on souligne le contour.
-const styleCarteChoix = (actif) => ({
-  backgroundColor: actif ? C.surface2 : 'transparent',
-  color: C.text,
-  border: `1.5px solid ${actif ? C.text : C.border}`,
 });
 
 function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur }) {
@@ -10175,7 +10185,7 @@ export default function App() {
           userEmail={session?.user?.email}
           onClose={() => setSettingsOpen(false)}
           onLogout={async () => { await handleLogout(); setSettingsOpen(false); }}
-          onOpenModeration={() => setModerationOpen(true)}
+          onOpenModeration={() => { setSettingsOpen(false); setModerationOpen(true); }}
           onUnblock={debloquerUtilisateur}
         />
       )}

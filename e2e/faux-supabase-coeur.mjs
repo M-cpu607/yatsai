@@ -116,6 +116,21 @@ export function creerFauxSupabase(options = {}) {
     recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['regional', 'centre_formation'], match_source: null,
   }));
 
+  // ── À vérifier par l'administrateur ────────────────────────────────
+  const demandes = [
+    { ...recruteurs[1], id: uuid(702), full_name: 'Sonia Marchetti', organization: 'FC Rennes Sud', city: 'Rennes', verified: false },
+    recruteurs[0],
+  ].map((p, i) => ({
+    id: uuid(600 + i), status: i ? 'approved' : 'pending', created_at: '2026-12-20T10:00:00Z', inscrit_le: '2026-12-18T09:00:00Z',
+    email: i ? 'm.duval@exemple.fr' : 's.marchetti@fcrennessud.exemple',
+    motivation: i ? null : 'Je suis responsable du recrutement U15 à U19. Vous pouvez joindre le secrétariat du club pour confirmer.',
+    profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified },
+  }));
+  const preuves = [athletes[10], athletes[11]].map((a, i) => ({
+    statut: 'pending', preuve: `${a.id}/1.pdf`, level: a.level, centre_formation: !!i,
+    profil: { id: a.id, full_name: a.full_name, avatar_url: null, club: a.club, sport: a.sport, city: a.city },
+  }));
+
   // ── Le fil ─────────────────────────────────────────────────────────
   // Toutes les colonnes que `get_feed` rend réellement. En omettre une
   // ferait passer le test alors que l'application manquerait la donnée.
@@ -185,7 +200,7 @@ export function creerFauxSupabase(options = {}) {
     country_private: 'France', region_private: 'Nouvelle-Aquitaine', city_private: 'Bordeaux',
     nationality: 'Française', bio: 'Attaquant U19.',
     followers_count: 48, following_count: 12, videos_count: 7,
-    created_at: new Date().toISOString(), is_admin: false, level: options.niveau === false ? null : 'national', centre_formation: false,
+    created_at: new Date().toISOString(), is_admin: !!options.admin, level: options.niveau === false ? null : 'national', centre_formation: false,
     role: 'athlete', is_private: false, hide_age: false, hide_location: false,
     messaging_pref: 'all', social_links: null, level_proof_status: 'none',
     has_club: true, season_start_month: 9,
@@ -345,6 +360,29 @@ export function creerFauxSupabase(options = {}) {
       profil.parental_consent_at = new Date().toISOString();
       return envoyer(200, null);
     }
+    // Vérification des comptes et des preuves, réservée à l'administrateur.
+    if (u.pathname === '/rest/v1/rpc/file_de_verification') {
+      if (!profil.is_admin) return envoyer(403, { message: "Réservé à l'administrateur" });
+      return envoyer(200, { demandes, preuves: preuves.filter((p) => p.statut === 'pending') });
+    }
+    if (u.pathname === '/rest/v1/rpc/decider_certification') {
+      const b = JSON.parse(corps || '{}');
+      const d = demandes.find((x) => x.id === b.p_demande);
+      d.status = b.p_accepter ? 'approved' : 'rejected';
+      d.profil.verified = b.p_accepter;
+      const r = recruteurs.find((x) => x.id === d.profil.id);
+      if (r) r.verified = b.p_accepter;
+      return envoyer(204, null);
+    }
+    if (u.pathname === '/rest/v1/rpc/decider_preuve') {
+      const b = JSON.parse(corps || '{}');
+      preuves.find((x) => x.profil.id === b.p_joueur).statut = b.p_accepter ? 'approved' : 'rejected';
+      return envoyer(204, null);
+    }
+    if (u.pathname === '/storage/v1/object/sign/level-proofs') {
+      const { paths = [] } = JSON.parse(corps || '{}');
+      return envoyer(200, paths.map((path) => ({ path, error: null, signedURL: `/object/sign/level-proofs/${path}?token=faux` })));
+    }
     if (u.pathname === '/rest/v1/rpc/accepter_conditions') {
       profil.terms_version = '2026-09-28';
       return envoyer(200, null);
@@ -370,6 +408,7 @@ export function creerFauxSupabase(options = {}) {
     // Vidéos d'un profil (galerie) : les lignes du fil qui ont un fichier.
     // Le profil connecté en reçoit sept, pour que sa galerie ne soit pas vide.
     if (u.pathname === '/rest/v1/videos') {
+      if (u.searchParams.has('needs_review')) return envoyer(200, []);
       const auteur = (u.searchParams.get('user_id') || '').replace(/^eq\./, '');
       const avecFichier = feed.filter(v => v.video_url);
       const lignes = auteur === USER_ID

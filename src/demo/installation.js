@@ -35,6 +35,7 @@ try { window.BroadcastChannel = undefined } catch { /* non modifiable : sans gra
 const faux = creerFauxSupabase({
   origine: ORIGINE,
   role: params.get('role') || undefined,          // ?role=recruteur
+  admin: params.has('admin'),                     // ?admin : l'écran de modération
   niveau: !params.has('sansniveau'),              // ?sansniveau : le profil n'a pas encore répondu
   video: (i, sport) => absolu(videos[`./media/${sport}.mp4`]),
   miniature: (i, sport) => absolu(images[`./media/${sport}.jpg`]),
@@ -62,7 +63,7 @@ window.fetch = async (entree, init = {}) => {
   await pause(90) // une latence réaliste, sinon les états de chargement clignotent
 
   // Envoi de fichiers (vidéo, miniature, avatar) : accepté, rien n'est gardé.
-  if (u.pathname.startsWith('/storage/v1/')) {
+  if (u.pathname.startsWith('/storage/v1/') && !u.pathname.includes('/object/sign/')) {
     return new Response(JSON.stringify({ Key: 'videos/demo', Id: 'demo' }), { status: 200, headers: { 'Content-Type': 'application/json' } })
   }
   const accept = new Headers(init.headers || entree?.headers).get('accept') || ''
