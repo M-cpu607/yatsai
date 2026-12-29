@@ -3,6 +3,7 @@ import { BadgeCheck, FileText, Loader2 } from 'lucide-react'
 import { supabase } from './supabase'
 import { C } from './theme'
 import { libelleNiveau } from './niveaux'
+import { structure } from './structures'
 
 // Ce qui attend l'administrateur : les recruteurs qui demandent le badge, et
 // les justificatifs des joueurs « Pro » ou en centre de formation. Tout passe
@@ -139,10 +140,11 @@ export function FileDeVerification({ onSelectProfile, sports }) {
               {enAttente.map(d => (
                 <Dossier key={d.id} nom={d.profil.full_name} sous={d.profil.organization || 'Aucune organisation indiquée'}
                   onNom={() => onSelectProfile?.(d.profil)}
-                  refuser="Refuser" accepter="Vérifier" texteAccepte="Badge donné" texteRefuse="Demande refusée"
+                  refuser="Refuser" accepter="Vérifier" bloque={!['club', 'federation'].includes(d.profil.structure)} texteAccepte="Badge donné" texteRefuse="Demande refusée"
                   decider={(oui) => supabase.rpc('decider_certification', { p_demande: d.id, p_accepter: oui })}>
                   {d.motivation && <p className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.motivation}</p>}
                   <dl className="mt-4 flex flex-col gap-1.5">
+                    <Fait nom="Recrute pour">{structure(d.profil.structure)?.nom || 'Pas encore indiqué. À choisir dans « Modifier le profil » avant de pouvoir être vérifié.'}</Fait>
                     {d.email && <Fait nom="E-mail">{d.email}</Fait>}
                     {(d.profil.city || d.profil.sport) && <Fait nom="Où">{[sport(d.profil.sport), d.profil.city].filter(Boolean).join(' · ')}</Fait>}
                     <Fait nom="Inscription">{date(d.inscrit_le)}</Fait>

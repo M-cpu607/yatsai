@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 import { C } from './theme'
+import { ChoixStructure } from './ChoixStructure'
+import { structure as infosStructure } from './structures'
 import { Logo } from './Halo'
 import { useReferentiels } from './referentiels'
 import { exigePreuve, ecrireCriteres } from './niveaux'
@@ -289,6 +291,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const [codeClub, setCodeClub] = useState(null) // { code, club, statut, expire_le } : remplace la preuve
   const [levelProofFile, setLevelProofFile] = useState(null) // justificatif, pour « Pro » et « centre de formation »
   // Recruteur
+  const [structure, setStructure] = useState(null) // 'club' | 'federation' | 'agence'
   const [organization, setOrganization] = useState('')
   const [recruitingGender, setRecruitingGender] = useState('all')   // 'all' | 'M' | 'F' | 'O'
   const [criteresNiveau, setCriteresNiveau] = useState({ niveauMin: null, sansClub: false, centreFormation: false })
@@ -353,7 +356,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const athleteReady = isAthlete && fullName.trim() && gender && ageOk && parentOk
     && niveauDonne && clubDonne
     && (!needsProof || !!levelProofFile)
-  const recruiterReady = isRecruiter && fullName.trim() && organization.trim()
+  const recruiterReady = isRecruiter && fullName.trim() && structure && organization.trim()
     && gender && ageOk && parentOk && sport && recruitingGender
     && recruitingAgeMin !== '' && recruitingAgeMax !== ''
     && Number(recruitingAgeMin) <= Number(recruitingAgeMax)
@@ -369,7 +372,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const step1Ready = isAthlete
     ? (sport && niveauDonne && clubDonne
         && (!needsProof || !!levelProofFile))
-    : (organization.trim() && sport && recruitingGender
+    : (structure && organization.trim() && sport && recruitingGender
         && recruitingAgeMin !== '' && recruitingAgeMax !== ''
         && Number(recruitingAgeMin) <= Number(recruitingAgeMax))
   const step2Ready = baseReady // localisation optionnelle
@@ -426,6 +429,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           metadata.nationality = nationality.trim() || null
           metadata.sport = sport || null
           metadata.organization = organization.trim() || null
+          metadata.structure = structure
           metadata.recruiting_gender = recruitingGender
           metadata.recruiting_levels = ecrireCriteres(criteresNiveau).join(',')
           metadata.recruiting_age_min = recruitingAgeMin !== '' ? String(Number(recruitingAgeMin)) : null
@@ -486,6 +490,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             profileUpdate.nationality = nationality.trim() || null
             profileUpdate.sport = sport || null
             profileUpdate.organization = organization.trim() || null
+            profileUpdate.structure = structure
             profileUpdate.recruiting_gender = recruitingGender
             profileUpdate.recruiting_levels = ecrireCriteres(criteresNiveau)
             profileUpdate.recruiting_age_min = recruitingAgeMin !== '' ? Number(recruitingAgeMin) : null
@@ -843,12 +848,16 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {/* ===== RECRUTEUR — ÉTAPE 1 (activité) ===== */}
             {isRecruiter && signupStep === 1 && (
               <>
+                <Section title="Pour qui recrutes-tu ?">
+                  <ChoixStructure valeur={structure} onChange={setStructure} />
+                </Section>
+
                 <Section title="Pour quelle organisation ?">
                   <div className="relative">
                     <Building2 size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
                       style={{ color: C.textDim }} />
                     <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
-                      placeholder="Ex : Paris Saint-Germain, OL…" required maxLength={80}
+                      placeholder={infosStructure(structure)?.exemple || 'Ex : Paris Saint-Germain'} required maxLength={80}
                       className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>

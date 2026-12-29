@@ -16,6 +16,7 @@
 //   conditions  false : conditions d'utilisation non acceptées
 //   age         âge du compte connecté (ex. 12 : sans accord parental)
 //   role        'recruteur' : le compte connecté est un recruteur
+//   structure   'club' (défaut), 'federation', 'agence' ou 'aucune' (pas encore répondu)
 //   points(sport) tracé du halo pour les vidéos du fil
 //   quota       publications restantes aujourd'hui (défaut 3)
 export function creerFauxSupabase(options = {}) {
@@ -107,11 +108,12 @@ export function creerFauxSupabase(options = {}) {
     followers_count: 3000 - i * 137, following_count: 40 + i, videos_count: 3 + (i % 5), match_source: null,
   }));
   const recruteurs = [
-    ['Marc Duval', 'Centre de formation Atlantique', 'Nantes'],
-    ['Nadia Ferrand', 'Académie Sud-Ouest', 'Bordeaux'],
-  ].map(([full_name, organization, city], i) => ({
-    id: uuid(700 + i), full_name, organization, city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
-    verified: true, is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
+    ['Marc Duval', 'Centre de formation Atlantique', 'Nantes', 'club'],
+    ['Nadia Ferrand', 'Académie Sud-Ouest', 'Bordeaux', 'club'],
+    ['Hugo Lemaire', 'Lemaire Sport Conseil', 'Lyon', 'agence'],
+  ].map(([full_name, organization, city, structure], i) => ({
+    id: uuid(700 + i), full_name, organization, structure, city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
+    verified: structure !== 'agence', is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
     age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
     recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['regional', 'centre_formation'], match_source: null,
   }));
@@ -124,7 +126,7 @@ export function creerFauxSupabase(options = {}) {
     id: uuid(600 + i), status: i ? 'approved' : 'pending', created_at: '2026-12-20T10:00:00Z', inscrit_le: '2026-12-18T09:00:00Z',
     email: i ? 'm.duval@exemple.fr' : 's.marchetti@fcrennessud.exemple',
     motivation: i ? null : 'Je suis responsable du recrutement U15 à U19. Vous pouvez joindre le secrétariat du club pour confirmer.',
-    profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified },
+    profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, structure: p.structure, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified },
   }));
   const preuves = [athletes[10], athletes[11]].map((a, i) => ({
     statut: 'pending', preuve: `${a.id}/1.pdf`, level: a.level, centre_formation: !!i,
@@ -223,12 +225,13 @@ export function creerFauxSupabase(options = {}) {
   if (options.role === 'recruteur') {
     Object.assign(profil, {
       is_recruiter: true, role: 'recruiter', full_name: 'Camille Laurent',
-      organization: 'Académie des Lices', position: null, position_id: null, club: null,
+      organization: 'Académie des Lices', structure: options.structure === 'aucune' ? null : options.structure ?? 'club', position: null, position_id: null, club: null,
       level: null, city: 'Rennes', city_private: 'Rennes', region: 'Bretagne', region_private: 'Bretagne',
       country: 'France', country_private: 'France', nationality: 'Française',
       recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18,
       recruiting_levels: ['regional', 'centre_formation'], bio: null,
     });
+    if (profil.structure === 'agence') profil.verified = false;
     session.user.user_metadata.is_recruiter = true;
   }
 
@@ -388,6 +391,13 @@ export function creerFauxSupabase(options = {}) {
       clubConfirme = null;
       Object.assign(profil, { centre_formation: false, level_proof_status: 'none', level: profil.level === 'pro' ? null : profil.level });
       return envoyer(204, null);
+    }
+    if (u.pathname === '/rest/v1/rpc/contact_interdit') {
+      const autre = JSON.parse(corps || '{}').p_autre;
+      const agence = (p) => p?.structure === 'agence';
+      const mineur = (p) => !!p && !p.is_recruiter && (p.age ?? 0) < 18;
+      const lui = [...recruteurs, ...athletes].find((p) => p.id === autre);
+      return envoyer(200, (agence(profil) && mineur(lui)) || (agence(lui) && mineur(profil)));
     }
     if (u.pathname === '/rest/v1/rpc/mon_effectif') return envoyer(200, effectif);
     if (u.pathname === '/rest/v1/rpc/creer_code_club') {

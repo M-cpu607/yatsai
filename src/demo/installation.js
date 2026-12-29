@@ -37,6 +37,7 @@ const faux = creerFauxSupabase({
   role: params.get('role') || undefined,          // ?role=recruteur
   admin: params.has('admin'),                     // ?admin : l'écran de modération
   verifie: !params.has('nonverifie'),             // ?nonverifie : le compte n'a pas le badge
+  structure: params.get('structure') || undefined, // ?structure=agence
   niveau: !params.has('sansniveau'),              // ?sansniveau : le profil n'a pas encore répondu
   video: (i, sport) => absolu(videos[`./media/${sport}.mp4`]),
   miniature: (i, sport) => absolu(images[`./media/${sport}.jpg`]),

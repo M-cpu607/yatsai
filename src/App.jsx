@@ -30,6 +30,8 @@ import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau';
 import { ChampCodeClub, CarteClub } from './ChampCodeClub';
 import { monClub, prendreCodeInscription, quitterClub, utiliserCode } from './codeClub';
 import { BoutonMesJoueurs, MesJoueurs } from './MesJoueurs';
+import { ChoixStructure } from './ChoixStructure';
+import { fonction, structure as infosStructure, TEXTE_INTERDIT, useContactInterdit } from './structures';
 import { FileDeVerification, chargerFile, nombreEnAttente } from './FileDeVerification';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
@@ -154,7 +156,7 @@ function ChampSelect({ label, icon, optionnel, value, onChange, options, placeho
 // migration `profils_rls_prive_et_droits_par_colonne`.
 const COLONNES_PROFIL_PUBLIC = [
   'id', 'username', 'full_name', 'age', 'sport', 'position', 'position_id',
-  'club', 'bio', 'avatar_url', 'banner_url', 'is_recruiter', 'organization',
+  'club', 'bio', 'avatar_url', 'banner_url', 'is_recruiter', 'organization', 'structure',
   'verified', 'created_at', 'city', 'region', 'country', 'gender',
   'nationality', 'level', 'has_club', 'centre_formation', 'recruiting_gender', 'recruiting_levels',
   'recruiting_age_min', 'recruiting_age_max', 'is_private', 'hide_age',
@@ -2628,7 +2630,7 @@ function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, 
 function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) {
   const garde = !!shortlistStatus;
   const age = profile.hide_age ? null : (computeAge(profile.birthdate) ?? profile.age);
-  const l1 = profile.is_recruiter ? ['Recruteur', profile.organization]
+  const l1 = profile.is_recruiter ? [fonction(profile), profile.organization]
     : [posteLisible(profile), age ? `${age} ans` : null];
   const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club || (profile.has_club === false && 'Sans club'), lieuCourt(profile)?.split(',')[0]];
   const ligne = (parts) => parts.filter(Boolean).join(' · ');
@@ -3014,7 +3016,7 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
     (async () => {
       const { data, error } = await supabase
         .from('profiles')
-        .select('id, full_name, is_recruiter, organization, sport, avatar_url, banner_url')
+        .select('id, full_name, is_recruiter, organization, structure, sport, avatar_url, banner_url')
         .neq('id', currentUserId)
         .order('full_name');
       if (cancel) return;
@@ -3149,7 +3151,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
     (async () => {
       const sport = currentUser.sport;
       let q = supabase.from('profiles')
-        .select('id, full_name, organization, sport, country, region, city, avatar_url, verified, is_recruiter, recruiting_gender, recruiting_levels, recruiting_age_min, recruiting_age_max')
+        .select('id, full_name, organization, structure, sport, country, region, city, avatar_url, verified, is_recruiter, recruiting_gender, recruiting_levels, recruiting_age_min, recruiting_age_max')
         .eq('is_recruiter', true);
       if (sport) q = q.eq('sport', sport);
       const [recRes, applied] = await Promise.all([
@@ -3167,7 +3169,9 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
 
   // Seulement les recruteurs que ton profil peut intéresser : ton sport
   // (demandé au serveur), et leur genre et tranche d'âge s'ils en ont précisé.
+  const age = computeAge(currentUser?.birthdate);
   const filtered = recruiters.filter(r => {
+    if (r.structure === 'agence' && !(age >= 18)) return false; // refusé par la base
     if (currentUser?.gender && r.recruiting_gender && r.recruiting_gender !== 'all'
       && r.recruiting_gender !== currentUser.gender) return false;
     if (currentUser?.age != null && r.recruiting_age_min != null && r.recruiting_age_max != null
@@ -3277,7 +3281,7 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
                             {r.verified && <BadgeCheck size={11} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                           </div>
                           <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                            {r.organization || 'Recruteur'}
+                            {[r.structure === 'agence' && 'Agence', r.organization || 'Recruteur'].filter(Boolean).join(' · ')}
                           </div>
                           {loc && (
                             <div className="text-[11px] truncate" style={{ color: C.textMute }}><PinIcon size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{loc}</div>
@@ -3838,7 +3842,7 @@ function ActionBanner({ title, subtitle, onAccept, onRefuse, acceptLabel, refuse
 
 function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSendMessage, onMarkRead, onSelectProfile,
                     onLoadPendingSigning, onRespondToSigning, onDeleteMessage, onReport,
-                    viewerIsRecruiter, onProposeTrial,
+                    maStructure, viewerIsRecruiter, onProposeTrial,
                     applications = [], proposals = [], appointments = [],
                     onDecideApplication, onDecideProposal, onDecideAppointment }) {
   const [draft, setDraft] = useState('');
@@ -3972,6 +3976,8 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages.length]);
 
+  const interdit = useContactInterdit(maStructure, otherProfile);
+
   if (!otherProfile) return null;
 
   const send = async () => {
@@ -4025,14 +4031,14 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
               {otherProfile.full_name || 'Utilisateur'}
               {otherProfile.is_recruiter && (
                 <span className="px-1.5 py-0.5 rounded-full text-[11px] font-semibold"
-                  style={{ backgroundColor: C.surface2, color: C.textDim }}>Recruteur</span>
+                  style={{ backgroundColor: C.surface2, color: C.textDim }}>{fonction(otherProfile)}</span>
               )}
             </div>
             <div className="text-[11px]" style={{ color: C.textDim }}>{subtitle}</div>
           </div>
         </button>
         {/* Recruteur ↔ athlète : proposer un essai (Phase 3) */}
-        {viewerIsRecruiter && onProposeTrial
+        {viewerIsRecruiter && onProposeTrial && interdit === false
           && (otherProfile.role ? otherProfile.role === 'athlete' : !otherProfile.is_recruiter) && (
           <button onClick={() => onProposeTrial(otherProfile)} aria-label="Proposer un essai"
             className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
@@ -4204,6 +4210,9 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
         </div>
       )}
 
+      {interdit ? (
+        <p role="status" className="px-5 py-5 text-sm text-center leading-relaxed" style={{ color: C.textDim }}>{TEXTE_INTERDIT}</p>
+      ) : (
       <div className="px-3 py-3 flex gap-2 items-center" style={{ borderTop: `1px solid ${C.border}` }}>
         <input type="text" value={draft} onChange={(e) => setDraft(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter') send(); }}
@@ -4221,6 +4230,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
           {sending ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} strokeWidth={2.4} />}
         </button>
       </div>
+      )}
     </div>
   );
 }
@@ -4437,7 +4447,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
     (async () => {
       const { data, error } = await supabase
         .from('profiles')
-        .select('id, full_name, is_recruiter, organization, sport, avatar_url')
+        .select('id, full_name, is_recruiter, organization, structure, sport, avatar_url')
         .neq('id', currentUserId)
         .order('full_name');
       if (cancel) return;
@@ -5163,6 +5173,12 @@ function CertificationSection({ userProfile }) {
             Ton compte est <strong style={{ color: C.textDim }}>certifié</strong>. Un badge officiel apparaît sur ton profil.
           </div>
         </div>
+      ) : !['club', 'federation'].includes(userProfile.structure) ? (
+        <p className="px-4 pb-4 text-[13px] leading-relaxed" style={{ color: C.textDim }}>
+          {userProfile.structure === 'agence'
+            ? "Le badge vérifié est réservé aux clubs et aux fédérations pour l'instant."
+            : "Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier »."}
+        </p>
       ) : hasPending ? (
         <div className="px-4 pb-4">
           <div className="flex items-center gap-2 mb-1">
@@ -5619,7 +5635,7 @@ function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModerat
       <div className="px-4 py-4 space-y-5 pb-32">
         {/* Modération — admin uniquement */}
         {userProfile?.is_admin && <BoutonModeration onClick={onOpenModeration} />}
-        {userProfile?.is_recruiter && <BoutonMesJoueurs onClick={onOpenMesJoueurs} />}
+        {userProfile?.is_recruiter && userProfile.structure !== 'agence' && <BoutonMesJoueurs onClick={onOpenMesJoueurs} />}
 
         {/* Compte */}
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
@@ -6392,7 +6408,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
                            onClose, onContact, onAddToShortlist, onRemoveFromShortlist, onPlayVideo,
                            onReport, onLoadSignedPosts, onSelectProfile, onLoadSignedCount,
                            onShowSignedAthletes, onDeleteVideo, onPropose, proposalStatus,
-                           onBlock, onUnblock }) {
+                           onBlock, onUnblock, maStructure }) {
   const [videos, setVideos] = useState([]);
   // Rangé avec l'id du profil concerné : au changement de profil, l'ancienne
   // valeur ne vaut plus rien, sans qu'un effet ait à la remettre à zéro.
@@ -6407,6 +6423,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   const [partageOuvert, setPartageOuvert] = useState(false);
   // Copie live du profil visité — patchée en temps réel via Realtime
   const [liveProfile, setLiveProfile] = useState(profileProp);
+  const interdit = useContactInterdit(maStructure, liveProfile);
   // Se resynchronise dès que le profil reçu change (y compris quand openProfile
   // remplace l'objet partiel par le profil COMPLET avec le même id → bannière, bio…).
   useEffect(() => {
@@ -6519,7 +6536,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
     signe: 'Signé',
   };
   const canShortlist = isViewerRecruiter && !profile.is_recruiter && !isOwn;
-  const canPropose = isViewerRecruiter && !profile.is_recruiter && !isObserverRole(profile) && !isOwn;
+  const canPropose = interdit === false && isViewerRecruiter && !profile.is_recruiter && !isObserverRole(profile) && !isOwn;
 
   return (
     <div className="fixed inset-0 z-[90] overflow-y-auto slide-in-right"
@@ -6654,7 +6671,10 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
       </div>
 
       {/* L'action de l'écran : entrer en contact */}
-      {!isOwn && !bloque && (
+      {!isOwn && !bloque && interdit && (
+        <p className="px-5 mt-6 text-sm leading-relaxed" style={{ color: C.textDim }}>{TEXTE_INTERDIT}</p>
+      )}
+      {!isOwn && !bloque && interdit === false && (
         <div className="px-5 mt-6 flex gap-2.5">
           <button onClick={onContact} className="gold-tap flex-1 h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
             style={{ backgroundColor: C.text, color: C.bg }}>
@@ -7129,6 +7149,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   const posteHeriteNonRattache = (!posteRattache && userProfile?.position) ? userProfile.position : null;
   const [club, setClub] = useState(userProfile?.club || '');
   const [organization, setOrganization] = useState(userProfile?.organization || '');
+  const [maStructure, setMaStructure] = useState(userProfile?.structure || null);
   const [bio, setBio] = useState(userProfile?.bio || '');
   const [country, setCountry] = useState(userProfile?.country || '');
   const [region, setRegion] = useState(userProfile?.region || '');
@@ -7228,6 +7249,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
       ...((posteTouche && !positionId) ? { position: null } : {}),
       club: isRecruiter ? null : (club.trim() || null),
       organization: isRecruiter ? (organization.trim() || null) : null,
+      ...(isRecruiter ? { structure: maStructure } : {}),
       bio: bio.trim() || null,
       // Même principe que l'âge : la localisation saisie va dans les
       // colonnes sources, et la base publie une version masquée quand
@@ -7452,12 +7474,17 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {/* Genre et nationalité : définis à l'inscription, non modifiables ici */}
 
               <div>
+                <div className="text-xs font-semibold mb-2" style={{ color: C.textDim }}>Tu recrutes pour</div>
+                <ChoixStructure valeur={maStructure} onChange={setMaStructure} actuelle={userProfile?.structure} />
+              </div>
+
+              <div>
                 <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Organisation</label>
                 <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
-                  placeholder="Ex : Paris Saint-Germain" maxLength={80}
+                  placeholder={infosStructure(maStructure)?.exemple || 'Ex : Paris Saint-Germain'} maxLength={80}
                   className="w-full px-4 py-3 rounded-xl text-sm outline-none"
                   style={{ backgroundColor: C.surface, color: C.text }} />
-                {userProfile?.verified && organization.trim() !== (userProfile.organization || '') && (
+                {userProfile?.verified && (organization.trim() !== (userProfile.organization || '') || maStructure !== userProfile.structure) && (
                   <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: C.red }}>
                     Ton badge vérifié vaut pour {userProfile.organization}. En changeant d'organisation, tu le perds et les codes de ton club s'arrêtent.
                   </p>
@@ -7922,7 +7949,7 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
       </div>
 
       <LigneIdentite parts={athlete ? [sansClub ? 'Sans club' : profile.club, lieu]
-        : recruteur ? ['Recruteur', profile.organization, lieu] : [lieu]} />
+        : recruteur ? [fonction(profile), profile.organization, lieu] : [lieu]} />
 
       {faits.length > 0 && (
         <dl className="mt-6 flex gap-7">
@@ -9068,7 +9095,7 @@ export default function App() {
 
     const { data: profs, error: pErr } = await supabase
       .from('profiles')
-      .select('id, full_name, is_recruiter, role, organization, sport, avatar_url, level, verified')
+      .select('id, full_name, is_recruiter, role, organization, structure, sport, avatar_url, level, verified')
       .in('id', otherIds);
     if (pErr) { console.error('Erreur chargement profils messages:', pErr); return; }
 
@@ -9144,7 +9171,7 @@ export default function App() {
     const profMap = new Map();
     if (otherIds.length) {
       const { data: profs } = await supabase.from('profiles')
-        .select('id, full_name, avatar_url, sport, level, organization, is_recruiter, role, verified, city, position, age, hide_location')
+        .select('id, full_name, avatar_url, sport, level, organization, structure, is_recruiter, role, verified, city, position, age, hide_location')
         .in('id', otherIds);
       for (const p of profs || []) profMap.set(p.id, p);
     }
@@ -9199,7 +9226,7 @@ export default function App() {
     const profMap = new Map();
     if (otherIds.length) {
       const { data: profs } = await supabase.from('profiles')
-        .select('id, full_name, avatar_url, sport, level, organization, is_recruiter, role, verified, city, position, age, hide_location')
+        .select('id, full_name, avatar_url, sport, level, organization, structure, is_recruiter, role, verified, city, position, age, hide_location')
         .in('id', otherIds);
       for (const p of profs || []) profMap.set(p.id, p);
     }
@@ -9275,7 +9302,7 @@ export default function App() {
     const profMap = new Map();
     if (otherIds.length) {
       const { data: profs } = await supabase.from('profiles')
-        .select('id, full_name, avatar_url, sport, level, organization, is_recruiter, role, verified, city, position')
+        .select('id, full_name, avatar_url, sport, level, organization, structure, is_recruiter, role, verified, city, position')
         .in('id', otherIds);
       for (const p of profs || []) profMap.set(p.id, p);
     }
@@ -10184,6 +10211,7 @@ export default function App() {
             onDeleteMessage={deleteMessage}
             onReport={openReport}
             viewerIsRecruiter={!!userProfile?.is_recruiter}
+            maStructure={userProfile?.structure}
             onProposeTrial={(athlete) => setTrialTarget(athlete)}
             applications={applications}
             proposals={proposals}
@@ -10208,6 +10236,7 @@ export default function App() {
           profile={selectedProfile}
           currentUserId={userProfile?.id}
           isViewerRecruiter={!!userProfile?.is_recruiter}
+          maStructure={userProfile?.structure}
           shortlistStatus={dbShortlist.get(selectedProfile.id)?.status}
           isFollowing={myFollowing.has(selectedProfile.id)}
           onFollow={followUser}
