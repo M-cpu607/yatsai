@@ -8,11 +8,11 @@ import { C } from './theme'
 // d'où la découpe intérieure décalée vers le haut.
 const CONTOUR = 'M50 2.5a46 15.5 0 1 0 0 31a46 15.5 0 1 0 0-31Z M50 5.2a40.5 10.8 0 1 1 0 21.6a40.5 10.8 0 1 1 0-21.6Z'
 
-export function Halo({ size = 48, vivant = false, className = '', style }) {
+export function Halo({ size = 48, vivant = false, className = '', style, ...reste }) {
   const id = useId().replace(/:/g, '')
   return (
     <svg width={size} height={size * 0.36} viewBox="0 0 100 36" aria-hidden="true"
-      className={className} style={{ display: 'block', overflow: 'visible', ...style }}>
+      className={className} style={{ display: 'block', overflow: 'visible', ...style }} {...reste}>
       <defs>
         <linearGradient id={`h${id}`} x1="0" y1="0" x2="1" y2="0.35">
           <stop offset="0" stopColor={C.goldDeep} />
@@ -35,12 +35,13 @@ export function Halo({ size = 48, vivant = false, className = '', style }) {
 // Yatsai, avec le halo à la place du point du « i ».
 export function Logo({ size = 26, vivant = false, className = '' }) {
   return (
-    <span role="img" aria-label="Yatsai" className={`etendu inline-flex select-none ${className}`}
+    <span role="img" aria-label="Yatsai" data-mot className={`etendu inline-flex select-none ${className}`}
       style={{ fontSize: size, fontWeight: 800, lineHeight: 1, letterSpacing: '-0.035em', color: C.text }}>
-      <span aria-hidden="true">Yatsa</span>
+      {/* Une lettre par élément : l'ouverture les fait monter une à une. */}
+      {[...'Yatsa'].map((l, i) => <span key={i} aria-hidden="true" data-lettre className="inline-block">{l}</span>)}
       <span aria-hidden="true" className="relative" style={{ marginLeft: '0.02em' }}>
-        {'\u0131'}
-        <Halo size={size * 0.6} vivant={vivant}
+        <span data-lettre className="inline-block">{'\u0131'}</span>
+        <Halo size={size * 0.6} vivant={vivant} data-halo=""
           style={{ position: 'absolute', left: '50%', top: '-0.02em', transform: 'translateX(-50%) rotate(-8deg)' }} />
       </span>
     </span>

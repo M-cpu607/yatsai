@@ -52,8 +52,7 @@ await page.screenshot({ path: `${SHOT}/1-accueil.png` });
 {
   // Le halo de l'intro doit être posé sur la vidéo, et bouger avec elle.
   const position = () => page.evaluate(() => {
-    const v = document.querySelector('video');
-    const h = v?.parentElement?.querySelector('svg')?.getBoundingClientRect();
+    const h = document.querySelector('[data-halo-joueur] svg')?.getBoundingClientRect();
     return h ? [Math.round(h.x), Math.round(h.y)] : null;
   });
   const p1 = await position(); await page.waitForTimeout(900); const p2 = await position();

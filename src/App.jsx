@@ -22,6 +22,7 @@ import { suivre, couleurs } from './suivi';
 import { C } from './theme';
 import { Halo, Logo } from './Halo';
 import Accueil from './Accueil';
+import { Lancement } from './Ouverture';
 import { comprendreRecherche } from './comprendreRecherche';
 import { exigePreuve, niveauVisible, centreFormationVisible, niveauxAPartirDe, libelleAPartirDe,
   lireCriteres, ecrireCriteres, libellesCriteres } from './niveaux';
@@ -8688,11 +8689,10 @@ export default function App() {
   const [recuperationMdp, setRecuperationMdp] = useState(
     () => typeof window !== 'undefined' && /(^|[#&?])type=recovery(&|$)/.test(window.location.hash + window.location.search)
   );
-  // Écran de lancement Yatsai : durée minimale ~3 s (même si la session
-  // se charge plus vite), pour une intro de marque propre.
+  // Écran de lancement : au moins le temps de son animation (Ouverture.jsx).
   const [splashMinElapsed, setSplashMinElapsed] = useState(false);
   useEffect(() => {
-    const t = setTimeout(() => setSplashMinElapsed(true), 1600);
+    const t = setTimeout(() => setSplashMinElapsed(true), 1350);
     return () => clearTimeout(t);
   }, []);
   const [landingDone, setLandingDone] = useState(false);
@@ -10117,14 +10117,10 @@ export default function App() {
       default: return null;
     }
   };
-// Écran de lancement Yatsai — affiché pendant le chargement de la session
-// ET au moins 3 secondes (intro de marque).
+  // Écran de lancement : pendant que la session se charge, et le temps que
+  // le halo se pose sur le logo.
   if (authLoading || !splashMinElapsed) {
-    return (
-      <div className="flex items-center justify-center" style={{ height: '100dvh', backgroundColor: C.bg }}>
-        <div className="fade-in"><Logo size={52} vivant /></div>
-      </div>
-    );
+    return <Lancement />;
   }
 
   // Arrivée par un lien de réinitialisation : cet écran passe avant tout

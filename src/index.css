@@ -25,6 +25,18 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: non
 
 textarea.recherche:focus-visible { box-shadow: none; }
 
+/* L'ouverture (Accueil.jsx) : le texte monte, les projecteurs s'allument. */
+@keyframes entree { from { opacity: 0; transform: translateY(18px); } }
+@keyframes allumage {
+  0%, 38% { opacity: 1; }
+  40%, 45% { opacity: .45; }
+  47%, 56% { opacity: .85; }
+  58%, 78% { opacity: .5; }
+  80%, 84% { opacity: .25; }
+  86%, 90% { opacity: .5; }
+  100% { opacity: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
