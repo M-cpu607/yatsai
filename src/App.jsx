@@ -30,6 +30,7 @@ import { ChampCodeClub, CarteClub } from './ChampCodeClub';
 import { monClub, prendreCodeInscription, quitterClub, utiliserCode } from './codeClub';
 import { MesJoueurs } from './MesJoueurs';
 import { Parametres } from './Parametres';
+import { effacerFichiers, envoyerVideo } from './stockageVideos';
 import { ChoixStructure } from './ChoixStructure';
 import { fonction, structure as infosStructure, useRefusContact } from './structures';
 import { FileDeVerification } from './FileDeVerification';
@@ -2221,45 +2222,6 @@ function PublishView({ userProfile, setTab }) {
     if (captureInputRef.current) captureInputRef.current.value = '';
   };
 
-  const uploadToStorage = async (fichier) => {
-    if (!fichier || !userProfile?.id) return null;
-    const stamp = Date.now();
-    const ext = (fichier.name.split('.').pop() || 'mp4').toLowerCase();
-    const safeExt = ['mp4', 'mov', 'webm', 'm4v', 'mkv'].includes(ext) ? ext : 'mp4';
-    const basePath = `${userProfile.id}/${stamp}`;
-    const videoPath = `${basePath}.${safeExt}`;
-    const thumbPath = `${basePath}.jpg`;
-
-    setUploadProgress(5);
-    // 1) Upload vidéo
-    const { error: upErr } = await supabase.storage
-      .from('videos')
-      .upload(videoPath, fichier, { cacheControl: '3600', upsert: false, contentType: fichier.type });
-    if (upErr) { setError('Upload vidéo : ' + upErr.message); return null; }
-    setUploadProgress(70);
-
-    // 2) Upload miniature si dispo
-    let thumbPublicUrl = null;
-    if (thumbBlob) {
-      const { error: thErr } = await supabase.storage
-        .from('videos')
-        .upload(thumbPath, thumbBlob, { cacheControl: '3600', upsert: false, contentType: 'image/jpeg' });
-      if (!thErr) {
-        const { data: thPub } = supabase.storage.from('videos').getPublicUrl(thumbPath);
-        thumbPublicUrl = thPub?.publicUrl || null;
-      }
-    }
-    setUploadProgress(90);
-
-    const { data: vPub } = supabase.storage.from('videos').getPublicUrl(videoPath);
-    setUploadProgress(100);
-    return {
-      video_url: vPub?.publicUrl || null,
-      thumbnail_url: thumbPublicUrl,
-      chemins: thumbPublicUrl ? [videoPath, thumbPath] : [videoPath],
-    };
-  };
-
   const insertVideoRow = async (extra = {}) => {
     const row = {
       user_id: userProfile.id,
@@ -2309,8 +2271,11 @@ function PublishView({ userProfile, setTab }) {
       setLoading(false);
       return;
     }
-    const uploaded = await uploadToStorage(aEnvoyer);
-    if (!uploaded || !uploaded.video_url) { setLoading(false); return; }
+    const uploaded = await envoyerVideo({
+      fichier: aEnvoyer, miniature: thumbBlob, userId: userProfile.id,
+      onProgression: (p) => setUploadProgress(Math.round(p * 100)),
+    });
+    if (uploaded.erreur) { setError(uploaded.erreur); setUploadProgress(0); setLoading(false); return; }
     const extra = {
       video_url: uploaded.video_url,
       thumbnail_url: uploaded.thumbnail_url,
@@ -2322,7 +2287,7 @@ function PublishView({ userProfile, setTab }) {
     if (!ok) {
       // La base a refusé la vidéo : on ne laisse pas le fichier envoyé
       // occuper le stockage pour rien.
-      supabase.storage.from('videos').remove(uploaded.chemins).catch(() => {});
+      effacerFichiers(uploaded.video_url, uploaded.thumbnail_url);
       return;
     }
     rafraichirQuota();
@@ -5107,7 +5072,10 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
     setBusyId(id);
     const { error } = await supabase.from('videos').delete().eq('id', id);
     setBusyId(null);
-    if (!error) setVideos(prev => prev.filter(v => v.id !== id));
+    if (error) return;
+    const video = videos.find(v => v.id === id);
+    effacerFichiers(video?.video_url, video?.thumbnail_url);
+    setVideos(prev => prev.filter(v => v.id !== id));
   };
 
   return (
@@ -6957,7 +6925,9 @@ function TrackingEditorModal({ video, onClose, onSaved }) {
             <X size={19} style={{ color: C.text }} />
           </button>
         </div>
-        <PlayerTrackingEditor src={video.video_url} points={points} onChange={setPoints} />
+        {/* Adresse distincte : l'éditeur lit les pixels, et la copie que le fil a
+            gardée en mémoire ne porte pas l'autorisation nécessaire. */}
+        <PlayerTrackingEditor src={`${video.video_url}?edition`} points={points} onChange={setPoints} />
         {error && <p role="alert" className="mb-3 px-4 py-3 rounded-xl text-sm" style={{ backgroundColor: 'rgba(255,90,95,0.14)', color: '#FFB3B5' }}>{error}</p>}
         <button onClick={handleSave} disabled={saving} className="w-full h-14 mt-4 rounded-full text-base font-bold flex items-center justify-center gap-2"
           style={{ backgroundColor: C.text, color: C.bg, opacity: saving ? 0.6 : 1 }}>
@@ -8562,7 +8532,7 @@ export default function App() {
 
   const deleteVideo = async (videoId) => {
     if (!userProfile?.id) return { error: 'Non connecté' };
-    // 1) Récupère les URLs Storage avant suppression pour pouvoir nettoyer le bucket
+    // Les adresses des fichiers, avant que la ligne disparaisse.
     const { data: vRow } = await supabase.from('videos')
       .select('video_url, thumbnail_url, user_id')
       .eq('id', videoId).maybeSingle();
@@ -8570,25 +8540,7 @@ export default function App() {
     const { error } = await supabase.from('videos').delete().eq('id', videoId);
     if (error) { console.error('Erreur deleteVideo:', error); return { error: error.message }; }
 
-    // 2) Si la vidéo était uploadée, on supprime aussi les fichiers du bucket "videos"
-    if (vRow?.video_url || vRow?.thumbnail_url) {
-      const pathsToRemove = [];
-      const extractPath = (url) => {
-        try {
-          // public URL = .../storage/v1/object/public/videos/<path>
-          const m = url?.match(/\/storage\/v1\/object\/public\/videos\/(.+)$/);
-          return m ? decodeURIComponent(m[1]) : null;
-        } catch { return null; }
-      };
-      const vp = extractPath(vRow.video_url);
-      const tp = extractPath(vRow.thumbnail_url);
-      if (vp) pathsToRemove.push(vp);
-      if (tp) pathsToRemove.push(tp);
-      if (pathsToRemove.length > 0) {
-        const { error: rmErr } = await supabase.storage.from('videos').remove(pathsToRemove);
-        if (rmErr) console.warn('Nettoyage Storage videos:', rmErr.message);
-      }
-    }
+    effacerFichiers(vRow?.video_url, vRow?.thumbnail_url);
 
     // Optimistic local removal
     setVideos(prev => prev.filter(v => v.id !== videoId));

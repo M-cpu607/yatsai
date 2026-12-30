@@ -481,6 +481,7 @@ export function creerFauxSupabase(options = {}) {
       return uneOuListe(visees);
     }
     if (u.pathname.startsWith('/rest/v1/')) return envoyer(200, []);
+    if (u.pathname === '/functions/v1/stockage-videos') return envoyer(200, { actif: false });
 
     return envoyer(404, { message: 'non gere par le mock' });
   }
