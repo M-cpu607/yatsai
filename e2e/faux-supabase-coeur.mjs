@@ -414,7 +414,7 @@ export function creerFauxSupabase(options = {}) {
         Math.sin((la - profil.ville_lat) * rad / 2) ** 2 + Math.cos(la * rad) * Math.cos(profil.ville_lat * rad) * Math.sin((lo - profil.ville_lon) * rad / 2) ** 2))));
       return envoyer(200, recruteurs.filter((r) => r.structure !== 'agence' || profil.age >= 18).map((r) => {
         const d = tables.applications.find((a) => a.recruiter_id === r.id);
-        return { ...r, distance_km: km(r.ville), me_cherche: true, dossier_id: d?.id ?? null, dossier_statut: d?.status ?? null, dossier_lu: !!d?.viewed_at, peut_renvoyer: false };
+        return { ...r, ville_lat: r.ville[0], ville_lon: r.ville[1], distance_km: km(r.ville), me_cherche: true, dossier_id: d?.id ?? null, dossier_statut: d?.status ?? null, dossier_lu: !!d?.viewed_at, peut_renvoyer: false };
       }).sort((a, b) => a.distance_km - b.distance_km));
     }
     if (u.pathname === '/rest/v1/rpc/envoyer_dossier') {

@@ -3,7 +3,7 @@ import { Loader2 } from 'lucide-react'
 import { supabase } from './supabase'
 import { C } from './theme'
 import { Avatar } from './Avatar'
-import { Halo } from './Halo'
+import { CarteRecruteurs } from './CarteRecruteurs'
 import { ChampVille } from './ChampVille'
 import { enColonnes } from './villes'
 import { SPORTS } from './sports'
@@ -14,40 +14,6 @@ import { Entete, Nom } from './Entete'
 
 const RAYONS = [{ km: 25, nom: '25 km' }, { km: 50, nom: '50 km' }, { km: 100, nom: '100 km' }, { km: null, nom: 'Partout' }]
 const pastille = (active) => ({ backgroundColor: active ? C.text : C.surface, color: active ? C.bg : C.text })
-
-// Moi au centre, les recruteurs autour. La distance est juste, la direction
-// non : on ne connaît que des villes, et on ne prétend pas le contraire.
-function Radar({ moi, liste, rayon, onChoisir }) {
-  const portee = rayon ?? Math.max(50, ...liste.map((r) => r.distance_km ?? 0))
-  const visibles = liste.filter((r) => r.distance_km != null).slice(0, 10)
-  // Racine carrée : sinon, tous les proches se superposent au centre.
-  const place = (km) => 21 + 25 * Math.sqrt(Math.min(1, km / portee))
-  const anneaux = [portee / 4, portee]
-  return (
-    <div className="relative mx-auto mt-5" style={{ width: 'min(100%, 340px)', aspectRatio: '1' }}>
-      <div className="absolute inset-0 rounded-full radar-balayage" aria-hidden="true" />
-      {anneaux.map((km) => (
-        <div key={km} aria-hidden="true" className="absolute rounded-full" style={{ inset: `${50 - place(km)}%`, border: `1px solid ${C.ring}` }}>
-          <span className="absolute left-1/2 -translate-x-1/2 -top-2.5 px-2 text-[13px] whitespace-nowrap" style={{ color: C.textDim, backgroundColor: C.bg }}>{Math.round(km)} km</span>
-        </div>
-      ))}
-      <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-        <Halo size={64} vivant style={{ position: 'absolute', left: '50%', top: -20, transform: 'translateX(-50%)' }} />
-        <Avatar profile={moi} size={52} />
-      </div>
-      {visibles.map((r, i) => {
-        const angle = (i * 137.5 + 35) * Math.PI / 180, d = place(r.distance_km)
-        return (
-          <button key={r.id} type="button" onClick={() => onChoisir(r)} aria-label={`${r.full_name}, ${distanceLisible(r.distance_km)}`}
-            className="absolute -translate-x-1/2 -translate-y-1/2 rounded-full fade-in"
-            style={{ left: `${50 + d * Math.cos(angle)}%`, top: `${50 + d * Math.sin(angle)}%`, boxShadow: `0 0 0 3px ${C.bg}` }}>
-            <Avatar profile={r} size={44} />
-          </button>
-        )
-      })}
-    </div>
-  )
-}
 
 const majuscule = (t) => t.charAt(0).toUpperCase() + t.slice(1)
 const ceQuIlCherche = (r) => [
@@ -90,6 +56,7 @@ export function RecruteursAutour({ moi, dossier, onMonDossier, onEnregistrerDoss
   const [version, setVersion] = useState(0)
   const [rayonChoisi, setRayon] = useState(undefined)
   const [cible, setCible] = useState(null)
+  const [groupe, setGroupe] = useState(null) // plusieurs recruteurs dans la même ville
   const [changer, setChanger] = useState(false)
   const [ville, setVille] = useState({ city: moi.city_private || '', region: moi.region_private || '', country: moi.country_private || '', lat: moi.ville_lat, lon: moi.ville_lon })
   const [occupe, setOccupe] = useState(false)
@@ -110,7 +77,9 @@ export function RecruteursAutour({ moi, dossier, onMonDossier, onEnregistrerDoss
     const pres = Math.min(Infinity, ...(liste || []).map((r) => r.distance_km ?? Infinity))
     return pres <= 50 ? 50 : pres <= 100 ? 100 : null
   }, [rayonChoisi, liste])
-  const visibles = (liste || []).filter((r) => rayon === null || (r.distance_km != null && r.distance_km <= rayon))
+  // Mémorisée : une nouvelle liste recadre la carte.
+  const visibles = useMemo(() => (liste || []).filter((r) => rayon === null || (r.distance_km != null && r.distance_km <= rayon)), [liste, rayon])
+  const affiches = groupe ? visibles.filter((r) => groupe.some((g) => g.id === r.id)) : visibles
   const sansVille = (liste || []).filter((r) => r.distance_km == null).length
   const sport = SPORTS.find((x) => x.id === moi.sport)?.label
 
@@ -150,13 +119,13 @@ export function RecruteursAutour({ moi, dossier, onMonDossier, onEnregistrerDoss
           </p>
           <div className="mt-1 grid grid-cols-4 gap-2">
             {RAYONS.map((x) => (
-              <button key={x.nom} type="button" aria-pressed={rayon === x.km} onClick={() => setRayon(x.km)}
+              <button key={x.nom} type="button" aria-pressed={rayon === x.km} onClick={() => { setRayon(x.km); setGroupe(null) }}
                 className="h-11 rounded-full text-sm font-semibold" style={pastille(rayon === x.km)}>{x.nom}</button>
             ))}
           </div>
           {liste === null ? <Loader2 size={22} className="animate-spin mx-auto mt-24" style={{ color: C.textDim }} /> : (<>
             <CarteMonDossier dossier={dossier} onClick={onMonDossier} className="mt-4" />
-            <Radar moi={moi} liste={visibles} rayon={rayon} onChoisir={onProfil} />
+            <CarteRecruteurs moi={moi} liste={visibles} rayon={rayon} onChoisir={onProfil} onGroupe={setGroupe} />
             {erreur ? <p role="alert" className="mt-8 text-center text-[15px]" style={{ color: C.text }}>La liste n'a pas pu être chargée. Vérifie ta connexion et reviens sur cet écran.</p>
               : visibles.length === 0 ? (
                 <p className="mt-8 text-center text-[15px] leading-relaxed" style={{ color: C.textDim }}>
@@ -165,11 +134,14 @@ export function RecruteursAutour({ moi, dossier, onMonDossier, onEnregistrerDoss
                     : `Personne à moins de ${rayon} km. Agrandis le cercle, ou choisis « Partout ».`}
                 </p>
               ) : (<>
-                <h2 className="mt-7 text-[15px] font-semibold" style={{ color: C.text, fontStretch: '100%', letterSpacing: 0 }}>
-                  {visibles.length} recruteur{s}{rayon === null ? '' : ` à moins de ${rayon} km`}
-                </h2>
+                <div className="mt-4 min-h-11 flex items-center justify-between gap-3">
+                  <h2 className="text-[15px] font-semibold" style={{ color: C.text, fontStretch: '100%', letterSpacing: 0 }}>
+                    {groupe ? `${affiches.length} recruteurs à ${affiches[0]?.city}` : `${visibles.length} recruteur${s}${rayon === null ? '' : ` à moins de ${rayon} km`}`}
+                  </h2>
+                  {groupe && <button type="button" onClick={() => setGroupe(null)} className="h-11 px-1 text-[15px] font-semibold flex-shrink-0" style={{ color: C.text }}>Tout voir</button>}
+                </div>
                 <ul className="mt-1">
-                  {visibles.map((r) => <Ligne key={r.id} r={r} onProfil={onProfil} onEnvoyer={setCible} onDossier={onDossier} />)}
+                  {affiches.map((r) => <Ligne key={r.id} r={r} onProfil={onProfil} onEnvoyer={setCible} onDossier={onDossier} />)}
                 </ul>
               </>)}
             {rayon !== null && sansVille > 0 && (

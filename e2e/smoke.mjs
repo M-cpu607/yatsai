@@ -124,8 +124,11 @@ await bouton('Recruteurs autour de toi', 1200, false);
 {
   const ecran = page.getByRole('dialog', { name: 'Recruteurs autour de toi' });
   const t = await ecran.innerText();
-  ok('Autour de toi : du plus proche au plus loin', t.indexOf('Talence') > 0 && t.indexOf('Talence') < t.indexOf('Mérignac') && !t.includes('Nantes'));
+  ok('Autour de toi : du plus proche au plus loin', t.indexOf('Paul Etcheverry') > 0 && t.indexOf('Paul Etcheverry') < t.indexOf('Samira Kaci') && !t.includes('Marc Duval'));
   ok('Autour de toi : pas d\'agence pour un joueur de 17 ans', !t.includes('Lemaire'));
+  await bouton('Partout', 900);
+  ok('Carte : les recruteurs sont posés dessus', await ecran.getByRole('group', { name: 'Carte des recruteurs' }).getByRole('button', { name: /\d recruteurs autour de/ }).count() > 0);
+  await bouton('50 km', 600);
   await bouton(/^Crée ton dossier/, 900);
   await page.locator('#mot').fill('Je cherche un club pour la saison prochaine.');
   await bouton('Enregistrer mon dossier', 900);

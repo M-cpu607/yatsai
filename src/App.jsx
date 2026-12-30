@@ -79,10 +79,6 @@ const FontStyles = () => (
     /* Le halo flotte au-dessus du joueur : un souffle, pas un rebond. */
     @keyframes haloFlotte { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-3px) rotate(-3deg); } }
     .halo-flotte { animation: haloFlotte 2.6s ease-in-out infinite; }
-    /* Le tour de l'horizon, sur « Recruteurs autour de toi ». */
-    @keyframes balayage { to { transform: rotate(360deg); } }
-    .radar-balayage { background: conic-gradient(from 0deg, rgba(255,219,122,0.16), rgba(255,219,122,0) 26%); animation: balayage 6s linear infinite; }
-    @media (prefers-reduced-motion: reduce) { .radar-balayage { animation: none; background: none; } }
     @keyframes monte { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
     .monte { animation: monte 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
     input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; }
