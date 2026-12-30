@@ -25,6 +25,7 @@ import { SPORTS, posteLisible } from './sports';
 import { ChampVille } from './ChampVille';
 import { chargerVilles, enChamps, enColonnes, reconnaitreVille } from './villes';
 import { RecruteursAutour } from './RecruteursAutour';
+import { CarteMonDossier, EcranDossier } from './MonDossier';
 import { DossierOuvert } from './DossierOuvert';
 import { etatDossier } from './dossier';
 import Accueil from './Accueil';
@@ -6387,7 +6388,7 @@ function EditableAvatar({ userProfile, onUpdateProfile, size = 88 }) {
 }
 
 function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowList, onLoadFollowCounts,
-                       onDeleteVideo, onOpenSettings, onShareProfile, onUpdateProfile }) {
+                       onDeleteVideo, onOpenSettings, onShareProfile, onUpdateProfile, dossier, onMonDossier }) {
   const [counts, setCounts] = useState({ followers: 0, following: 0 });
   const [myVideos, setMyVideos] = useState([]);
   const [playingVideo, setPlayingVideo] = useState(null);
@@ -6488,6 +6489,8 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
           <ChevronRight size={20} className="flex-shrink-0" style={{ color: C.textDim }} />
         </button>
       )}
+
+      <div className="px-5"><CarteMonDossier dossier={dossier} onClick={onMonDossier} className="mt-3" /></div>
 
       <div className="px-5">
         <CompteursProfil items={[
@@ -8208,6 +8211,25 @@ export default function App() {
   const openSignRequest = (athlete) => setSignRequestAthlete(athlete);
 
   const [autourOuvert, setAutourOuvert] = useState(false);
+  // Mon dossier : undefined tant qu'on ne sait pas, null s'il reste à créer.
+  const [monDossier, setMonDossier] = useState(undefined);
+  const [monDossierOuvert, setMonDossierOuvert] = useState(false);
+  const joueurId = userProfile && isAthleteRole(userProfile) ? userProfile.id : null;
+  useEffect(() => {
+    setMonDossier(undefined);
+    if (!joueurId) return;
+    let annule = false;
+    supabase.from('dossiers').select('message, video_ids').eq('athlete_id', joueurId).maybeSingle()
+      .then(({ data, error }) => { if (!annule && !error) setMonDossier(data); });
+    return () => { annule = true; };
+  }, [joueurId]);
+  const enregistrerDossier = async (champs) => {
+    const { error } = await supabase.from('dossiers')
+      .upsert({ athlete_id: joueurId, ...champs, updated_at: new Date().toISOString() }, { onConflict: 'athlete_id' });
+    if (error) { console.error('Dossier :', error); return false; }
+    setMonDossier(champs);
+    return true;
+  };
   const [dossierOuvert, setDossierOuvert] = useState(null); // id
   const allerEcrire = async (p) => {
     const complet = p.full_name ? p : applications.find(a => a.otherProfile?.id === p.id)?.otherProfile;
@@ -8375,7 +8397,7 @@ export default function App() {
       case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
       case 'publish':   return <PublishView userProfile={userProfile} setTab={setTab} />;
       case 'messages': return <MessagesView {...messagesProps} />;
-      case 'profile':   return <ProfileView userProfile={userProfile} userEmail={session?.user?.email}
+      case 'profile':   return <ProfileView dossier={monDossier} onMonDossier={() => setMonDossierOuvert(true)} userProfile={userProfile} userEmail={session?.user?.email}
                                 onLogout={handleLogout} onEdit={(champ) => setProfileEditorOpen(champ === 'niveau' ? 'niveau' : true)}
                                 onShowFollowList={showFollowList} onLoadFollowCounts={loadFollowCounts}
                                 onDeleteVideo={deleteVideo}
@@ -8464,9 +8486,15 @@ export default function App() {
       )}
 
       {autourOuvert && userProfile && (
-        <RecruteursAutour moi={userProfile} onClose={() => setAutourOuvert(false)} onProfil={openProfile}
+        <RecruteursAutour moi={userProfile} dossier={monDossier} onMonDossier={() => setMonDossierOuvert(true)} onEnregistrerDossier={enregistrerDossier}
+          onClose={() => setAutourOuvert(false)} onProfil={openProfile}
           onDossier={setDossierOuvert} onEnregistrerVille={updateProfile} onModifierProfil={() => setProfileEditorOpen(true)}
           onEnvoye={() => { loadApplications(userProfile); loadConversations(userProfile.id); }} />
+      )}
+      {monDossierOuvert && userProfile && (
+        <EcranDossier moi={userProfile} dossier={monDossier} onEnregistrer={enregistrerDossier}
+          onRetour={() => setMonDossierOuvert(false)} onModifierProfil={() => setProfileEditorOpen(true)}
+          onChoisirRecruteur={() => { setMonDossierOuvert(false); setAutourOuvert(true); }} />
       )}
       {dossierOuvert && (
         <DossierOuvert key={dossierOuvert} id={dossierOuvert} moiId={userProfile?.id} onProfil={openProfile} onEcrire={allerEcrire}

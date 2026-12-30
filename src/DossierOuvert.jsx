@@ -3,7 +3,7 @@ import { Loader2, Play } from 'lucide-react'
 import { supabase } from './supabase'
 import { C } from './theme'
 import { Avatar } from './Avatar'
-import { Entete, Nom } from './RecruteursAutour'
+import { Entete, Nom } from './Entete'
 import { posteLisible, SPORTS } from './sports'
 import { centreFormationVisible, niveauVisible } from './niveaux'
 import { REPONSES, etatDossier } from './dossier'
@@ -60,7 +60,7 @@ export function DossierOuvert({ id, moiId, onClose, onLire, onProfil, onEcrire, 
   const etat = etatDossier(d)
   return (
     <div className="fixed inset-0 z-[80] flex flex-col slide-in-right" role="dialog" aria-label="Dossier" style={{ backgroundColor: C.bg }}>
-      <Entete titre={recruteur ? 'Dossier reçu' : 'Mon dossier'} onRetour={onClose} />
+      <Entete titre={recruteur ? 'Dossier reçu' : 'Dossier envoyé'} onRetour={onClose} />
       <div className="flex-1 overflow-y-auto px-5 pb-8">
         {!recruteur && (
           <ol className="grid grid-cols-3 gap-2 pt-2 pb-6" aria-label="Où en est ton dossier">

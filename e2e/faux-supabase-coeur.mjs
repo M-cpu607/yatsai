@@ -274,7 +274,7 @@ export function creerFauxSupabase(options = {}) {
     applications: recruteurConnecte ? [
       { id: uuid(6101), athlete_id: athletes[8].id, recruiter_id: USER_ID, message: 'Bonjour, je suis avant-centre et je cherche un club pour la saison prochaine. Mon point fort : les appels en profondeur.', sport: 'foot', video_ids: [], status: 'sent', created_at: ilYa(40), viewed_at: null, decided_at: null, reponse: null },
       { id: uuid(6102), athlete_id: athletes[12].id, recruiter_id: USER_ID, message: 'Je suis disponible pendant les vacances de février.', sport: 'foot', video_ids: [], status: 'later', created_at: ilYa(9000), viewed_at: ilYa(8000), decided_at: ilYa(7900), reponse: 'Continue à travailler et renvoie-le-moi dans trois mois.' },
-    ] : [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
+    ] : [], dossiers: [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
   };
   const personnes = () => [profil, ...athletes, ...recruteurs];
   const FIN_SAISON = `${new Date().getFullYear() + (new Date().getMonth() >= 5 ? 1 : 0)}-06-30`;
@@ -515,6 +515,7 @@ export function creerFauxSupabase(options = {}) {
     if (tables[nomTable]) {
       const t = tables[nomTable];
       if (methode === 'POST') {
+        if (u.searchParams.has('on_conflict')) t.length = 0; // une ligne par personne
         const neuves = [JSON.parse(corps || '[]')].flat().map((l, i) => ({ id: uuid(8000 + t.length + i), created_at: new Date().toISOString(), read: false, ...(nomTable === 'certification_requests' ? { status: 'pending' } : {}), ...l }));
         t.push(...neuves); return uneOuListe(neuves);
       }

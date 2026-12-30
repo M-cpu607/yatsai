@@ -250,12 +250,12 @@ function MesDonnees({ profil, email }) {
     try {
       const lire = async (requete) => { const { data, error } = await requete; if (error) throw error; return data }
       const de = (table, colonne, colonnes = '*') => lire(supabase.from(table).select(colonnes).eq(colonne, profil.id))
-      const [profile, videos, messages_sent, applications_sent, following, my_shortlist] = await Promise.all([
+      const [profile, videos, messages_sent, applications_sent, following, my_shortlist, dossier] = await Promise.all([
         lire(supabase.rpc('get_my_profile')), de('videos', 'user_id'),
         de('messages', 'sender_id', 'id, receiver_id, content, created_at'), // les miens seulement
-        de('applications', 'athlete_id'), de('follows', 'follower_id'), de('shortlist', 'recruiter_id'),
+        de('applications', 'athlete_id'), de('follows', 'follower_id'), de('shortlist', 'recruiter_id'), de('dossiers', 'athlete_id'),
       ])
-      const contenu = JSON.stringify({ exported_at: new Date().toISOString(), user_id: profil.id, email, profile, videos, messages_sent, applications_sent, following, my_shortlist }, null, 2)
+      const contenu = JSON.stringify({ exported_at: new Date().toISOString(), user_id: profil.id, email, profile, videos, messages_sent, applications_sent, dossier, following, my_shortlist }, null, 2)
       const nom = `yatsai-mes-donnees-${new Date().toISOString().slice(0, 10)}`
       const json = new File([contenu], `${nom}.json`, { type: 'application/json' })
       const partageable = !navigator.canShare || navigator.canShare({ files: [json] })

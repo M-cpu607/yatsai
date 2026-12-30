@@ -25,7 +25,7 @@ export function etatDossier({ status, viewed_at, lu }) {
 // Ce qui manque au dossier, dans l'ordre où un recruteur le cherche.
 export function manques(profil, nbVideos) {
   return [
-    !nbVideos && 'une vidéo', !profil?.position_id && !profil?.position && 'ton poste',
+    !nbVideos && 'une vidéo', !profil?.sport && 'ton sport', !profil?.position_id && !profil?.position && 'ton poste',
     !libelleNiveau(profil?.level) && 'ton niveau', !profil?.city_private && 'ta ville', !profil?.bio && 'quelques mots sur toi',
   ].filter(Boolean)
 }
