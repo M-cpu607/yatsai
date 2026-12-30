@@ -1,15 +1,23 @@
+import { useState } from 'react'
 import { CheckCircle2 } from 'lucide-react'
 import { C } from './theme'
 import { STRUCTURES, structure } from './structures'
 
 // « Pour qui recrutes-tu ? » — à l'inscription et dans « Modifier ».
 // `actuelle` est la réponse déjà enregistrée : une agence ne la change plus.
-export function ChoixStructure({ valeur, onChange, actuelle, fond = C.surface }) {
+export function ChoixStructure({ valeur, onChange, actuelle }) {
+  const [replie, setReplie] = useState(!!actuelle)
   if (actuelle === 'agence') return (
     <p className="text-[15px] leading-relaxed" style={{ color: C.text }}>
       {structure('agence').nom}
       <span className="block text-[13px]" style={{ color: C.textDim }}>Ce choix ne se modifie plus.</span>
     </p>
+  )
+  if (replie) return (
+    <div className="px-4 py-3 rounded-xl flex items-center justify-between gap-3" style={{ backgroundColor: C.surface }}>
+      <span className="text-base" style={{ color: C.text }}>{structure(actuelle).nom}</span>
+      <button type="button" onClick={() => setReplie(false)} className="py-2 text-sm font-semibold" style={{ color: C.textDim }}>Changer</button>
+    </div>
   )
   return (
     <div>
@@ -19,7 +27,7 @@ export function ChoixStructure({ valeur, onChange, actuelle, fond = C.surface })
           return (
             <button key={s.id} type="button" role="radio" aria-checked={choisi} onClick={() => onChange(s.id)}
               className="w-full px-4 py-3 rounded-xl text-left flex items-center gap-3"
-              style={{ backgroundColor: choisi ? C.surface2 : fond }}>
+              style={{ backgroundColor: choisi ? C.surface2 : C.surface }}>
               <span className="flex-1 min-w-0">
                 <span className="block text-[15px] font-semibold" style={{ color: C.text }}>{s.nom}</span>
                 <span className="block text-[13px]" style={{ color: C.textDim }}>{s.detail}</span>

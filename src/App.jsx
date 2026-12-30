@@ -4,10 +4,9 @@ import {
   Heart, MessageCircle, Bookmark, Share2, Volume2, VolumeX,
   Plus, Search, User, BadgeCheck,
   ChevronDown, ChevronUp, RotateCcw, Camera, X, ArrowLeft,
-  Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2, ArrowDown,
-  Briefcase, Star, NotebookPen,
-  Mail, Edit3, Save, Loader2, Send, SlidersHorizontal,
-  Eye, Flag, MoreVertical, AlertTriangle,
+  Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2,   Briefcase, Star, NotebookPen,
+  Mail, Edit3, Loader2, Send, SlidersHorizontal,
+  Flag, MoreVertical, AlertTriangle,
   Mic, MicOff, Bell, Video, Users, Settings, Lock,
   Folder, FolderOpen, 
   Calendar,
@@ -15,7 +14,7 @@ import {
   // couleur et de taille selon l'appareil, et aucun n'est alignable avec
   // le texte. Ceux-ci sont monochromes et suivent la couleur du libellé.
   Trophy, Target, 
-  Hourglass, CircleX, Ban, Tag, Shield, ChevronRight,
+  Hourglass, CircleX, Ban, Tag, ChevronRight,
 } from 'lucide-react';
 import { supabase } from './supabase';
 import { suivre, couleurs } from './suivi';
@@ -29,10 +28,11 @@ import { exigePreuve, niveauVisible, centreFormationVisible, niveauxAPartirDe, l
 import { ChoixNiveau, ChoixNiveauRecherche, PreuveNiveau } from './ChoixNiveau';
 import { ChampCodeClub, CarteClub } from './ChampCodeClub';
 import { monClub, prendreCodeInscription, quitterClub, utiliserCode } from './codeClub';
-import { BoutonMesJoueurs, MesJoueurs } from './MesJoueurs';
+import { MesJoueurs } from './MesJoueurs';
+import { Parametres } from './Parametres';
 import { ChoixStructure } from './ChoixStructure';
-import { fonction, structure as infosStructure, TEXTE_INTERDIT, useContactInterdit } from './structures';
-import { FileDeVerification, chargerFile, nombreEnAttente } from './FileDeVerification';
+import { fonction, structure as infosStructure, useRefusContact } from './structures';
+import { FileDeVerification } from './FileDeVerification';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
 import { EcranConditions } from './EcranConditions';
@@ -160,8 +160,8 @@ const COLONNES_PROFIL_PUBLIC = [
   'verified', 'created_at', 'city', 'region', 'country', 'gender',
   'nationality', 'level', 'has_club', 'centre_formation', 'recruiting_gender', 'recruiting_levels',
   'recruiting_age_min', 'recruiting_age_max', 'is_private', 'hide_age',
-  'hide_location', 'messaging_pref', 'social_links', 'level_proof_status',
-  'role', 'season_start_month', 'followers_count', 'following_count',
+  'hide_location', 'messaging_pref', 'level_proof_status',
+  'role', 'followers_count', 'following_count',
   'videos_count',
 ].join(', ');
 
@@ -308,9 +308,6 @@ function PermissionsOnboarding({ onDone }) {
 // voir `src/referentiels.js`.
 
 
-
-
-
 // ─── MicButton (dictée vocale via Web Speech API) ────────────────
 // Capture la voix de l'utilisateur et appelle onTranscript avec le texte
 function MicButton({ onTranscript, lang = 'fr-FR', size = 38, title = 'Dictée vocale' }) {
@@ -449,25 +446,6 @@ function computeAge(birthdate) {
     (now.getMonth() === bd.getMonth() && now.getDate() >= bd.getDate());
   if (!hasHadBirthday) age -= 1;
   return age >= 0 ? age : null;
-}
-
-// Retourne la saison sportive courante au format "2025/2026"
-// (basée sur le mois de début configuré : 8 = août, 9 = septembre)
-function currentSeasonLabel(seasonStartMonth = 9) {
-  const now = new Date();
-  const m = now.getMonth() + 1;
-  const y = now.getFullYear();
-  const startYear = m >= seasonStartMonth ? y : y - 1;
-  return `${startYear}/${startYear + 1}`;
-}
-
-// True si on est dans la fenêtre où l'utilisateur devrait penser à
-// mettre à jour son club / saison / championnat (1er août → 15 septembre).
-function isSeasonReminderWindow() {
-  const now = new Date();
-  const m = now.getMonth() + 1;
-  const d = now.getDate();
-  return (m === 8) || (m === 9 && d <= 15);
 }
 
 // ─── Source vidéo ─────────────────────────────────────────────────
@@ -2529,21 +2507,12 @@ function PublishView({ userProfile, setTab }) {
 }
 
 // ═══ NOTIFICATIONS PANEL ════════════════════════════════════════════
-function NotificationsPanel({ notifications: allNotifs, onClose, onMarkAllRead, onDelete,
+function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
                                 onSelectProfile, currentUserId }) {
   useEffect(() => {
     // Auto-mark all as read when opened
     onMarkAllRead?.();
   }, []);
-
-  // Respecte les réglages de notifications (Paramètres). Un type désactivé
-  // n'est plus affiché ici → les toggles ont un effet réel.
-  const pref = (k) => { try { const v = localStorage.getItem('pref_' + k); return v === null ? true : v === '1'; } catch { return true; } };
-  const TYPE_PREF = { like: 'notif_likes', comment: 'notif_comments', message: 'notif_messages', follow: 'notif_follows' };
-  const notifications = (allNotifs || []).filter(n => {
-    const prefKey = TYPE_PREF[n.type];
-    return prefKey ? pref(prefKey) : true; // types sans réglage (ex : video_published) toujours affichés
-  });
 
   const ICONS = {
     comment: MessageCircle,
@@ -3151,8 +3120,9 @@ function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }
     (async () => {
       const sport = currentUser.sport;
       let q = supabase.from('profiles')
-        .select('id, full_name, organization, structure, sport, country, region, city, avatar_url, verified, is_recruiter, recruiting_gender, recruiting_levels, recruiting_age_min, recruiting_age_max')
-        .eq('is_recruiter', true);
+        .select('id, full_name, organization, structure, sport, country, region, city, avatar_url, verified, is_recruiter, recruiting_gender, recruiting_levels, recruiting_age_min, recruiting_age_max, messaging_pref')
+        .eq('is_recruiter', true)
+        .in('messaging_pref', ['all', 'followers']); // les autres refusent les inconnus
       if (sport) q = q.eq('sport', sport);
       const [recRes, applied] = await Promise.all([
         q.order('created_at', { ascending: false }),
@@ -3976,7 +3946,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages.length]);
 
-  const interdit = useContactInterdit(maStructure, otherProfile);
+  const refus = useRefusContact(maStructure, otherProfile);
 
   if (!otherProfile) return null;
 
@@ -4038,7 +4008,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
           </div>
         </button>
         {/* Recruteur ↔ athlète : proposer un essai (Phase 3) */}
-        {viewerIsRecruiter && onProposeTrial && interdit === false
+        {viewerIsRecruiter && onProposeTrial && refus === ''
           && (otherProfile.role ? otherProfile.role === 'athlete' : !otherProfile.is_recruiter) && (
           <button onClick={() => onProposeTrial(otherProfile)} aria-label="Proposer un essai"
             className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
@@ -4210,8 +4180,8 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
         </div>
       )}
 
-      {interdit ? (
-        <p role="status" className="px-5 py-5 text-sm text-center leading-relaxed" style={{ color: C.textDim }}>{TEXTE_INTERDIT}</p>
+      {refus ? (
+        <p role="status" className="px-5 py-5 text-sm text-center leading-relaxed" style={{ color: C.textDim }}>{refus}</p>
       ) : (
       <div className="px-3 py-3 flex gap-2 items-center" style={{ borderTop: `1px solid ${C.border}` }}>
         <input type="text" value={draft} onChange={(e) => setDraft(e.target.value)}
@@ -5084,7 +5054,7 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
           </div>
           <p className="text-[11px] leading-relaxed mb-2" style={{ color: C.textDim }}>
             Pense à <strong style={{ color: C.text }}>mettre à jour ton championnat</strong> dans
-            ta bio + dans les titres et descriptions de tes vidéos pour que les recruteurs te trouvent.
+            ton profil pour que les recruteurs te trouvent.
           </p>
           <div className="flex gap-2">
             <button onClick={onDismiss}
@@ -5105,154 +5075,6 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
   );
 }
 
-
-// ═══ PERMISSIONS ONBOARDING MODAL ═══════════════════════════════════
-// ═══ SETTINGS VIEW (modale plein écran) ═════════════════════════════
-// ─── Section CERTIFICATION (recruteurs) ──────────────────────────
-function CertificationSection({ userProfile }) {
-  const [request, setRequest] = useState(null); // { id, status, created_at } ou null
-  const [loading, setLoading] = useState(true);
-  const [open, setOpen] = useState(false);
-  const [motivation, setMotivation] = useState('');
-  const [submitting, setSubmitting] = useState(false);
-  const [feedback, setFeedback] = useState(null); // { type, text }
-
-  useEffect(() => {
-    if (!userProfile?.id) return;
-    let cancel = false;
-    (async () => {
-      const { data, error } = await supabase
-        .from('certification_requests')
-        .select('id, status, created_at, decided_at')
-        .eq('recruiter_id', userProfile.id)
-        .order('created_at', { ascending: false })
-        .limit(1).maybeSingle();
-      if (cancel) return;
-      if (error) console.error('Erreur cert:', error);
-      setRequest(data);
-      setLoading(false);
-    })();
-    return () => { cancel = true; };
-  }, [userProfile?.id]);
-
-  const submit = async () => {
-    setFeedback(null); setSubmitting(true);
-    const { data, error } = await supabase.from('certification_requests')
-      .insert({ recruiter_id: userProfile.id, motivation: motivation.trim() || null })
-      .select().single();
-    setSubmitting(false);
-    if (error) {
-      if (error.code === '23505') {
-        setFeedback({ type: 'err', text: 'Tu as déjà une demande en cours.' });
-      } else {
-        setFeedback({ type: 'err', text: error.message });
-      }
-      return;
-    }
-    setRequest(data);
-    setFeedback({ type: 'ok', text: 'Demande envoyée. Notre équipe va te recontacter sous 7 jours.' });
-    setOpen(false);
-    setMotivation('');
-  };
-
-  if (loading) return null;
-
-  const isVerified = !!userProfile.verified;
-  const hasPending = request && request.status === 'pending';
-
-  return (
-    <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-      <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.textDim }}>
-        Compte vérifié
-      </div>
-
-      {isVerified ? (
-        <div className="px-4 pb-4 flex items-center gap-2.5">
-          <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />
-          <div className="text-sm" style={{ color: C.text }}>
-            Ton compte est <strong style={{ color: C.textDim }}>certifié</strong>. Un badge officiel apparaît sur ton profil.
-          </div>
-        </div>
-      ) : !['club', 'federation'].includes(userProfile.structure) ? (
-        <p className="px-4 pb-4 text-[13px] leading-relaxed" style={{ color: C.textDim }}>
-          {userProfile.structure === 'agence'
-            ? "Le badge vérifié est réservé aux clubs et aux fédérations pour l'instant."
-            : "Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier »."}
-        </p>
-      ) : hasPending ? (
-        <div className="px-4 pb-4">
-          <div className="flex items-center gap-2 mb-1">
-            <Loader2 size={14} style={{ color: C.textDim }} />
-            <span className="text-sm font-semibold" style={{ color: C.text }}>Demande en cours d'examen</span>
-          </div>
-          <p className="text-[11px]" style={{ color: C.textDim }}>
-            Envoyée le {new Date(request.created_at).toLocaleDateString('fr-FR')}. Notre équipe te recontactera sous 7 jours.
-          </p>
-        </div>
-      ) : open ? (
-        <div className="px-4 pb-4 space-y-3">
-          <div className="rounded-lg p-2.5 flex items-start gap-2"
-            style={{ backgroundColor: C.surface }}>
-            <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
-            <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-              La certification confirme ton identité de recruteur officiel et rassure les athlètes. Notre équipe vérifie ton profil, ton organisation et tes références.
-            </p>
-          </div>
-          <textarea value={motivation} onChange={(e) => setMotivation(e.target.value)}
-            rows={4} maxLength={1000}
-            placeholder="Présente ton organisation, ton poste, et pourquoi tu demandes la certification (facultatif mais recommandé)…"
-            className="w-full px-3 py-2.5 rounded-lg text-sm outline-none resize-none"
-            style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-          {feedback && (
-            <div className="text-xs px-3 py-2 rounded-lg"
-              style={{
-                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
-                color: feedback.type === 'ok' ? C.green : C.red,
-              }}>
-              {feedback.text}
-            </div>
-          )}
-          <div className="flex gap-2">
-            <button onClick={() => { setOpen(false); setMotivation(''); setFeedback(null); }}
-              className="flex-1 py-2 rounded-lg text-xs font-semibold"
-              style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-              Annuler
-            </button>
-            <button onClick={submit} disabled={submitting}
-              className="flex-1 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-              style={{ backgroundColor: submitting ? 'rgba(255,255,255,0.35)' : C.text, color: C.bg }}>
-              {submitting && <Loader2 size={12} className="animate-spin" />}
-              Envoyer la demande
-            </button>
-          </div>
-        </div>
-      ) : (
-        <div className="px-4 pb-4">
-          <p className="text-[11px] mb-3" style={{ color: C.textDim }}>
-            {request && request.status === 'rejected'
-              ? 'Ta dernière demande a été refusée. Tu peux en refaire une.'
-              : 'Demande un badge officiel pour rassurer les athlètes sur ton identité.'}
-          </p>
-          <button onClick={() => setOpen(true)}
-            className="w-full py-2.5 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5"
-            style={{ backgroundColor: C.text, color: C.bg }}>
-            <BadgeCheck size={13} />
-            Demander la certification
-          </button>
-          {feedback && (
-            <div className="mt-2 text-xs px-3 py-2 rounded-lg"
-              style={{
-                backgroundColor: feedback.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
-                color: feedback.type === 'ok' ? C.green : C.red,
-              }}>
-              {feedback.text}
-            </div>
-          )}
-        </div>
-      )}
-    </div>
-  );
-}
 
 // ─── ÉCRAN DE MODÉRATION (admin) ───────────────────────────────────
 // Les comptes et les preuves à vérifier d'abord, puis les vidéos publiées
@@ -5384,20 +5206,16 @@ function ComptesBloques({ currentUserId, onUnblock }) {
   return (
     <div>
       <button type="button" onClick={ouvrir}
-        className="w-full flex items-center gap-3 px-4 py-3 text-left">
-        <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: C.surface2 }}>
-          <Ban size={16} style={{ color: C.text }} />
-        </div>
+        aria-expanded={ouvert} className="w-full min-h-[52px] flex items-center gap-3 px-4 py-3 text-left">
         <div className="flex-1 min-w-0">
-          <div className="text-sm font-semibold" style={{ color: C.text }}>Comptes bloqués</div>
+          <div className="text-[15px] font-semibold" style={{ color: C.text }}>Comptes bloqués</div>
           {liste && (
             <div className="text-[11px]" style={{ color: C.textDim }}>
               {liste.length === 0 ? 'Aucun' : `${liste.length} compte${liste.length > 1 ? 's' : ''}`}
             </div>
           )}
         </div>
-        {ouvert ? <ChevronUp size={16} style={{ color: C.textDim }} /> : <ChevronDown size={16} style={{ color: C.textDim }} />}
+        {ouvert ? <ChevronUp size={18} style={{ color: C.textDim }} /> : <ChevronDown size={18} style={{ color: C.textDim }} />}
       </button>
       {ouvert && (
         <div className="px-4 pb-3">
@@ -5422,402 +5240,6 @@ function ComptesBloques({ currentUserId, onUnblock }) {
           ))}
         </div>
       )}
-    </div>
-  );
-}
-
-// Le nombre de dossiers en attente se voit dès les réglages : une demande est
-// déjà restée sans réponse parce que rien ne la signalait.
-function BoutonModeration({ onClick }) {
-  const [n, setN] = useState(0);
-  useEffect(() => {
-    let annule = false;
-    chargerFile().then(f => { if (!annule) setN(nombreEnAttente(f)); }).catch(() => { /* le détail s'affiche dans l'écran */ });
-    return () => { annule = true; };
-  }, []);
-  return (
-    <button onClick={onClick} className="w-full rounded-2xl px-4 py-3.5 flex items-center gap-3 text-left" style={{ backgroundColor: C.surface }}>
-      <Shield size={19} strokeWidth={2} style={{ color: C.textDim }} />
-      <span className="flex-1 min-w-0">
-        <span className="block text-[15px] font-bold" style={{ color: C.text }}>Modération</span>
-        <span className="block text-[13px]" style={{ color: C.textDim }}>Comptes, preuves de niveau, vidéos</span>
-      </span>
-      {n > 0 && <span className="text-sm font-bold" style={{ color: C.gold }}>{n} en attente</span>}
-      <ChevronRight size={18} style={{ color: C.textDim }} />
-    </button>
-  );
-}
-
-function SettingsView({ userProfile, userEmail, onClose, onLogout, onOpenModeration, onOpenMesJoueurs, onUnblock }) {
-  // Sections togglables
-  const [section, setSection] = useState(null); // 'password' | 'delete' | null
-
-  // Changement de mot de passe
-  const [newPwd, setNewPwd] = useState('');
-  const [newPwdConfirm, setNewPwdConfirm] = useState('');
-  const [pwdBusy, setPwdBusy] = useState(false);
-  const [pwdMsg, setPwdMsg] = useState(null); // { type: 'ok'|'err', text }
-
-  const handlePasswordChange = async () => {
-    setPwdMsg(null);
-    if (newPwd.length < 6) { setPwdMsg({ type: 'err', text: 'Au moins 6 caractères' }); return; }
-    if (newPwd !== newPwdConfirm) { setPwdMsg({ type: 'err', text: 'Les mots de passe ne correspondent pas' }); return; }
-    setPwdBusy(true);
-    const { error } = await supabase.auth.updateUser({ password: newPwd });
-    setPwdBusy(false);
-    if (error) { setPwdMsg({ type: 'err', text: error.message }); return; }
-    setPwdMsg({ type: 'ok', text: 'Mot de passe mis à jour' });
-    setNewPwd(''); setNewPwdConfirm('');
-  };
-
-  // Suppression compte
-  const [confirmText, setConfirmText] = useState('');
-  const [delBusy, setDelBusy] = useState(false);
-  const [delError, setDelError] = useState('');
-  const canDelete = confirmText.trim().toUpperCase() === 'SUPPRIMER';
-
-  const handleAccountDelete = async () => {
-    if (!canDelete) return;
-    setDelError(''); setDelBusy(true);
-    const { data, error } = await supabase.functions.invoke('delete-account', { method: 'POST' });
-    if (error || data?.error) {
-      setDelBusy(false);
-      setDelError(error?.message || data?.error || 'Erreur lors de la suppression');
-      return;
-    }
-    await supabase.auth.signOut();
-    setDelBusy(false);
-  };
-
-  // Toggles notifications (locaux, MVP — préférences UI)
-  const readPref = (k, def) => {
-    try { const v = localStorage.getItem('pref_' + k); return v === null ? def : v === '1'; }
-    catch { return def; }
-  };
-  const writePref = (k, v) => { try { localStorage.setItem('pref_' + k, v ? '1' : '0'); } catch {} };
-
-  const [notifLikes, setNotifLikes] = useState(() => readPref('notif_likes', true));
-  const [notifComments, setNotifComments] = useState(() => readPref('notif_comments', true));
-  const [notifMessages, setNotifMessages] = useState(() => readPref('notif_messages', true));
-  const [notifFollows, setNotifFollows] = useState(() => readPref('notif_follows', true));
-  useEffect(() => writePref('notif_likes', notifLikes), [notifLikes]);
-  useEffect(() => writePref('notif_comments', notifComments), [notifComments]);
-  useEffect(() => writePref('notif_messages', notifMessages), [notifMessages]);
-  useEffect(() => writePref('notif_follows', notifFollows), [notifFollows]);
-
-  // ─── CONFIDENTIALITÉ (sauvegardée en DB) ─────────────────────
-  const [isPrivate, setIsPrivate] = useState(!!userProfile?.is_private);
-  const [hideAge, setHideAge] = useState(!!userProfile?.hide_age);
-  const [hideLocation, setHideLocation] = useState(!!userProfile?.hide_location);
-  const [messagingPref, setMessagingPref] = useState(userProfile?.messaging_pref || 'all');
-  const [privacyBusy, setPrivacyBusy] = useState(false);
-  const [privacyMsg, setPrivacyMsg] = useState(null);
-
-  const updatePrivacy = async (updates) => {
-    if (!userProfile?.id) return;
-    setPrivacyBusy(true); setPrivacyMsg(null);
-    const { error } = await supabase.from('profiles')
-      .update(updates).eq('id', userProfile.id);
-    setPrivacyBusy(false);
-    if (error) {
-      setPrivacyMsg({ type: 'err', text: error.message });
-      // Rollback local
-      if ('is_private' in updates) setIsPrivate(!updates.is_private);
-      if ('hide_age' in updates) setHideAge(!updates.hide_age);
-      if ('hide_location' in updates) setHideLocation(!updates.hide_location);
-    } else {
-      setPrivacyMsg({ type: 'ok', text: 'Enregistré' });
-      setTimeout(() => setPrivacyMsg(null), 2000);
-    }
-  };
-
-  // ─── EXPORT DE MES DONNÉES (RGPD) ───────────────────────────
-  const [exportBusy, setExportBusy] = useState(false);
-  const handleExport = async () => {
-    if (!userProfile?.id) return;
-    setExportBusy(true);
-    try {
-      const [profile, videos, messages, applications, follows, shortlist] = await Promise.all([
-        supabase.rpc('get_my_profile'),
-        supabase.from('videos').select('*').eq('user_id', userProfile.id),
-        // Messages : seulement ceux dont je suis l'auteur (mes données)
-        supabase.from('messages').select('id, receiver_id, content, created_at').eq('sender_id', userProfile.id),
-        supabase.from('applications').select('*').eq('athlete_id', userProfile.id),
-        supabase.from('follows').select('*').eq('follower_id', userProfile.id),
-        supabase.from('shortlist').select('*').eq('recruiter_id', userProfile.id),
-      ]);
-      const payload = {
-        exported_at: new Date().toISOString(),
-        user_id: userProfile.id,
-        email: userEmail,
-        profile: profile.data,
-        videos: videos.data || [],
-        messages_sent: messages.data || [],
-        applications_sent: applications.data || [],
-        following: follows.data || [],
-        my_shortlist: shortlist.data || [],
-      };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `yatsai-export-${userProfile.id.slice(0, 8)}-${new Date().toISOString().slice(0, 10)}.json`;
-      document.body.appendChild(a); a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    } catch (e) {
-      console.error('Export error:', e);
-      alert('Erreur lors de l\'export : ' + (e.message || e));
-    } finally {
-      setExportBusy(false);
-    }
-  };
-
-  const Toggle = ({ on, onChange }) => (
-    <button type="button" role="switch" aria-checked={on} onClick={() => onChange(!on)}
-      className="rounded-full relative flex-shrink-0"
-      style={{
-        width: 44, height: 26,
-        backgroundColor: on ? C.gold : C.surface2,
-        transition: 'background-color 0.25s ease',
-      }}>
-      <span className="absolute rounded-full"
-        style={{
-          top: 3, left: 3, width: 20, height: 20,
-          backgroundColor: on ? C.bg : C.text,
-          transform: on ? 'translateX(18px)' : 'translateX(0)',
-          transition: 'transform 0.25s cubic-bezier(0.22, 1, 0.36, 1)',
-          boxShadow: '0 1px 3px rgba(0,0,0,0.3)',
-        }} />
-    </button>
-  );
-
-  const Row = ({ icon: Icon, title, subtitle, right, onClick, danger }) => {
-    // Si la row contient un Toggle (right cliquable), on utilise un <div>
-    // pour éviter les boutons imbriqués (warnings React). Sinon, on garde un <button>.
-    const Wrapper = onClick ? 'button' : 'div';
-    return (
-      <Wrapper
-        {...(onClick ? { onClick, type: 'button' } : {})}
-        className="w-full flex items-center gap-3 px-4 py-3 text-left transition-colors"
-        style={{
-          backgroundColor: 'transparent',
-          cursor: onClick ? 'pointer' : 'default',
-          border: 'none',
-        }}>
-        <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ backgroundColor: danger ? 'rgba(255,90,95,0.12)' : C.surface2,
-                   color: danger ? C.red : C.text }}>
-          <Icon size={16} strokeWidth={2.2} />
-        </div>
-        <div className="flex-1 min-w-0">
-          <div className="text-sm font-semibold" style={{ color: danger ? C.red : C.text }}>{title}</div>
-          {subtitle && <div className="text-[11px]" style={{ color: C.textDim }}>{subtitle}</div>}
-        </div>
-        {right}
-      </Wrapper>
-    );
-  };
-
-  return (
-    <div className="fixed inset-0 z-[88] overflow-y-auto" style={{ backgroundColor: C.bg }}>
-      {/* Header */}
-      <div className="sticky top-0 z-10 px-4 py-3 flex items-center gap-3"
-        style={{ backgroundColor: C.bg, borderBottom: `1px solid ${C.border}` }}>
-        <button onClick={onClose}
-          className="w-10 h-10 rounded-full flex items-center justify-center"
-          style={{ backgroundColor: C.surface }}>
-          <ArrowLeft size={18} style={{ color: C.text }} />
-        </button>
-        <h1 className="text-xl font-extrabold" style={{ color: C.text }}>Paramètres</h1>
-      </div>
-
-      <div className="px-4 py-4 space-y-5 pb-32">
-        {/* Modération — admin uniquement */}
-        {userProfile?.is_admin && <BoutonModeration onClick={onOpenModeration} />}
-        {userProfile?.is_recruiter && userProfile.structure !== 'agence' && <BoutonMesJoueurs onClick={onOpenMesJoueurs} />}
-
-        {/* Compte */}
-        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Compte</div>
-          <Row icon={Mail} title="Email" subtitle={userEmail} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Lock} title="Changer le mot de passe"
-            onClick={() => setSection(section === 'password' ? null : 'password')}
-            right={<ChevronDown size={14} style={{
-              color: C.textDim,
-              transform: section === 'password' ? 'rotate(180deg)' : 'none',
-              transition: 'transform 0.2s',
-            }} />} />
-
-          {section === 'password' && (
-            <div className="px-4 pb-4 pt-1 fade-in space-y-2">
-              <input type="password" value={newPwd} onChange={(e) => setNewPwd(e.target.value)}
-                placeholder="Nouveau mot de passe (6 caractères min)" minLength={6}
-                className="w-full px-3 py-2.5 rounded-lg text-sm outline-none"
-                style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-              <input type="password" value={newPwdConfirm} onChange={(e) => setNewPwdConfirm(e.target.value)}
-                placeholder="Confirmer le mot de passe"
-                className="w-full px-3 py-2.5 rounded-lg text-sm outline-none"
-                style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-              <button onClick={handlePasswordChange} disabled={pwdBusy || !newPwd}
-                className="w-full py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2"
-                style={{ backgroundColor: C.text, color: C.bg, opacity: pwdBusy || !newPwd ? 0.6 : 1 }}>
-                {pwdBusy && <Loader2 size={14} className="animate-spin" />}
-                Mettre à jour
-              </button>
-              {pwdMsg && (
-                <div className="text-xs px-3 py-2 rounded-lg"
-                  style={{
-                    backgroundColor: pwdMsg.type === 'ok' ? 'rgba(34,197,94,0.12)' : 'rgba(255,90,95,0.12)',
-                    color: pwdMsg.type === 'ok' ? C.green : C.red,
-                  }}>
-                  {pwdMsg.text}
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-
-        {/* Confidentialité */}
-        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-          <div className="px-4 pt-3 pb-2 flex items-center justify-between">
-            <span className="text-[13px] font-semibold" style={{ color: C.textDim }}>Confidentialité</span>
-            {privacyMsg && (
-              <span className="text-[11px] font-semibold"
-                style={{ color: privacyMsg.type === 'ok' ? C.green : C.red }}>
-                {privacyMsg.text}
-              </span>
-            )}
-          </div>
-          <Row icon={Lock} title="Compte privé"
-            subtitle="Tes vidéos et abonnés ne sont visibles que par tes abonnés"
-            right={<Toggle on={isPrivate} onChange={(v) => { setIsPrivate(v); updatePrivacy({ is_private: v }); }} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Eye} title="Masquer mon âge"
-            right={<Toggle on={hideAge} onChange={(v) => { setHideAge(v); updatePrivacy({ hide_age: v }); }} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Eye} title="Masquer ma localisation"
-            right={<Toggle on={hideLocation} onChange={(v) => { setHideLocation(v); updatePrivacy({ hide_location: v }); }} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <div className="px-4 py-3">
-            <div className="text-sm font-semibold mb-2" style={{ color: C.text }}>Qui peut me contacter</div>
-            <div className="grid grid-cols-2 gap-2">
-              {[
-                { id: 'all', label: 'Tout le monde' },
-                { id: 'followers', label: 'Mes abonnés' },
-                { id: 'recruiters', label: 'Recruteurs' },
-                { id: 'none', label: 'Personne' },
-              ].map(opt => {
-                const active = messagingPref === opt.id;
-                return (
-                  <button key={opt.id}
-                    onClick={() => { setMessagingPref(opt.id); updatePrivacy({ messaging_pref: opt.id }); }}
-                    disabled={privacyBusy}
-                    className="py-2 rounded-lg text-xs font-semibold"
-                    style={{
-                      backgroundColor: active ? C.text : C.surface2,
-                      color: active ? C.bg : C.text,
-                      
-                    }}>
-                    {opt.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <ComptesBloques currentUserId={userProfile?.id} onUnblock={onUnblock} />
-        </div>
-
-        {/* Notifications */}
-        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Notifications</div>
-          {/* Likes & commentaires : athlètes uniquement (eux seuls publient des vidéos) */}
-          {isAthleteRole(userProfile) && (
-            <>
-              <Row icon={Heart} title="Likes sur mes vidéos"
-                right={<Toggle on={notifLikes} onChange={setNotifLikes} />} />
-              <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-              <Row icon={MessageCircle} title="Nouveaux commentaires"
-                right={<Toggle on={notifComments} onChange={setNotifComments} />} />
-              <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-            </>
-          )}
-          <Row icon={Send} title="Messages privés"
-            right={<Toggle on={notifMessages} onChange={setNotifMessages} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Users} title="Nouveaux abonnés"
-            right={<Toggle on={notifFollows} onChange={setNotifFollows} />} />
-        </div>
-
-        {/* Données RGPD */}
-        <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-          <div className="px-4 pt-3 pb-2 text-[13px] font-semibold" style={{ color: C.textDim }}>Mes données</div>
-          <Row icon={ArrowDown} title="Télécharger mes données"
-            subtitle="Un fichier avec ton profil, tes vidéos et tes messages"
-            onClick={exportBusy ? null : handleExport}
-            right={exportBusy ? <Loader2 size={14} className="animate-spin" style={{ color: C.textDim }} />
-              : <ChevronDown size={14} style={{ color: C.textDim, transform: 'rotate(-90deg)' }} />} />
-        </div>
-
-        {/* Certification (recruteurs uniquement) */}
-        {userProfile?.is_recruiter && (
-          <CertificationSection userProfile={userProfile} />
-        )}
-
-        {/* Zone danger */}
-        <div className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface, border: `1px solid rgba(255,90,95,0.3)` }}>
-          <div className="px-4 pt-3 pb-2 text-xs font-semibold" style={{ color: C.red }}>Compte</div>
-          <Row icon={ArrowLeft} title="Se déconnecter" subtitle="Tu pourras te reconnecter à tout moment"
-            onClick={onLogout} danger
-            right={<ChevronDown size={14} style={{ color: C.red, transform: 'rotate(-90deg)' }} />} />
-          <div className="h-px mx-4" style={{ backgroundColor: C.border }} />
-          <Row icon={Trash2} title="Supprimer mon compte"
-            subtitle="Toutes tes données seront effacées définitivement"
-            onClick={() => setSection(section === 'delete' ? null : 'delete')} danger
-            right={<ChevronDown size={14} style={{
-              color: C.red,
-              transform: section === 'delete' ? 'rotate(180deg)' : 'none',
-              transition: 'transform 0.2s',
-            }} />} />
-
-          {section === 'delete' && (
-            <div className="px-4 pb-4 pt-1 fade-in space-y-2">
-              <div className="rounded-lg p-2.5 flex items-start gap-2"
-                style={{ backgroundColor: 'rgba(255,90,95,0.08)', border: `1px solid ${C.red}` }}>
-                <AlertTriangle size={12} style={{ color: C.red }} className="mt-0.5 flex-shrink-0" />
-                <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-                  Cette action est <strong style={{ color: C.red }}>irréversible</strong>. Tes vidéos, messages,
-                  commentaires, shortlists et candidatures seront définitivement supprimés.
-                </p>
-              </div>
-              <p className="text-[11px]" style={{ color: C.textDim }}>
-                Tape <strong style={{ color: C.text }}>SUPPRIMER</strong> pour confirmer :
-              </p>
-              <input type="text" value={confirmText} onChange={(e) => setConfirmText(e.target.value)}
-                placeholder="SUPPRIMER"
-                className="w-full px-3 py-2.5 rounded-lg text-sm outline-none"
-                style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }} />
-              <button onClick={handleAccountDelete} disabled={!canDelete || delBusy}
-                className="w-full py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2"
-                style={{
-                  backgroundColor: canDelete && !delBusy ? C.red : 'rgba(255,90,95,0.3)',
-                  color: C.text,
-                }}>
-                {delBusy ? <Loader2 size={14} className="animate-spin" /> : <Trash2 size={14} />}
-                {delBusy ? 'Suppression…' : 'Supprimer définitivement mon compte'}
-              </button>
-              {delError && (
-                <div className="text-xs px-3 py-2 rounded-lg"
-                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red }}>
-                  {delError}
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-      </div>
     </div>
   );
 }
@@ -6423,7 +5845,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   const [partageOuvert, setPartageOuvert] = useState(false);
   // Copie live du profil visité — patchée en temps réel via Realtime
   const [liveProfile, setLiveProfile] = useState(profileProp);
-  const interdit = useContactInterdit(maStructure, liveProfile);
+  const refus = useRefusContact(maStructure, liveProfile);
   // Se resynchronise dès que le profil reçu change (y compris quand openProfile
   // remplace l'objet partiel par le profil COMPLET avec le même id → bannière, bio…).
   useEffect(() => {
@@ -6536,7 +5958,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
     signe: 'Signé',
   };
   const canShortlist = isViewerRecruiter && !profile.is_recruiter && !isOwn;
-  const canPropose = interdit === false && isViewerRecruiter && !profile.is_recruiter && !isObserverRole(profile) && !isOwn;
+  const canPropose = refus === '' && isViewerRecruiter && !profile.is_recruiter && !isObserverRole(profile) && !isOwn;
 
   return (
     <div className="fixed inset-0 z-[90] overflow-y-auto slide-in-right"
@@ -6671,10 +6093,10 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
       </div>
 
       {/* L'action de l'écran : entrer en contact */}
-      {!isOwn && !bloque && interdit && (
-        <p className="px-5 mt-6 text-sm leading-relaxed" style={{ color: C.textDim }}>{TEXTE_INTERDIT}</p>
+      {!isOwn && !bloque && refus && (
+        <p className="px-5 mt-6 text-sm leading-relaxed" style={{ color: C.textDim }}>{refus}</p>
       )}
-      {!isOwn && !bloque && interdit === false && (
+      {!isOwn && !bloque && refus === '' && (
         <div className="px-5 mt-6 flex gap-2.5">
           <button onClick={onContact} className="gold-tap flex-1 h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
             style={{ backgroundColor: C.text, color: C.bg }}>
@@ -6692,13 +6114,6 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         <p className="px-5 mt-3 text-sm" style={{ color: proposalStatus === 'accepted' ? C.green : C.textDim }}>
           {proposalStatus === 'accepted' ? 'Proposition acceptée' : proposalStatus === 'refused' ? 'Proposition refusée' : 'Proposition envoyée, en attente de réponse'}
         </p>
-      )}
-
-      {/* Liens externes — recruteurs uniquement (les athlètes n'en affichent pas) */}
-      {profile.is_recruiter && profile.social_links && Object.keys(profile.social_links).length > 0 && (
-        <div className="px-4 mt-3">
-          <SocialLinksDisplay links={profile.social_links} />
-        </div>
       )}
 
       <div className="h-4" />
@@ -6811,32 +6226,6 @@ async function uploadImage(file, bucket, userId) {
 }
 
 // ═══ PROFIL EDITOR (modale) ═════════════════════════════════════
-// Affichage des liens externes (réseaux sociaux + apps fitness)
-function SocialLinksDisplay({ links }) {
-  if (!links || Object.keys(links).length === 0) return null;
-  const items = SOCIAL_LINK_PLATFORMS.filter(p => links[p.key] && String(links[p.key]).trim());
-  if (items.length === 0) return null;
-  return (
-    <div className="rounded-xl p-3 mb-4" style={{ backgroundColor: C.surface }}>
-      <div className="text-[11px] font-mono tracking-widest mb-2" style={{ color: C.textDim }}>Liens</div>
-      <div className="flex flex-wrap gap-2">
-        {items.map(p => {
-          const url = String(links[p.key]).trim();
-          const href = /^https?:\/\//i.test(url) ? url : 'https://' + url;
-          return (
-            <a key={p.key} href={href} target="_blank" rel="noopener noreferrer"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
-              style={{ backgroundColor: C.bg, color: C.text, border: `1px solid ${C.border}` }}>
-              <span className="text-base">{p.icon}</span>
-              <span>{p.label}</span>
-            </a>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
-
 // ─── PARTAGE PROFIL (QR + lien) ──────────────────────────────────
 // Modal simple : QR code + lien copiable (sans partage via réseaux sociaux).
 // Le partage de profil produit un lien vers le site (yatsai.app/u/…). Tant
@@ -6934,176 +6323,6 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
   );
 }
 
-// ─── Définitions des liens externes ────────────────────────────
-const SOCIAL_LINK_PLATFORMS = [
-  { key: 'linkedin',  label: 'LinkedIn',          icon: 'in', placeholder: 'https://linkedin.com/in/…' },
-  { key: 'youtube',   label: 'YouTube',           icon: '▶',  placeholder: 'https://youtube.com/@…' },
-  { key: 'instagram', label: 'Instagram',         icon: '📷', placeholder: 'https://instagram.com/…' },
-  { key: 'tiktok',    label: 'TikTok',            icon: '🎵', placeholder: 'https://tiktok.com/@…' },
-  { key: 'x',         label: 'X (Twitter)',       icon: '𝕏',  placeholder: 'https://x.com/…' },
-  { key: 'facebook',  label: 'Facebook',          icon: 'ⓕ',  placeholder: 'https://facebook.com/…' },
-  { key: 'snapchat',  label: 'Snapchat',          icon: '👻', placeholder: 'snap username ou lien' },
-  { key: 'whatsapp',  label: 'WhatsApp',          icon: '💬', placeholder: 'https://wa.me/336…' },
-  { key: 'telegram',  label: 'Telegram',          icon: '✈️', placeholder: 'https://t.me/…' },
-  { key: 'twitch',    label: 'Twitch',            icon: '🎮', placeholder: 'https://twitch.tv/…' },
-  { key: 'strava',    label: 'Strava',            icon: '🏃', placeholder: 'https://strava.com/athletes/…' },
-  { key: 'nike',      label: 'Nike Training',     icon: '✔️', placeholder: 'Lien partagé Nike' },
-  { key: 'freeletics',label: 'Freeletics',        icon: '🔥', placeholder: 'Lien partagé Freeletics' },
-  { key: 'adidas',    label: 'Adidas Running',    icon: '🏅', placeholder: 'Lien partagé Adidas Running' },
-  { key: 'fiton',     label: 'FitOn',             icon: '💪', placeholder: 'Lien partagé FitOn' },
-];
-
-// ─── Rappel "début de saison" inline dans le profil (août → 15 septembre)
-function ProfileSeasonReminder({ userProfile, onEdit }) {
-  if (!userProfile) return null;
-  // N'apparaît que dans la fenêtre temporelle ET si season_start_month n'a pas
-  // été défini par l'utilisateur (valeur par défaut = null après refonte).
-  if (!isSeasonReminderWindow()) return null;
-  if (userProfile.season_start_month) return null;
-  const season = currentSeasonLabel(9);
-  return (
-    <div className="mx-4 mb-3 rounded-xl p-3 flex items-start gap-2 fade-in"
-      style={{ backgroundColor: 'rgba(255,219,122,0.1)', border: `1px solid ${C.borderGold}` }}>
-      <Calendar size={15} strokeWidth={2.2} className="flex-shrink-0" style={{ color: C.textDim }} />
-      <div className="flex-1 min-w-0">
-        <div className="text-xs font-extrabold mb-0.5" style={{ color: C.text }}>
-          Saison {season} : pense à confirmer ta rentrée
-        </div>
-        <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-          Précise ton <strong style={{ color: C.text }}>club actuel</strong>,
-          ta <strong style={{ color: C.text }}>localisation</strong> et le
-          <strong style={{ color: C.text }}> mois de début</strong> de ta saison pour
-          que les catégories d'âge soient à jour.
-        </p>
-        <button onClick={onEdit}
-          className="mt-2 px-3 py-1.5 rounded-full text-[11px] font-bold inline-flex items-center gap-1.5"
-          style={{ backgroundColor: C.text, color: C.bg }}>
-          <Edit3 size={11} strokeWidth={2.6} />
-          Mettre à jour
-        </button>
-      </div>
-    </div>
-  );
-}
-
-// ─── Section sécurité du compte (changement email / mot de passe) ──
-function AccountSecuritySection() {
-  const [currentEmail, setCurrentEmail] = useState('');
-  const [newEmail, setNewEmail] = useState('');
-  const [emailStatus, setEmailStatus] = useState(null); // 'idle' | 'pending' | 'sent' | 'error'
-  const [emailMsg, setEmailMsg] = useState('');
-  const [newPassword, setNewPassword] = useState('');
-  const [confirmPassword, setConfirmPassword] = useState('');
-  const [pwStatus, setPwStatus] = useState(null);
-  const [pwMsg, setPwMsg] = useState('');
-
-  useEffect(() => {
-    let cancel = false;
-    (async () => {
-      const { data } = await supabase.auth.getUser();
-      if (!cancel) setCurrentEmail(data?.user?.email || '');
-    })();
-    return () => { cancel = true; };
-  }, []);
-
-  const handleChangeEmail = async () => {
-    setEmailStatus('pending'); setEmailMsg('');
-    if (!newEmail.trim() || !newEmail.includes('@')) {
-      setEmailStatus('error'); setEmailMsg('Email invalide'); return;
-    }
-    const { error } = await supabase.auth.updateUser({ email: newEmail.trim() });
-    if (error) {
-      setEmailStatus('error'); setEmailMsg(error.message); return;
-    }
-    setEmailStatus('sent');
-    setEmailMsg('Vérifie ta boîte mail (nouvelle ET ancienne adresse) pour confirmer.');
-    setNewEmail('');
-  };
-
-  const handleChangePassword = async () => {
-    setPwStatus('pending'); setPwMsg('');
-    if (newPassword.length < 6) {
-      setPwStatus('error'); setPwMsg('6 caractères minimum'); return;
-    }
-    if (newPassword !== confirmPassword) {
-      setPwStatus('error'); setPwMsg('Les mots de passe ne correspondent pas'); return;
-    }
-    const { error } = await supabase.auth.updateUser({ password: newPassword });
-    if (error) {
-      setPwStatus('error'); setPwMsg(error.message); return;
-    }
-    setPwStatus('sent');
-    setPwMsg('Mot de passe mis à jour');
-    setNewPassword(''); setConfirmPassword('');
-  };
-
-  return (
-    <div className="space-y-3">
-      {/* Email actuel */}
-      <div>
-        <label className="text-[11px] font-semibold mb-1.5 block" style={{ color: C.textDim }}>
-          Email actuel
-        </label>
-        <input type="email" value={currentEmail} readOnly disabled
-          className="w-full px-3 py-2.5 rounded-lg text-xs outline-none cursor-not-allowed"
-          style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}` }} />
-      </div>
-
-      {/* Changement email */}
-      <div>
-        <label className="text-[11px] font-semibold mb-1.5 block" style={{ color: C.textDim }}>
-          Changer mon email
-        </label>
-        <div className="flex gap-2">
-          <input type="email" value={newEmail} onChange={(e) => setNewEmail(e.target.value)}
-            placeholder="nouveau@email.com"
-            className="flex-1 px-3 py-2.5 rounded-lg text-xs outline-none"
-            style={{ backgroundColor: C.surface, color: C.text }} />
-          <button onClick={handleChangeEmail} disabled={emailStatus === 'pending' || !newEmail.trim()}
-            className="px-3 py-2.5 rounded-lg text-xs font-bold"
-            style={{
-              backgroundColor: C.surface2, color: C.text,
-              opacity: emailStatus === 'pending' || !newEmail.trim() ? 0.5 : 1,
-            }}>
-            {emailStatus === 'pending' ? '...' : 'Changer'}
-          </button>
-        </div>
-        {emailMsg && (
-          <p className="text-[11px] mt-1"
-            style={{ color: emailStatus === 'error' ? C.red : C.green }}>{emailMsg}</p>
-        )}
-      </div>
-
-      {/* Changement mot de passe */}
-      <div>
-        <label className="text-[11px] font-semibold mb-1.5 block" style={{ color: C.textDim }}>
-          Nouveau mot de passe
-        </label>
-        <input type="password" value={newPassword} onChange={(e) => setNewPassword(e.target.value)}
-          placeholder="Min. 6 caractères"
-          className="w-full px-3 py-2.5 rounded-lg text-xs outline-none mb-2"
-          style={{ backgroundColor: C.surface, color: C.text }} />
-        <input type="password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)}
-          placeholder="Confirmer le nouveau mot de passe"
-          className="w-full px-3 py-2.5 rounded-lg text-xs outline-none"
-          style={{ backgroundColor: C.surface, color: C.text }} />
-        <button onClick={handleChangePassword} disabled={pwStatus === 'pending' || !newPassword || !confirmPassword}
-          className="w-full mt-2 py-2.5 rounded-lg text-xs font-bold"
-          style={{
-            backgroundColor: C.surface2, color: C.text,
-            opacity: pwStatus === 'pending' || !newPassword ? 0.5 : 1,
-          }}>
-          {pwStatus === 'pending' ? '...' : 'Changer le mot de passe'}
-        </button>
-        {pwMsg && (
-          <p className="text-[11px] mt-1"
-            style={{ color: pwStatus === 'error' ? C.red : C.green }}>{pwMsg}</p>
-        )}
-      </div>
-    </div>
-  );
-}
-
 // ─── Choix sélectionnables ────────────────────────────────────────
 // Un choix coché se voit au premier coup d'œil : plein et blanc. Non coché :
 // un simple contour gris. Avant, coché et non coché ne différaient que d'une
@@ -7118,13 +6337,10 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   const niveauRef = useRef(null);
   useEffect(() => { if (ouvrirSur === 'niveau') niveauRef.current?.scrollIntoView({ block: 'start' }); }, [ouvrirSur]);
   // Rôle réel (3 valeurs) pour adapter les champs affichés
-  const editorRole = getUserRole(userProfile);
-  const isObserverEditor = editorRole === 'observer';
-  const isAthleteEditor = editorRole === 'athlete';
-  // Champs NON modifiables après inscription : full_name, birthdate
-  const fullName = userProfile?.full_name || ''; // lecture seule
-  const birthdate = userProfile?.birthdate || ''; // lecture seule
-  const computedAge = computeAge(birthdate);
+  const isAthleteEditor = getUserRole(userProfile) === 'athlete';
+  // Fixés à l'inscription : on les rappelle sous la photo, sans champ.
+  const computedAge = computeAge(userProfile?.birthdate);
+  const sportLisible = SPORTS.find(x => x.id === userProfile?.sport)?.label;
   // Champs modifiables
   // sport : défini à l'inscription, non modifiable après coup
   const refs = useReferentiels();
@@ -7151,12 +6367,11 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   const [organization, setOrganization] = useState(userProfile?.organization || '');
   const [maStructure, setMaStructure] = useState(userProfile?.structure || null);
   const [bio, setBio] = useState(userProfile?.bio || '');
-  const [country, setCountry] = useState(userProfile?.country || '');
-  const [region, setRegion] = useState(userProfile?.region || '');
-  const [city, setCity] = useState(userProfile?.city || '');
-  const [phone, setPhone] = useState(userProfile?.phone || '');
-  const [username, setUsername] = useState(userProfile?.username || '');
-  const [seasonStartMonth, setSeasonStartMonth] = useState(userProfile?.season_start_month || 9);
+  // Les colonnes sources, pas les publiques : celles-ci sont vides quand on
+  // masque sa ville, et enregistrer effaçait alors la vraie.
+  const [country, setCountry] = useState(userProfile?.country_private || '');
+  const [region, setRegion] = useState(userProfile?.region_private || '');
+  const [city, setCity] = useState(userProfile?.city_private || '');
   // genre et nationalité : définis à l'inscription, non modifiables après coup
   const [hasClubLocal, setHasClubLocal] = useState(
     userProfile?.has_club === true ? true : userProfile?.has_club === false ? false : null
@@ -7190,8 +6405,6 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   const [recruitingAgeMax, setRecruitingAgeMax] = useState(userProfile?.recruiting_age_max ?? '');
   const [avatarUrl, setAvatarUrl] = useState(userProfile?.avatar_url || null);
   const [bannerUrl, setBannerUrl] = useState(userProfile?.banner_url || null);
-  // Liens externes (réseaux sociaux + apps fitness)
-  const [socialLinks, setSocialLinks] = useState(userProfile?.social_links || {});
   const [uploadingAvatar, setUploadingAvatar] = useState(false);
   const [uploadingBanner, setUploadingBanner] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -7206,7 +6419,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     setError(''); setUploadingAvatar(true);
     const { url, error: err } = await uploadImage(file, 'avatars', userProfile.id);
     setUploadingAvatar(false);
-    if (err) { setError('Avatar : ' + err); return; }
+    if (err) { setError('Photo : ' + err); return; }
     setAvatarUrl(url);
   };
 
@@ -7217,7 +6430,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     setError(''); setUploadingBanner(true);
     const { url, error: err } = await uploadImage(file, 'banners', userProfile.id);
     setUploadingBanner(false);
-    if (err) { setError('Bannière : ' + err); return; }
+    if (err) { setError('Image de fond : ' + err); return; }
     setBannerUrl(url);
   };
 
@@ -7257,12 +6470,8 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
       country_private: country.trim() || null,
       region_private: region.trim() || null,
       city_private: city.trim() || null,
-      phone: phone.trim() || null,
-      username: username.trim() || null,
-      season_start_month: seasonStartMonth,
       avatar_url: avatarUrl,
       banner_url: bannerUrl,
-      social_links: socialLinks,
     };
     if (!isRecruiter) {
       // genre et nationalité non modifiables (définis à l'inscription)
@@ -7324,136 +6533,56 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
           <div className="text-base font-extrabold" style={{ color: C.text }}>Modifier mon profil</div>
-          <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
+          <button onClick={onClose} aria-label="Fermer" className="w-11 h-11 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-4 py-4 space-y-4">
-          {/* Bannière + Avatar (zone hero) */}
+        <div className="flex-1 overflow-y-auto px-4 py-5 space-y-6">
+          {/* Photo, et rappel de ce qui ne se modifie pas */}
           <div>
-            <div className="relative rounded-xl overflow-hidden"
-              style={{ height: 120, backgroundColor: C.surface2 }}>
-              {bannerUrl ? (
-                <img loading="lazy" decoding="async" src={bannerUrl} alt="Bannière" className="w-full h-full object-cover" />
-              ) : (
-                <div className="w-full h-full flex items-center justify-center"
-                  style={{ background: `linear-gradient(135deg, ${C.surface} 0%, ${C.surface2} 100%)` }}>
-                  <span className="text-xs" style={{ color: C.textMute }}>Aucune bannière</span>
-                </div>
-              )}
-              {/* Boutons changer / supprimer bannière */}
-              <div className="absolute top-2 right-2 flex gap-1">
-                <button type="button" onClick={() => bannerInputRef.current?.click()} disabled={uploadingBanner}
-                  className="px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1"
-                  style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.textDim, backdropFilter: 'blur(10px)' }}>
-                  {uploadingBanner ? <Loader2 size={11} className="animate-spin" /> : <Camera size={11} />}
-                  {bannerUrl ? 'Changer' : 'Ajouter'}
+            {bannerUrl && (
+              <div className="relative rounded-2xl overflow-hidden mb-4" style={{ height: 110 }}>
+                <img src={bannerUrl} alt="Image de fond" className="w-full h-full object-cover" />
+                <button type="button" onClick={() => setBannerUrl(null)} aria-label="Retirer l'image de fond"
+                  className="absolute top-2 right-2 w-10 h-10 rounded-full flex items-center justify-center"
+                  style={{ backgroundColor: 'rgba(7,8,12,0.75)', color: C.text }}>
+                  <X size={16} />
                 </button>
-                {bannerUrl && (
-                  <button type="button" onClick={() => setBannerUrl(null)}
-                    className="w-7 h-7 rounded-lg flex items-center justify-center"
-                    style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.red }}>
-                    <X size={12} />
-                  </button>
-                )}
               </div>
-              <input ref={bannerInputRef} type="file" accept="image/*" hidden onChange={handlePickBanner} />
-            </div>
-
-            {/* Avatar EN DEHORS du wrapper qui clippe — chevauche par marge négative */}
-            <div className="px-4 pb-2" style={{ marginTop: -40 }}>
-              <div className="relative inline-block">
-                <div className="w-20 h-20 rounded-full overflow-hidden"
-                  style={{ backgroundColor: C.surface, border: `3px solid ${C.bg}` }}>
-                  {avatarUrl ? (
-                    <img loading="lazy" decoding="async" src={avatarUrl} alt="Avatar" className="w-full h-full object-cover" />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center text-2xl font-extrabold"
-                      style={{ color: C.textDim }}>
-                      {(fullName || '?').charAt(0).toUpperCase()}
-                    </div>
-                  )}
-                </div>
-                <button type="button" onClick={() => avatarInputRef.current?.click()} disabled={uploadingAvatar}
-                  aria-label="Changer la photo de profil"
-                  className="absolute -bottom-1 -right-1 w-7 h-7 rounded-full flex items-center justify-center"
-                  style={{ backgroundColor: C.text, color: C.bg, border: `2px solid ${C.bg}` }}>
-                  {uploadingAvatar ? <Loader2 size={11} className="animate-spin" /> : <Camera size={12} strokeWidth={2.6} />}
-                </button>
-                <input ref={avatarInputRef} type="file" accept="image/*" hidden onChange={handlePickAvatar} />
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              Nom complet <span style={{ color: C.textDim }}>· non modifiable</span>
-            </label>
-            <input type="text" value={fullName} readOnly disabled
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none cursor-not-allowed"
-              style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}` }} />
-          </div>
-
-          <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              Date de naissance <span style={{ color: C.textDim }}>· non modifiable</span>
-            </label>
-            <input type="date" value={birthdate} readOnly disabled
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none cursor-not-allowed"
-              style={{ backgroundColor: 'rgba(18,20,27,0.6)', color: C.textDim, border: `1px solid ${C.border}`, colorScheme: 'dark' }} />
-            {computedAge !== null && (
-              <p className="text-[11px] mt-1.5" style={{ color: C.textDim }}>
-                Âge actuel : {computedAge} ans (mis à jour automatiquement)
-              </p>
             )}
-          </div>
-
-          {/* Téléphone (modifiable) */}
-          <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Téléphone</label>
-            <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)}
-              placeholder="+33 6 12 34 56 78" maxLength={20}
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text }} />
-          </div>
-
-          {/* Nom d'utilisateur (modifiable) */}
-          <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Nom d'utilisateur</label>
-            <input type="text" value={username} onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ''))}
-              placeholder="ton_pseudo" maxLength={30}
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-              style={{ backgroundColor: C.surface, color: C.text }} />
-            <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
-              Lettres minuscules, chiffres et _ uniquement
-            </p>
-          </div>
-
-          {/* Début de saison sportive — athlètes uniquement (catégories d'âge U17/U18…) */}
-          {isAthleteEditor && (
-            <div>
-              <LibelleChamp icon={Calendar}>Début de la saison sportive</LibelleChamp>
-              <select value={seasonStartMonth} onChange={(e) => setSeasonStartMonth(Number(e.target.value))}
-                className="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                style={{ backgroundColor: C.surface, color: C.text }}>
-                <option value={8}>Août</option>
-                <option value={9}>Septembre</option>
-              </select>
-              <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
-                Sert à calculer ta catégorie d'âge (U17, U18…) par rapport à la saison
-              </p>
+            <div className="flex items-center gap-4">
+              <Avatar profile={{ ...userProfile, avatar_url: avatarUrl }} size={72} />
+              <div className="min-w-0">
+                <div className="text-lg font-bold truncate" style={{ color: C.text }}>{userProfile?.full_name}</div>
+                <div className="text-sm" style={{ color: C.textDim }}>
+                  {[computedAge !== null && `${computedAge} ans`, sportLisible].filter(Boolean).join(' · ')}
+                </div>
+              </div>
             </div>
-          )}
-
-          {/* Sport : défini à l'inscription, non modifiable ici */}
+            <div className="flex flex-wrap gap-2 mt-4">
+              {[
+                { nom: avatarUrl ? 'Changer la photo' : 'Ajouter une photo', ref: avatarInputRef, occupe: uploadingAvatar, choisir: handlePickAvatar },
+                { nom: bannerUrl ? "Changer l'image de fond" : 'Ajouter une image de fond', ref: bannerInputRef, occupe: uploadingBanner, choisir: handlePickBanner },
+              ].map(b => (
+                <React.Fragment key={b.nom}>
+                  <button type="button" onClick={() => b.ref.current?.click()} disabled={b.occupe}
+                    className="h-11 px-4 rounded-full text-sm font-semibold flex items-center gap-2"
+                    style={{ backgroundColor: C.surface2, color: C.text }}>
+                    {b.occupe && <Loader2 size={14} className="animate-spin" />}{b.nom}
+                  </button>
+                  <input ref={b.ref} type="file" accept="image/*" hidden onChange={b.choisir} />
+                </React.Fragment>
+              ))}
+            </div>
+          </div>
 
           {/* Poste sur le terrain — athlètes uniquement */}
           {isAthleteEditor && (
             <div>
               <ChampSelect
-                label="Poste sur le terrain"
+                label="Poste"
                 value={posteCourant}
                 onChange={(id) => { setPosteTouche(true); setPositionId(id); }}
                 options={postesDuSport}
@@ -7471,18 +6600,16 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
           {isRecruiter ? (
             <>
-              {/* Genre et nationalité : définis à l'inscription, non modifiables ici */}
-
               <div>
-                <div className="text-xs font-semibold mb-2" style={{ color: C.textDim }}>Tu recrutes pour</div>
+                <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>Tu recrutes pour</div>
                 <ChoixStructure valeur={maStructure} onChange={setMaStructure} actuelle={userProfile?.structure} />
               </div>
 
               <div>
-                <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Organisation</label>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>Organisation</label>
                 <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
                   placeholder={infosStructure(maStructure)?.exemple || 'Ex : Paris Saint-Germain'} maxLength={80}
-                  className="w-full px-4 py-3 rounded-xl text-sm outline-none"
+                  className="w-full px-4 py-3 rounded-xl text-base outline-none"
                   style={{ backgroundColor: C.surface, color: C.text }} />
                 {userProfile?.verified && (organization.trim() !== (userProfile.organization || '') || maStructure !== userProfile.structure) && (
                   <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: C.red }}>
@@ -7502,7 +6629,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               </div>
 
               <div>
-                <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
                   Genre
                 </label>
                 <div className="grid grid-cols-4 gap-2">
@@ -7516,7 +6643,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                     return (
                       <button key={opt.id} type="button" onClick={() => setRecruitingGender(opt.id)}
                         aria-pressed={active}
-                        className="py-2.5 rounded-xl text-xs font-semibold"
+                        className="h-11 rounded-full text-sm font-semibold"
                         style={styleChoix(active)}>
                         {opt.label}
                       </button>
@@ -7528,7 +6655,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               <ChoixNiveauRecherche {...criteresNiveau} onChange={(c) => setCriteresNiveau(p => ({ ...p, ...c }))} />
 
               <div>
-                <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
                   Âge
                 </label>
                 {/* « De 15 à 18 ans » : deux cases nues « 15 » et « 18 » ne
@@ -7538,13 +6665,13 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                   <input type="number" inputMode="numeric" value={recruitingAgeMin}
                     onChange={(e) => setRecruitingAgeMin(e.target.value)}
                     placeholder="15" min={10} max={100} aria-label="Âge minimum"
-                    className="w-20 px-3 py-3 rounded-xl text-sm text-center outline-none"
+                    className="w-20 px-3 py-3 rounded-xl text-base text-center outline-none"
                     style={{ backgroundColor: C.surface, color: C.text }} />
                   <span>à</span>
                   <input type="number" inputMode="numeric" value={recruitingAgeMax}
                     onChange={(e) => setRecruitingAgeMax(e.target.value)}
                     placeholder="18" min={10} max={100} aria-label="Âge maximum"
-                    className="w-20 px-3 py-3 rounded-xl text-sm text-center outline-none"
+                    className="w-20 px-3 py-3 rounded-xl text-base text-center outline-none"
                     style={{ backgroundColor: C.surface, color: C.text }} />
                   <span>ans</span>
                 </div>
@@ -7552,8 +6679,6 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
             </>
           ) : (
             <>
-              {/* Genre et nationalité : définis à l'inscription, non modifiables ici */}
-
               {/* Club + niveau — athlètes uniquement (pas les observateurs) */}
               {isAthleteEditor && (<>
               <div>
@@ -7579,18 +6704,18 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
               {/* Inscrit en club ? */}
               {!parCode && <div>
-                <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
                   Inscrit en club ?
                 </label>
                 <div className="grid grid-cols-2 gap-2">
                   <button type="button" onClick={() => setHasClubLocal(true)}
-                    className="py-2.5 rounded-xl text-xs font-semibold"
+                    className="h-11 rounded-full text-sm font-semibold"
                     aria-pressed={hasClubLocal === true}
                     style={styleChoix(hasClubLocal === true)}>
                     Oui
                   </button>
                   <button type="button" onClick={() => { setHasClubLocal(false); setClub(''); }}
-                    className="py-2.5 rounded-xl text-xs font-semibold"
+                    className="h-11 rounded-full text-sm font-semibold"
                     aria-pressed={hasClubLocal === false}
                     style={styleChoix(hasClubLocal === false)}>
                     Non
@@ -7601,12 +6726,12 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {/* Si en club : nom du club */}
               {!parCode && hasClubLocal === true && (
                 <div>
-                  <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-                    Nom du club / structure
+                  <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
+                    Nom du club
                   </label>
                   <input type="text" value={club} onChange={(e) => setClub(e.target.value)}
-                    placeholder="Ex : OL Centre Formation" maxLength={80}
-                    className="w-full px-4 py-3 rounded-xl text-sm outline-none"
+                    placeholder="Ex : Stade Rennais" maxLength={80}
+                    className="w-full px-4 py-3 rounded-xl text-base outline-none"
                     style={{ backgroundColor: C.surface, color: C.text }} />
                 </div>
               )}
@@ -7630,63 +6755,42 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
             </>
           )}
 
-          <div>
-            <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>Bio</label>
-            <textarea value={bio} onChange={(e) => setBio(e.target.value)}
-              rows={4} maxLength={300}
-              placeholder="Quelques mots sur toi…"
-              className="w-full px-4 py-3 rounded-xl text-sm outline-none resize-none"
+          <label className="block">
+            <LibelleChamp optionnel>Quelques mots sur toi</LibelleChamp>
+            <textarea value={bio} onChange={(e) => setBio(e.target.value)} rows={3} maxLength={300}
+              placeholder={isAthleteEditor ? 'Ta taille, ton pied fort, tes qualités…' : isRecruiter ? 'Ton rôle, ce que ton club propose…' : ''}
+              className="w-full px-4 py-3 rounded-xl text-base outline-none resize-none"
               style={{ backgroundColor: C.surface, color: C.text }} />
-            <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>{bio.length}/300</div>
-          </div>
+            {bio.length > 240 && <span className="block text-[13px] mt-1 text-right" style={{ color: C.textDim }}>{bio.length}/300</span>}
+          </label>
 
-          {/* Localisation */}
-          <div>
-            <LibelleChamp icon={PinIcon}>
-              Localisation
-              <span className="text-[11px] font-normal ml-1.5" style={{ color: C.textMute }}></span>
-            </LibelleChamp>
-            {/* Un libellé au-dessus de chaque case : une fois remplies,
-                « espagne / madrid / madrid » ne disaient plus laquelle était
-                la région et laquelle la ville. */}
-            <div className="grid grid-cols-3 gap-2">
-              {[
-                { libelle: 'Pays', valeur: country, maj: setCountry, exemple: 'France' },
-                { libelle: 'Région', valeur: region, maj: setRegion, exemple: 'Île-de-France' },
-                { libelle: 'Ville', valeur: city, maj: setCity, exemple: 'Paris' },
-              ].map(ch => (
-                <label key={ch.libelle} className="block min-w-0">
-                  <span className="text-[11px] font-semibold mb-1 block" style={{ color: C.textMute }}>{ch.libelle}</span>
-                  <input type="text" value={ch.valeur} onChange={(e) => ch.maj(e.target.value)}
-                    placeholder={ch.exemple} maxLength={60}
-                    className="w-full px-3 py-3 rounded-xl text-sm outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text }} />
-                </label>
-              ))}
-            </div>
+          <div className="grid grid-cols-2 gap-3">
+            {[
+              { libelle: 'Ville', valeur: city, maj: setCity, exemple: 'Paris', large: true },
+              { libelle: 'Région', valeur: region, maj: setRegion, exemple: 'Île-de-France' },
+              { libelle: 'Pays', valeur: country, maj: setCountry, exemple: 'France' },
+            ].map(ch => (
+              <label key={ch.libelle} className={`block min-w-0 ${ch.large ? 'col-span-2' : ''}`}>
+                <LibelleChamp>{ch.libelle}</LibelleChamp>
+                <input type="text" value={ch.valeur} onChange={(e) => ch.maj(e.target.value)}
+                  placeholder={ch.exemple} maxLength={60}
+                  className="w-full px-4 py-3 rounded-xl text-base outline-none"
+                  style={{ backgroundColor: C.surface, color: C.text }} />
+              </label>
+            ))}
           </div>
-
-          {/* ─── Section Compte (changement email / mot de passe) ─── */}
-          <div className="rounded-xl p-3 mt-4"
-            style={{ backgroundColor: C.surface }}>
-            <div className="text-sm font-bold flex items-center gap-1.5 mb-3" style={{ color: C.text }}>
-              <Lock size={14} strokeWidth={2.4} style={{ color: C.textDim }} /> Compte
-            </div>
-            <AccountSecuritySection />
-          </div>
-
         </div>
 
         <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
           {/* À côté du bouton : en bas du formulaire, on ne le voyait pas. */}
           {error && <p role="alert" className="text-sm font-semibold mb-3 text-center" style={{ color: C.red }}>{error}</p>}
           <button onClick={handleSave} disabled={saving}
-            className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
+            className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
             style={{
               backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.text,
               color: C.bg,
             }}>
-            {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
+            {saving && <Loader2 size={18} className="animate-spin" />}
             {saving ? 'Enregistrement…' : 'Enregistrer'}
           </button>
         </div>
@@ -7965,6 +7069,7 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
         {athlete && centreFormationVisible(profile) && <PastilleProfil>Centre de formation vérifié</PastilleProfil>}
         {extraPastilles}
       </div>
+      {profile.bio && <p className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{profile.bio}</p>}
     </div>
   );
 }
@@ -8116,8 +7221,6 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         )}
       </BanniereProfil>
 
-      {/* Rappel saison sportive (août → 15 sept, si non configuré) */}
-      <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
       <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
@@ -8429,8 +7532,6 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
         )}
       </BanniereProfil>
 
-      {/* Rappel saison sportive (août → 15 sept, si non configuré) */}
-      <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
       <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
@@ -8555,8 +7656,6 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
         )}
       </BanniereProfil>
 
-      {/* Rappel saison sportive (août → 15 sept, si non configuré) */}
-      <ProfileSeasonReminder userProfile={userProfile} onEdit={onEdit} />
 
       {/* Ligne avatar + actions */}
       <div className="relative px-5 flex items-end justify-between" style={{ marginTop: userProfile?.banner_url ? -48 : 0 }}>
@@ -8590,9 +7689,6 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
       <div className="px-5 mt-6">
 
       <CarteCriteres profile={userProfile} />
-
-      {/* Liens externes (recruteurs uniquement) */}
-      <SocialLinksDisplay links={userProfile?.social_links} />
 
       {/* Vidéos mises de côté : affichées seulement s'il y en a */}
       {onLoadSavedVideos && (
@@ -9464,18 +8560,6 @@ export default function App() {
     return (data || []).map(r => r.video).filter(v => v?.video_url);
   };
 
-  // Mise à jour des liens externes (réseaux sociaux + apps fitness)
-  const updateSocialLinks = async (newLinks) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
-    const { data, error } = await supabase.from('profiles')
-      .update({ social_links: newLinks })
-      .eq('id', userProfile.id)
-      .select().single();
-    if (error) { console.error('Erreur updateSocialLinks:', error); return { error: error.message }; }
-    setUserProfile(data);
-    return { data };
-  };
-
   const deleteVideo = async (videoId) => {
     if (!userProfile?.id) return { error: 'Non connecté' };
     // 1) Récupère les URLs Storage avant suppression pour pouvoir nettoyer le bucket
@@ -10273,15 +9357,16 @@ export default function App() {
         />
       )}
 
-      {settingsOpen && (
-        <SettingsView
-          userProfile={userProfile}
-          userEmail={session?.user?.email}
+      {settingsOpen && userProfile && (
+        <Parametres
+          profil={userProfile}
+          email={session?.user?.email}
+          onSave={updateProfile}
+          comptesBloques={<ComptesBloques currentUserId={userProfile?.id} onUnblock={debloquerUtilisateur} />}
           onClose={() => setSettingsOpen(false)}
-          onLogout={async () => { await handleLogout(); setSettingsOpen(false); }}
-          onOpenModeration={() => { setSettingsOpen(false); setModerationOpen(true); }}
-          onOpenMesJoueurs={() => { setSettingsOpen(false); setMesJoueursOuvert(true); }}
-          onUnblock={debloquerUtilisateur}
+          onDeconnexion={async () => { await handleLogout(); setSettingsOpen(false); }}
+          onOuvrirModeration={() => { setSettingsOpen(false); setModerationOpen(true); }}
+          onOuvrirMesJoueurs={() => { setSettingsOpen(false); setMesJoueursOuvert(true); }}
         />
       )}
 

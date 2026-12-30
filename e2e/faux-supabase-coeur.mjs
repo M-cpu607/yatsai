@@ -104,7 +104,8 @@ export function creerFauxSupabase(options = {}) {
     sport, position_id, position: POSITIONS.find(p => p.sport_id === sport && p.id === position_id).label,
     club, organization: null, is_recruiter: false, role: 'athlete', age, gender, country: 'France', region, city,
     nationality: 'Française', level, has_club: !!club, centre_formation: !!centre,
-    level_proof_status: level === 'pro' || centre ? 'approved' : 'none', bio: null, social_links: null,
+    level_proof_status: level === 'pro' || centre ? 'approved' : 'none', messaging_pref: full_name === 'Clara Vidal' ? 'none' : 'all',
+    bio: i % 3 ? null : 'Travailleur, bon des deux côtés. Disponible pour un essai pendant les vacances.',
     followers_count: 3000 - i * 137, following_count: 40 + i, videos_count: 3 + (i % 5), match_source: null,
   }));
   const recruteurs = [
@@ -112,7 +113,7 @@ export function creerFauxSupabase(options = {}) {
     ['Nadia Ferrand', 'Académie Sud-Ouest', 'Bordeaux', 'club'],
     ['Hugo Lemaire', 'Lemaire Sport Conseil', 'Lyon', 'agence'],
   ].map(([full_name, organization, city, structure], i) => ({
-    id: uuid(700 + i), full_name, organization, structure, city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
+    id: uuid(700 + i), full_name, organization, structure, messaging_pref: 'all', city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
     verified: structure !== 'agence', is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
     age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
     recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['regional', 'centre_formation'], match_source: null,
@@ -243,6 +244,7 @@ export function creerFauxSupabase(options = {}) {
   const [autre1, autre2, autre3] = recruteurConnecte ? [athletes[0], athletes[5], athletes[6]] : [recruteurs[0], recruteurs[1], athletes[9]];
   const msg = (n, de, a, content, minutes, read = true) => ({ id: uuid(5000 + n), sender_id: de, receiver_id: a, content, read, created_at: ilYa(minutes), video_id: null });
   const tables = {
+    certification_requests: [],
     messages: recruteurConnecte ? [
       msg(1, USER_ID, autre1.id, 'Bonjour Kylian, belle action samedi. Tu es disponible mercredi ?', 95),
       msg(2, autre1.id, USER_ID, 'Bonjour ! Oui, après 16 h. Mon père peut venir ?', 12, false),
@@ -392,12 +394,13 @@ export function creerFauxSupabase(options = {}) {
       Object.assign(profil, { centre_formation: false, level_proof_status: 'none', level: profil.level === 'pro' ? null : profil.level });
       return envoyer(204, null);
     }
-    if (u.pathname === '/rest/v1/rpc/contact_interdit') {
+    if (u.pathname === '/rest/v1/rpc/contact_refuse') {
       const autre = JSON.parse(corps || '{}').p_autre;
       const agence = (p) => p?.structure === 'agence';
       const mineur = (p) => !!p && !p.is_recruiter && (p.age ?? 0) < 18;
       const lui = [...recruteurs, ...athletes].find((p) => p.id === autre);
-      return envoyer(200, (agence(profil) && mineur(lui)) || (agence(lui) && mineur(profil)));
+      if ((agence(profil) && mineur(lui)) || (agence(lui) && mineur(profil))) return envoyer(200, 'agence');
+      return envoyer(200, lui && lui.messaging_pref !== 'all' ? 'choix' : null);
     }
     if (u.pathname === '/rest/v1/rpc/mon_effectif') return envoyer(200, effectif);
     if (u.pathname === '/rest/v1/rpc/creer_code_club') {
@@ -469,7 +472,7 @@ export function creerFauxSupabase(options = {}) {
     if (tables[nomTable]) {
       const t = tables[nomTable];
       if (methode === 'POST') {
-        const neuves = [JSON.parse(corps || '[]')].flat().map((l, i) => ({ id: uuid(8000 + t.length + i), created_at: new Date().toISOString(), read: false, ...l }));
+        const neuves = [JSON.parse(corps || '[]')].flat().map((l, i) => ({ id: uuid(8000 + t.length + i), created_at: new Date().toISOString(), read: false, ...(nomTable === 'certification_requests' ? { status: 'pending' } : {}), ...l }));
         t.push(...neuves); return uneOuListe(neuves);
       }
       const visees = filtrer(t, u);
