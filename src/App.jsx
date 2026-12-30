@@ -522,8 +522,11 @@ async function extractFrameFromVideoFile(file, atTime = 0.5) {
       const target = Math.min(Math.max(atTime, 0), Math.max(0.1, (video.duration || 1) - 0.1));
       const seek = () => {
         const canvas = document.createElement('canvas');
-        const w = video.videoWidth || 640;
-        const h = video.videoHeight || 360;
+        // 540 pixels sur le petit côté suffisent pour une vignette. À la taille
+        // de la vidéo (4K sur iPhone), une seule pesait plus d'un mégaoctet.
+        const echelle = Math.min(1, 540 / Math.min(video.videoWidth || 540, video.videoHeight || 540));
+        const w = Math.round((video.videoWidth || 540) * echelle);
+        const h = Math.round((video.videoHeight || 540) * echelle);
         canvas.width = w; canvas.height = h;
         const ctx = canvas.getContext('2d');
         try {
@@ -533,15 +536,9 @@ async function extractFrameFromVideoFile(file, atTime = 0.5) {
         }
         canvas.toBlob((blob) => {
           if (!blob) { cleanup(); reject(new Error('toBlob a échoué')); return; }
-          const dataUrl = canvas.toDataURL('image/jpeg', 0.82);
-          const img = new Image();
-          img.onload = () => {
-            cleanup();
-            resolve({ blob, dataUrl, img, width: w, height: h, duration: video.duration });
-          };
-          img.onerror = (e) => { cleanup(); reject(e); };
-          img.src = dataUrl;
-        }, 'image/jpeg', 0.82);
+          cleanup();
+          resolve({ blob, dataUrl: canvas.toDataURL('image/jpeg', 0.78) });
+        }, 'image/jpeg', 0.78);
       };
       // Sur certains navigateurs il faut "play" + pause pour récupérer une frame
       video.onseeked = () => { seek(); video.onseeked = null; };
@@ -2087,7 +2084,6 @@ function PublishView({ userProfile, setTab }) {
   const [videoFile, setVideoFile] = useState(null);
   const [videoPreviewUrl, setVideoPreviewUrl] = useState(null);
   const [thumbDataUrl, setThumbDataUrl] = useState(null);
-  const [thumbImg, setThumbImg] = useState(null);   // HTMLImageElement (pour l'IA)
   const [thumbBlob, setThumbBlob] = useState(null); // Blob JPEG (pour Storage)
   const [videoDuration, setVideoDuration] = useState(null);
   const [uploadProgress, setUploadProgress] = useState(0); // 0..100
@@ -2191,7 +2187,6 @@ function PublishView({ userProfile, setTab }) {
     setVideoPreviewUrl(URL.createObjectURL(file));
     lancerCompression(file);
     setThumbDataUrl(null);
-    setThumbImg(null);
     setThumbBlob(null);
     setVideoDuration(duree);
 
@@ -2199,7 +2194,6 @@ function PublishView({ userProfile, setTab }) {
     try {
       const frame = await extractFrameFromVideoFile(file, 0.5);
       setThumbDataUrl(frame.dataUrl);
-      setThumbImg(frame.img);
       setThumbBlob(frame.blob);
     } catch (e) {
       console.warn('Extraction frame impossible:', e);
@@ -2213,7 +2207,6 @@ function PublishView({ userProfile, setTab }) {
     setVideoFile(null);
     setVideoPreviewUrl(null);
     setThumbDataUrl(null);
-    setThumbImg(null);
     setThumbBlob(null);
     setVideoDuration(null);
     setUploadProgress(0);
