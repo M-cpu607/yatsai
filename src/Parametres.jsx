@@ -3,7 +3,7 @@ import { ArrowLeft, BadgeCheck, ChevronDown, ChevronRight, Loader2, Shield } fro
 import { supabase } from './supabase'
 import { C } from './theme'
 import { ModaleDocument } from './EcranConditions'
-import { chargerFile, nombreEnAttente } from './FileDeVerification'
+import { chargerFile, nombreEnAttente, nombreVideosEnAttente } from './FileDeVerification'
 import { BoutonMesJoueurs } from './MesJoueurs'
 
 // Les paramètres ne contiennent que ce qui a un effet réel. Ce qui décrit la
@@ -81,7 +81,7 @@ function BoutonModeration({ onClick }) {
   const [n, setN] = useState(0)
   useEffect(() => {
     let annule = false
-    chargerFile().then(f => { if (!annule) setN(nombreEnAttente(f)) }).catch(() => { /* le détail s'affiche dans l'écran */ })
+    Promise.all([chargerFile(), nombreVideosEnAttente()]).then(([f, v]) => { if (!annule) setN(nombreEnAttente(f) + v) }).catch(() => { /* le détail s'affiche dans l'écran */ })
     return () => { annule = true }
   }, [])
   return (

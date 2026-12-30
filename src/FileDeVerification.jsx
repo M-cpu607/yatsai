@@ -18,6 +18,10 @@ export async function chargerFile() {
   if (error) throw error
   return data
 }
+export async function nombreVideosEnAttente() {
+  const { count } = await supabase.from('videos').select('id', { count: 'exact', head: true }).eq('needs_review', true)
+  return count || 0
+}
 export const nombreEnAttente = (file) =>
   file.demandes.filter(d => d.status === 'pending').length + file.preuves.length
 

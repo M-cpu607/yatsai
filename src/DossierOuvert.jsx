@@ -95,6 +95,11 @@ export function DossierOuvert({ id, moiId, onClose, onLire, onProfil, onEcrire, 
             ))}
           </div>
         )}
+        {d.videos_en_attente > 0 && (
+          <p className="mt-4 text-sm" style={{ color: C.textDim }}>
+            {d.videos_en_attente > 1 ? `${d.videos_en_attente} vidéos sont en cours de vérification.` : 'Une vidéo est en cours de vérification.'} Reviens bientôt.
+          </p>
+        )}
         {d.message && <p className="mt-7 text-[17px] leading-relaxed whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.message}</p>}
         {j.bio && j.bio !== d.message && <p className="mt-4 text-[15px] leading-relaxed whitespace-pre-wrap break-words" style={{ color: C.textDim }}>{j.bio}</p>}
         {lignes.length > 0 && (

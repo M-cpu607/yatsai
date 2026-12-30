@@ -35,6 +35,7 @@ try { window.BroadcastChannel = undefined } catch { /* non modifiable : sans gra
 const faux = creerFauxSupabase({
   origine: ORIGINE,
   role: params.get('role') || undefined,          // ?role=recruteur
+  attente: params.has('attente'),                 // ?attente : première vidéo, pas encore validée
   admin: params.has('admin'),                     // ?admin : l'écran de modération
   verifie: !params.has('nonverifie'),             // ?nonverifie : le compte n'a pas le badge
   structure: params.get('structure') || undefined, // ?structure=agence

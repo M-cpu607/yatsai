@@ -1461,6 +1461,32 @@ function seekVideoTo(v, t) {
 }
 
 
+// Voit-on quelqu'un sur la vidéo ? Quatre images suffisent. Faux seulement
+// quand on est sûr de n'avoir trouvé personne : la vidéo part alors en
+// vérification. Au moindre doute (modèle absent, vidéo illisible), vrai.
+async function personneVisible(fichier) {
+  const v = document.createElement('video');
+  v.muted = true; v.playsInline = true; v.preload = 'auto';
+  v.src = URL.createObjectURL(fichier);
+  try {
+    const model = await loadCocoOnce();
+    await new Promise((ok, non) => { v.onloadeddata = ok; v.onerror = non; v.load(); });
+    const c = document.createElement('canvas');
+    c.width = 480; c.height = Math.max(1, Math.round(480 * v.videoHeight / v.videoWidth));
+    for (const moment of [0.15, 0.4, 0.65, 0.9]) {
+      await seekVideoTo(v, v.duration * moment);
+      c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+      if ((await model.detect(c, 20, 0.2)).some(d => d.class === 'person')) return true;
+    }
+    return false;
+  } catch (e) {
+    console.warn('Vérification de la vidéo impossible :', e);
+    return true;
+  } finally {
+    URL.revokeObjectURL(v.src); v.removeAttribute('src'); v.load();
+  }
+}
+
 // ═══ PUBLISH (avec tracker conservé) ══════════════════════════════
 // ─── PUBLISH (vidéo filmée ou importée) ──────────────────────────
 // Éditeur de flèche de suivi (avant publication) : l'athlète met la vidéo en
@@ -1945,8 +1971,8 @@ function PublishView({ userProfile, setTab }) {
   const [etape, setEtape] = useState(2);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const [success, setSuccess] = useState(false);
-  // Analyse IA
+  const [success, setSuccess] = useState(null); // null | 'en_ligne' | 'en_attente'
+  const personneRef = useRef(null); // { fichier, promesse } : voit-on quelqu'un ?
 
   // Nettoyage URL.createObjectURL au démontage
   useEffect(() => () => {
@@ -2069,19 +2095,26 @@ function PublishView({ userProfile, setTab }) {
       tracking_shape: trackingPoints.length ? 'circle' : null,
       tracking_size: trackingPoints.length ? 1 : null,
     };
-    const { error: insertError } = await supabase.from('videos').insert(row);
+    const { data, error: insertError } = await supabase.from('videos').insert(row).select('needs_review').single();
     if (insertError) {
       // P0001 : un refus des règles de publication (durée, quota du jour),
       // dont le message est écrit pour être montré tel quel.
       setError(insertError.code === 'P0001' ? insertError.message : 'Erreur : ' + insertError.message);
-      return false;
+      return null;
     }
-    return true;
+    return data.needs_review ? 'en_attente' : 'en_ligne'; // la base décide
   };
 
-  // Upload + insertion en base (appelé après validation IA, ou via l'override).
-  // needsReview = true quand l'utilisateur force la publication malgré le refus IA.
-  const doPublish = async (needsReview = false) => {
+  const finir = () => {
+    setSuccess(null);
+    setTitle(''); setPositionId(null); setDescription('');
+    setMatchDate(''); setOpponentLevelId(null);
+    clearUpload();
+    setTab('feed');
+  };
+
+  // Envoi du fichier, puis inscription en base.
+  const doPublish = async () => {
     setLoading(true);
     // La version compressée si elle existe ; sinon l'original.
     let aEnvoyer = videoFile;
@@ -2103,25 +2136,21 @@ function PublishView({ userProfile, setTab }) {
       video_url: uploaded.video_url,
       thumbnail_url: uploaded.thumbnail_url,
       duration_seconds: videoDuration ? Math.round(videoDuration) : null,
-      needs_review: needsReview,
+      // Un halo posé prouve déjà qu'un joueur est là.
+      needs_review: !trackingPoints.length && personneRef.current?.fichier === videoFile
+        && !(await Promise.race([personneRef.current.promesse, new Promise(ok => setTimeout(ok, 5000, true))])),
     };
-    const ok = await insertVideoRow(extra);
+    const resultat = await insertVideoRow(extra);
     setLoading(false);
-    if (!ok) {
+    if (!resultat) {
       // La base a refusé la vidéo : on ne laisse pas le fichier envoyé
       // occuper le stockage pour rien.
       effacerFichiers(uploaded.video_url, uploaded.thumbnail_url);
       return;
     }
     rafraichirQuota();
-    setSuccess(true);
-    setTimeout(() => {
-      setSuccess(false);
-      setTitle(''); setPositionId(null); setDescription('');
-      setMatchDate(''); setOpponentLevelId(null);
-      clearUpload();
-      setTab('feed');
-    }, 2200);
+    setSuccess(resultat);
+    if (resultat === 'en_ligne') setTimeout(finir, 2200);
   };
 
   const handlePublish = async (e) => {
@@ -2142,9 +2171,6 @@ function PublishView({ userProfile, setTab }) {
     }
 
     setLoading(true);
-    // Publication DIRECTE : plus de pré-filtre IA (trop de faux refus pour trop
-    // peu de bénéfice à ce stade). La modération se fait via les signalements
-    // communautaires + revue admin.
     await doPublish();
   };
 
@@ -2157,8 +2183,14 @@ function PublishView({ userProfile, setTab }) {
     return (
       <div className="flex flex-col items-center justify-center px-6 text-center" style={{ height: '100dvh', backgroundColor: C.bg }}>
         <Halo size={120} vivant className="mb-9" />
-        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>C'est en ligne</h1>
-        <p className="text-base mt-3" style={{ color: C.textDim }}>Les recruteurs peuvent te voir.</p>
+        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>{success === 'en_ligne' ? "C'est en ligne" : 'Bien reçue'}</h1>
+        <p className="text-base mt-3 max-w-[300px] leading-relaxed" style={{ color: C.textDim }}>
+          {success === 'en_ligne' ? 'Les recruteurs peuvent te voir.'
+            : 'On regarde ta vidéo avant de la mettre en ligne. Tu recevras une notification.'}
+        </p>
+        {success === 'en_attente' && (
+          <button type="button" onClick={finir} className="h-14 px-10 mt-9 rounded-full text-base font-bold" style={{ backgroundColor: C.text, color: C.bg }}>Compris</button>
+        )}
       </div>
     );
   }
@@ -2217,7 +2249,10 @@ function PublishView({ userProfile, setTab }) {
               {trackingPoints.length ? 'On ne voit que toi' : 'C\'est lequel, toi\u00a0?'}
             </h1>
             <PlayerTrackingEditor src={videoPreviewUrl} points={trackingPoints} onChange={setTrackingPoints} />
-            <button type="button" onClick={() => setEtape(3)}
+            <button type="button" onClick={() => {
+              setEtape(3);
+              if (!trackingPoints.length && personneRef.current?.fichier !== videoFile) personneRef.current = { fichier: videoFile, promesse: personneVisible(videoFile) };
+            }}
               className="gold-tap w-full h-14 mt-auto rounded-full text-base font-bold"
               style={trackingPoints.length ? { backgroundColor: C.text, color: C.bg } : { backgroundColor: C.surface, color: C.text }}>
               {trackingPoints.length ? 'Continuer' : 'Continuer sans halo'}
@@ -2308,6 +2343,8 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
     message: Mail,
     follow: Plus,
     like: Heart,
+    video_acceptee: CheckCircle2,
+    video_refusee: CircleX,
   };
 
   return (
@@ -2344,16 +2381,17 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
           ) : (
             <div className="flex flex-col">
               {notifications.map(n => {
-                const isMessage = n.type === 'message';
                 return (
                   <div key={n.id} className="px-4 py-3 flex items-start gap-3"
                     style={{
                       borderBottom: `1px solid ${C.border}`,
                       backgroundColor: n.read ? 'transparent' : 'rgba(255,219,122,0.04)',
                     }}>
-                    <button onClick={() => n.actor && onSelectProfile?.(n.actor)} className="flex-shrink-0">
-                      <Avatar profile={n.actor} size={40} ringColor={n.read ? C.border : C.red} ringWidth={1.5} />
-                    </button>
+                    {n.actor && (
+                      <button onClick={() => onSelectProfile?.(n.actor)} className="flex-shrink-0">
+                        <Avatar profile={n.actor} size={40} ringColor={n.read ? C.border : C.red} ringWidth={1.5} />
+                      </button>
+                    )}
                     <div className="flex-1 min-w-0">
                       <div className="flex items-start gap-1.5">
                         {(() => { const I = ICONS[n.type] || Bell; return <I size={15} strokeWidth={2.2} className="flex-shrink-0" style={{ color: C.textDim }} />; })()}
@@ -4565,40 +4603,36 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
 
 
 // ─── ÉCRAN DE MODÉRATION (admin) ───────────────────────────────────
-// Les comptes et les preuves à vérifier d'abord, puis les vidéos publiées
-// malgré l'avis de l'analyse automatique.
+// Les comptes et les preuves à vérifier d'abord, puis les vidéos qui
+// attendent d'être mises en ligne : la base les cache à tout le monde.
 function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
   const [videos, setVideos] = useState([]);
   const [loading, setLoading] = useState(true);
   const [busyId, setBusyId] = useState(null);
+  const [aRefuser, setARefuser] = useState(null); // vidéo dont le refus reste à confirmer
+  const [erreur, setErreur] = useState(null);
   const [passage, setPassage] = useState(0); // +1 = tout recharger
 
   const load = async () => {
     setLoading(true);
     const { data, error } = await supabase.from('videos')
-      .select('*, profiles!videos_user_id_fkey(id, full_name, avatar_url, sport)')
+      .select('*, profiles!videos_user_id_fkey(id, full_name, avatar_url, sport, videos_count)')
       .eq('needs_review', true)
-      .order('created_at', { ascending: false });
+      .order('created_at', { ascending: true });
     if (error) console.error('Modération:', error);
     setVideos(data || []);
     setLoading(false);
   };
   useEffect(() => { load(); }, []);
 
-  const approve = async (id) => {
-    setBusyId(id);
-    const { error } = await supabase.from('videos').update({ needs_review: false }).eq('id', id);
+  const decider = async (video, accepter) => {
+    setBusyId(video.id); setErreur(null);
+    const { error } = await supabase.rpc('decider_video', { p_video: video.id, p_accepter: accepter });
     setBusyId(null);
-    if (!error) setVideos(prev => prev.filter(v => v.id !== id));
-  };
-  const remove = async (id) => {
-    setBusyId(id);
-    const { error } = await supabase.from('videos').delete().eq('id', id);
-    setBusyId(null);
-    if (error) return;
-    const video = videos.find(v => v.id === id);
-    effacerFichiers(video?.video_url, video?.thumbnail_url);
-    setVideos(prev => prev.filter(v => v.id !== id));
+    if (error) { setErreur({ id: video.id, texte: error.message }); return; }
+    if (!accepter) effacerFichiers(video.video_url, video.thumbnail_url);
+    setARefuser(null);
+    setVideos(prev => prev.filter(v => v.id !== video.id));
   };
 
   return (
@@ -4623,15 +4657,15 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
           <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier.</p>
         ) : (
           <div className="flex flex-col gap-3">
-            <p className="text-sm" style={{ color: C.textDim }}>
-              L'analyse automatique n'y a pas reconnu de sport, et leur auteur les a publiées quand même.
+            <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
+              Personne ne voit ces vidéos tant que tu n'as pas décidé. Une fois la première acceptée, les suivantes du même compte passent seules.
             </p>
             {videos.map(v => {
               const thumb = getVideoThumb(v);
               return (
-                <div key={v.id} className="rounded-xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-                  <button onClick={() => onPlayVideo?.(v)} className="relative w-full" style={{ aspectRatio: '16/9', backgroundColor: '#000' }}>
-                    {thumb ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-cover" />
+                <div key={v.id} className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
+                  <button onClick={() => onPlayVideo?.(v)} aria-label={`Regarder ${v.title || 'la vidéo'}`} className="relative w-full" style={{ aspectRatio: '4/3', backgroundColor: '#000' }}>
+                    {thumb ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-contain" />
                       : <div className="w-full h-full flex items-center justify-center"><Play size={24} style={{ color: C.textDim }} /></div>}
                     <div className="absolute inset-0 flex items-center justify-center">
                       <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(255,219,122,0.9)' }}>
@@ -4639,22 +4673,27 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
                       </div>
                     </div>
                   </button>
-                  <div className="p-3">
-                    <div className="text-sm font-bold" style={{ color: C.text }}>{v.title}</div>
-                    <button onClick={() => v.profiles && onSelectProfile?.(v.profiles)} className="text-[11px] mt-0.5" style={{ color: C.textDim }}>
+                  <div className="p-4">
+                    <div className="text-base font-bold" style={{ color: C.text }}>{v.title}</div>
+                    <button onClick={() => v.profiles && onSelectProfile?.(v.profiles)} className="text-sm mt-0.5 text-left" style={{ color: C.textDim }}>
                       par {v.profiles?.full_name || 'Utilisateur'} · {SPORTS.find(s => s.id === v.sport)?.label || v.sport || '—'}
                     </button>
-                    {v.description && <p className="text-[11px] mt-1 line-clamp-2" style={{ color: C.textMute }}>{v.description}</p>}
-                    <div className="grid grid-cols-2 gap-2 mt-2">
-                      <button onClick={() => approve(v.id)} disabled={busyId === v.id}
-                        className="py-2 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1.5"
-                        style={{ backgroundColor: C.green, color: '#fff', opacity: busyId === v.id ? 0.6 : 1 }}>
-                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : null} C'est du sport
+                    {v.description && <p className="text-sm mt-1 line-clamp-3" style={{ color: C.textDim }}>{v.description}</p>}
+                    <p className="text-sm mt-2" style={{ color: C.textDim }}>
+                      {v.profiles?.videos_count ? 'Aucun joueur reconnu sur la vidéo' : 'Première vidéo de ce compte'}
+                    </p>
+                    {erreur?.id === v.id && <p role="alert" className="text-sm font-semibold mt-2" style={{ color: C.red }}>{erreur.texte}</p>}
+                    {aRefuser === v.id && <p className="text-sm mt-3" style={{ color: C.text }}>Elle sera supprimée, et son auteur prévenu.</p>}
+                    <div className="grid grid-cols-2 gap-2 mt-3">
+                      <button type="button" onClick={() => (aRefuser === v.id ? decider(v, false) : setARefuser(v.id))} disabled={busyId === v.id}
+                        className="h-12 rounded-full text-sm font-bold"
+                        style={{ backgroundColor: aRefuser === v.id ? C.red : C.surface2, color: C.text, opacity: busyId === v.id ? 0.5 : 1 }}>
+                        {aRefuser === v.id ? 'Supprimer' : 'Refuser'}
                       </button>
-                      <button onClick={() => remove(v.id)} disabled={busyId === v.id}
-                        className="py-2 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1.5"
-                        style={{ backgroundColor: C.red, color: '#fff', opacity: busyId === v.id ? 0.6 : 1 }}>
-                        {busyId === v.id ? <Loader2 size={12} className="animate-spin" /> : null} Supprimer
+                      <button type="button" onClick={() => (aRefuser === v.id ? setARefuser(null) : decider(v, true))} disabled={busyId === v.id}
+                        className="h-12 rounded-full text-sm font-bold flex items-center justify-center gap-2"
+                        style={{ backgroundColor: C.text, color: C.bg, opacity: busyId === v.id ? 0.5 : 1 }}>
+                        {busyId === v.id && <Loader2 size={16} className="animate-spin" />}{aRefuser === v.id ? 'Annuler' : 'Mettre en ligne'}
                       </button>
                     </div>
                   </div>
@@ -6056,7 +6095,8 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
           style={{ background: 'linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.55) 100%)' }} />
         <div className="absolute bottom-1.5 left-1.5 flex items-center gap-1 text-[11px] font-bold"
           style={{ color: '#fff', textShadow: '0 1px 2px rgba(0,0,0,0.6)' }}>
-          <Play size={11} fill="#fff" strokeWidth={0} /> {formatCount(video.views || 0)}
+          {video.needs_review ? <><Hourglass size={11} /> En attente</>
+            : <><Play size={11} fill="#fff" strokeWidth={0} /> {formatCount(video.views || 0)}</>}
         </div>
         {video.tracking_points?.length > 0 && <Halo size={26} className="absolute" style={{ top: 9, left: 9, transform: 'rotate(-6deg)' }} />}
       </button>

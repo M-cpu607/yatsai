@@ -41,7 +41,7 @@ export function EcranDossier({ moi, dossier, recruteur, onEnregistrer, onRetour,
 
   useEffect(() => {
     let annule = false
-    supabase.from('videos').select('id, title, video_url, thumbnail_url').eq('user_id', moi.id).not('video_url', 'is', null)
+    supabase.from('videos').select('id, title, video_url, thumbnail_url, needs_review').eq('user_id', moi.id).not('video_url', 'is', null)
       .order('created_at', { ascending: false }).limit(30)
       .then(({ data }) => {
         if (annule) return
@@ -125,11 +125,15 @@ export function EcranDossier({ moi, dossier, recruteur, onEnregistrer, onRetour,
                       {v.thumbnail_url ? <img src={v.thumbnail_url} alt="" loading="lazy" className="w-full h-full object-cover" style={{ opacity: n ? 1 : 0.6 }} /> : <Play size={20} className="mx-auto" style={{ color: C.textDim }} />}
                       <span className="absolute top-2 right-2 w-6 h-6 rounded-full flex items-center justify-center"
                         style={{ backgroundColor: n ? C.text : 'rgba(7,8,12,0.55)', color: C.bg, border: n ? 'none' : `1.5px solid ${C.text}` }}>{n > 0 && <Check size={14} strokeWidth={3} />}</span>
+                      {v.needs_review && <span className="absolute inset-x-0 bottom-0 py-1.5 text-[11px] font-bold text-center" style={{ backgroundColor: 'rgba(7,8,12,0.75)', color: C.text }}>En attente</span>}
                     </button>
                   )
                 })}
               </div>
             )}
+        {videos?.some((v) => v.needs_review && choix.includes(v.id)) && (
+          <p className="mt-3 text-sm leading-relaxed" style={{ color: C.textDim }}>« En attente » : on vérifie cette vidéo. Le recruteur la verra dès qu'elle sera en ligne.</p>
+        )}
 
         <label htmlFor="mot" className="block mt-7 mb-3 text-[15px] font-semibold" style={{ color: C.text }}>Ton message</label>
         <textarea id="mot" value={message} onChange={(e) => ecrire(e.target.value)} rows={5} maxLength={MESSAGE_MAX}

@@ -283,6 +283,10 @@ export function creerFauxSupabase(options = {}) {
     DEMOPR99: { club: 'LOSC Lille', statut: 'pro', expire_le: FIN_SAISON },
   })[code] ?? null;
   let clubConfirme = null;
+  let enRevue = feed.filter((v) => v.video_url).slice(0, 2).map((v, i) => {
+    const a = athletes.find((x) => x.id === v.user_id) ?? athletes[0];
+    return { ...v, needs_review: true, profiles: { id: a.id, full_name: a.full_name, avatar_url: null, sport: a.sport, videos_count: i ? 4 : 0 } };
+  });
   const effectif = { codes: {}, joueurs: athletes.slice(0, 2).map((a, i) => ({ id: a.id, full_name: a.full_name, avatar_url: null,
     sport: a.sport, club: 'Académie des Lices', statut: i ? 'pro' : 'centre', rejoint_le: ilYa(3000 + i * 9000) })) };
   // Filtres PostgREST : eq, in, is, neq, et `or=(a.eq.x,b.eq.y)`.
@@ -469,6 +473,10 @@ export function creerFauxSupabase(options = {}) {
       if (r) r.verified = b.p_accepter;
       return envoyer(204, null);
     }
+    if (u.pathname === '/rest/v1/rpc/decider_video') {
+      enRevue = enRevue.filter((v) => v.id !== JSON.parse(corps || '{}').p_video);
+      return envoyer(204, null);
+    }
     if (u.pathname === '/rest/v1/rpc/decider_preuve') {
       const b = JSON.parse(corps || '{}');
       preuves.find((x) => x.profil.id === b.p_joueur).statut = b.p_accepter ? 'approved' : 'rejected';
@@ -503,11 +511,13 @@ export function creerFauxSupabase(options = {}) {
     // Vidéos d'un profil (galerie) : les lignes du fil qui ont un fichier.
     // Le profil connecté en reçoit sept, pour que sa galerie ne soit pas vide.
     if (u.pathname === '/rest/v1/videos') {
-      if (u.searchParams.has('needs_review')) return envoyer(200, []);
+      // Comme la base : la première vidéo d'un compte attend l'administrateur.
+      if (methode === 'POST') return envoyer(201, { needs_review: !!options.attente || JSON.parse(corps).needs_review });
+      if (u.searchParams.has('needs_review')) return envoyer(200, profil.is_admin ? enRevue : []);
       const auteur = (u.searchParams.get('user_id') || '').replace(/^eq\./, '');
       const avecFichier = feed.filter(v => v.video_url);
       const lignes = auteur === USER_ID
-        ? avecFichier.filter(v => v.sport === 'foot').slice(0, 7).map(v => ({ ...v, user_id: USER_ID }))
+        ? avecFichier.filter(v => v.sport === 'foot').slice(0, 7).map((v, i) => ({ ...v, user_id: USER_ID, needs_review: !!options.attente && i === 0 }))
         : auteur ? avecFichier.filter(v => v.user_id === auteur) : avecFichier;
       return envoyer(200, lignes);
     }
