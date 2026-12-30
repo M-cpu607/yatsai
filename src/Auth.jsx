@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { supabase } from './supabase'
+import { ChampVille } from './ChampVille'
+import { enColonnes } from './villes'
 import { C } from './theme'
 import { ChoixStructure } from './ChoixStructure'
 import { structure as infosStructure } from './structures'
@@ -298,9 +300,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   const [recruitingAgeMin, setRecruitingAgeMin] = useState('')
   const [recruitingAgeMax, setRecruitingAgeMax] = useState('')
   // Commun
-  const [country, setCountry] = useState('')
-  const [region, setRegion] = useState('')
-  const [city, setCity] = useState('')
+  const [ville, setVille] = useState({ city: '', region: '', country: '', lat: null, lon: null })
   const [conditionsAcceptees, setConditionsAcceptees] = useState(false)
   // Moins de 15 ans : le parent qui devra donner son accord.
   const [parentNom, setParentNom] = useState('')
@@ -435,9 +435,9 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
           metadata.recruiting_age_min = recruitingAgeMin !== '' ? String(Number(recruitingAgeMin)) : null
           metadata.recruiting_age_max = recruitingAgeMax !== '' ? String(Number(recruitingAgeMax)) : null
         }
-        if (country.trim()) metadata.country = country.trim()
-        if (region.trim())  metadata.region  = region.trim()
-        if (city.trim())    metadata.city    = city.trim()
+        if (ville.country) metadata.country = ville.country
+        if (ville.region)  metadata.region  = ville.region
+        if (ville.city.trim()) metadata.city = ville.city.trim()
 
         // Enregistrée par l'application dès que le profil existe (voir
         // src/conditions.js) : ici, le compte n'est pas encore créé.
@@ -461,9 +461,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             // par la base : elle y publie une version masquée quand la
             // personne active « masquer ma localisation » ou « masquer mon
             // âge ». C'est donc dans les colonnes sources qu'on écrit.
-            country_private: country.trim() || null,
-            region_private: region.trim() || null,
-            city_private: city.trim() || null,
+            ...enColonnes(ville),
           }
           if (isAthlete) {
             profileUpdate.gender = gender
@@ -935,20 +933,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {/* ===== Localisation (athlètes + recruteurs) — demandée dès l'étape 1 (Profil) ===== */}
             {!isObserver && signupStep === 0 && (
               <Section title="Où es-tu basé ?" hint="Pour que l'on te trouve près de chez toi.">
-                <div className="grid grid-cols-3 gap-2">
-                  <input type="text" value={country} onChange={(e) => setCountry(e.target.value)}
-                    placeholder="Pays" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-base outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
-                  <input type="text" value={region} onChange={(e) => setRegion(e.target.value)}
-                    placeholder="Région" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-base outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
-                  <input type="text" value={city} onChange={(e) => setCity(e.target.value)}
-                    placeholder="Ville" maxLength={60}
-                    className="px-3 py-3 rounded-xl text-base outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
-                </div>
+                <ChampVille valeur={ville} onChange={setVille} />
               </Section>
             )}
           </>

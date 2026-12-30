@@ -4,10 +4,10 @@ import {
   Heart, MessageCircle, Bookmark, Share2, Volume2, VolumeX,
   Plus, Search, User, BadgeCheck,
   ChevronDown, ChevronUp, RotateCcw, Camera, X, ArrowLeft,
-  Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2,   Briefcase, Star, NotebookPen,
+  Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2, Star, NotebookPen,
   Mail, Edit3, Loader2, Send, SlidersHorizontal,
   Flag, MoreVertical, AlertTriangle,
-  Mic, MicOff, Bell, Video, Users, Settings, Lock,
+  Mic, MicOff, Bell, Video, Settings, Lock,
   Folder, FolderOpen, 
   Calendar,
   // Remplacent les emoji des pastilles : un emoji change de dessin, de
@@ -20,6 +20,13 @@ import { supabase } from './supabase';
 import { suivre, couleurs } from './suivi';
 import { C } from './theme';
 import { Halo, Logo } from './Halo';
+import { Avatar } from './Avatar';
+import { SPORTS, posteLisible } from './sports';
+import { ChampVille } from './ChampVille';
+import { chargerVilles, enChamps, enColonnes, reconnaitreVille } from './villes';
+import { RecruteursAutour } from './RecruteursAutour';
+import { DossierOuvert } from './DossierOuvert';
+import { etatDossier } from './dossier';
 import Accueil from './Accueil';
 import { Lancement } from './Ouverture';
 import { comprendreRecherche } from './comprendreRecherche';
@@ -71,6 +78,10 @@ const FontStyles = () => (
     /* Le halo flotte au-dessus du joueur : un souffle, pas un rebond. */
     @keyframes haloFlotte { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-3px) rotate(-3deg); } }
     .halo-flotte { animation: haloFlotte 2.6s ease-in-out infinite; }
+    /* Le tour de l'horizon, sur « Recruteurs autour de toi ». */
+    @keyframes balayage { to { transform: rotate(360deg); } }
+    .radar-balayage { background: conic-gradient(from 0deg, rgba(255,219,122,0.16), rgba(255,219,122,0) 26%); animation: balayage 6s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .radar-balayage { animation: none; background: none; } }
     @keyframes monte { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
     .monte { animation: monte 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
     input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; }
@@ -83,27 +94,6 @@ const FontStyles = () => (
 );
 
 
-// Liste volontairement limitée aux sports que l'IA embarquée (COCO-SSD) sait
-// reconnaître à leur matériel/équipement visible. Les sports « au geste seul »
-// (natation, athlétisme, boxe, MMA, golf…) ne sont pas proposés car l'IA ne
-// peut pas les valider de façon fiable, et il n'y a plus d'override.
-const SPORTS = [
-  { id: 'foot', label: 'Football', icon: '⚽' },
-  { id: 'basket', label: 'Basketball', icon: '🏀' },
-  { id: 'rugby', label: 'Rugby', icon: '🏉' },
-  { id: 'hand', label: 'Handball', icon: '🤾' },
-  { id: 'volley', label: 'Volleyball', icon: '🏐' },
-  { id: 'football-us', label: 'Football américain', icon: '🏈' },
-  { id: 'tennis', label: 'Tennis', icon: '🎾' },
-  { id: 'baseball', label: 'Baseball', icon: '⚾' },
-  { id: 'cyclo', label: 'Cyclisme', icon: '🚴' },
-  { id: 'skate', label: 'Skateboard', icon: '🛹' },
-  { id: 'surf', label: 'Surf', icon: '🏄' },
-  { id: 'ski', label: 'Ski', icon: '⛷️' },
-  { id: 'snow', label: 'Snowboard', icon: '🏂' },
-  { id: 'ultimate', label: 'Ultimate', icon: '🥏' },
-  { id: 'kite', label: 'Kitesurf', icon: '🪁' },
-];
 
 // ─── Libellé de champ ─────────────────────────────────────────────
 function LibelleChamp({ children, optionnel }) {
@@ -184,122 +174,6 @@ function canBookmarkVideos(profile) {
   return r === 'recruiter' || r === 'observer';
 }
 
-// ─── PERMISSIONS NATIVES (onboarding iOS/Android) ────────────────
-// Chaque fonction déclenche la vraie boîte de dialogue native du téléphone.
-// Sur le web classique, elles ne font rien (ou utilisent l'API web).
-async function isNativeApp() {
-  try {
-    const { Capacitor } = await import('@capacitor/core');
-    return !!Capacitor?.isNativePlatform?.();
-  } catch { return false; }
-}
-
-async function requestNotificationsPermission() {
-  try {
-    const { PushNotifications } = await import('@capacitor/push-notifications');
-    const res = await PushNotifications.requestPermissions();
-    if (res.receive === 'granted') { try { await PushNotifications.register(); } catch {} }
-    return res.receive === 'granted';
-  } catch (e) { console.warn('Notifications:', e?.message); return false; }
-}
-
-async function requestCameraMicPermission() {
-  // En WKWebView/Android WebView, getUserMedia déclenche les dialogues natifs
-  // caméra + micro (les textes viennent de l'Info.plist sur iOS).
-  try {
-    const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
-    stream.getTracks().forEach(t => t.stop()); // on coupe tout de suite, c'était juste pour l'autorisation
-    return true;
-  } catch (e) { console.warn('Caméra/Micro:', e?.message); return false; }
-}
-
-async function requestContactsPermission() {
-  // Le plugin natif @capacitor-community/contacts n'est pas encore compatible
-  // Capacitor 8 (conflit de version qui cassait tout le build iOS). En attendant
-  // une version à jour, on utilise l'API web Contact Picker si elle est dispo,
-  // sinon on ignore proprement.
-  try {
-    if (typeof navigator !== 'undefined' && navigator.contacts?.select) {
-      await navigator.contacts.select(['name'], { multiple: false });
-      return true;
-    }
-  } catch (e) { console.warn('Contacts:', e?.message); }
-  return false;
-}
-
-async function requestLocationPermission() {
-  try {
-    const { Geolocation } = await import('@capacitor/geolocation');
-    const res = await Geolocation.requestPermissions();
-    return res?.location === 'granted' || res?.coarseLocation === 'granted';
-  } catch (e) { console.warn('Localisation:', e?.message); return false; }
-}
-
-const ONBOARD_FLAG = 'yatsai_permissions_onboarded';
-
-function PermissionsOnboarding({ onDone }) {
-  const STEPS = [
-    { key: 'notifs',   icon: Bell,    title: 'Notifications',  desc: 'Être prévenu des likes, messages, abonnés et opportunités.', run: requestNotificationsPermission },
-    { key: 'camera',   icon: Camera,  title: 'Caméra & micro', desc: 'Filmer et publier tes performances directement depuis l\'app.', run: requestCameraMicPermission },
-    { key: 'contacts', icon: Users,   title: 'Contacts',        desc: 'Retrouver facilement tes amis déjà présents sur Yatsai.', run: requestContactsPermission },
-    { key: 'location', icon: PinIcon, title: 'Localisation',    desc: 'Te proposer des athlètes et recruteurs proches de toi.', run: requestLocationPermission },
-  ];
-  const [i, setI] = useState(0);
-  const [busy, setBusy] = useState(false);
-  const step = STEPS[i];
-  const isLast = i === STEPS.length - 1;
-
-  const finish = () => { try { localStorage.setItem(ONBOARD_FLAG, '1'); } catch {} onDone?.(); };
-  const next = () => { if (isLast) finish(); else setI(n => n + 1); };
-
-  const allow = async () => {
-    setBusy(true);
-    try { await step.run(); } catch {}
-    setBusy(false);
-    next();
-  };
-
-  const Icon = step.icon;
-  return (
-    <div className="fixed inset-0 z-[200] flex flex-col" style={{ backgroundColor: C.bg }}>
-      {/* Progression */}
-      <div className="px-6 pt-14 flex gap-1.5">
-        {STEPS.map((s, idx) => (
-          <div key={s.key} className="flex-1 h-1 rounded-full"
-            style={{ backgroundColor: idx <= i ? C.gold : C.border }} />
-        ))}
-      </div>
-
-      <div className="flex-1 flex flex-col items-center justify-center px-8 text-center">
-        <div className="w-24 h-24 rounded-3xl flex items-center justify-center mb-7"
-          style={{ backgroundColor: C.surface }}>
-          <Icon size={42} style={{ color: C.textDim }} strokeWidth={2} />
-        </div>
-        <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>
-          {step.title}
-        </h1>
-        <p className="text-base max-w-sm leading-relaxed" style={{ color: C.textDim }}>
-          {step.desc}
-        </p>
-      </div>
-
-      <div className="px-6 pb-10 flex flex-col gap-3">
-        <button onClick={allow} disabled={busy}
-          className="w-full py-4 rounded-2xl font-extrabold text-base flex items-center justify-center gap-2"
-          style={{ backgroundColor: C.text, color: C.bg, opacity: busy ? 0.6 : 1 }}>
-          {busy ? <Loader2 size={18} className="animate-spin" /> : null}
-          Autoriser
-        </button>
-        <button onClick={next}
-          className="w-full py-3 text-sm font-semibold" style={{ color: C.textDim }}>
-          Plus tard
-        </button>
-      </div>
-    </div>
-  );
-}
-
-
 // La liste des postes par sport vivait ici en dur, en double avec une
 // copie dans Auth.jsx dont le commentaire demandait qu'elle « reste en
 // phase ». Elle ne l'était plus : 12 sports sur 20, et des libellés
@@ -365,40 +239,6 @@ function MicButton({ onTranscript, lang = 'fr-FR', size = 38, title = 'Dictée v
   );
 }
 
-// ─── Avatar (image OU initiales) ─────────────────────────────────
-function Avatar({ profile, size = 48, ringColor, ringWidth = 2, className = '' }) {
-  const url = profile?.avatar_url;
-  const initial = (profile?.full_name || '?').charAt(0).toUpperCase();
-  const fontSize = Math.round(size * 0.4);
-  const style = {
-    width: size, height: size,
-    borderRadius: '50%',
-    background: url ? C.surface2 : 'linear-gradient(145deg, #323848 0%, #171A23 70%)',
-    color: C.text,
-    fontWeight: 700,
-    fontStretch: '122%',
-    fontSize,
-    border: ringColor ? `${ringWidth}px solid ${ringColor}` : 'none',
-    overflow: 'hidden',
-    flexShrink: 0,
-  };
-  if (url) {
-    return (
-      <div style={style} className={`flex items-center justify-center ${className}`}>
-        <img src={url} alt={profile?.full_name || 'avatar'}
-          loading="lazy" decoding="async"
-          className="w-full h-full object-cover"
-          onError={(e) => { e.currentTarget.style.display = 'none'; }} />
-      </div>
-    );
-  }
-  return (
-    <div style={style} className={`flex items-center justify-center ${className}`}>
-      {initial}
-    </div>
-  );
-}
-
 function IconButton({ icon: Icon, label, onClick, active, count }) {
   // L'icône respire directement sur la vidéo. Actif = icône pleine ; le cœur
   // aimé passe au rouge.
@@ -419,13 +259,6 @@ function IconButton({ icon: Icon, label, onClick, active, count }) {
 }
 
 
-// « Simple » ou « Joueur » ne veut rien dire seul : on ajoute le sport.
-function posteLisible(x) {
-  const sport = SPORTS.find(s => s.id === x?.sport)?.label;
-  const poste = x?.position;
-  if (!poste) return sport || null;
-  return /^(simple|double|double mixte|joueur|centre)$/i.test(poste) && sport ? `${sport}, ${poste.toLowerCase()}` : poste;
-}
 
 // ─── Helper formatage compteurs ──────────────────────────────────
 function formatCount(n) {
@@ -2598,7 +2431,7 @@ const EXEMPLES_RECHERCHE = [
 const FILTRES_VIDES = { sport: null, positionId: null, niveauMin: null, sansClub: false, centreFormation: false, ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
 const TAILLE_PAGE_PROFILS = 20;
 
-function SearchView({ currentUserId, onSelectProfile, athletesOnly,
+function SearchView({ currentUserId, onSelectProfile, athletesOnly, onOpenAutour,
                       dbShortlist, onAddToShortlist, onRemoveFromShortlist }) {
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState(FILTRES_VIDES);
@@ -2746,6 +2579,17 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly,
             ))}
             {ignore && <>. Rien pour « {ignore} » : voici les plus proches.</>}
           </p>
+        )}
+
+        {onOpenAutour && !phrase && pastilles.length === 0 && (
+          <button onClick={onOpenAutour} className="w-full mt-4 rounded-2xl p-4 flex items-center gap-4 text-left" style={{ backgroundColor: C.surface }}>
+            <span className="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface2 }}><Halo size={30} /></span>
+            <span className="flex-1 min-w-0">
+              <span className="block text-base font-bold" style={{ color: C.text }}>Recruteurs autour de toi</span>
+              <span className="block text-sm" style={{ color: C.textDim }}>Trouve-les et envoie ton dossier</span>
+            </span>
+            <ChevronRight size={18} style={{ color: C.textDim }} />
+          </button>
         )}
 
         {athletesOnly && !phrase && pastilles.length === 0 && (
@@ -3028,352 +2872,6 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
   );
 }
 
-// ─── CANDIDATURE MODAL (athlète) ────────────────────────────────
-function CandidatureModal({ currentUser, onClose, onLoadAlreadyApplied, onSend }) {
-  const [message, setMessage] = useState('');
-  const [recruiters, setRecruiters] = useState([]);
-  const [alreadyApplied, setAlreadyApplied] = useState(new Set());
-  const [selected, setSelected] = useState(new Set());
-  const [loading, setLoading] = useState(true);
-  const [submitting, setSubmitting] = useState(false);
-  const [result, setResult] = useState(null);
-  const [error, setError] = useState('');
-  // Vidéos jointes à la candidature
-  const [myVideos, setMyVideos] = useState([]);
-  const [attachedVideoIds, setAttachedVideoIds] = useState(new Set());
-  const [videoPickerOpen, setVideoPickerOpen] = useState(false);
-
-  // Charger MES vidéos (athlète)
-  useEffect(() => {
-    if (!currentUser?.id) return;
-    let cancel = false;
-    (async () => {
-      const { data, error } = await supabase
-        .from('videos')
-        .select('id, title, video_url, thumbnail_url, sport, video_type, created_at')
-        .eq('user_id', currentUser.id)
-        .not('video_url', 'is', null)
-        .order('created_at', { ascending: false });
-      if (cancel) return;
-      if (error) console.error('Erreur chargement mes vidéos:', error);
-      setMyVideos(data || []);
-    })();
-    return () => { cancel = true; };
-  }, [currentUser?.id]);
-
-  const toggleVideo = (id) => setAttachedVideoIds(prev => {
-    const next = new Set(prev);
-    if (next.has(id)) next.delete(id); else next.add(id);
-    return next;
-  });
-  const removeVideo = (id) => setAttachedVideoIds(prev => {
-    const next = new Set(prev); next.delete(id); return next;
-  });
-
-  // Charger les recruteurs filtrés par sport de l'athlète + ceux déjà contactés
-  useEffect(() => {
-    if (!currentUser?.id) return;
-    let cancel = false;
-    setLoading(true);
-    (async () => {
-      const sport = currentUser.sport;
-      let q = supabase.from('profiles')
-        .select('id, full_name, organization, structure, sport, country, region, city, avatar_url, verified, is_recruiter, recruiting_gender, recruiting_levels, recruiting_age_min, recruiting_age_max, messaging_pref')
-        .eq('is_recruiter', true)
-        .in('messaging_pref', ['all', 'followers']); // les autres refusent les inconnus
-      if (sport) q = q.eq('sport', sport);
-      const [recRes, applied] = await Promise.all([
-        q.order('created_at', { ascending: false }),
-        onLoadAlreadyApplied(currentUser.id),
-      ]);
-      if (cancel) return;
-      if (recRes.error) console.error('Erreur recruteurs:', recRes.error);
-      setRecruiters(recRes.data || []);
-      setAlreadyApplied(applied);
-      setLoading(false);
-    })();
-    return () => { cancel = true; };
-  }, [currentUser?.id]);
-
-  // Seulement les recruteurs que ton profil peut intéresser : ton sport
-  // (demandé au serveur), et leur genre et tranche d'âge s'ils en ont précisé.
-  const age = computeAge(currentUser?.birthdate);
-  const filtered = recruiters.filter(r => {
-    if (r.structure === 'agence' && !(age >= 18)) return false; // refusé par la base
-    if (currentUser?.gender && r.recruiting_gender && r.recruiting_gender !== 'all'
-      && r.recruiting_gender !== currentUser.gender) return false;
-    if (currentUser?.age != null && r.recruiting_age_min != null && r.recruiting_age_max != null
-      && (currentUser.age < r.recruiting_age_min || currentUser.age > r.recruiting_age_max)) return false;
-    return true;
-  });
-
-  const eligible = filtered.filter(r => !alreadyApplied.has(r.id));
-
-  const toggle = (id) => setSelected(prev => {
-    const next = new Set(prev);
-    if (next.has(id)) next.delete(id); else next.add(id);
-    return next;
-  });
-  const toggleAll = () => {
-    if (selected.size === eligible.length) setSelected(new Set());
-    else setSelected(new Set(eligible.map(r => r.id)));
-  };
-
-  const handleSend = async () => {
-    if (selected.size === 0) { setError('Sélectionne au moins un recruteur'); return; }
-    setError(''); setSubmitting(true);
-    const res = await onSend(Array.from(selected), message, Array.from(attachedVideoIds));
-    setSubmitting(false);
-    if (res.error) { setError(res.error); return; }
-    setResult(res);
-  };
-
-  return (
-    <div className="fixed inset-0 z-[95] flex items-end" style={{ backgroundColor: 'rgba(0,0,0,0.6)' }}
-      onClick={onClose}>
-      <div className="w-full rounded-t-2xl flex flex-col"
-        style={{ backgroundColor: C.bg, height: '92dvh', border: `1px solid ${C.border}` }}
-        onClick={(e) => e.stopPropagation()}>
-        <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="flex items-center gap-2">
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Me présenter</div>
-          </div>
-          <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
-            style={{ backgroundColor: C.surface }}>
-            <X size={16} style={{ color: C.text }} />
-          </button>
-        </div>
-
-        {result ? (
-          <div className="flex-1 px-6 py-12 text-center flex flex-col items-center justify-center">
-            <CheckCircle2 size={56} style={{ color: C.green }} className="mb-3" />
-            <h3 className="text-xl font-extrabold mb-1" style={{ color: C.text }}>
-              {result.sent} candidature{result.sent > 1 ? 's' : ''} envoyée{result.sent > 1 ? 's' : ''}
-            </h3>
-            {result.skipped > 0 && (
-              <p className="text-xs mt-2" style={{ color: C.textDim }}>
-                {result.skipped} recruteur{result.skipped > 1 ? 's' : ''} déjà contacté{result.skipped > 1 ? 's' : ''} précédemment.
-              </p>
-            )}
-            <button onClick={onClose}
-              className="mt-6 px-6 py-2.5 rounded-xl text-sm font-bold"
-              style={{ backgroundColor: C.text, color: C.bg }}>
-              Fermer
-            </button>
-          </div>
-        ) : (
-          <>
-            <div className="flex-1 overflow-y-auto px-4 py-3">
-              {/* Liste des recruteurs */}
-              <div className="flex items-center justify-between mb-2">
-                <div className="text-[11px] font-semibold" style={{ color: C.textDim }}>
-                  À qui ?
-                </div>
-                {eligible.length > 0 && (
-                  <button onClick={toggleAll} className="text-[11px] font-bold" style={{ color: C.textDim }}>
-                    {selected.size === eligible.length ? 'Tout désélectionner' : 'Tout sélectionner'}
-                  </button>
-                )}
-              </div>
-
-              {loading ? (
-                <div className="flex items-center justify-center py-12">
-                  <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
-                </div>
-              ) : filtered.length === 0 ? (
-                <div className="rounded-xl py-10 px-6 text-center"
-                  style={{ backgroundColor: C.surface }}>
-                  <Briefcase size={28} style={{ color: C.textMute }} className="mx-auto mb-2" />
-                  <p className="text-xs" style={{ color: C.textDim }}>
-                    Aucun recruteur de ton sport ne cherche ton profil pour l'instant.
-                  </p>
-                </div>
-              ) : (
-                <div className="flex flex-col gap-1.5 mb-4">
-                  {filtered.map(r => {
-                    const isApplied = alreadyApplied.has(r.id);
-                    const isSel = selected.has(r.id);
-                    const loc = [r.city, r.region, r.country].filter(Boolean).join(', ');
-                    return (
-                      <button key={r.id} onClick={() => !isApplied && toggle(r.id)}
-                        disabled={isApplied}
-                        className="flex items-center gap-3 p-2.5 rounded-xl text-left"
-                        style={{
-                          backgroundColor: isSel ? C.surface2 : C.surface,
-                          opacity: isApplied ? 0.5 : 1,
-                        }}>
-                        <Avatar profile={r} size={40} ringWidth={1.5} />
-                        <div className="flex-1 min-w-0">
-                          <div className="text-sm font-semibold truncate flex items-center gap-1" style={{ color: C.text }}>
-                            {r.full_name || 'Recruteur'}
-                            {r.verified && <BadgeCheck size={11} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
-                          </div>
-                          <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                            {[r.structure === 'agence' && 'Agence', r.organization || 'Recruteur'].filter(Boolean).join(' · ')}
-                          </div>
-                          {loc && (
-                            <div className="text-[11px] truncate" style={{ color: C.textMute }}><PinIcon size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{loc}</div>
-                          )}
-                        </div>
-                        {isApplied ? (
-                          <span className="text-[11px] font-bold flex-shrink-0" style={{ color: C.textMute }}>Déjà contacté</span>
-                        ) : (
-                          <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
-                            style={{
-                              backgroundColor: isSel ? C.text : 'transparent',
-                              border: `1.5px solid ${isSel ? C.text : C.textMute}`,
-                            }}>
-                            {isSel && <CheckCircle2 size={12} fill={C.bg} stroke={C.bg} strokeWidth={3} />}
-                          </div>
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-
-              {/* Message */}
-              <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
-                Ton message
-              </div>
-              <textarea value={message} onChange={(e) => setMessage(e.target.value)}
-                rows={4} maxLength={1500}
-                placeholder="Présente-toi, parle de tes objectifs, tes disponibilités…"
-                className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
-                style={{ backgroundColor: C.surface, color: C.text }} />
-              <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
-                {message.length}/1500
-              </div>
-
-              {/* Vidéos jointes à la candidature */}
-              <div className="text-[11px] font-semibold mt-4 mb-2" style={{ color: C.textDim }}>
-                Tes vidéos{attachedVideoIds.size > 0 ? ` (${attachedVideoIds.size})` : ''}
-              </div>
-
-              {/* Affichage des vidéos déjà sélectionnées */}
-              {attachedVideoIds.size > 0 && (
-                <div className="flex flex-col gap-1.5 mb-2">
-                  {Array.from(attachedVideoIds).map(id => {
-                    const v = myVideos.find(x => x.id === id);
-                    if (!v) return null;
-                    const thumb = getVideoThumb(v);
-                    return (
-                      <div key={id} className="flex items-center gap-2 px-2 py-1.5 rounded-lg"
-                        style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
-                        <div className="w-10 h-10 rounded-md overflow-hidden flex-shrink-0"
-                          style={{ backgroundColor: '#000' }}>
-                          {thumb ? <img loading="lazy" decoding="async" src={thumb} alt="" className="w-full h-full object-cover" />
-                            : <div className="w-full h-full flex items-center justify-center"><Play size={12} style={{ color: C.textDim }} /></div>}
-                        </div>
-                        <div className="flex-1 min-w-0 text-xs font-semibold truncate" style={{ color: C.text }}>
-                          {v.title || 'Vidéo'}
-                        </div>
-                        <button onClick={() => removeVideo(id)}
-                          className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0"
-                          style={{ backgroundColor: C.surface2 }}>
-                          <X size={11} style={{ color: C.textDim }} />
-                        </button>
-                      </div>
-                    );
-                  })}
-                </div>
-              )}
-
-              {/* Bouton + Ajouter une vidéo */}
-              <button onClick={() => setVideoPickerOpen(o => !o)}
-                className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold"
-                style={{
-                  backgroundColor: C.surface,
-                  color: C.textDim,
-                  
-                }}>
-                <Plus size={14} strokeWidth={2.6} />
-                {videoPickerOpen ? 'Fermer la sélection' : 'Ajouter une vidéo'}
-              </button>
-
-              {/* Sélecteur de vidéos (déroulé) */}
-              {videoPickerOpen && (
-                <div className="mt-2 rounded-xl p-2 fade-in"
-                  style={{ backgroundColor: C.bg, border: `1px solid ${C.border}` }}>
-                  {myVideos.length === 0 ? (
-                    <div className="py-6 text-center">
-                      <Camera size={24} style={{ color: C.textMute }} className="mx-auto mb-1.5" />
-                      <p className="text-[11px]" style={{ color: C.textDim }}>
-                        Tu n'as encore publié aucune vidéo.<br />
-                        Publie une vidéo avec le bouton + pour pouvoir la joindre.
-                      </p>
-                    </div>
-                  ) : (
-                    <div className="flex flex-col gap-1">
-                      {myVideos.map(v => {
-                        const checked = attachedVideoIds.has(v.id);
-                        const thumb = getVideoThumb(v);
-                        const vsport = SPORTS.find(s => s.id === v.sport);
-                        return (
-                          <button key={v.id} onClick={() => toggleVideo(v.id)}
-                            className="flex items-center gap-2.5 p-2 rounded-lg text-left"
-                            style={{
-                              backgroundColor: checked ? C.goldSoft : 'transparent',
-                              border: `1px solid ${checked ? C.text : 'transparent'}`,
-                            }}>
-                            <div className="w-12 h-12 rounded-md overflow-hidden flex-shrink-0"
-                              style={{ backgroundColor: '#000' }}>
-                              {thumb ? <img loading="lazy" decoding="async" src={thumb} alt="" className="w-full h-full object-cover" />
-                                : <div className="w-full h-full flex items-center justify-center"><Play size={14} style={{ color: C.textDim }} /></div>}
-                            </div>
-                            <div className="flex-1 min-w-0">
-                              <div className="text-xs font-semibold truncate" style={{ color: C.text }}>
-                                {v.title || 'Vidéo'}
-                              </div>
-                              {vsport && (
-                                <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                                  {vsport.label}
-                                </div>
-                              )}
-                            </div>
-                            <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
-                              style={{
-                                backgroundColor: checked ? C.text : 'transparent',
-                                border: `1.5px solid ${checked ? C.gold : C.textMute}`,
-                              }}>
-                              {checked && <CheckCircle2 size={12} fill={C.bg} stroke={C.bg} strokeWidth={3} />}
-                            </div>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {error && (
-                <div className="mt-3 px-3 py-2 rounded-lg text-xs"
-                  style={{ backgroundColor: 'rgba(255,90,95,0.12)', color: C.red, border: `1px solid ${C.red}` }}>
-                  {error}
-                </div>
-              )}
-            </div>
-
-            <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
-              <button onClick={handleSend} disabled={submitting || selected.size === 0}
-                className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
-                style={{
-                  backgroundColor: submitting || selected.size === 0 ? 'rgba(255,255,255,0.35)' : C.text,
-                  color: C.bg,
-                }}>
-                {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
-                {submitting
-                  ? 'Envoi…'
-                  : `Envoyer à ${selected.size} recruteur${selected.size > 1 ? 's' : ''}`}
-              </button>
-            </div>
-          </>
-        )}
-      </div>
-    </div>
-  );
-}
-
 // Modal recruteur → athlète : rédiger et envoyer une proposition.
 function ProposalModal({ athlete, onClose, onSend }) {
   const [message, setMessage] = useState('');
@@ -3587,7 +3085,7 @@ function AppointmentCard({ item, isRecruiterViewer, onDecide, onSelectProfile, o
 
 function DecisionBadge({ status }) {
   const [label, couleur] = {
-    accepted: ['Acceptée', C.green], refused: ['Refusée', C.textDim],
+    accepted: ['Acceptée', C.green], refused: ['Refusée', C.textDim], later: ['Plus tard', C.textDim],
   }[status] || ['En attente', C.gold];
   return <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: couleur }}>{label}</span>;
 }
@@ -3602,11 +3100,44 @@ function BoutonsReponse({ oui, non, onOui, onNon }) {
   );
 }
 
-function RequestCard({ item, isRecruiterViewer, kind, onDecide, onSelectProfile, onOpenChat }) {
+// Un dossier s'ouvre : on ne décide plus sans l'avoir regardé.
+function CarteDossier({ item, isRecruiterViewer, onOuvrir }) {
+  const p = item.otherProfile;
+  const etat = etatDossier(item);
+  const nVid = item.video_ids?.length || 0;
+  const aLire = isRecruiterViewer && item.status === 'sent';
+  const qui = isRecruiterViewer
+    ? [posteLisible(p || item), p?.age && !p.hide_age && `${p.age} ans`, !p?.hide_location && p?.city].filter(Boolean).join(' · ')
+    : p?.organization || 'Recruteur';
+  return (
+    <button onClick={() => onOuvrir(item.id)} className="w-full rounded-2xl p-4 text-left fade-in" style={{ backgroundColor: C.surface }}>
+      <span className="flex items-center gap-3">
+        <Avatar profile={p} size={46} />
+        <span className="flex-1 min-w-0">
+          <span className="flex items-center gap-1.5">
+            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
+            {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+          </span>
+          <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
+        </span>
+        {aLire ? <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(item.created_at)}</span>
+          : <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: etat.fort ? C.green : C.textDim }}>{isRecruiterViewer && etat.fort ? 'À voir' : etat.texte}</span>}
+      </span>
+      {aLire && item.message && <span className="block mt-3.5 text-[15px] leading-snug line-clamp-2" style={{ color: C.text }}>{item.message}</span>}
+      {aLire && (
+        <span className="mt-4 h-12 rounded-full flex items-center justify-center text-[15px] font-bold" style={{ backgroundColor: C.text, color: C.bg }}>
+          {item.viewed_at ? 'Répondre' : 'Ouvrir le dossier'}{nVid > 0 && `, ${nVid} vidéo${nVid > 1 ? 's' : ''}`}
+        </span>
+      )}
+    </button>
+  );
+}
+
+function RequestCard({ item, isRecruiterViewer, onDecide, onSelectProfile, onOpenChat }) {
   const p = item.otherProfile;
   const status = item.status || 'sent';
   const nVid = Array.isArray(item.video_ids) ? item.video_ids.length : 0;
-  const canDecide = (kind === 'application' ? isRecruiterViewer : !isRecruiterViewer) && status === 'sent' && !!onDecide;
+  const canDecide = !isRecruiterViewer && status === 'sent' && !!onDecide;
   const qui = p?.is_recruiter ? (p.organization || 'Recruteur')
     : [posteLisible(p || item), !p?.hide_location && p?.city].filter(Boolean).join(' · ');
   return (
@@ -3632,7 +3163,7 @@ function RequestCard({ item, isRecruiterViewer, kind, onDecide, onSelectProfile,
 }
 
 function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversation, onSelectProfile,
-                        isRecruiter, isAthlete, onOpenCandidature, applications = [], onDecideApplication,
+                        isRecruiter, isAthlete, onOpenAutour, applications = [], onOuvrirDossier,
                         proposals = [], onDecideProposal, appointments = [], onDecideAppointment }) {
   // Avant : quatre onglets (Messages, Candidatures, Propositions, Essais) à
   // ouvrir un par un pour savoir s'il s'y passait quelque chose. Tout tient
@@ -3649,9 +3180,11 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
     <AppointmentCard key={`rdv-${x.id}`} item={x} isRecruiterViewer={isRecruiter}
       onDecide={onDecideAppointment} onSelectProfile={onSelectProfile}
       onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
+  ) : genre === 'application' ? (
+    <CarteDossier key={`dossier-${x.id}`} item={x} isRecruiterViewer={isRecruiter} onOuvrir={onOuvrirDossier} />
   ) : (
-    <RequestCard key={`${genre}-${x.id}`} item={x} isRecruiterViewer={isRecruiter} kind={genre}
-      onDecide={genre === 'application' ? onDecideApplication : onDecideProposal} onSelectProfile={onSelectProfile}
+    <RequestCard key={`${genre}-${x.id}`} item={x} isRecruiterViewer={isRecruiter}
+      onDecide={onDecideProposal} onSelectProfile={onSelectProfile}
       onOpenChat={(prof) => onOpenChat({ otherProfile: prof })} />
   );
 
@@ -3697,10 +3230,10 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
       )}
 
       {isAthlete && (
-        <button onClick={onOpenCandidature}
+        <button onClick={onOpenAutour}
           className={`w-full h-14 rounded-full text-[15px] font-bold flex items-center justify-center gap-2 ${vide ? 'mt-7' : 'mt-6'}`}
           style={{ backgroundColor: vide ? C.text : C.surface, color: vide ? C.bg : C.text }}>
-          <Send size={17} strokeWidth={2.2} /> Me présenter à un recruteur
+          <PinIcon size={17} strokeWidth={2.2} /> Recruteurs autour de toi
         </button>
       )}
 
@@ -3770,9 +3303,9 @@ function ActionBanner({ title, subtitle, onAccept, onRefuse, acceptLabel, refuse
 
 function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSendMessage, onMarkRead, onSelectProfile,
                     onLoadPendingSigning, onRespondToSigning, onDeleteMessage, onReport,
-                    maStructure, viewerIsRecruiter, onProposeTrial,
+                    moi, viewerIsRecruiter, onProposeTrial, onOuvrirDossier,
                     applications = [], proposals = [], appointments = [],
-                    onDecideApplication, onDecideProposal, onDecideAppointment }) {
+                    onDecideProposal, onDecideAppointment }) {
   const [draft, setDraft] = useState('');
   const [messages, setMessages] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -3904,7 +3437,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages.length]);
 
-  const refus = useRefusContact(maStructure, otherProfile);
+  const refus = useRefusContact(moi, otherProfile);
 
   if (!otherProfile) return null;
 
@@ -3980,10 +3513,10 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       {(pendingApp || pendingProp || pendingAppts.length > 0) && (
         <div className="px-4 pt-3 flex flex-col gap-2">
           {pendingApp && (
-            <ActionBanner title="Candidature reçue" subtitle={pendingApp.message}
-              acceptLabel="Accepter" refuseLabel="Refuser"
-              onAccept={() => onDecideApplication?.(pendingApp.id, 'accepted')}
-              onRefuse={() => onDecideApplication?.(pendingApp.id, 'refused')} />
+            <button onClick={() => onOuvrirDossier?.(pendingApp.id)} className="w-full min-h-14 rounded-2xl px-4 flex items-center justify-between text-left" style={{ backgroundColor: C.surface }}>
+              <span className="text-[15px] font-semibold" style={{ color: C.text }}>Son dossier attend ta réponse</span>
+              <ChevronRight size={18} style={{ color: C.textDim }} />
+            </button>
           )}
           {pendingProp && (
             <ActionBanner title="Proposition reçue" subtitle={pendingProp.message}
@@ -5205,261 +4738,6 @@ function ComptesBloques({ currentUserId, onUnblock }) {
   );
 }
 
-function PermissionsModal({ onFinish }) {
-  // 'idle' | 'requesting' | 'granted' | 'denied' | 'unsupported'
-  const [status, setStatus] = useState({
-    notifications: 'idle',
-    contacts: 'idle',
-    microphone: 'idle',
-    camera: 'idle',
-    location: 'idle',
-  });
-  const [busy, setBusy] = useState(false);
-
-  // Au montage, lire l'état actuel des permissions (si l'API existe)
-  useEffect(() => {
-    const initStatuses = async () => {
-      const next = { ...status };
-
-      // Notifications (API standard)
-      if (typeof Notification !== 'undefined') {
-        if (Notification.permission === 'granted') next.notifications = 'granted';
-        else if (Notification.permission === 'denied') next.notifications = 'denied';
-      } else {
-        next.notifications = 'unsupported';
-      }
-
-      // Permissions API pour mic/camera/géoloc
-      if (typeof navigator !== 'undefined' && navigator.permissions?.query) {
-        try {
-          const mic = await navigator.permissions.query({ name: 'microphone' });
-          if (mic.state === 'granted') next.microphone = 'granted';
-          else if (mic.state === 'denied') next.microphone = 'denied';
-        } catch {}
-        try {
-          const cam = await navigator.permissions.query({ name: 'camera' });
-          if (cam.state === 'granted') next.camera = 'granted';
-          else if (cam.state === 'denied') next.camera = 'denied';
-        } catch {}
-        try {
-          const geo = await navigator.permissions.query({ name: 'geolocation' });
-          if (geo.state === 'granted') next.location = 'granted';
-          else if (geo.state === 'denied') next.location = 'denied';
-        } catch {}
-      }
-
-      // Contacts : non supporté sur web standard
-      if (typeof navigator !== 'undefined' && 'contacts' in navigator && 'ContactsManager' in window) {
-        // Chrome Android uniquement
-      } else {
-        next.contacts = 'unsupported';
-      }
-
-      setStatus(next);
-    };
-    initStatuses();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  const updateOne = (key, value) => setStatus(prev => ({ ...prev, [key]: value }));
-
-  const requestNotifications = async () => {
-    updateOne('notifications', 'requesting');
-    // App native (iOS/Android) : vraie demande de permission via le plugin push
-    try {
-      const granted = await requestNotificationsPermission();
-      if (granted) { updateOne('notifications', 'granted'); return; }
-    } catch {}
-    // Repli navigateur web
-    if (typeof Notification !== 'undefined') {
-      try {
-        const result = await Notification.requestPermission();
-        updateOne('notifications', result === 'granted' ? 'granted' : 'denied');
-        return;
-      } catch {}
-    }
-    updateOne('notifications', 'denied');
-  };
-
-  const requestMicrophone = async () => {
-    updateOne('microphone', 'requesting');
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      stream.getTracks().forEach(t => t.stop()); // Stop immédiatement
-      updateOne('microphone', 'granted');
-    } catch {
-      updateOne('microphone', 'denied');
-    }
-  };
-
-  const requestCamera = async () => {
-    updateOne('camera', 'requesting');
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ video: true });
-      stream.getTracks().forEach(t => t.stop());
-      updateOne('camera', 'granted');
-    } catch {
-      updateOne('camera', 'denied');
-    }
-  };
-
-  const requestLocation = async () => {
-    if (!navigator.geolocation) return updateOne('location', 'unsupported');
-    updateOne('location', 'requesting');
-    try {
-      await new Promise((resolve, reject) => {
-        navigator.geolocation.getCurrentPosition(resolve, reject,
-          { timeout: 10000, maximumAge: 60000 });
-      });
-      updateOne('location', 'granted');
-    } catch {
-      updateOne('location', 'denied');
-    }
-  };
-
-  const requestContacts = async () => {
-    updateOne('contacts', 'requesting');
-    // API expérimentale Chrome Android
-    if (typeof navigator !== 'undefined' && 'contacts' in navigator && navigator.contacts?.select) {
-      try {
-        await navigator.contacts.select(['name'], { multiple: false });
-        updateOne('contacts', 'granted');
-        return;
-      } catch {
-        updateOne('contacts', 'denied');
-        return;
-      }
-    }
-    // Pas supporté en web : on marque comme "préparé pour mobile"
-    updateOne('contacts', 'unsupported');
-  };
-
-  const handleFinish = async () => {
-    setBusy(true);
-    await onFinish();
-    setBusy(false);
-  };
-
-  const items = [
-    {
-      key: 'notifications', icon: Bell, title: 'Notifications',
-      desc: 'Sois alerté des messages, likes et nouvelles offres de recruteurs.',
-      onClick: requestNotifications,
-    },
-    {
-      key: 'contacts', icon: Users, title: 'Accès aux contacts',
-      desc: 'Retrouve plus facilement tes amis déjà sur Yatsai.',
-      onClick: requestContacts,
-    },
-    {
-      key: 'microphone', icon: Mic, title: 'Microphone',
-      desc: 'Recherche vocale et messages audio.',
-      onClick: requestMicrophone,
-    },
-    {
-      key: 'camera', icon: Video, title: 'Caméra',
-      desc: 'Pour filmer et publier tes performances directement depuis l\'app.',
-      onClick: requestCamera,
-    },
-    {
-      key: 'location', icon: PinIcon, title: 'Localisation',
-      desc: 'Trouve les athlètes et recruteurs proches de toi.',
-      onClick: requestLocation,
-    },
-  ];
-
-  const StatusBadge = ({ s }) => {
-    if (s === 'granted') return (
-      <span className="text-[11px] font-mono font-bold px-2 py-1 rounded-md"
-        style={{ backgroundColor: 'rgba(34,197,94,0.15)', color: C.green }}>
-        Autorisé
-      </span>
-    );
-    if (s === 'denied') return (
-      <span className="text-[11px] font-mono font-bold px-2 py-1 rounded-md"
-        style={{ backgroundColor: 'rgba(255,90,95,0.15)', color: C.red }}>
-        Refusé
-      </span>
-    );
-    if (s === 'requesting') return (
-      <Loader2 size={14} className="animate-spin" style={{ color: C.textDim }} />
-    );
-    if (s === 'unsupported') return (
-      <span className="text-[11px] font-mono px-2 py-1 rounded-md"
-        style={{ backgroundColor: C.surface2, color: C.textMute }}>
-        APP MOBILE
-      </span>
-    );
-    return null;
-  };
-
-  return (
-    <div className="fixed inset-0 z-[100] overflow-y-auto"
-      style={{ backgroundColor: C.bg }}>
-      <div className="min-h-screen flex flex-col px-4 py-8 max-w-md mx-auto">
-        <div className="text-center mb-6">
-          <div className="text-3xl font-extrabold mb-2" style={{ color: C.text }}>
-            Bienvenue sur <span style={{ color: C.textDim }}>Yatsai</span>
-          </div>
-          <p className="text-sm" style={{ color: C.textDim }}>
-            Quelques autorisations pour profiter pleinement de l'app.
-          </p>
-        </div>
-
-        <div className="flex flex-col gap-2 mb-6">
-          {items.map(it => {
-            const s = status[it.key];
-            const Icon = it.icon;
-            const disabled = s === 'granted' || s === 'requesting' || s === 'unsupported';
-            return (
-              <button key={it.key} onClick={it.onClick} disabled={disabled}
-                className="flex items-center gap-3 p-3.5 rounded-xl text-left fade-in"
-                style={{
-                  backgroundColor: C.surface,
-                  border: `1px solid ${s === 'granted' ? C.green : s === 'denied' ? 'rgba(255,90,95,0.3)' : C.border}`,
-                  opacity: disabled && s !== 'granted' ? 0.7 : 1,
-                }}>
-                <div className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
-                  style={{ backgroundColor: C.surface2, color: C.textDim }}>
-                  <Icon size={18} strokeWidth={2.2} />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="text-sm font-bold mb-0.5" style={{ color: C.text }}>{it.title}</div>
-                  <div className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>{it.desc}</div>
-                </div>
-                <div className="flex-shrink-0">
-                  <StatusBadge s={s} />
-                </div>
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="rounded-xl p-3 mb-6 flex items-start gap-2"
-          style={{ backgroundColor: C.surface }}>
-          <AlertTriangle size={13} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
-          <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-            Tu peux modifier ces choix à tout moment dans les paramètres de ton navigateur.
-            Si tu refuses, certaines fonctionnalités (vocal, photo, géolocalisation) ne marcheront pas.
-          </p>
-        </div>
-
-        <button onClick={handleFinish} disabled={busy}
-          className="w-full py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 mt-auto"
-          style={{ backgroundColor: C.text, color: C.bg, opacity: busy ? 0.6 : 1 }}>
-          {busy ? <Loader2 size={16} className="animate-spin" /> : null}
-          Continuer vers l'app
-        </button>
-        <button onClick={handleFinish} disabled={busy}
-          className="text-xs mt-3 mb-4"
-          style={{ color: C.textMute }}>
-          Plus tard
-        </button>
-      </div>
-    </div>
-  );
-}
-
 // ═══ FOLLOWS LIST MODAL ═════════════════════════════════════════════
 function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                              onClose, onLoadList, onSelectProfile, onFollow, onUnfollow }) {
@@ -5791,7 +5069,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
                            onClose, onContact, onAddToShortlist, onRemoveFromShortlist, onPlayVideo,
                            onReport, onLoadSignedPosts, onSelectProfile, onLoadSignedCount,
                            onShowSignedAthletes, onDeleteVideo, onPropose, proposalStatus,
-                           onBlock, onUnblock, maStructure }) {
+                           onBlock, onUnblock, moi }) {
   const [videos, setVideos] = useState([]);
   // Rangé avec l'id du profil concerné : au changement de profil, l'ancienne
   // valeur ne vaut plus rien, sans qu'un effet ait à la remettre à zéro.
@@ -5806,7 +5084,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   const [partageOuvert, setPartageOuvert] = useState(false);
   // Copie live du profil visité — patchée en temps réel via Realtime
   const [liveProfile, setLiveProfile] = useState(profileProp);
-  const refus = useRefusContact(maStructure, liveProfile);
+  const refus = useRefusContact(moi, liveProfile);
   // Se resynchronise dès que le profil reçu change (y compris quand openProfile
   // remplace l'objet partiel par le profil COMPLET avec le même id → bannière, bio…).
   useEffect(() => {
@@ -6330,9 +5608,8 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
   const [bio, setBio] = useState(userProfile?.bio || '');
   // Les colonnes sources, pas les publiques : celles-ci sont vides quand on
   // masque sa ville, et enregistrer effaçait alors la vraie.
-  const [country, setCountry] = useState(userProfile?.country_private || '');
-  const [region, setRegion] = useState(userProfile?.region_private || '');
-  const [city, setCity] = useState(userProfile?.city_private || '');
+  const [ville, setVille] = useState({ city: userProfile?.city_private || '', region: userProfile?.region_private || '',
+    country: userProfile?.country_private || '', lat: userProfile?.ville_lat ?? null, lon: userProfile?.ville_lon ?? null });
   // genre et nationalité : définis à l'inscription, non modifiables après coup
   const [hasClubLocal, setHasClubLocal] = useState(
     userProfile?.has_club === true ? true : userProfile?.has_club === false ? false : null
@@ -6428,9 +5705,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
       // Même principe que l'âge : la localisation saisie va dans les
       // colonnes sources, et la base publie une version masquée quand
       // « masquer ma localisation » est actif.
-      country_private: country.trim() || null,
-      region_private: region.trim() || null,
-      city_private: city.trim() || null,
+      ...enColonnes(ville),
       avatar_url: avatarUrl,
       banner_url: bannerUrl,
     };
@@ -6725,21 +6000,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
             {bio.length > 240 && <span className="block text-[13px] mt-1 text-right" style={{ color: C.textDim }}>{bio.length}/300</span>}
           </label>
 
-          <div className="grid grid-cols-2 gap-3">
-            {[
-              { libelle: 'Ville', valeur: city, maj: setCity, exemple: 'Paris', large: true },
-              { libelle: 'Région', valeur: region, maj: setRegion, exemple: 'Île-de-France' },
-              { libelle: 'Pays', valeur: country, maj: setCountry, exemple: 'France' },
-            ].map(ch => (
-              <label key={ch.libelle} className={`block min-w-0 ${ch.large ? 'col-span-2' : ''}`}>
-                <LibelleChamp>{ch.libelle}</LibelleChamp>
-                <input type="text" value={ch.valeur} onChange={(e) => ch.maj(e.target.value)}
-                  placeholder={ch.exemple} maxLength={60}
-                  className="w-full px-4 py-3 rounded-xl text-base outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text }} />
-              </label>
-            ))}
-          </div>
+          <ChampVille valeur={ville} onChange={setVille} />
         </div>
 
         <div className="px-4 py-3 border-t" style={{ borderColor: C.border }}>
@@ -7784,7 +7045,6 @@ export default function App() {
   const [landingDone, setLandingDone] = useState(false);
   const [authInitialMode, setAuthInitialMode] = useState('signup'); // 'signup' | 'login'
   const [authRole, setAuthRole] = useState('athlete');
-  const [permsOnboard, setPermsOnboard] = useState(false); // écran d'autorisations (mobile, 1ère fois)
   const [userProfile, setUserProfile] = useState(null);
   const [videos, setVideos] = useState([]);
 
@@ -7957,18 +7217,6 @@ export default function App() {
 
     return () => subscription.unsubscribe();
   }, []);
-  // Onboarding des permissions natives : à la 1ère ouverture sur mobile, une fois connecté
-  useEffect(() => {
-    if (!session) return;
-    let cancel = false;
-    (async () => {
-      const native = await isNativeApp();
-      let done = false;
-      try { done = localStorage.getItem(ONBOARD_FLAG) === '1'; } catch {}
-      if (!cancel && native && !done) setPermsOnboard(true);
-    })();
-    return () => { cancel = true; };
-  }, [session]);
 
   const [mode, setMode] = useState('athlete');
   // Synchroniser le mode avec le rôle du profil Supabase (3 valeurs possibles)
@@ -8255,16 +7503,13 @@ export default function App() {
     return () => { supabase.removeChannel(channel); };
   }, [userProfile?.id, userProfile?.role]);
 
-  // Recruteur : accepte / refuse une candidature reçue
-  const decideApplication = async (appId, status) => {
+  // Recruteur : répond à un dossier (accepted, later, refused) avec un mot
+  const decideApplication = async (appId, status, reponse) => {
     const { data, error } = await supabase.from('applications')
-      .update({ status, decided_at: new Date().toISOString() }).eq('id', appId).select();
-    if (error || !data || data.length === 0) {
-      console.error('Erreur décision candidature:', error);
-      alert("La décision n'a pas pu être enregistrée. Réessaie dans un instant.");
-      return;
-    }
+      .update({ status, reponse: reponse || null, decided_at: new Date().toISOString() }).eq('id', appId).select();
+    if (error || !data?.length) { console.error('Erreur décision candidature:', error); return false; }
     setApplications(prev => prev.map(a => a.id === appId ? { ...a, ...data[0] } : a));
+    return true;
   };
 
   // ─── Propositions (proposals) : recruteur → athlète ───────────────
@@ -8662,56 +7907,6 @@ export default function App() {
     return (data || []).map(r => r.athlete).filter(Boolean);
   };
 
-  // ─── CANDIDATURES (athlète → recruteurs) ────────────────────
-  // Renvoie le set des recruteurs déjà contactés (pour griser dans la modale)
-  const loadMyApplications = async (athleteId) => {
-    if (!athleteId) return new Set();
-    const { data, error } = await supabase
-      .from('applications').select('recruiter_id').eq('athlete_id', athleteId);
-    if (error) { console.error('Erreur loadMyApplications:', error); return new Set(); }
-    return new Set((data || []).map(r => r.recruiter_id));
-  };
-
-  // Envoi groupé de candidatures + message dans la conversation
-  // videoIds : tableau de uuids de vidéos à joindre (optionnel)
-  const sendApplications = async (recruiterIds, messageText, videoIds = []) => {
-    if (!userProfile?.id || recruiterIds.length === 0) return { error: 'Données manquantes' };
-    const trimmed = (messageText || '').trim();
-    const playerName = userProfile.full_name || 'Un athlète';
-
-    // Pré-charger les vidéos jointes pour construire les URLs dans le message
-    let attachedVideos = [];
-    if (videoIds.length > 0) {
-      const { data } = await supabase.from('videos')
-        .select('id, title, video_url').in('id', videoIds);
-      attachedVideos = data || [];
-    }
-    const videosBlock = attachedVideos.length === 0 ? '' :
-      `\n\nVidéos jointes :\n` + attachedVideos.map(v => `• ${v.title || 'Vidéo'} — ${v.video_url}`).join('\n');
-
-    let sent = 0; let skipped = 0; const errors = [];
-    for (const rid of recruiterIds) {
-      const { error: aErr } = await supabase.from('applications').insert({
-        athlete_id: userProfile.id,
-        recruiter_id: rid,
-        message: trimmed || null,
-        sport: userProfile.sport || null,
-        video_ids: videoIds,
-      });
-      if (aErr) {
-        if (aErr.code === '23505' || aErr.message?.includes('unique')) { skipped++; continue; }
-        errors.push(aErr.message); continue;
-      }
-      // Message visible dans la conversation (inclut les liens vidéos si présents)
-      const body = `${playerName} se présente\n\n${trimmed || '(sans message)'}${videosBlock}`;
-      await supabase.from('messages').insert({
-        sender_id: userProfile.id, receiver_id: rid, content: body,
-      });
-      sent++;
-    }
-    return { sent, skipped, errors };
-  };
-
   // ─── Signatures (workflow anti-fraude) ──────────────────────
   // Map<athleteId, { id, status, recruiter_message }> des demandes pending
   // créées par moi (recruteur) — pour griser le statut Signé pendant l'attente
@@ -9012,8 +8207,25 @@ export default function App() {
   const [signRequestAthlete, setSignRequestAthlete] = useState(null);
   const openSignRequest = (athlete) => setSignRequestAthlete(athlete);
 
-  // CandidatureModal state
-  const [candidatureOpen, setCandidatureOpen] = useState(false);
+  const [autourOuvert, setAutourOuvert] = useState(false);
+  const [dossierOuvert, setDossierOuvert] = useState(null); // id
+  const allerEcrire = async (p) => {
+    const complet = p.full_name ? p : applications.find(a => a.otherProfile?.id === p.id)?.otherProfile;
+    if (!complet) return;
+    setDossierOuvert(null); setAutourOuvert(false); setSelectedProfile(null);
+    setActiveChat({ otherProfile: complet }); setTab('messages');
+  };
+  // Une ville écrite avant que la liste existe : on retrouve ses coordonnées
+  // si elle est reconnue sans doute. Sinon, on la redemandera.
+  useEffect(() => {
+    if (!userProfile?.city_private || userProfile.ville_lat != null || isObserverRole(userProfile)) return;
+    let annule = false;
+    chargerVilles().then(villes => {
+      const v = reconnaitreVille(villes, { city: userProfile.city_private, region: userProfile.region_private, country: userProfile.country_private });
+      if (v && !annule) updateProfile(enColonnes(enChamps(v)));
+    }).catch(() => {});
+    return () => { annule = true; };
+  }, [userProfile?.id, userProfile?.city_private, userProfile?.ville_lat]);
 
   // SignedPostModal state : { onAfterCreate?: () => void }
   const [signedPostOpen, setSignedPostOpen] = useState(null);
@@ -9098,9 +8310,9 @@ export default function App() {
     onSelectProfile: openProfile,
     isRecruiter: !!userProfile?.is_recruiter,
     isAthlete: isAthleteRole(userProfile),
-    onOpenCandidature: () => setCandidatureOpen(true),
+    onOpenAutour: () => setAutourOuvert(true),
     applications,
-    onDecideApplication: decideApplication,
+    onOuvrirDossier: setDossierOuvert,
     proposals,
     onDecideProposal: decideProposal,
     appointments,
@@ -9144,7 +8356,7 @@ export default function App() {
     if (mode === 'observer') {
       switch (tab) {
         case 'feed':     return <FeedView {...feedProps} />;
-        case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
+        case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
         case 'messages': return <MessagesView {...messagesProps} />;
         case 'profile':  return <ObserverProfileView userProfile={userProfile}
                                   onEdit={() => setProfileEditorOpen(true)}
@@ -9160,7 +8372,7 @@ export default function App() {
     }
     switch (tab) {
       case 'feed':     return <FeedView {...feedProps} />;
-      case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
+      case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
       case 'publish':   return <PublishView userProfile={userProfile} setTab={setTab} />;
       case 'messages': return <MessagesView {...messagesProps} />;
       case 'profile':   return <ProfileView userProfile={userProfile} userEmail={session?.user?.email}
@@ -9222,7 +8434,6 @@ export default function App() {
     <div className="relative" style={{ backgroundColor: C.bg, minHeight: '100dvh' }}>
       <FontStyles />
       {/* Écran d'autorisations natif (mobile, première ouverture) */}
-      {permsOnboard && <PermissionsOnboarding onDone={() => setPermsOnboard(false)} />}
       {renderScreen()}
       <BottomNav tab={tab} setTab={setTab} mode={mode} />
 
@@ -9240,16 +8451,27 @@ export default function App() {
             onDeleteMessage={deleteMessage}
             onReport={openReport}
             viewerIsRecruiter={!!userProfile?.is_recruiter}
-            maStructure={userProfile?.structure}
+            moi={userProfile}
+            onOuvrirDossier={setDossierOuvert}
             onProposeTrial={(athlete) => setTrialTarget(athlete)}
             applications={applications}
             proposals={proposals}
             appointments={appointments}
-            onDecideApplication={decideApplication}
             onDecideProposal={decideProposal}
             onDecideAppointment={decideAppointment}
           />
         </div>
+      )}
+
+      {autourOuvert && userProfile && (
+        <RecruteursAutour moi={userProfile} onClose={() => setAutourOuvert(false)} onProfil={openProfile}
+          onDossier={setDossierOuvert} onEnregistrerVille={updateProfile} onModifierProfil={() => setProfileEditorOpen(true)}
+          onEnvoye={() => { loadApplications(userProfile); loadConversations(userProfile.id); }} />
+      )}
+      {dossierOuvert && (
+        <DossierOuvert key={dossierOuvert} id={dossierOuvert} moiId={userProfile?.id} onProfil={openProfile} onEcrire={allerEcrire}
+          onClose={() => { setDossierOuvert(null); loadApplications(userProfile); }}
+          onLire={setSearchPlayingVideo} onProposerEssai={setTrialTarget} onRepondre={decideApplication} />
       )}
 
       {trialTarget && (
@@ -9265,7 +8487,7 @@ export default function App() {
           profile={selectedProfile}
           currentUserId={userProfile?.id}
           isViewerRecruiter={!!userProfile?.is_recruiter}
-          maStructure={userProfile?.structure}
+          moi={userProfile}
           shortlistStatus={dbShortlist.get(selectedProfile.id)?.status}
           isFollowing={myFollowing.has(selectedProfile.id)}
           onFollow={followUser}
@@ -9275,7 +8497,7 @@ export default function App() {
           onClose={() => setSelectedProfile(null)}
           onContact={() => {
             setActiveChat({ otherProfile: selectedProfile });
-            setSelectedProfile(null);
+            setSelectedProfile(null); setAutourOuvert(false); setDossierOuvert(null);
             setTab('messages');
           }}
           onAddToShortlist={addToDbShortlist}
@@ -9383,15 +8605,6 @@ export default function App() {
         />
       )}
 
-      {candidatureOpen && (
-        <CandidatureModal
-          currentUser={userProfile}
-          onClose={() => setCandidatureOpen(false)}
-          onLoadAlreadyApplied={loadMyApplications}
-          onSend={sendApplications}
-        />
-      )}
-
       {signedPostOpen && (
         <SignedPostModal
           currentUserId={userProfile?.id}
@@ -9401,18 +8614,6 @@ export default function App() {
             const res = await createSignedPost(file, caption, athleteId);
             if (!res.error) signedPostOpen.onAfterCreate?.();
             return res;
-          }}
-        />
-      )}
-
-      {/* Onboarding permissions : à la 1ère connexion d'un user qui ne l'a pas encore vu */}
-      {userProfile && userProfile.permissions_asked === false && (
-        <PermissionsModal
-          onFinish={async () => {
-            await supabase.from('profiles')
-              .update({ permissions_asked: true })
-              .eq('id', userProfile.id);
-            setUserProfile(prev => prev ? { ...prev, permissions_asked: true } : prev);
           }}
         />
       )}

@@ -18,6 +18,7 @@
 //   role        'recruteur' : le compte connecté est un recruteur
 //   structure   'club' (défaut), 'federation', 'agence' ou 'aucune' (pas encore répondu)
 //   points(sport) tracé du halo pour les vidéos du fil
+//   ville       false : le joueur connecté n'a pas encore choisi sa ville dans la liste
 //   quota       publications restantes aujourd'hui (défaut 3)
 export function creerFauxSupabase(options = {}) {
   const origine = options.origine ?? 'http://127.0.0.1:8901';
@@ -108,11 +109,19 @@ export function creerFauxSupabase(options = {}) {
     bio: i % 3 ? null : 'Travailleur, bon des deux côtés. Disponible pour un essai pendant les vacances.',
     followers_count: 3000 - i * 137, following_count: 40 + i, videos_count: 3 + (i % 5), match_source: null,
   }));
+  const VILLES = { Nantes: [47.22, -1.55], Bordeaux: [44.84, -0.58], Lyon: [45.75, 4.85], Mérignac: [44.84, -0.65], Talence: [44.81, -0.59],
+    Arcachon: [44.66, -1.17], Libourne: [44.92, -0.24], Bergerac: [44.85, 0.48] };
   const recruteurs = [
     ['Marc Duval', 'Centre de formation Atlantique', 'Nantes', 'club'],
     ['Nadia Ferrand', 'Académie Sud-Ouest', 'Bordeaux', 'club'],
     ['Hugo Lemaire', 'Lemaire Sport Conseil', 'Lyon', 'agence'],
+    ['Samira Kaci', 'Girondins Académie', 'Mérignac', 'club'],
+    ['Paul Etcheverry', 'Pôle espoirs de Talence', 'Talence', 'federation'],
+    ['Lucie Garat', 'Stade Arcachonnais', 'Arcachon', 'club'],
+    ['Idriss Fall', 'Football Club Libournais', 'Libourne', 'club'],
+    ['Anne Le Bihan', 'US Bergerac', 'Bergerac', 'club'],
   ].map(([full_name, organization, city, structure], i) => ({
+    ville: VILLES[city],
     id: uuid(700 + i), full_name, organization, structure, messaging_pref: 'all', city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
     verified: structure !== 'agence', is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
     age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
@@ -201,6 +210,7 @@ export function creerFauxSupabase(options = {}) {
     age: 17, age_private: 17, gender: 'M',
     country: 'France', region: 'Nouvelle-Aquitaine', city: 'Bordeaux',
     country_private: 'France', region_private: 'Nouvelle-Aquitaine', city_private: 'Bordeaux',
+    ville_lat: options.ville === false ? null : 44.84, ville_lon: options.ville === false ? null : -0.58,
     nationality: 'Française', bio: 'Attaquant U19.',
     followers_count: 48, following_count: 12, videos_count: 7,
     created_at: new Date().toISOString(), is_admin: !!options.admin, level: options.niveau === false ? null : 'national', centre_formation: false,
@@ -261,7 +271,10 @@ export function creerFauxSupabase(options = {}) {
     shortlist: recruteurConnecte ? [
       [0, 'essai_en_cours'], [5, 'en_attente'], [6, 'en_attente'], [1, 'en_attente'],
     ].map(([n, status]) => ({ recruiter_id: USER_ID, athlete_id: athletes[n].id, status, created_at: ilYa(4000 + n) })) : [],
-    applications: [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
+    applications: recruteurConnecte ? [
+      { id: uuid(6101), athlete_id: athletes[8].id, recruiter_id: USER_ID, message: 'Bonjour, je suis avant-centre et je cherche un club pour la saison prochaine. Mon point fort : les appels en profondeur.', sport: 'foot', video_ids: [], status: 'sent', created_at: ilYa(40), viewed_at: null, decided_at: null, reponse: null },
+      { id: uuid(6102), athlete_id: athletes[12].id, recruiter_id: USER_ID, message: 'Je suis disponible pendant les vacances de février.', sport: 'foot', video_ids: [], status: 'later', created_at: ilYa(9000), viewed_at: ilYa(8000), decided_at: ilYa(7900), reponse: 'Continue à travailler et renvoie-le-moi dans trois mois.' },
+    ] : [], appointments: [], comments: [], notifications: [], follows: [], blocked_users: [], likes: [], saved_videos: [],
   };
   const personnes = () => [profil, ...athletes, ...recruteurs];
   const FIN_SAISON = `${new Date().getFullYear() + (new Date().getMonth() >= 5 ? 1 : 0)}-06-30`;
@@ -394,12 +407,42 @@ export function creerFauxSupabase(options = {}) {
       Object.assign(profil, { centre_formation: false, level_proof_status: 'none', level: profil.level === 'pro' ? null : profil.level });
       return envoyer(204, null);
     }
+    if (u.pathname === '/rest/v1/rpc/recruteurs_autour') {
+      if (profil.role !== 'athlete') return envoyer(200, []);
+      const rad = Math.PI / 180;
+      const km = ([la, lo]) => (profil.ville_lat == null ? null : Math.round(12742 * Math.asin(Math.sqrt(
+        Math.sin((la - profil.ville_lat) * rad / 2) ** 2 + Math.cos(la * rad) * Math.cos(profil.ville_lat * rad) * Math.sin((lo - profil.ville_lon) * rad / 2) ** 2))));
+      return envoyer(200, recruteurs.filter((r) => r.structure !== 'agence' || profil.age >= 18).map((r) => {
+        const d = tables.applications.find((a) => a.recruiter_id === r.id);
+        return { ...r, distance_km: km(r.ville), me_cherche: true, dossier_id: d?.id ?? null, dossier_statut: d?.status ?? null, dossier_lu: !!d?.viewed_at, peut_renvoyer: false };
+      }).sort((a, b) => a.distance_km - b.distance_km));
+    }
+    if (u.pathname === '/rest/v1/rpc/envoyer_dossier') {
+      const p = JSON.parse(corps || '{}');
+      if (tables.applications.length >= 5) return envoyer(400, { code: 'P0001', message: 'Tu as envoyé tes 5 dossiers du jour. Reviens demain' });
+      const d = { id: uuid(6200 + tables.applications.length), athlete_id: USER_ID, recruiter_id: p.p_recruteur, message: p.p_message?.trim() || null, sport: 'foot',
+        video_ids: p.p_videos || [], status: 'sent', created_at: new Date().toISOString(), viewed_at: null, decided_at: null, reponse: null };
+      tables.applications.push(d);
+      tables.messages.push({ ...msg(100 + tables.messages.length, USER_ID, p.p_recruteur, `Je t'envoie mon dossier.${d.message ? `\n\n${d.message}` : ''}`, 0) });
+      return envoyer(200, d.id);
+    }
+    if (u.pathname === '/rest/v1/rpc/ouvrir_dossier') {
+      const d = tables.applications.find((a) => a.id === JSON.parse(corps || '{}').p_id);
+      if (!d) return envoyer(200, null);
+      if (d.recruiter_id === USER_ID) d.viewed_at ??= new Date().toISOString();
+      const joueur = personnes().find((p) => p.id === d.athlete_id);
+      const siennes = feed.filter((v) => v.video_url && (d.athlete_id === USER_ID ? v.sport === 'foot' : v.user_id === d.athlete_id));
+      return envoyer(200, { ...d, joueur, mineur: (joueur.age ?? 0) < 18, distance_km: d.athlete_id === USER_ID ? null : 640,
+        videos: d.video_ids.length ? d.video_ids.map((id) => feed.find((v) => v.id === id)).filter(Boolean) : siennes.slice(0, 3) });
+    }
     if (u.pathname === '/rest/v1/rpc/contact_refuse') {
       const autre = JSON.parse(corps || '{}').p_autre;
       const agence = (p) => p?.structure === 'agence';
       const mineur = (p) => !!p && !p.is_recruiter && (p.age ?? 0) < 18;
       const lui = [...recruteurs, ...athletes].find((p) => p.id === autre);
       if ((agence(profil) && mineur(lui)) || (agence(lui) && mineur(profil))) return envoyer(200, 'agence');
+      const sansBadge = (p) => !!p?.is_recruiter && !p.verified;
+      if ((sansBadge(profil) && mineur(lui)) || (sansBadge(lui) && mineur(profil))) return envoyer(200, 'verification');
       return envoyer(200, lui && lui.messaging_pref !== 'all' ? 'choix' : null);
     }
     if (u.pathname === '/rest/v1/rpc/mon_effectif') return envoyer(200, effectif);

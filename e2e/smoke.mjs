@@ -120,6 +120,23 @@ await page.locator('nav button').nth(1).evaluate(e => e.click());
 await page.waitForTimeout(1500);
 ok('Compte annoncé comme « affichés », pas « trouvés »', /affich/i.test(await texte()),
    'la liste est paginée : annoncer un total qu\'on n\'a pas serait faux');
+await bouton('Recruteurs autour de toi', 1200, false);
+{
+  const ecran = page.getByRole('dialog', { name: 'Recruteurs autour de toi' });
+  const t = await ecran.innerText();
+  ok('Autour de toi : du plus proche au plus loin', t.indexOf('Talence') > 0 && t.indexOf('Talence') < t.indexOf('Mérignac') && !t.includes('Nantes'));
+  ok('Autour de toi : pas d\'agence pour un joueur de 17 ans', !t.includes('Lemaire'));
+  await bouton('Envoyer mon dossier à Samira Kaci', 900);
+  await page.locator('#mot').fill('Mon point fort : ma vitesse.');
+  await bouton('Envoyer mon dossier', 900);
+  ok('Dossier envoyé', (await texte()).includes('Dossier envoyé'));
+  await bouton('Continuer', 900);
+  await ecran.getByRole('button', { name: 'Envoyé', exact: true }).evaluate(e => e.click());
+  await page.waitForTimeout(900);
+  const d = await page.getByRole('dialog', { name: 'Dossier' }).innerText();
+  ok('Dossier : relu, avec son suivi', d.includes('ma vitesse') && /Lu\s+En attente/.test(d));
+  await bouton('Retour'); await bouton('Retour');
+}
 await page.fill('textarea', 'Un milieu de moins de 20 ans à Nantes');
 await page.waitForTimeout(1500);
 {
