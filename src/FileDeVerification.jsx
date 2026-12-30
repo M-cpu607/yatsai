@@ -19,7 +19,7 @@ export async function chargerFile() {
   return data
 }
 export async function nombreVideosEnAttente() {
-  const { count } = await supabase.from('videos').select('id', { count: 'exact', head: true }).eq('needs_review', true)
+  const { count } = await supabase.from('videos').select('id', { count: 'exact', head: true }).eq('needs_review', true).is('masquee_le', null)
   return count || 0
 }
 export const nombreEnAttente = (file) =>

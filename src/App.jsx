@@ -42,6 +42,7 @@ import { effacerFichiers, envoyerVideo } from './stockageVideos';
 import { ChoixStructure } from './ChoixStructure';
 import { fonction, structure as infosStructure, useRefusContact } from './structures';
 import { FileDeVerification } from './FileDeVerification';
+import { Signalements } from './Signalements';
 import { VERSION_CONDITIONS, conditionsAJour, aUneAcceptationEnAttente,
          enregistrerAcceptationEnAttente } from './conditions';
 import { EcranConditions } from './EcranConditions';
@@ -2345,6 +2346,8 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
     like: Heart,
     video_acceptee: CheckCircle2,
     video_refusee: CircleX,
+    video_masquee: Hourglass,
+    signalement: Flag,
   };
 
   return (
@@ -4603,7 +4606,7 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
 
 
 // ─── ÉCRAN DE MODÉRATION (admin) ───────────────────────────────────
-// Les comptes et les preuves à vérifier d'abord, puis les vidéos qui
+// Les signalements, puis les comptes et les preuves, puis les vidéos qui
 // attendent d'être mises en ligne : la base les cache à tout le monde.
 function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
   const [videos, setVideos] = useState([]);
@@ -4617,7 +4620,7 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
     setLoading(true);
     const { data, error } = await supabase.from('videos')
       .select('*, profiles!videos_user_id_fkey(id, full_name, avatar_url, sport, videos_count)')
-      .eq('needs_review', true)
+      .eq('needs_review', true).is('masquee_le', null) // cachée après signalement : l'autre liste
       .order('created_at', { ascending: true });
     if (error) console.error('Modération:', error);
     setVideos(data || []);
@@ -4647,6 +4650,7 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
         </button>
       </div>
       <div className="flex-1 overflow-y-auto px-5 pt-4" style={{ paddingBottom: 'max(32px, env(safe-area-inset-bottom, 0px))' }}>
+        <Signalements key={`s${passage}`} onProfil={onSelectProfile} onLire={onPlayVideo} />
         <FileDeVerification key={passage} onSelectProfile={onSelectProfile} sports={SPORTS} />
         <h2 className="text-xl font-bold mb-3" style={{ color: C.text }}>
           Vidéos à vérifier{videos.length > 0 && <span className="ml-2" style={{ color: C.gold }}>{videos.length}</span>}
@@ -4881,12 +4885,12 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
 
 // ═══ REPORT MODAL ═══════════════════════════════════════════════════
 const REPORT_REASONS = [
-  { id: 'spam',          label: 'Spam ou contenu commercial',    icon: '📢' },
-  { id: 'harassment',    label: 'Harcèlement ou menaces',        icon: '😠' },
-  { id: 'inappropriate', label: 'Contenu inapproprié',           icon: '🚫' },
-  { id: 'violence',      label: 'Violence ou contenu choquant',  icon: '⚠️' },
-  { id: 'fake',          label: 'Faux compte / usurpation',      icon: '🎭' },
-  { id: 'other',         label: 'Autre',                         icon: '📝' },
+  { id: 'spam',          label: 'Spam ou contenu commercial' },
+  { id: 'harassment',    label: 'Harcèlement ou menaces' },
+  { id: 'inappropriate', label: 'Contenu inapproprié' },
+  { id: 'violence',      label: 'Violence ou contenu choquant' },
+  { id: 'fake',          label: 'Faux compte / usurpation' },
+  { id: 'other',         label: 'Autre' },
 ];
 
 function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {

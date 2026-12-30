@@ -283,6 +283,13 @@ export function creerFauxSupabase(options = {}) {
     DEMOPR99: { club: 'LOSC Lille', statut: 'pro', expire_le: FIN_SAISON },
   })[code] ?? null;
   let clubConfirme = null;
+  let suspendus = [];
+  const auteurDe = (a) => ({ id: a.id, full_name: a.full_name, avatar_url: null, sport: a.sport, is_recruiter: !!a.is_recruiter, role: a.role, verified: !!a.verified });
+  let signales = profil.is_admin ? [
+    { type: 'video', nb: 4, motifs: ['violence'], details: ['Il frappe un joueur au sol.'], urgent: true, deja: 1, a: athletes[3], cachee: true, video: feed.find((v) => v.video_url) },
+    { type: 'message', nb: 1, motifs: ['harassment'], details: [], urgent: true, deja: 0, a: recruteurs[1], texte: 'Donne-moi ton numéro, on se parle ailleurs.' },
+    { type: 'user', nb: 1, motifs: ['fake'], details: ['Ce club n\'existe pas.'], urgent: false, deja: 0, a: recruteurs[2] },
+  ].map(({ a, ...s }, i) => ({ ...s, cible: uuid(8800 + i), depuis: ilYa(3000 + i * 2000), admin: false, suspendu: false, auteur: auteurDe(a) })) : [];
   let enRevue = feed.filter((v) => v.video_url).slice(0, 2).map((v, i) => {
     const a = athletes.find((x) => x.id === v.user_id) ?? athletes[0];
     return { ...v, needs_review: true, profiles: { id: a.id, full_name: a.full_name, avatar_url: null, sport: a.sport, videos_count: i ? 4 : 0 } };
@@ -471,6 +478,18 @@ export function creerFauxSupabase(options = {}) {
       d.profil.verified = b.p_accepter;
       const r = recruteurs.find((x) => x.id === d.profil.id);
       if (r) r.verified = b.p_accepter;
+      return envoyer(204, null);
+    }
+    if (u.pathname === '/rest/v1/rpc/file_des_signalements') return envoyer(200, { total: signales.length, liste: signales, suspendus });
+    if (u.pathname === '/rest/v1/rpc/decider_signalement') {
+      const b = JSON.parse(corps || '{}');
+      const s = signales.find((x) => x.cible === b.p_cible);
+      signales = signales.filter((x) => x !== s);
+      if (b.p_action === 'suspendre') suspendus.push({ ...s.auteur, depuis: ilYa(0) });
+      return envoyer(200, {});
+    }
+    if (u.pathname === '/rest/v1/rpc/suspendre_compte') {
+      suspendus = suspendus.filter((p) => p.id !== JSON.parse(corps || '{}').p_profil);
       return envoyer(204, null);
     }
     if (u.pathname === '/rest/v1/rpc/decider_video') {

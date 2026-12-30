@@ -4,6 +4,7 @@ import { supabase } from './supabase'
 import { C } from './theme'
 import { ModaleDocument } from './EcranConditions'
 import { chargerFile, nombreEnAttente, nombreVideosEnAttente } from './FileDeVerification'
+import { nombreDeSignalements } from './Signalements'
 import { BoutonMesJoueurs } from './MesJoueurs'
 
 // Les paramètres ne contiennent que ce qui a un effet réel. Ce qui décrit la
@@ -81,7 +82,7 @@ function BoutonModeration({ onClick }) {
   const [n, setN] = useState(0)
   useEffect(() => {
     let annule = false
-    Promise.all([chargerFile(), nombreVideosEnAttente()]).then(([f, v]) => { if (!annule) setN(nombreEnAttente(f) + v) }).catch(() => { /* le détail s'affiche dans l'écran */ })
+    Promise.all([chargerFile(), nombreVideosEnAttente(), nombreDeSignalements()]).then(([f, v, s]) => { if (!annule) setN(nombreEnAttente(f) + v + s) }).catch(() => { /* le détail s'affiche dans l'écran */ })
     return () => { annule = true }
   }, [])
   return (
@@ -89,7 +90,7 @@ function BoutonModeration({ onClick }) {
       <Shield size={19} strokeWidth={2} style={{ color: C.textDim }} />
       <span className="flex-1 min-w-0">
         <span className="block text-[15px] font-bold" style={{ color: C.text }}>Modération</span>
-        <span className="block text-[13px]" style={{ color: C.textDim }}>Comptes, preuves de niveau, vidéos</span>
+        <span className="block text-[13px]" style={{ color: C.textDim }}>Signalements, comptes, vidéos</span>
       </span>
       {n > 0 && <span className="text-sm font-bold" style={{ color: C.gold }}>{n} en attente</span>}
       <ChevronRight size={18} style={{ color: C.textDim }} />

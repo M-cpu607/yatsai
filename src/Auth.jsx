@@ -67,6 +67,7 @@ function Section({ title, hint, children }) {
 // Les refus de Supabase arrivent en anglais.
 const ERREURS = {
   invalid_credentials: 'E-mail ou mot de passe incorrect.',
+  user_banned: 'Ton compte est suspendu. Pour en parler : contact@yatsai.app',
   otp_expired: 'Code incorrect ou expiré. Vérifie-le, ou demande-en un autre.',
   over_email_send_rate_limit: 'Trop de demandes. Attends quelques minutes avant de réessayer.',
   over_request_rate_limit: 'Trop de tentatives. Attends quelques minutes avant de réessayer.',
