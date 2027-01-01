@@ -1,6 +1,6 @@
 // Le texte de l'alerte : des nombres, jamais un nom ni un contenu signalé.
 export type Attente = {
-  signalements: number; urgents: string[]; videos: number; recruteurs: number; niveaux: number;
+  signalements: number; urgents: string[]; videos: number; recruteurs: number; niveaux: number; essai?: boolean;
 };
 
 const n = (nb: number, un: string, plusieurs: string) => `${nb} ${nb > 1 ? plusieurs : un}`;
@@ -13,10 +13,10 @@ export function message(a: Attente) {
     a.niveaux && n(a.niveaux, "niveau à vérifier", "niveaux à vérifier"),
   ].filter(Boolean) as string[];
   const urgents = a.urgents.length;
-  const sujet = urgents
+  const sujet = a.essai ? "Essai : tes alertes Yatsai fonctionnent" : urgents
     ? `Urgent : ${n(urgents, "signalement à regarder", "signalements à regarder")}`
     : `Modération : ${lignes.join(", ")}`;
-  const intro = urgents
+  const intro = a.essai ? "C'est un essai : les e-mails d'alerte arrivent bien. Tu en recevras un quand quelque chose attendra ta décision." : urgents
     ? `${n(urgents, "signalement urgent attend", "signalements urgents attendent")} ta décision.`
     : "Voici ce qui attend ta décision.";
   const suite = "Ouvre Yatsai, puis Paramètres, Modération.";

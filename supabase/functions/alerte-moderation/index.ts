@@ -49,7 +49,7 @@ Deno.serve(async (req) => {
   if (!attente) return json({ error: "Refusé" }, 403);
 
   const erreur = await envoyer(attente.destinataires, message(attente));
-  const fin = await base.rpc("finir_alerte", { p_urgents: attente.urgents, p_erreur: erreur });
+  const fin = await base.rpc("finir_alerte", { p_urgents: attente.urgents, p_erreur: erreur, p_essai: attente.essai });
   if (fin.error) console.error("finir_alerte", fin.error.message);
   if (erreur) { console.error(erreur); return json({ envoyee: false }, 502); }
   return json({ envoyee: true });
