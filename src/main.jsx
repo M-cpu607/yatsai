@@ -70,19 +70,15 @@ async function initNative() {
 }
 initNative()
 
-// Le lien d'accord parental (/?accord=<jeton>) ouvre une page publique, sans
-// compte : le parent n'a pas à installer l'application.
-const jetonAccord = new URLSearchParams(window.location.search).get('accord')
-
 // La langue d'abord : les écrans lisent leurs textes dès leur chargement.
 const racine = createRoot(document.getElementById('root'))
 chargerLangue().then(() => import('./EcranPlantage.jsx')).then(async ({ EcranPlantage, Secours }) => {
   try {
-    const [{ default: App }, { PageAccordParental }] = await Promise.all([import('./App.jsx'), import('./EcranAccordParental.jsx')])
+    const { default: App } = await import('./App.jsx')
     racine.render(
       <StrictMode>
         <EcranPlantage>
-          {jetonAccord ? <PageAccordParental jeton={jetonAccord} /> : <App />}
+          <App />
         </EcranPlantage>
       </StrictMode>,
     )

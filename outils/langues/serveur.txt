@@ -20,10 +20,15 @@ Le joueur a changé son dossier : recharge la liste
 Les codes sont réservés aux clubs et aux fédérations
 Les conditions ont changé entre-temps. Relance l'application pour lire la nouvelle version.
 Ce compte n'a pas besoin d'accord parental.
-Ce lien n'est pas valide. Demandez-en un nouveau à votre enfant.
 Cette adresse e-mail n'est pas valide.
 Indique le nom de ton parent.
-Indiquez votre nom.
+Cette adresse ne peut pas être celle de ton parent. Indique la sienne.
+Un code vient de partir. Attends une minute avant d'en demander un autre.
+Trop de codes demandés aujourd'hui. Réessaie demain.
+Trop de demandes en ce moment. Réessaie demain.
+Ce code n'est plus valable. Demandes-en un nouveau.
+Trop d'essais. Demande un nouveau code.
+Ce n'est pas le bon code. Vérifie avec ton parent.
 Réservé à l'administrateur
 Seul un joueur peut envoyer un dossier
 Seul un recruteur vérifié peut créer un code

@@ -8506,7 +8506,6 @@ export default function App() {
   if (userProfile && sansAccordParental(userProfile)) {
     return (
       <EcranAttenteAccord
-        profil={userProfile}
         onAccorde={(profil) => setUserProfile(profil)}
         onDeconnexion={handleLogout} />
     );

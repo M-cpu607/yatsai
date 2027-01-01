@@ -228,7 +228,7 @@ export function creerFauxSupabase(options = {}) {
     const d = new Date(); d.setFullYear(d.getFullYear() - Number(options.age)); d.setDate(d.getDate() - 1);
     Object.assign(profil, { birthdate: d.toISOString().slice(0, 10), age: Number(options.age), parental_consent_at: null });
   }
-  const JETON_ACCORD = '5f0c7c1e-8d1a-4d7e-9a57-3b2f4a6c9e10';
+  // Le code du parent est toujours 123456.
   let demandeAccord = null;
 
   // role: 'recruteur' : le compte connecté devient un recruteur, pour tester
@@ -391,21 +391,21 @@ export function creerFauxSupabase(options = {}) {
     }
 
     if (u.pathname.startsWith('/rest/v1/rpc/increment_video_views')) return envoyer(200, null);
-    if (u.pathname === '/rest/v1/rpc/demander_accord_parental') {
+    if (u.pathname === '/functions/v1/accord-parental') {
       const b = JSON.parse(corps || '{}');
-      demandeAccord = { token: JETON_ACCORD, parent_name: b.p_parent_nom, parent_email: b.p_parent_email, requested_at: new Date().toISOString() };
-      return envoyer(200, JETON_ACCORD);
+      if (b.email === 'demo@yatsai.app') return envoyer(200, { erreur: 'Cette adresse ne peut pas être celle de ton parent. Indique la sienne.' });
+      demandeAccord = { parent_name: b.nom, parent_email: b.email, envoye: Date.now() };
+      return envoyer(200, { envoye: true });
     }
-    if (u.pathname === '/rest/v1/rpc/mon_accord_parental') return envoyer(200, demandeAccord ? [demandeAccord] : []);
-    if (u.pathname === '/rest/v1/rpc/infos_accord_parental') {
-      const b = JSON.parse(corps || '{}');
-      if (b.p_token !== JETON_ACCORD) return envoyer(200, []);
-      return envoyer(200, [{ prenom: profil.full_name.split(' ')[0], age: profil.age, sport: profil.sport,
-        parent_name: demandeAccord?.parent_name ?? 'Claire Faure', deja_donne: !!profil.parental_consent_at }]);
+    if (u.pathname === '/rest/v1/rpc/mon_accord_parental') {
+      if (!demandeAccord) return envoyer(200, []);
+      const { envoye, ...d } = demandeAccord;
+      return envoyer(200, [{ ...d, secondes: Math.floor((Date.now() - envoye) / 1000) }]);
     }
-    if (u.pathname === '/rest/v1/rpc/confirmer_accord_parental') {
+    if (u.pathname === '/rest/v1/rpc/valider_code_parental') {
+      if (JSON.parse(corps || '{}').p_code !== '123456') return envoyer(200, { erreur: "Ce n'est pas le bon code. Vérifie avec ton parent." });
       profil.parental_consent_at = new Date().toISOString();
-      return envoyer(200, null);
+      return envoyer(200, { ok: true });
     }
     // Codes de club. DEMOCENT et DEMOPR99 sont toujours valables.
     if (u.pathname === '/rest/v1/rpc/lire_code_club') return envoyer(200, lireCodeClub(JSON.parse(corps || '{}').p_code));

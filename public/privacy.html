@@ -95,6 +95,7 @@
       <tbody>
         <tr><td>Compte</td><td>Adresse e-mail, mot de passe (stocké de façon chiffrée/hachée, jamais en clair), rôle (athlète, recruteur, observateur).</td></tr>
         <tr><td>Profil</td><td>Nom, genre, date de naissance (et âge calculé), nationalité, sport, poste/spécialité, club ou organisation, niveau, ville (avec sa région, son pays et les coordonnées du centre de cette ville), biographie, photo de profil et bannière.</td></tr>
+        <tr><td>Parent</td><td>Si tu as moins de 15 ans&nbsp;: le nom et l'adresse e-mail du parent que tu indiques, et la date de son accord. Ils servent seulement à lui envoyer un code et à garder la preuve de son accord.</td></tr>
         <tr><td>Justificatifs</td><td>Pour le niveau « Pro » et la mention « En centre de formation », un document de preuve fourni par l'athlète. Ce document est <strong>privé</strong> et n'est pas affiché publiquement.</td></tr>
         <tr><td>Contenus</td><td>Vidéos publiées, titres, descriptions, type (match/entraînement), miniatures&nbsp;; photos de signatures publiées par les recruteurs.</td></tr>
         <tr><td>Interactions</td><td>Likes, commentaires, abonnements, vidéos enregistrées, shortlists, signalements.</td></tr>
@@ -130,6 +131,7 @@
       <li><strong>Les autres utilisateurs</strong>, pour les informations que tu rends publiques (profil, vidéos, interactions). Tes vidéos enregistrées en tant qu'observateur restent <strong>privées</strong>.</li>
       <li><strong>Supabase</strong> (notre hébergeur d'infrastructure&nbsp;: base de données, authentification, stockage), agissant comme sous-traitant, avec des serveurs situés dans l'<strong>Union européenne</strong>.</li>
       <li><strong>Cloudflare</strong> (stockage et diffusion des vidéos), agissant comme sous-traitant. Les vidéos sont stockées dans l'<strong>Union européenne</strong>&nbsp;; pour s'afficher vite, elles peuvent transiter par ses serveurs proches de la personne qui les regarde.</li>
+      <li><strong>Brevo</strong> (envoi des e-mails&nbsp;: codes de mot de passe et code destiné au parent), agissant comme sous-traitant.</li>
       <li><strong>Apple App Store et Google Play</strong>, pour la distribution de l'application.</li>
     </ul>
 
@@ -171,6 +173,8 @@
     <p>
       Yatsai peut être utilisé par de jeunes sportifs. Si tu as <strong>moins de 15 ans</strong>,
       l'utilisation de Yatsai requiert l'accord d'un parent ou d'un titulaire de l'autorité parentale.
+      Il reçoit un code par e-mail, et le compte reste inactif tant que ce code n'est pas saisi. Il peut
+      retirer son accord à tout moment en nous écrivant.
       Nous invitons les parents à accompagner les mineurs dans l'usage du service, notamment pour la
       publication de vidéos et la communication avec des recruteurs. Si tu penses qu'un mineur nous a
       fourni des données sans cet accord, contacte-nous pour que nous les supprimions.

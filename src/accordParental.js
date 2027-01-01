@@ -1,5 +1,5 @@
-// Accord parental sous 15 ans : règle d'âge, lien à transmettre au parent,
-// coordonnées du parent saisies à l'inscription. Les écrans sont dans
+// Accord parental sous 15 ans : règle d'âge, coordonnées du parent saisies
+// à l'inscription. L'écran est dans
 // src/EcranAccordParental.jsx ; la règle qui fait foi est côté serveur
 // (public.sans_accord_parental).
 
@@ -25,19 +25,8 @@ export function emailValide(email) {
   return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((email || '').trim())
 }
 
-// Le lien doit s'ouvrir dans le navigateur du parent. Sur le web, c'est
-// l'adresse du site ; dans l'application iPhone, l'adresse locale
-// (capacitor://…) ne mène nulle part : on prend alors l'adresse publique,
-// VITE_URL_PUBLIQUE si elle est définie, sinon le site Netlify.
-const URL_PUBLIQUE_PAR_DEFAUT = 'https://preeminent-dasik-ba7091.netlify.app'
-export function lienAccordParental(jeton) {
-  const web = typeof location !== 'undefined' && /^https?:$/.test(location.protocol)
-  const base = web ? location.origin : (import.meta.env.VITE_URL_PUBLIQUE || URL_PUBLIQUE_PAR_DEFAUT)
-  return `${base.replace(/\/$/, '')}/?accord=${jeton}`
-}
-
 // Le parent est désigné à l'inscription, avant que le compte existe : on le
-// garde ici, et l'écran d'attente envoie la demande dès qu'il s'ouvre.
+// garde ici, et l'écran d'attente fait partir le code dès qu'il s'ouvre.
 let parentInscription = null
 export function noterParentInscription(nom, email) {
   parentInscription = { nom: nom.trim(), email: email.trim() }

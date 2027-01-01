@@ -252,7 +252,43 @@ ok('Code du club : club et centre de formation confirmés',
   await c.close();
 }
 
-// ── 9. Aucune erreur applicative ──
+// ── 9. Moins de 15 ans : rien sans le code reçu par le parent ──
+{
+  const c = await nav.newContext({ locale: 'fr-FR', viewport: { width: 420, height: 900 }, storageState: await ctx.storageState() });
+  const p = await c.newPage();
+  p.on('pageerror', e => erreurs.push('PAGEERROR: ' + e.message));
+  const naissance = `${new Date().getFullYear() - 13}-01-01`;
+  await p.route('**/rpc/get_my_profile', async (route) => {
+    const r = await route.fetch(); const profil = await r.json();
+    await route.fulfill({ response: r, json: { ...profil, birthdate: naissance } });
+  });
+  const lire = () => p.locator('body').innerText();
+  const code = p.getByLabel('Code reçu par ton parent');
+  await p.goto(BASE);
+  await p.getByLabel('Nom de ton parent').fill('Claire Martin');
+  ok('Moins de 15 ans : le compte est bloqué', await p.locator('nav').count() === 0);
+  await p.getByLabel('Son adresse e-mail').fill('demo@yatsai.app');
+  await p.getByRole('button', { name: 'Envoyer le code' }).click();
+  await p.getByRole('alert').waitFor();
+  ok("Moins de 15 ans : une adresse refusée est expliquée, rien ne part", /ne peut pas être celle/.test(await lire()) && await code.count() === 0);
+  await p.getByLabel('Son adresse e-mail').fill('claire@exemple.fr');
+  await p.screenshot({ path: `${SHOT}/9-parent.png` });
+  await p.getByRole('button', { name: 'Envoyer le code' }).click();
+  await code.fill('000000');
+  ok('Moins de 15 ans : code envoyé au parent, renvoi bloqué une minute', /claire@exemple\.fr/.test(await lire()) && await p.getByRole('button', { name: /Renvoyer un code dans \d+ s/ }).isDisabled());
+  await p.getByRole('button', { name: 'Activer mon compte' }).click();
+  await p.getByRole('alert').waitFor();
+  ok('Moins de 15 ans : un mauvais code est refusé', /pas le bon code/.test(await lire()));
+  await p.screenshot({ path: `${SHOT}/9-code.png` });
+  await p.reload();
+  await code.fill('123456');
+  await p.getByRole('button', { name: 'Activer mon compte' }).click();
+  await p.locator('nav button').first().waitFor({ timeout: 10000 }).catch(() => {});
+  ok("Moins de 15 ans : le bon code ouvre l'application", await p.locator('nav button').count() === 5);
+  await c.close();
+}
+
+// ── 10. Aucune erreur applicative ──
 // Le proxy de cet environnement bloque tout hôte externe. On distingue donc
 // les échecs réseau externes (attendus) des erreurs applicatives.
 const externes = echecsReseau.filter(u => /youtube|ytimg|gstatic|googleapis|fonts/.test(u));

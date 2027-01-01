@@ -530,7 +530,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   // restera inactif jusqu'à la confirmation du parent.
   const blocParent = estMineur && (
     <Section title={tr("L'accord d'un parent")}
-      hint={tr("Tu as moins de 15 ans : ton compte sera activé quand ce parent aura donné son accord. Tu pourras lui envoyer le lien juste après l'inscription.")}>
+      hint={tr("Tu as moins de 15 ans : ce parent recevra un code par e-mail. Ton compte sera activé quand tu l'auras tapé.")}>
       <div className="space-y-2">
         <input type="text" value={parentNom} onChange={(e) => setParentNom(e.target.value)}
           placeholder={tr('Nom de ton parent')} maxLength={120}

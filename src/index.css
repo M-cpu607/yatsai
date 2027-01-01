@@ -22,7 +22,7 @@ h1, h2, .etendu {
 }
 /* Arabe : les flèches changent de sens, et les lettres se touchent. */
 [dir="rtl"] :is(.lucide-chevron-right, .lucide-arrow-left) { transform: scaleX(-1); }
-[dir="rtl"] * { letter-spacing: normal !important; }
+[dir="rtl"] *:not(.code) { letter-spacing: normal !important; }
 :focus-visible { outline: 2px solid #FFDB7A; outline-offset: 2px; }
 input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.5); }
 
