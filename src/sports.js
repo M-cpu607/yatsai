@@ -78,11 +78,10 @@ export const FAMILLES = [
     { id: 'tir', label: tr('Tir sportif'), mots: ['tir'] },
     { id: 'tir-arc', label: tr("Tir à l'arc"), mots: ['archer', 'archere'] },
   ] },
-  { nom: tr('Pilotage, glisse urbaine et esport'), sports: [
+  { nom: tr('Pilotage et glisse urbaine'), sports: [
     { id: 'karting', label: tr('Karting et automobile'), mots: ['karting', 'kart', 'sport auto', 'sport automobile'] },
     { id: 'moto', label: tr('Moto'), mots: ['motocross', 'motard'] },
     { id: 'skate', label: tr('Skateboard'), mots: ['skate', 'skateur', 'skateuse'] },
-    { id: 'esport', label: tr('Esport'), mots: ['e sport', 'jeu video', 'gamer'] },
   ] },
 ];
 export const SPORTS = FAMILLES.flatMap(f => f.sports);

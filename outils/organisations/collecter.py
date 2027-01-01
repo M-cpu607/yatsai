@@ -27,7 +27,6 @@ SPORTS = {
   'ski': 'Q130949 Q186222 Q15621650 Q179687 Q7718 Q189472 Q201965', 'snow': 'Q178131', 'biathlon': 'Q166788',
   'patinage': 'Q192431 Q38108 Q193654', 'bobsleigh': 'Q177275 Q186190', 'curling': 'Q136851',
   'karting': 'Q192420 Q5386 Q5367', 'moto': 'Q328716 Q215862 Q17163326 Q750080', 'skate': 'Q842284', 'surf': 'Q159992',
-  'esport': 'Q300920',
 }
 # Ce qu'on garde : des organisations où l'on s'inscrit, jamais une saison, un
 # match ou une équipe nationale (les sélections passent par les fédérations).

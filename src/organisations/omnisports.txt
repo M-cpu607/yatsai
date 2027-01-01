@@ -330,7 +330,6 @@ Estonian Paralympic Committee|EE|f
 Ethnikos Piraeus|GR
 Fédération finlandaise des sports ouvriers|FI|f
 Fédération internationale catholique d'éducation physique et sportive||f
-Fédération serbe des sports électroniques et des esports|RS|f
 Fighting Nerds|BR
 Finnish Paralympic Committee|FI|f
 FK Dainava Alytus|LT
@@ -2974,7 +2973,6 @@ Edinburgh Academical Cricket Club|GB
 Edinburgh Athletic Club
 Edinburgh University Shinty Club|GB
 Effect’s 2012 Coburg|DE
-EFGaming|US
 Ege Yıldızları SK|TR
 EHC Bremerhaven|DE
 EHC Dürnten Vikings
@@ -3044,7 +3042,6 @@ Espérance sportive de Tunis|TN
 Espírito Santo Black Knights|BR
 Espoon Akilles|FI
 Espoon Hiihtoseura|FI
-ESport Rhein-Neckar|DE
 Esporte Clube Estivadores|BR
 Esporte Clube Humaitá|BR
 Esporte Clube Internacional|BR
@@ -4889,7 +4886,6 @@ Northern Club
 Northern Cyprus Olympic & Paralympic Committee||f
 Northern Ontario Secondary Schools Association|CA|f
 Northern Saints Football Club|AU
-Northern Star Gaming|FI
 Northwest Territories Soccer Association|CA|f
 Norwegian Association of University Sports|NO|f
 Nottingham Leander Swimming Club
@@ -8252,7 +8248,6 @@ Strömsholms ridsportförening|SE
 Suldal Idrettslag|NO
 Sundby Ridklubb|SE
 Sundbybergs Ryttarförening|SE
-Suning Gaming
 SUST Bubušinac
 SV Dallau 1912 e.V.|DE
 SV Eiche 05 Biederitz|DE

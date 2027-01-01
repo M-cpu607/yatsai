@@ -20,8 +20,8 @@ libellé à un slug et masquait silencieusement toutes les vraies vidéos.
 
 | Table | Contenu |
 |---|---|
-| `sports` | 61 sports, la même liste que `src/sports.js` (un test les compare) |
-| `positions` | 258 postes |
+| `sports` | 60 sports, la même liste que `src/sports.js` (un test les compare) |
+| `positions` | 255 postes |
 | `age_categories` | 15 catégories, de U10 à Vétéran |
 | `seasons` | 20 saisons, 2015-2016 → 2034-2035 |
 
@@ -143,12 +143,11 @@ d'ordre alphabétique utile.
 
 ### `jersey_number` — seulement là où ça existe
 
-Neuf des vingt sports n'utilisent pas de numéro de maillot : un nageur,
-un golfeur ou un boxeur n'en porte pas.
+Trente-sept des soixante sports n'utilisent pas de numéro de maillot : un
+nageur, un golfeur ou un boxeur n'en porte pas.
 
-La colonne `sports.has_jersey_number` marque les **onze** qui en ont :
-football, basket, rugby, handball, volley, cricket, football américain,
-baseball, hockey, karting, esport. Elle pilote l'affichage du champ dans
+La colonne `sports.has_jersey_number` marque les **vingt-trois** qui en ont.
+Elle pilote l'affichage du champ dans
 le formulaire.
 
 Deux garde-fous côté base, indépendants du client :

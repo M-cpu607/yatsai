@@ -5145,7 +5145,6 @@ Independente AC|BR
 Indera SC|BN
 İnşaatçı Baku FK|AZ
 Interas Visaginas|LT
-Invictus Gaming|CN||CCM
 IR Reykjavik|IS||IR ÍR
 Isle of Wight official association football team
 Issia Wazy Football Club|CI
@@ -5327,7 +5326,6 @@ Szczakowianka Jaworzno|PL
 Tacoma Defiance|US
 Taguatinga Esporte Clube|BR
 Tarbiat Yazd F.C.|IR
-Team Envy|US
 Textáfrica do Chimoio|MZ
 Tigers de Clemson|US
 Törekvés SE|HU
@@ -6633,7 +6631,6 @@ Panionios|GR
 Panthers de Pittsburgh|US
 Paragominas Futebol Clube|BR
 Parham Football Club|AG
-Paris Saint-Germain Esports|FR
 Paris So Cœur|FR
 Paulense Desportivo Clube|CV
 Pele FC|GY
@@ -8833,7 +8830,6 @@ La Salle FC|VE
 Łada Togliatti|RU
 Lagarto Esporte Clube|BR
 Lautaro de Buin|CL
-LDLC OL|FR
 Lechia Zielona Góra|PL
 Leigh Genesis F.C.|GB
 Lelle SK|EE
@@ -9412,7 +9408,6 @@ VfR Frankenthal|DE
 VfR Garching|DE
 VfR Kaiserslautern|DE
 VfV Hildesheim|DE
-Vici Gaming|CN
 Victoria Bardar|MD
 Victoriano Arenas|AR
 Viktória Football Club Szombathely|HU
@@ -13475,7 +13470,6 @@ Entente sportive La Rochelle|FR
 Entente sportive thaonnaise|FR
 Entrerriense Futebol Clube|BR
 Epirus Football Clubs Association|GR|f
-Epsilon Esports|BE
 Epsom Athletic F.C.|GB
 Erbaaspor|TR
 Erdal IL|NO
@@ -24300,7 +24294,6 @@ Tawfeer Futsal Team
 TC Freisenbruch
 Tchadense|CV
 TCU Horned Frogs women's soccer|US
-Team Flash|SG
 Team Northumbria F.C.|GB
 Team Viborg|DK
 TeamBath|GB
@@ -37015,7 +37008,6 @@ PanamPride Football Club
 Panargiakos Argos Orestiko AC|GR
 Panasonic Energy Sumoto Football Club|JP
 Panasonic Energy Tokushima Football Club|JP
-Panathinaikos eSports|GR
 Panedessaikos F.C.|GR
 Panetolikos|GR
 Pangsuma FC
@@ -39568,7 +39560,6 @@ Sporting Clube Encarnacense|PT
 Sporting Clube Ferreirense|PT
 Sporting Clube Hamburg|DE
 Sporting Clube Santacruzense|PT
-Sporting CP eSports
 Sporting Craiova|RO
 Sporting da Madeira|PT
 Sporting de Alcázar CF
@@ -41733,7 +41724,6 @@ Vale of Teith F.C.
 Vale Recreation F.C.|GG
 Valência|CV
 Valencia CF C|ES
-Valencia Club de Fútbol eSports|ES
 Valencia Club de Fútbol Femenino B
 Valencia Sport Club|VE
 Valencia VC Piringen|BE

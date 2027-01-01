@@ -12,7 +12,8 @@ const fichier = (s) => fs.readFileSync(new URL(`../src/organisations/${s}.txt`, 
 
 test("l'application et la base ont les mêmes sports", () => {
   const base = [...sql.matchAll(/insert into public\.sports [^;]*;/g)].flatMap((b) => [...b[0].matchAll(/^\s*\('([\w-]+)',/gm)].map((m) => m[1]))
-  assert.deepEqual([...new Set(base)].sort(), SPORTS.map((s) => s.id).sort())
+  const retires = new Set([...sql.matchAll(/delete from public\.sports where id = '([\w-]+)';/g)].map((m) => m[1]))
+  assert.deepEqual([...new Set(base)].filter((id) => !retires.has(id)).sort(), SPORTS.map((s) => s.id).sort())
   assert.equal(new Set(SPORTS.map((s) => s.label)).size, SPORTS.length)
 })
 
