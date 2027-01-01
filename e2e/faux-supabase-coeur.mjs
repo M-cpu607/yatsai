@@ -254,6 +254,11 @@ export function creerFauxSupabase(options = {}) {
   const [autre1, autre2, autre3] = recruteurConnecte ? [athletes[0], athletes[5], athletes[6]] : [recruteurs[0], recruteurs[1], athletes[9]];
   const msg = (n, de, a, content, minutes, read = true) => ({ id: uuid(5000 + n), sender_id: de, receiver_id: a, content, read, created_at: ilYa(minutes), video_id: null });
   const tables = {
+    // Deux plantages signalés par des téléphones, pour l'écran de modération.
+    plantages: [
+      { id: uuid(7901), genre: 'fermeture', message: 'Fermeture brutale', pile: '', ecran: 'publier, vidéo en préparation', version: '2027-01-01 abc1234', appareil: 'iPhone, iOS 18.5', fois: 3, derniere_le: ilYa(5), regle_le: null },
+      { id: uuid(7902), genre: 'ecran', message: 'TypeError : video.profiles is null', pile: 'at VideoCard (App.js:5120:14)', ecran: 'fil', version: '2027-01-01 abc1234', appareil: 'Android 15', fois: 1, derniere_le: ilYa(30), regle_le: null },
+    ],
     certification_requests: [],
     messages: recruteurConnecte ? [
       msg(1, USER_ID, autre1.id, 'Bonjour Kylian, belle action samedi. Tu es disponible mercredi ?', 95),
@@ -510,6 +515,7 @@ export function creerFauxSupabase(options = {}) {
       return envoyer(200, null);
     }
     // Publications restantes aujourd'hui. quota: 0 simule un quota épuisé.
+    if (u.pathname === '/rest/v1/rpc/signaler_plantage') return envoyer(204, null);
     if (u.pathname === '/rest/v1/rpc/publications_restantes_aujourdhui') {
       return envoyer(200, options.quota ?? 3);
     }
@@ -541,6 +547,7 @@ export function creerFauxSupabase(options = {}) {
       return envoyer(200, lignes);
     }
     const nomTable = u.pathname.replace('/rest/v1/', '');
+    if (nomTable === 'plantages' && !profil.is_admin) return envoyer(200, []);
     if (tables[nomTable]) {
       const t = tables[nomTable];
       if (methode === 'POST') {

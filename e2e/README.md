@@ -39,7 +39,9 @@ rm .env.local                                            # revenir au vrai backe
 5. La publication en trois étapes : durée et quota annoncés, un toucher
    lance le suivi, le formulaire final s'affiche.
 6. Messages (demandes et conversations ensemble) et profil.
-7. Aucune requête applicative en échec, aucune erreur JavaScript.
+7. Un plantage provoqué : écran de secours, rapport sans compte ni nom, et
+   « Relancer » qui ramène l'application.
+8. Aucune requête applicative en échec, aucune erreur JavaScript.
 
 ## Tests sans navigateur
 

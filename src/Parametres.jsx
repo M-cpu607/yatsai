@@ -4,6 +4,7 @@ import { ArrowLeft, BadgeCheck, ChevronDown, ChevronRight, Loader2, Shield } fro
 import { supabase } from './supabase'
 import { C } from './theme'
 import { ModaleDocument } from './EcranConditions'
+import { VERSION } from './plantages'
 import { chargerFile, nombreEnAttente, nombreVideosEnAttente } from './FileDeVerification'
 import { nombreDeSignalements } from './Signalements'
 import { BoutonMesJoueurs } from './MesJoueurs'
@@ -366,6 +367,7 @@ export function Parametres({ profil, email, comptesBloques, onClose, onSave, onD
           <Ligne titre={tr('Se déconnecter')} onClick={onDeconnexion} />
           <SupprimerCompte />
         </Groupe>
+        {VERSION && <p className="text-center text-[13px]" style={{ color: C.textDim }}>{tr('Version {0}', VERSION)}</p>}
       </div>
       {doc && <ModaleDocument url={doc.url} titre={doc.titre} onClose={() => setDoc(null)} />}
     </div>

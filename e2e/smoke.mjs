@@ -227,7 +227,32 @@ await page.waitForTimeout(1200);
 ok('Code du club : club et centre de formation confirmés',
    /FC Nantes[\s\S]*Centre de formation vérifié/.test(await texte()));
 
-// ── 8. Aucune erreur applicative ──
+// ── 8. Un plantage : un écran de secours, et un rapport sans nom ──
+{
+  const c = await nav.newContext({ locale: 'fr-FR', viewport: { width: 420, height: 900 }, storageState: await ctx.storageState() });
+  const p = await c.newPage();
+  const rapports = [];
+  p.on('request', r => { if (r.url().endsWith('/rpc/signaler_plantage')) rapports.push({ ...r.postDataJSON().p, auth: r.headers().authorization }); });
+  // Une donnée que l'écran ne sait pas afficher fait planter tout React.
+  await p.route('**/rpc/get_feed', async (route) => {
+    const r = await route.fetch(); const lignes = await r.json();
+    await route.fulfill({ response: r, json: lignes.map(l => ({ ...l, title: { casse: true }, author_name: { casse: true } })) });
+  });
+  await p.goto(BASE);
+  await p.getByRole('button', { name: 'Relancer' }).waitFor({ timeout: 10000 }).catch(() => {});
+  ok("Plantage : écran de secours au lieu d'un écran noir", await p.getByText('Yatsai a eu un problème.').count() === 1);
+  await p.waitForTimeout(400);
+  const r = rapports.find(x => x.genre === 'ecran');
+  ok('Plantage : un rapport part, sans compte ni nom', !!r && !r.auth && r.ecran === 'fil' && r.pile.length > 20 && !/andreas|@example/i.test(JSON.stringify(r)),
+     r && `${r.message.slice(0, 60)} — ${r.pile.split('\n')[0]}`);
+  await p.unroute('**/rpc/get_feed');
+  await p.getByRole('button', { name: 'Relancer' }).click();
+  await p.locator('nav button').first().waitFor({ timeout: 10000 });
+  ok("Plantage : « Relancer » ramène l'application", await p.locator('nav button').count() === 5);
+  await c.close();
+}
+
+// ── 9. Aucune erreur applicative ──
 // Le proxy de cet environnement bloque tout hôte externe. On distingue donc
 // les échecs réseau externes (attendus) des erreurs applicatives.
 const externes = echecsReseau.filter(u => /youtube|ytimg|gstatic|googleapis|fonts/.test(u));

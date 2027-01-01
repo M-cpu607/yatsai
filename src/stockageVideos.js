@@ -1,5 +1,6 @@
 import { tr } from './langue.js'
 import { supabase } from './supabase'
+import { signaler } from './plantages'
 
 // Où vont les vidéos : chez Cloudflare R2 si la fonction `stockage-videos` a
 // ses clés, sinon sur Supabase comme avant. La bascule se fait donc sans
@@ -10,14 +11,21 @@ const TYPES = { mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm', m4
 const SUPABASE = /\/storage\/v1\/object\/public\/videos\/(.+)$/
 const COUPE = tr("L'envoi a été coupé. Vérifie ta connexion et réessaie.")
 
+// Une vidéo qui ne part pas décourage vite : on veut le savoir, sauf si le
+// téléphone n'a simplement plus de réseau.
+function echec(etape, e) {
+  console.error(`${etape} :`, e)
+  if (navigator.onLine) signaler('publication', { message: `${etape} : ${e?.context?.status ?? ''} ${e?.message ?? e}` })
+}
+
 function deposer({ envoi, entetes }, fichier, onProgression) {
   return new Promise((resoudre, rejeter) => {
     const x = new XMLHttpRequest() // fetch ne donne pas l'avancement d'un envoi
     x.open('PUT', envoi)
     Object.entries(entetes).forEach(([nom, valeur]) => x.setRequestHeader(nom, valeur))
     x.upload.onprogress = (e) => { if (e.lengthComputable) onProgression?.(e.loaded / e.total) }
-    x.onload = () => (x.status < 300 ? resoudre() : rejeter(new Error(tr('Envoi refusé ({0})', x.status))))
-    x.onerror = () => rejeter(new Error(tr('Envoi coupé')))
+    x.onload = () => (x.status < 300 ? resoudre() : rejeter(new Error(`Envoi refusé (${x.status})`)))
+    x.onerror = () => rejeter(new Error('Envoi coupé'))
     x.send(fichier)
   })
 }
@@ -28,7 +36,7 @@ async function surSupabase({ fichier, type, extension, miniature, userId, onProg
   const chemin = `${base}.${extension}`
   onProgression(0.05)
   const { error } = await espace.upload(chemin, fichier, { cacheControl: '604800', upsert: false, contentType: type })
-  if (error) { console.error('Envoi vidéo :', error); return { erreur: COUPE } }
+  if (error) { echec('Envoi vidéo', error); return { erreur: COUPE } }
   onProgression(0.9)
   let mini = null
   if (miniature) {
@@ -48,13 +56,13 @@ export async function envoyerVideo({ fichier, miniature, userId, onProgression =
   const { data, error } = await supabase.functions.invoke('stockage-videos', {
     body: { action: 'envoyer', type, taille: fichier.size, miniature: miniature?.size ?? 0 },
   })
-  if (error) { console.error('Stockage vidéo :', error); return { erreur: COUPE } }
+  if (error) { echec('Autorisation', error); return { erreur: COUPE } }
   if (!data.actif) return surSupabase({ fichier, type, extension, miniature, userId, onProgression })
   if (data.erreur) return { erreur: data.erreur }
 
   try {
     await deposer(data.video, fichier, (p) => onProgression(p * 0.95))
-  } catch (e) { console.error('Envoi vidéo :', e); return { erreur: COUPE } }
+  } catch (e) { echec('Envoi vidéo', e); return { erreur: COUPE } }
   let mini = null
   if (data.miniature) {
     // Sans miniature, la vidéo reste publiable : on n'arrête pas tout.

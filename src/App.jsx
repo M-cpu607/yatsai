@@ -52,6 +52,8 @@ import { EcranConditions } from './EcranConditions';
 import { sansAccordParental } from './accordParental';
 import { EcranAttenteAccord } from './EcranAccordParental';
 import { compresserVideo } from './compressionVideo';
+import { ListePlantages } from './ListePlantages';
+import { ou, signaler } from './plantages';
 import { useReferentiels, normaliserPoste } from './referentiels';
 import Auth from './Auth';
 
@@ -1995,6 +1997,7 @@ function PublishView({ userProfile, setTab }) {
   const peutCompresser = typeof VideoEncoder !== 'undefined';
 
   const lancerCompression = (file) => {
+    ou('publier, vidéo en préparation');
     compressionRef.current?.controleur.abort();
     const controleur = new AbortController();
     const memeFichier = (c) => c && c.fichier === file;
@@ -2004,6 +2007,7 @@ function PublishView({ userProfile, setTab }) {
       onProgression: (p) => setCompression(c => (memeFichier(c) ? { ...c, progression: p } : c)),
     }).then((resultat) => {
       if (!controleur.signal.aborted) {
+        ou('publier');
         setCompression(c => (memeFichier(c) ? { ...c, etat: 'fini', resultat } : c));
       }
       return resultat;
@@ -2105,6 +2109,7 @@ function PublishView({ userProfile, setTab }) {
     if (insertError) {
       // P0001 : un refus des règles de publication (durée, quota du jour),
       // dont le message est écrit pour être montré tel quel.
+      if (insertError.code !== 'P0001') signaler('publication', insertError);
       setError(insertError.code === 'P0001' ? trServeur(insertError.message) : tr('Erreur : {0}', insertError.message));
       return null;
     }
@@ -2122,6 +2127,7 @@ function PublishView({ userProfile, setTab }) {
   // Envoi du fichier, puis inscription en base.
   const doPublish = async () => {
     setLoading(true);
+    ou('publier, envoi');
     // La version compressée si elle existe ; sinon l'original.
     let aEnvoyer = videoFile;
     if (compressionRef.current?.fichier === videoFile) {
@@ -4719,6 +4725,7 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
             })}
           </div>
         )}
+        <ListePlantages key={`p${passage}`} />
       </div>
     </div>
   );
@@ -7275,6 +7282,11 @@ export default function App() {
     }
   }, [userProfile]);
   const [tab, setTab] = useState('feed');
+  const connecte = !!session;
+  useEffect(() => {
+    const noms = { feed: 'fil', search: 'recherche', publish: 'publier', messages: 'messages', profile: 'profil', shortlist: 'sélection' };
+    ou(connecte ? noms[tab] ?? tab : 'accueil ou inscription');
+  }, [tab, connecte]);
   const [activeChat, setActiveChat] = useState(null);
 
   // ─── SHORTLIST SUPABASE (recruteurs uniquement) ────────────────
