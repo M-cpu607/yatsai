@@ -150,7 +150,15 @@ export function FileDeVerification({ onSelectProfile, sports }) {
                   {d.motivation && <p dir="auto" className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.motivation}</p>}
                   <dl className="mt-4 flex flex-col gap-1.5">
                     <Fait nom={tr('Recrute pour')}>{structure(d.profil.structure)?.nom || tr('Pas encore indiqué. À choisir dans « Modifier le profil » avant de pouvoir être vérifié.')}</Fait>
-                    {d.email && <Fait nom={tr('E-mail')}>{d.email}</Fait>}
+                    {d.email_club && (
+                      <Fait nom={tr('E-mail du club')}>
+                        <strong dir="ltr">{d.email_club}</strong>
+                        <span className="block" style={{ color: C.textDim }}>
+                          {d.club_connu ? tr('Adresse confirmée par code. Cette fin est celle de : {0}.', d.club_connu) : tr("Adresse confirmée par code. Vérifie que la fin est celle du site officiel du club.")}
+                        </span>
+                      </Fait>
+                    )}
+                    {d.email && <Fait nom={tr('E-mail')}><span dir="ltr">{d.email}</span></Fait>}
                     {(d.profil.city || d.profil.sport) && <Fait nom={tr('Où')}>{[sport(d.profil.sport), d.profil.city].filter(Boolean).join(' · ')}</Fait>}
                     <Fait nom={tr('Inscription')}>{date(d.inscrit_le)}</Fait>
                     <Fait nom={tr('Demande')}>{date(d.created_at)}</Fait>

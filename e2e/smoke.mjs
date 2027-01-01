@@ -288,7 +288,67 @@ ok('Code du club : club et centre de formation confirmés',
   await c.close();
 }
 
-// ── 10. Aucune erreur applicative ──
+// ── 10. Codes par e-mail : adresse du compte, et badge du recruteur ──
+{
+  const c = await nav.newContext({ locale: 'fr-FR', viewport: { width: 420, height: 900 }, storageState: await ctx.storageState() });
+  const p = await c.newPage();
+  p.setDefaultTimeout(8000);
+  p.on('pageerror', e => erreurs.push('PAGEERROR: ' + e.message));
+  let recruteur = false, badge = false;
+  await p.route('**/rpc/get_my_profile', async (route) => {
+    const r = await route.fetch(); const profil = await r.json();
+    await route.fulfill({ response: r, json: recruteur ? { ...profil, is_recruiter: true, role: 'recruiter', structure: 'club', organization: 'Stade rennais', verified: badge } : profil });
+  });
+  const lire = () => p.locator('body').innerText();
+  const code = p.getByLabel('Code à 6 chiffres');
+  const parametres = async () => {
+    await p.goto(BASE);
+    await p.locator('nav button').last().click();
+    await p.getByRole('button', { name: 'Paramètres' }).click();
+  };
+  await parametres();
+  await p.getByRole('button', { name: /^E-mail/ }).click();
+  await p.getByLabel('Nouvelle adresse e-mail').fill('neuve@exemple.fr');
+  await p.getByRole('button', { name: 'Recevoir un code' }).click();
+  await code.waitFor();
+  await parametres();
+  await code.fill('000000');
+  ok('Adresse du compte : le code attendu survit à un redémarrage', /neuve@exemple\.fr/.test(await lire()));
+  await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
+  await p.getByRole('alert').waitFor();
+  ok('Adresse du compte : un mauvais code ne change rien', /pas le bon code/.test(await lire()));
+  await code.fill('123456');
+  await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
+  await p.getByText('Adresse changée.').waitFor().catch(() => {});
+  ok('Adresse du compte : le bon code la change', /E-mail\s+neuve@exemple\.fr/.test(await lire()));
+
+  recruteur = true;
+  await parametres();
+  await p.getByRole('button', { name: /^Demander le badge/ }).click();
+  await p.getByLabel('Ton adresse e-mail du club').fill('camille@gmail.com');
+  await p.screenshot({ path: `${SHOT}/10-badge.png` });
+  await p.getByRole('button', { name: 'Recevoir un code' }).click();
+  await p.getByRole('alert').waitFor();
+  ok('Badge : une adresse personnelle est refusée', /adresse personnelle/.test(await lire()) && await code.count() === 0);
+  await p.getByLabel('Ton adresse e-mail du club').fill('camille@club-inconnu.fr');
+  await p.getByRole('button', { name: 'Recevoir un code' }).click();
+  await code.fill('123456');
+  await p.screenshot({ path: `${SHOT}/10-code.png` });
+  await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
+  await p.getByText('Demande de badge envoyée').waitFor().catch(() => {});
+  ok('Badge : une adresse inconnue part en vérification', /En cours d'examen/.test(await lire()) && !/Compte vérifié/.test(await lire()));
+  await p.getByRole('button', { name: /^Demande de badge envoyée/ }).click();
+  await p.getByLabel('Ton adresse e-mail du club').fill('camille@staderennais.fr');
+  await p.getByRole('button', { name: 'Recevoir un code' }).click();
+  await code.fill('123456');
+  badge = true;
+  await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
+  await p.getByText('Compte vérifié').waitFor().catch(() => {});
+  ok("Badge : l'adresse du club le donne tout de suite", /Ton badge vaut pour Stade rennais/.test(await lire()));
+  await c.close();
+}
+
+// ── 11. Aucune erreur applicative ──
 // Le proxy de cet environnement bloque tout hôte externe. On distingue donc
 // les échecs réseau externes (attendus) des erreurs applicatives.
 const externes = echecsReseau.filter(u => /youtube|ytimg|gstatic|googleapis|fonts/.test(u));

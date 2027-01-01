@@ -134,7 +134,7 @@ export function creerFauxSupabase(options = {}) {
     recruteurs[0],
   ].map((p, i) => ({
     id: uuid(600 + i), status: i ? 'approved' : 'pending', created_at: '2026-12-20T10:00:00Z', inscrit_le: '2026-12-18T09:00:00Z',
-    email: i ? 'm.duval@exemple.fr' : 's.marchetti@fcrennessud.exemple',
+    email: i ? 'm.duval@exemple.fr' : 'sonia.m@exemple.fr', email_club: i ? null : 's.marchetti@fcrennessud.exemple', club_connu: null,
     motivation: i ? null : 'Je suis responsable du recrutement U15 à U19. Vous pouvez joindre le secrétariat du club pour confirmer.',
     profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, structure: p.structure, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified },
   }));
@@ -230,6 +230,7 @@ export function creerFauxSupabase(options = {}) {
   }
   // Le code du parent est toujours 123456.
   let demandeAccord = null;
+  const codesEmail = {};
 
   // role: 'recruteur' : le compte connecté devient un recruteur, pour tester
   // les écrans qui lui sont propres (proposition, critères de recrutement).
@@ -396,6 +397,29 @@ export function creerFauxSupabase(options = {}) {
       if (b.email === 'demo@yatsai.app') return envoyer(200, { erreur: 'Cette adresse ne peut pas être celle de ton parent. Indique la sienne.' });
       demandeAccord = { parent_name: b.nom, parent_email: b.email, envoye: Date.now() };
       return envoyer(200, { envoye: true });
+    }
+    // Codes par e-mail : 123456 est toujours le bon. Une adresse en
+    // @staderennais.fr donne le badge, les autres partent en vérification.
+    if (u.pathname === '/functions/v1/codes-email') {
+      const b = JSON.parse(corps || '{}');
+      if (b.code !== undefined) {
+        if (b.code !== '123456' || !codesEmail.adresse) return envoyer(200, { erreur: "Ce n'est pas le bon code. Regarde bien l'e-mail." });
+        session.user.email = codesEmail.adresse.email; delete codesEmail.adresse;
+        return envoyer(200, { email: session.user.email });
+      }
+      if (b.usage === 'club' && /@(gmail|hotmail|yahoo|orange|icloud|outlook)\./.test(b.email)) return envoyer(200, { erreur: "C'est une adresse personnelle. Il faut celle que ton club t'a donnée." });
+      codesEmail[b.usage] = { email: b.email, envoye: Date.now() };
+      return envoyer(200, { envoye: true });
+    }
+    if (u.pathname === '/rest/v1/rpc/mes_codes_email') {
+      return envoyer(200, { email_club: null, en_cours: Object.fromEntries(Object.entries(codesEmail).map(([k, c]) => [k, { email: c.email, secondes: Math.floor((Date.now() - c.envoye) / 1000) }])) });
+    }
+    if (u.pathname === '/rest/v1/rpc/valider_email_club') {
+      if (JSON.parse(corps || '{}').p_code !== '123456' || !codesEmail.club) return envoyer(200, { erreur: "Ce n'est pas le bon code. Regarde bien l'e-mail." });
+      const verifie = codesEmail.club.email.endsWith('@staderennais.fr');
+      delete codesEmail.club;
+      if (verifie) profil.verified = true;
+      return envoyer(200, { verifie });
     }
     if (u.pathname === '/rest/v1/rpc/mon_accord_parental') {
       if (!demandeAccord) return envoyer(200, []);

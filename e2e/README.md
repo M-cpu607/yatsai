@@ -88,6 +88,9 @@ d'utilisation : l'application doit alors afficher l'écran d'acceptation
 avant tout le reste. `accepter_conditions` les marque acceptées (en
 mémoire : relancer le faux backend pour recommencer).
 
+`FAUX_ADMIN=1` donne un compte administrateur : l'écran de modération se
+remplit de demandes.
+
 `FAUX_AGE=12` donne un compte de 12 ans sans accord parental : écran où
 l'on désigne le parent, puis où l'on tape son code. Le faux code est
 toujours `123456` ; il débloque le compte (en mémoire lui aussi).

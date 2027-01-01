@@ -29,6 +29,13 @@ Trop de demandes en ce moment. Réessaie demain.
 Ce code n'est plus valable. Demandes-en un nouveau.
 Trop d'essais. Demande un nouveau code.
 Ce n'est pas le bon code. Vérifie avec ton parent.
+Ce n'est pas le bon code. Regarde bien l'e-mail.
+Indique d'abord ton club, dans « Modifier mon profil ».
+C'est une adresse personnelle. Il faut celle que ton club t'a donnée.
+Cette adresse sert déjà pour un autre compte.
+Cette adresse sert déjà pour un compte Yatsai.
+L'adresse n'a pas été changée. Réessaie.
+L'e-mail n'est pas parti. Réessaie dans un instant.
 Réservé à l'administrateur
 Seul un joueur peut envoyer un dossier
 Seul un recruteur vérifié peut créer un code

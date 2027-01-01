@@ -8616,6 +8616,7 @@ export default function App() {
           profil={userProfile}
           email={session?.user?.email}
           onSave={updateProfile}
+          onProfil={setUserProfile}
           comptesBloques={<ComptesBloques currentUserId={userProfile?.id} onUnblock={debloquerUtilisateur} />}
           onClose={() => setSettingsOpen(false)}
           onDeconnexion={async () => { await handleLogout(); setSettingsOpen(false); }}

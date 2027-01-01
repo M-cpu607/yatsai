@@ -8,6 +8,8 @@ import { VERSION } from './plantages'
 import { chargerFile, nombreEnAttente, nombreVideosEnAttente } from './FileDeVerification'
 import { nombreDeSignalements } from './Signalements'
 import { BoutonMesJoueurs } from './MesJoueurs'
+import { CodeEmail } from './CodeEmail'
+import { changerAdresse, mesCodes } from './codesEnCours'
 
 // Les paramètres ne contiennent que ce qui a un effet réel. Ce qui décrit la
 // personne (photo, club, ville…) est dans « Modifier mon profil ».
@@ -100,21 +102,30 @@ function BoutonModeration({ onClick }) {
   )
 }
 
-function CompteVerifie({ profil }) {
+// Le badge se demande avec son adresse de club : si c'est bien celle du club
+// inscrit sur le profil, il arrive tout de suite (valider_email_club). Sans
+// adresse de club, on écrit qui appeler, et un humain vérifie.
+function CompteVerifie({ profil, onProfil }) {
   const [demande, setDemande] = useState(undefined) // undefined : pas encore lue
+  const [enCours, setEnCours] = useState(null)
   const [ouvert, setOuvert] = useState(false)
+  const [sansAdresse, setSansAdresse] = useState(false)
   const [texte, setTexte] = useState('')
   const [occupe, setOccupe] = useState(false)
   const [erreur, setErreur] = useState('')
 
   useEffect(() => {
     let annule = false
-    supabase.from('certification_requests').select('id, status, created_at')
-      .eq('recruiter_id', profil.id).order('created_at', { ascending: false }).limit(1).maybeSingle()
-      .then(({ data, error }) => {
-        if (error) console.error('Demande de badge :', error)
-        if (!annule) setDemande(data ?? null)
-      })
+    Promise.all([
+      supabase.from('certification_requests').select('id, status, created_at')
+        .eq('recruiter_id', profil.id).order('created_at', { ascending: false }).limit(1).maybeSingle(),
+      mesCodes(),
+    ]).then(([{ data, error }, codes]) => {
+      if (error) console.error('Demande de badge :', error)
+      if (annule) return
+      setDemande(data ?? null)
+      if (codes.club) { setEnCours(codes.club); setOuvert(true) }
+    })
     return () => { annule = true }
   }, [profil.id])
 
@@ -127,6 +138,18 @@ function CompteVerifie({ profil }) {
     if (error) { setErreur(error.code === '23505' ? tr('Tu as déjà une demande en cours.') : tr("La demande n'est pas partie. Réessaie.")); return }
     setDemande(data); setOuvert(false)
   }
+  const validerClub = async (code) => {
+    const { data, error } = await supabase.rpc('valider_email_club', { p_code: code })
+    if (error) console.error('Adresse de club :', error)
+    return data ?? { erreur: error?.message }
+  }
+  const adresseProuvee = async ({ verifie }) => {
+    setOuvert(false); setEnCours(null)
+    if (!verifie) { setDemande({ status: 'pending', created_at: new Date().toISOString() }); return }
+    const { data, error } = await supabase.rpc('get_my_profile')
+    if (error) console.error('Relecture du profil :', error)
+    else onProfil(data)
+  }
 
   if (demande === undefined) return null
   const badge = <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />
@@ -135,19 +158,33 @@ function CompteVerifie({ profil }) {
   if (!profil.structure) return (
     <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier ».")} /></Groupe>
   )
-  if (demande?.status === 'pending') return (
-    <Groupe><Ligne titre={tr('Demande de badge envoyée')} detail={tr("Le {0}. En cours d'examen.", new Date(demande.created_at).toLocaleDateString(LOCALE))} /></Groupe>
-  )
+  const attend = demande?.status === 'pending'
   return (
     <Groupe>
-      <Ligne titre={tr('Demander le badge vérifié')} aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />}
-        detail={demande?.status === 'rejected' ? tr('Ta dernière demande a été refusée. Tu peux en refaire une.') : tr('Il rassure les joueurs, et permet de créer les codes de ton club.')} />
+      <Ligne titre={attend ? tr('Demande de badge envoyée') : tr('Demander le badge vérifié')} aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />}
+        detail={attend ? tr("Le {0}. En cours d'examen.", new Date(demande.created_at).toLocaleDateString(LOCALE))
+          : demande?.status === 'rejected' ? tr('Ta dernière demande a été refusée. Tu peux en refaire une.') : tr('Il rassure les joueurs, et permet de créer les codes de ton club.')} />
       {ouvert && (
         <div className="px-4 pb-4 space-y-3 fade-in">
-          <textarea {...champ} className={`${champ.className} resize-none`} rows={3} maxLength={1000} value={texte} onChange={(e) => setTexte(e.target.value)}
-            aria-label={tr('Ton poste et qui appeler')} placeholder={tr('Ton poste, et qui appeler au club pour confirmer')} />
-          <Retour>{erreur}</Retour>
-          <Bouton occupe={occupe} onClick={envoyer}>{tr('Envoyer la demande')}</Bouton>
+          {sansAdresse && !attend ? (
+            <>
+              <textarea {...champ} className={`${champ.className} resize-none`} rows={3} maxLength={1000} value={texte} onChange={(e) => setTexte(e.target.value)}
+                aria-label={tr('Ton poste et qui appeler')} placeholder={tr('Ton poste, et qui appeler au club pour confirmer')} />
+              <Retour>{erreur}</Retour>
+              <Bouton occupe={occupe} onClick={envoyer}>{tr('Envoyer la demande')}</Bouton>
+            </>
+          ) : (
+            <CodeEmail key={enCours?.email} usage="club" libelle={tr('Ton adresse e-mail du club')} enCours={enCours} valider={validerClub} onValide={adresseProuvee}>
+              <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
+                {attend ? tr('Pour aller plus vite, confirme ton adresse e-mail du club.') : tr("Confirme l'adresse e-mail que ton club t'a donnée.")}
+              </p>
+            </CodeEmail>
+          )}
+          {!attend && (
+            <button type="button" onClick={() => { setSansAdresse(s => !s); setErreur('') }} className="w-full min-h-11 text-sm font-semibold" style={{ color: C.textDim }}>
+              {sansAdresse ? tr("J'ai une adresse e-mail du club") : tr("Je n'ai pas d'adresse e-mail du club")}
+            </button>
+          )}
         </div>
       )}
     </Groupe>
@@ -205,6 +242,29 @@ function Confidentialite({ profil, onSave, comptesBloques }) {
       )}
       {comptesBloques}
     </Groupe>
+  )
+}
+
+function AdresseEmail({ email }) {
+  const [ouvert, setOuvert] = useState(false)
+  const [enCours, setEnCours] = useState(null)
+  const [change, setChange] = useState(null) // la nouvelle adresse, une fois changée
+  useEffect(() => {
+    let annule = false
+    mesCodes().then((codes) => { if (!annule && codes.adresse) { setEnCours(codes.adresse); setOuvert(true) } })
+    return () => { annule = true }
+  }, [])
+  return (
+    <>
+      <Ligne titre={tr('E-mail')} detail={<span dir="ltr">{change ?? email}</span>} aria-expanded={ouvert} onClick={() => { setOuvert(o => !o); setChange(null) }} droite={<Fleche ouvert={ouvert} />} />
+      {change && <div className="px-4 pb-4"><Retour ok>{tr('Adresse changée. Connecte-toi avec celle-ci la prochaine fois.')}</Retour></div>}
+      {ouvert && (
+        <div className="px-4 pb-4 fade-in">
+          <CodeEmail key={enCours?.email} usage="adresse" libelle={tr('Nouvelle adresse e-mail')} enCours={enCours} valider={changerAdresse}
+            onValide={(r) => { setChange(r.email); setEnCours(null); setOuvert(false) }} />
+        </div>
+      )}
+    </>
   )
 }
 
@@ -331,7 +391,7 @@ function ChoixLangue() {
   )
 }
 
-export function Parametres({ profil, email, comptesBloques, onClose, onSave, onDeconnexion, onOuvrirModeration, onOuvrirMesJoueurs }) {
+export function Parametres({ profil, email, comptesBloques, onClose, onSave, onProfil, onDeconnexion, onOuvrirModeration, onOuvrirMesJoueurs }) {
   const [doc, setDoc] = useState(null)
   return (
     <div className="fixed inset-0 z-[88] overflow-y-auto" style={{ backgroundColor: C.bg }}>
@@ -347,7 +407,7 @@ export function Parametres({ profil, email, comptesBloques, onClose, onSave, onD
           <div className="space-y-3">
             {profil.is_admin && <BoutonModeration onClick={onOuvrirModeration} />}
             {profil.is_recruiter && profil.structure !== 'agence' && <BoutonMesJoueurs onClick={onOuvrirMesJoueurs} />}
-            {profil.is_recruiter && <CompteVerifie profil={profil} />}
+            {profil.is_recruiter && <CompteVerifie profil={profil} onProfil={onProfil} />}
           </div>
         )}
         <Confidentialite profil={profil} onSave={onSave} comptesBloques={comptesBloques} />
@@ -355,7 +415,7 @@ export function Parametres({ profil, email, comptesBloques, onClose, onSave, onD
           <ChoixLangue />
         </Groupe>
         <Groupe titre={tr('Compte')}>
-          <Ligne titre={tr('E-mail')} detail={email} />
+          <AdresseEmail email={email} />
           <MotDePasse />
           <MesDonnees profil={profil} email={email} />
         </Groupe>

@@ -96,6 +96,7 @@
         <tr><td>Compte</td><td>Adresse e-mail, mot de passe (stocké de façon chiffrée/hachée, jamais en clair), rôle (athlète, recruteur, observateur).</td></tr>
         <tr><td>Profil</td><td>Nom, genre, date de naissance (et âge calculé), nationalité, sport, poste/spécialité, club ou organisation, niveau, ville (avec sa région, son pays et les coordonnées du centre de cette ville), biographie, photo de profil et bannière.</td></tr>
         <tr><td>Parent</td><td>Si tu as moins de 15 ans&nbsp;: le nom et l'adresse e-mail du parent que tu indiques, et la date de son accord. Ils servent seulement à lui envoyer un code et à garder la preuve de son accord.</td></tr>
+        <tr><td>Recruteurs</td><td>L'adresse e-mail que ton club t'a donnée, si tu demandes le badge vérifié. Elle sert seulement à vérifier que tu travailles pour ce club, et n'est jamais affichée aux autres membres.</td></tr>
         <tr><td>Justificatifs</td><td>Pour le niveau « Pro » et la mention « En centre de formation », un document de preuve fourni par l'athlète. Ce document est <strong>privé</strong> et n'est pas affiché publiquement.</td></tr>
         <tr><td>Contenus</td><td>Vidéos publiées, titres, descriptions, type (match/entraînement), miniatures&nbsp;; photos de signatures publiées par les recruteurs.</td></tr>
         <tr><td>Interactions</td><td>Likes, commentaires, abonnements, vidéos enregistrées, shortlists, signalements.</td></tr>
@@ -131,7 +132,7 @@
       <li><strong>Les autres utilisateurs</strong>, pour les informations que tu rends publiques (profil, vidéos, interactions). Tes vidéos enregistrées en tant qu'observateur restent <strong>privées</strong>.</li>
       <li><strong>Supabase</strong> (notre hébergeur d'infrastructure&nbsp;: base de données, authentification, stockage), agissant comme sous-traitant, avec des serveurs situés dans l'<strong>Union européenne</strong>.</li>
       <li><strong>Cloudflare</strong> (stockage et diffusion des vidéos), agissant comme sous-traitant. Les vidéos sont stockées dans l'<strong>Union européenne</strong>&nbsp;; pour s'afficher vite, elles peuvent transiter par ses serveurs proches de la personne qui les regarde.</li>
-      <li><strong>Brevo</strong> (envoi des e-mails&nbsp;: codes de mot de passe et code destiné au parent), agissant comme sous-traitant.</li>
+      <li><strong>Brevo</strong> (envoi des e-mails&nbsp;: codes de connexion, de confirmation d'adresse et code destiné au parent), agissant comme sous-traitant.</li>
       <li><strong>Apple App Store et Google Play</strong>, pour la distribution de l'application.</li>
     </ul>
 

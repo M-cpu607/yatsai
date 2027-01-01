@@ -3,13 +3,14 @@
 // fichier ne fait que les exposer en HTTP, sur le port 8901.
 //
 // Variables : FAUX_ROLE=recruteur, FAUX_CONDITIONS=0, FAUX_AGE=12,
-// FAUX_QUOTA=0 (voir e2e/README.md).
+// FAUX_QUOTA=0, FAUX_ADMIN=1 (voir e2e/README.md).
 import { createServer } from 'node:http';
 import { creerFauxSupabase } from './faux-supabase-coeur.mjs';
 
 const { repondre } = creerFauxSupabase({
   origine: 'http://127.0.0.1:8901',
   role: process.env.FAUX_ROLE,
+  admin: process.env.FAUX_ADMIN === '1',
   conditions: process.env.FAUX_CONDITIONS !== '0',
   age: process.env.FAUX_AGE ? Number(process.env.FAUX_AGE) : null,
   quota: process.env.FAUX_QUOTA != null ? Number(process.env.FAUX_QUOTA) : 3,
