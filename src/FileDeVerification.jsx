@@ -1,3 +1,4 @@
+import { tr, trServeur, LOCALE } from './langue.js'
 import React, { useCallback, useEffect, useState } from 'react'
 import { BadgeCheck, FileText, Loader2 } from 'lucide-react'
 import { supabase } from './supabase'
@@ -10,7 +11,7 @@ import { structure } from './structures'
 // par des fonctions que la base refuse aux autres comptes.
 
 const DUREE_LIEN = 3600 // secondes : le lien vers un document privé expire
-const date = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+const date = (d) => new Date(d).toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric' })
 const estImage = (chemin) => /\.(jpe?g|png|webp)$/i.test(chemin || '')
 
 export async function chargerFile() {
@@ -45,15 +46,15 @@ function Dossier({ nom, sous, onNom, children, accepter, refuser, texteAccepte, 
     setOccupe(true); setErreur('')
     const { error } = await decider(oui)
     setOccupe(false)
-    if (error) setErreur(error.message || 'La décision n\'a pas été enregistrée. Réessaie.')
+    if (error) setErreur(trServeur(error.message) || tr("La décision n'a pas été enregistrée. Réessaie."))
     else setEtat(oui)
   }
   return (
     <li className="rounded-2xl p-5" style={{ backgroundColor: C.surface }}>
-      <button type="button" onClick={onNom} className="text-left block w-full">
+      <button type="button" onClick={onNom} className="text-start block w-full">
         <span className="etendu text-lg font-bold flex items-center gap-1.5" style={{ color: C.text }}>
           {nom}
-          {etat === true && accepter === 'Vérifier' && <BadgeCheck size={18} fill={C.gold} stroke={C.bg} strokeWidth={2.4} />}
+          {etat === true && accepter === tr('Vérifier') && <BadgeCheck size={18} fill={C.gold} stroke={C.bg} strokeWidth={2.4} />}
         </span>
         <span className="block text-sm mt-0.5" style={{ color: C.textDim }}>{sous}</span>
       </button>
@@ -71,7 +72,7 @@ function Dossier({ nom, sous, onNom, children, accepter, refuser, texteAccepte, 
           <span className="text-sm font-semibold" style={{ color: C.text }}>{etat ? texteAccepte : texteRefuse}</span>
           {!(bloque && !etat) && (
             <button type="button" disabled={occupe} onClick={() => envoyer(!etat)} className="h-11 px-3 text-sm font-semibold"
-              style={{ color: C.textDim, opacity: occupe ? 0.5 : 1 }}>Changer d'avis</button>
+              style={{ color: C.textDim, opacity: occupe ? 0.5 : 1 }}>{tr("Changer d'avis")}</button>
           )}
         </div>
       )}
@@ -91,7 +92,7 @@ function Fait({ nom, children }) {
 function Titre({ children, n }) {
   return (
     <h2 className="text-xl font-bold mb-3" style={{ color: C.text }}>
-      {children}{n > 0 && <span className="ml-2" style={{ color: C.gold }}>{n}</span>}
+      {children}{n > 0 && <span className="ms-2" style={{ color: C.gold }}>{n}</span>}
     </h2>
   )
 }
@@ -121,8 +122,8 @@ export function FileDeVerification({ onSelectProfile, sports }) {
 
   if (erreur) return (
     <div className="mb-10">
-      <p className="text-sm mb-3" style={{ color: C.textDim }}>Les demandes n'ont pas pu être chargées.</p>
-      <button type="button" onClick={charger} className="h-11 px-5 rounded-full text-sm font-bold" style={{ backgroundColor: C.surface2, color: C.text }}>Réessayer</button>
+      <p className="text-sm mb-3" style={{ color: C.textDim }}>{tr("Les demandes n'ont pas pu être chargées.")}</p>
+      <button type="button" onClick={charger} className="h-11 px-5 rounded-full text-sm font-bold" style={{ backgroundColor: C.surface2, color: C.text }}>{tr('Réessayer')}</button>
     </div>
   )
   if (!file) return <div className="flex justify-center py-12"><Loader2 size={22} className="animate-spin" style={{ color: C.textDim }} /></div>
@@ -134,25 +135,25 @@ export function FileDeVerification({ onSelectProfile, sports }) {
   return (
     <>
       <section className="mb-10">
-        <Titre n={enAttente.length}>Comptes à vérifier</Titre>
-        {enAttente.length === 0 ? <p className="text-sm" style={{ color: C.textDim }}>Aucune demande.</p> : (
+        <Titre n={enAttente.length}>{tr('Comptes à vérifier')}</Titre>
+        {enAttente.length === 0 ? <p className="text-sm" style={{ color: C.textDim }}>{tr('Aucune demande.')}</p> : (
           <>
             <p className="text-sm mb-4 leading-relaxed" style={{ color: C.textDim }}>
-              Avant de vérifier : appelle l'organisation au numéro de son site officiel, et demande si la personne y travaille.
+              {tr("Avant de vérifier : appelle l'organisation au numéro de son site officiel, et demande si la personne y travaille.")}
             </p>
             <ul className="flex flex-col gap-3">
               {enAttente.map(d => (
-                <Dossier key={d.id} nom={d.profil.full_name} sous={d.profil.organization || 'Aucune organisation indiquée'}
+                <Dossier key={d.id} nom={d.profil.full_name} sous={d.profil.organization || tr('Aucune organisation indiquée')}
                   onNom={() => onSelectProfile?.(d.profil)}
-                  refuser="Refuser" accepter="Vérifier" bloque={!['club', 'federation'].includes(d.profil.structure)} texteAccepte="Badge donné" texteRefuse="Demande refusée"
+                  refuser={tr('Refuser')} accepter={tr('Vérifier')} bloque={!['club', 'federation'].includes(d.profil.structure)} texteAccepte={tr('Badge donné')} texteRefuse={tr('Demande refusée')}
                   decider={(oui) => supabase.rpc('decider_certification', { p_demande: d.id, p_accepter: oui })}>
-                  {d.motivation && <p className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.motivation}</p>}
+                  {d.motivation && <p dir="auto" className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.motivation}</p>}
                   <dl className="mt-4 flex flex-col gap-1.5">
-                    <Fait nom="Recrute pour">{structure(d.profil.structure)?.nom || 'Pas encore indiqué. À choisir dans « Modifier le profil » avant de pouvoir être vérifié.'}</Fait>
-                    {d.email && <Fait nom="E-mail">{d.email}</Fait>}
-                    {(d.profil.city || d.profil.sport) && <Fait nom="Où">{[sport(d.profil.sport), d.profil.city].filter(Boolean).join(' · ')}</Fait>}
-                    <Fait nom="Inscription">{date(d.inscrit_le)}</Fait>
-                    <Fait nom="Demande">{date(d.created_at)}</Fait>
+                    <Fait nom={tr('Recrute pour')}>{structure(d.profil.structure)?.nom || tr('Pas encore indiqué. À choisir dans « Modifier le profil » avant de pouvoir être vérifié.')}</Fait>
+                    {d.email && <Fait nom={tr('E-mail')}>{d.email}</Fait>}
+                    {(d.profil.city || d.profil.sport) && <Fait nom={tr('Où')}>{[sport(d.profil.sport), d.profil.city].filter(Boolean).join(' · ')}</Fait>}
+                    <Fait nom={tr('Inscription')}>{date(d.inscrit_le)}</Fait>
+                    <Fait nom={tr('Demande')}>{date(d.created_at)}</Fait>
                   </dl>
                 </Dossier>
               ))}
@@ -162,35 +163,35 @@ export function FileDeVerification({ onSelectProfile, sports }) {
       </section>
 
       <section className="mb-10">
-        <Titre n={file.preuves.length}>Preuves de niveau</Titre>
-        {file.preuves.length === 0 ? <p className="text-sm" style={{ color: C.textDim }}>Aucun document à contrôler.</p> : (
+        <Titre n={file.preuves.length}>{tr('Preuves de niveau')}</Titre>
+        {file.preuves.length === 0 ? <p className="text-sm" style={{ color: C.textDim }}>{tr('Aucun document à contrôler.')}</p> : (
           <ul className="flex flex-col gap-3">
             {file.preuves.map(p => {
               const lien = liens[p.preuve]
-              const affirme = [p.level === 'pro' && 'Pro', p.centre_formation && 'Centre de formation'].filter(Boolean).join(' et ')
+              const affirme = [p.level === 'pro' && tr('Pro'), p.centre_formation && tr('Centre de formation')].filter(Boolean).join(` ${tr('et')} `)
               return (
                 <Dossier key={p.profil.id} nom={p.profil.full_name}
-                  sous={[sport(p.profil.sport), p.profil.club || 'Sans club', p.profil.city].filter(Boolean).join(' · ')}
+                  sous={[sport(p.profil.sport), p.profil.club || tr('Sans club'), p.profil.city].filter(Boolean).join(' · ')}
                   onNom={() => onSelectProfile?.(p.profil)}
-                  refuser="Refuser" accepter="Valider" bloque={!p.preuve}
-                  texteAccepte="Preuve validée" texteRefuse="Preuve refusée"
+                  refuser={tr('Refuser')} accepter={tr('Valider')} bloque={!p.preuve}
+                  texteAccepte={tr('Preuve validée')} texteRefuse={tr('Preuve refusée')}
                   decider={(oui) => supabase.rpc('decider_preuve', { p_joueur: p.profil.id, p_preuve: p.preuve, p_accepter: oui })}>
                   <dl className="mt-4 flex flex-col gap-1.5">
-                    <Fait nom="À prouver">{affirme}</Fait>
-                    {p.level && p.level !== 'pro' && <Fait nom="Championnat">{libelleNiveau(p.level)}</Fait>}
+                    <Fait nom={tr('À prouver')}>{affirme}</Fait>
+                    {p.level && p.level !== 'pro' && <Fait nom={tr('Championnat')}>{libelleNiveau(p.level)}</Fait>}
                   </dl>
                   {lien && estImage(p.preuve) && (
-                    <img src={lien} alt="Document envoyé par le joueur" className="mt-4 w-full rounded-xl object-contain" style={{ maxHeight: 320, backgroundColor: C.bg }} />
+                    <img src={lien} alt={tr('Document envoyé par le joueur')} className="mt-4 w-full rounded-xl object-contain" style={{ maxHeight: 320, backgroundColor: C.bg }} />
                   )}
                   {lien ? (
                     <a href={lien} target="_blank" rel="noopener noreferrer"
                       className="mt-3 h-12 rounded-full flex items-center justify-center gap-2 text-sm font-semibold"
                       style={{ border: `1px solid ${C.ring}`, color: C.text }}>
-                      <FileText size={16} /> Ouvrir le document
+                      <FileText size={16} />{' '}{tr('Ouvrir le document')}
                     </a>
                   ) : (
                     <p className="text-sm mt-4" style={{ color: C.textDim }}>
-                      {p.preuve ? "Le document ne s'ouvre pas." : "Le document n'est pas arrivé. Refuse, pour que le joueur en envoie un autre."}
+                      {p.preuve ? tr("Le document ne s'ouvre pas.") : tr("Le document n'est pas arrivé. Refuse, pour que le joueur en envoie un autre.")}
                     </p>
                   )}
                 </Dossier>
@@ -202,11 +203,11 @@ export function FileDeVerification({ onSelectProfile, sports }) {
 
       {verifies.length > 0 && (
         <section className="mb-10">
-          <Titre>Comptes vérifiés</Titre>
+          <Titre>{tr('Comptes vérifiés')}</Titre>
           <ul>
             {verifies.map(d => (
               <li key={d.id} className="flex items-center gap-3 py-2">
-                <button type="button" onClick={() => onSelectProfile?.(d.profil)} className="flex-1 min-w-0 text-left">
+                <button type="button" onClick={() => onSelectProfile?.(d.profil)} className="flex-1 min-w-0 text-start">
                   <span className="flex items-center gap-1.5 text-[15px] font-semibold" style={{ color: C.text }}>
                     <span className="truncate">{d.profil.full_name}</span>
                     {retires[d.id] !== true && <BadgeCheck size={15} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
@@ -220,9 +221,9 @@ export function FileDeVerification({ onSelectProfile, sports }) {
                   onClick={async () => {
                     const rendre = retires[d.id] === true
                     const { error } = await supabase.rpc('decider_certification', { p_demande: d.id, p_accepter: rendre })
-                    setRetires(r => ({ ...r, [d.id]: error ? 'Pas enregistré, réessaie.' : !rendre }))
+                    setRetires(r => ({ ...r, [d.id]: error ? tr('Pas enregistré, réessaie.') : !rendre }))
                   }}>
-                  {retires[d.id] === true ? 'Rendre le badge' : 'Retirer le badge'}
+                  {retires[d.id] === true ? tr('Rendre le badge') : tr('Retirer le badge')}
                 </button>
               </li>
             ))}

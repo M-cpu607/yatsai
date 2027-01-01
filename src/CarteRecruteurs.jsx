@@ -1,3 +1,4 @@
+import { tr } from './langue.js'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { LocateFixed, Minus, Plus } from 'lucide-react'
 import { C } from './theme'
@@ -107,7 +108,7 @@ export function CarteRecruteurs({ moi, liste, rayon, onChoisir, onGroupe }) {
   const bouton = 'w-11 h-11 rounded-full flex items-center justify-center'
   const verre = { backgroundColor: 'rgba(7,8,12,0.78)', color: C.text }
   return (
-    <div ref={cadre} role="group" aria-label="Carte des recruteurs" onPointerDown={poserDoigt} onPointerMove={bouger} onPointerUp={lever} onPointerCancel={lever}
+    <div ref={cadre} role="group" aria-label={tr('Carte des recruteurs')} onPointerDown={poserDoigt} onPointerMove={bouger} onPointerUp={lever} onPointerCancel={lever}
       className="relative mt-4 rounded-2xl overflow-hidden select-none" style={{ aspectRatio: `1 / ${HAUT}`, backgroundColor: C.bgDeep, touchAction: 'none', border: `1px solid ${C.border}` }}>
       <svg aria-hidden="true" viewBox={`${x0} ${y0} ${vue.l} ${h}`} preserveAspectRatio="none" className="absolute inset-0 w-full h-full">
         {visibles.map((p) => <path key={p.boite.join()} d={p.d} fill={C.surface2} stroke={C.bgDeep} strokeWidth="1.2" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />)}
@@ -128,7 +129,7 @@ export function CarteRecruteurs({ moi, liste, rayon, onChoisir, onGroupe }) {
         const [r] = g.gens, n = g.gens.length
         return (
           <button key={r.id} type="button" onClick={() => { if (!glisse.current) ouvrir(g) }}
-            aria-label={n === 1 ? [r.full_name, r.city, distanceLisible(r.distance_km)].filter(Boolean).join(', ') : `${n} recruteurs autour de ${r.city}`}
+            aria-label={n === 1 ? [r.full_name, r.city, distanceLisible(r.distance_km)].filter(Boolean).join(', ') : tr('{0} recruteurs autour de {1}', n, r.city)}
             className="absolute w-11 h-11 -ml-[22px] -mt-[22px] flex items-center justify-center" style={lieu(g.p)}>
             <span className="rounded-full" style={{ boxShadow: `0 0 0 2px ${C.text}, 0 4px 14px rgba(0,0,0,0.5)` }}><Avatar profile={r} size={36} /></span>
             {n > 1 && <span className="absolute top-0 right-0 min-w-5 h-5 px-1 rounded-full flex items-center justify-center text-[12px] font-bold" style={{ backgroundColor: C.text, color: C.bg }}>{n}</span>}
@@ -136,9 +137,9 @@ export function CarteRecruteurs({ moi, liste, rayon, onChoisir, onGroupe }) {
         )
       })}
       <div className="absolute right-2.5 bottom-2.5 flex flex-col gap-2" onPointerDown={(e) => { e.stopPropagation(); glisse.current = false }}>
-        {bouge && <button type="button" onClick={() => aller(cible)} aria-label="Recentrer la carte" className={bouton} style={verre}><LocateFixed size={18} /></button>}
-        <button type="button" onClick={() => aller(borner({ ...vueRef.current, l: vueRef.current.l / 2 }))} aria-label="Agrandir" className={bouton} style={verre}><Plus size={18} /></button>
-        <button type="button" onClick={() => aller(borner({ ...vueRef.current, l: vueRef.current.l * 2 }))} aria-label="Réduire" className={bouton} style={verre}><Minus size={18} /></button>
+        {bouge && <button type="button" onClick={() => aller(cible)} aria-label={tr('Recentrer la carte')} className={bouton} style={verre}><LocateFixed size={18} /></button>}
+        <button type="button" onClick={() => aller(borner({ ...vueRef.current, l: vueRef.current.l / 2 }))} aria-label={tr('Agrandir')} className={bouton} style={verre}><Plus size={18} /></button>
+        <button type="button" onClick={() => aller(borner({ ...vueRef.current, l: vueRef.current.l * 2 }))} aria-label={tr('Réduire')} className={bouton} style={verre}><Minus size={18} /></button>
       </div>
     </div>
   )

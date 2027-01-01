@@ -1,3 +1,4 @@
+import { tr } from './langue.js'
 import { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 
@@ -5,21 +6,21 @@ import { supabase } from './supabase'
 // clubs_et_agences) : une agence n'a ni badge, ni code de club, ni échange
 // avec un joueur de moins de 18 ans.
 export const STRUCTURES = [
-  { id: 'club', nom: 'Un club', detail: 'Club, académie, centre de formation', exemple: 'Ex : Paris Saint-Germain' },
-  { id: 'federation', nom: 'Une fédération', detail: 'Fédération, pôle espoirs, CREPS, INSEP', exemple: 'Ex : CREPS de Bordeaux' },
-  { id: 'agence', nom: 'Une agence, ou à ton compte', detail: 'Agent, agence de joueurs, recruteur indépendant', exemple: "Nom de l'agence, ou le tien" },
+  { id: 'club', nom: tr('Un club'), detail: tr('Club, académie, centre de formation'), exemple: tr('Ex : Paris Saint-Germain') },
+  { id: 'federation', nom: tr('Une fédération'), detail: tr('Fédération, pôle espoirs, CREPS, INSEP'), exemple: tr('Ex : CREPS de Bordeaux') },
+  { id: 'agence', nom: tr('Une agence, ou à ton compte'), detail: tr('Agent, agence de joueurs, recruteur indépendant'), exemple: tr("Nom de l'agence, ou le tien") },
 ]
 export const structure = (id) => STRUCTURES.find(s => s.id === id)
-export const fonction = (profil) => (profil?.structure === 'agence' ? 'Agence' : 'Recruteur')
+export const fonction = (profil) => (profil?.structure === 'agence' ? tr('Agence') : tr('Recruteur'))
 
 const REFUS = {
-  agence: 'Une agence et un joueur de moins de 18 ans ne peuvent pas échanger sur Yatsai.',
+  agence: tr('Une agence et un joueur de moins de 18 ans ne peuvent pas échanger sur Yatsai.'),
   verification: {
-    moi: 'Pour échanger avec un joueur de moins de 18 ans, il faut un compte de recruteur vérifié. Demande le badge dans tes paramètres.',
-    lui: "Ce compte n'est pas encore vérifié. Avant 18 ans, on n'échange qu'avec des recruteurs vérifiés.",
-    observateur: 'Ce joueur a moins de 18 ans : tu pourras lui répondre, pas lui écrire en premier.',
+    moi: tr('Pour échanger avec un joueur de moins de 18 ans, il faut un compte de recruteur vérifié. Demande le badge dans tes paramètres.'),
+    lui: tr("Ce compte n'est pas encore vérifié. Avant 18 ans, on n'échange qu'avec des recruteurs vérifiés."),
+    observateur: tr('Ce joueur a moins de 18 ans : tu pourras lui répondre, pas lui écrire en premier.'),
   },
-  choix: "Cette personne n'accepte pas de nouveaux messages.",
+  choix: tr("Cette personne n'accepte pas de nouveaux messages."),
 }
 
 // Pourquoi je ne peux pas écrire à cette personne : une phrase, '' si rien ne

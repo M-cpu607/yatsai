@@ -1,3 +1,4 @@
+import { tr, LOCALE } from './langue.js'
 import { supabase } from './supabase'
 
 // Le code du club : un recruteur vérifié donne le même code à tous ses
@@ -8,10 +9,10 @@ import { supabase } from './supabase'
 export const LONGUEUR_CODE = 8
 export const nettoyerCode = (texte) => (texte || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, LONGUEUR_CODE)
 export const afficherCode = (code) => (code.length > 4 ? `${code.slice(0, 4)}-${code.slice(4)}` : code)
-export const STATUTS_CLUB = { centre: 'Centre de formation', pro: 'Pro' }
+export const STATUTS_CLUB = { centre: tr('Centre de formation'), pro: tr('Pro') }
 // Une date sans heure se lit à midi : à minuit UTC, elle reculerait d'un
 // jour sur un téléphone réglé à l'ouest de Greenwich.
-export const dateLongue = (jour) => new Date(`${jour}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+export const dateLongue = (jour) => new Date(`${jour}T12:00:00`).toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric' })
 
 // { club, statut, expire_le }, ou null si le code n'est pas valable.
 export async function lireCode(code) {

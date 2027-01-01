@@ -1,6 +1,7 @@
 // Accord parental : l'écran d'attente de l'enfant (compte inactif tant que
 // son parent n'a pas confirmé), et la page que le parent ouvre depuis le
 // lien (sans compte). Règles et lien : src/accordParental.js.
+import { tr, trServeur } from './langue.js'
 import { useEffect, useState } from 'react'
 import { Loader2, ShieldCheck, Share2, Copy, Check, RefreshCw, Pencil } from 'lucide-react'
 import { supabase } from './supabase'
@@ -42,7 +43,7 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
   const envoyerDemande = async (n, e) => {
     const { error } = await supabase.rpc('demander_accord_parental',
       { p_parent_nom: n.trim(), p_parent_email: e.trim() })
-    if (error) return error.message || 'Réessaie dans un instant.'
+    if (error) return trServeur(error.message) || tr('Réessaie dans un instant.')
     return null
   }
 
@@ -75,18 +76,18 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
 
   const lien = demande ? lienAccordParental(demande.token) : ''
   const prenom = (profil?.full_name || '').trim().split(' ')[0]
-  const message = `Bonjour, j'ai créé mon compte sur Yatsai, l'application où les jeunes sportifs montrent leurs vidéos aux recruteurs. Comme j'ai moins de 15 ans, il me faut ton accord. Tu peux lire ce que c'est et le donner ici : ${lien}`
+  const message = tr("Bonjour, j'ai créé mon compte sur Yatsai, l'application où les jeunes sportifs montrent leurs vidéos aux recruteurs. Comme j'ai moins de 15 ans, il me faut ton accord. Tu peux lire ce que c'est et le donner ici : {0}", lien)
 
   const partager = async () => {
     if (navigator.share) {
-      try { await navigator.share({ title: 'Accord parental Yatsai', text: message }); return }
+      try { await navigator.share({ title: tr('Accord parental Yatsai'), text: message }); return }
       catch (e) { if (e?.name === 'AbortError') return }
     }
     copier()
   }
   const copier = async () => {
     try { await navigator.clipboard.writeText(message); setCopie(true); setTimeout(() => setCopie(false), 2000) }
-    catch { setInfo('Copie impossible : sélectionne le lien à la main.') }
+    catch { setInfo(tr('Copie impossible : sélectionne le lien à la main.')) }
   }
 
   const verifier = async () => {
@@ -94,7 +95,7 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
     const { data } = await supabase.rpc('get_my_profile')
     setEnCours(false)
     if (data?.parental_consent_at) onAccorde(data)
-    else setInfo(`Pas encore d'accord. Dès que ${demande?.parent_name || 'ton parent'} l'aura donné, ton compte s'activera.`)
+    else setInfo(tr("Pas encore d'accord. Dès que {0} l'aura donné, ton compte s'activera.", demande?.parent_name || tr('ton parent')))
   }
 
   if (chargement) {
@@ -111,42 +112,42 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
     <div className="min-h-screen flex flex-col px-5 pt-16 pb-10" style={{ backgroundColor: C.bg }}>
       <Icone><ShieldCheck size={20} style={{ color: C.text }} /></Icone>
       <h1 className="text-2xl font-extrabold mb-2" style={{ color: C.text }}>
-        {formulaire ? "L'accord d'un parent" : 'En attente de ton parent'}
+        {formulaire ? tr("L'accord d'un parent") : tr('En attente de ton parent')}
       </h1>
       <p className="text-sm leading-relaxed mb-6" style={{ color: C.textDim }}>
-        {prenom ? `${prenom}, tu` : 'Tu'} as moins de 15 ans : pour activer ton compte, un parent doit
-        donner son accord. En attendant, tu ne peux ni publier, ni envoyer ou recevoir de messages.
+        {prenom && `${prenom}, `}{prenom ? tr('tu as moins de 15 ans : pour activer ton compte, un parent doit donner son accord.') : tr('Tu as moins de 15 ans : pour activer ton compte, un parent doit donner son accord.')}{' '}
+        {tr('En attendant, tu ne peux ni publier, ni envoyer ou recevoir de messages.')}
       </p>
 
       {formulaire ? (
         <div className="space-y-3">
-          <input value={nom} onChange={(e) => setNom(e.target.value)} placeholder="Nom de ton parent"
+          <input value={nom} onChange={(e) => setNom(e.target.value)} placeholder={tr('Nom de ton parent')}
             maxLength={120} className={champ} style={styleChamp} />
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
-            placeholder="Son adresse e-mail" className={champ} style={styleChamp} />
+            placeholder={tr('Son adresse e-mail')} className={champ} style={styleChamp} />
           {erreur && <p className="text-xs" style={{ color: C.red }}>{erreur}</p>}
           <button onClick={valider} disabled={enCours || nom.trim().length < 2 || !emailValide(email)}
             className="w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
             style={{ backgroundColor: C.text, color: C.bg,
                      opacity: (enCours || nom.trim().length < 2 || !emailValide(email)) ? 0.4 : 1 }}>
             {enCours && <Loader2 size={16} className="animate-spin" />}
-            Continuer
+            {tr('Continuer')}
           </button>
           {demande && (
             <button onClick={() => setEdition(false)} className="w-full py-2 text-sm font-semibold"
-              style={{ color: C.textDim }}>Annuler</button>
+              style={{ color: C.textDim }}>{tr('Annuler')}</button>
           )}
         </div>
       ) : (
         <>
           <div className="rounded-2xl p-4 mb-4" style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-            <p className="text-xs mb-1" style={{ color: C.textMute }}>Envoie ce lien à</p>
+            <p className="text-xs mb-1" style={{ color: C.textMute }}>{tr('Envoie ce lien à')}</p>
             <div className="flex items-center justify-between gap-3 mb-3">
               <p className="text-sm font-bold truncate" style={{ color: C.text }}>
                 {demande.parent_name} · <span style={{ color: C.textDim, fontWeight: 500 }}>{demande.parent_email}</span>
               </p>
               <button onClick={() => { setNom(demande.parent_name); setEmail(demande.parent_email); setEdition(true) }}
-                aria-label="Modifier le parent" className="flex-shrink-0" style={{ color: C.textDim }}>
+                aria-label={tr('Modifier le parent')} className="flex-shrink-0" style={{ color: C.textDim }}>
                 <Pencil size={15} />
               </button>
             </div>
@@ -155,31 +156,31 @@ export function EcranAttenteAccord({ profil, onAccorde, onDeconnexion }) {
               <button onClick={partager}
                 className="py-3 rounded-xl text-base font-bold flex items-center justify-center gap-2"
                 style={{ backgroundColor: C.text, color: C.bg }}>
-                <Share2 size={15} /> Envoyer
+                <Share2 size={15} />{' '}{tr('Envoyer')}
               </button>
               <button onClick={copier}
                 className="py-3 rounded-xl text-sm font-bold flex items-center justify-center gap-2"
                 style={{ color: C.text, border: `1px solid ${C.border}` }}>
-                {copie ? <Check size={15} /> : <Copy size={15} />} {copie ? 'Copié' : 'Copier'}
+                {copie ? <Check size={15} /> : <Copy size={15} />} {copie ? tr('Copié') : tr('Copier')}
               </button>
             </div>
           </div>
           <p className="text-xs leading-relaxed mb-5" style={{ color: C.textMute }}>
-            Par SMS, WhatsApp ou e-mail : ton parent ouvre le lien, lit ce qu'est Yatsai, et confirme.
+            {tr("Par SMS, WhatsApp ou e-mail : ton parent ouvre le lien, lit ce qu'est Yatsai, et confirme.")}
           </p>
           {info && <p className="text-xs mb-3" style={{ color: C.textDim }}>{info}</p>}
           <button onClick={verifier} disabled={enCours}
             className="w-full py-3 rounded-xl text-sm font-bold flex items-center justify-center gap-2"
             style={{ color: C.text, border: `1px solid ${C.border}` }}>
             {enCours ? <Loader2 size={15} className="animate-spin" /> : <RefreshCw size={15} />}
-            Mon parent a confirmé
+            {tr('Mon parent a confirmé')}
           </button>
         </>
       )}
 
       <button onClick={onDeconnexion} className="w-full mt-auto pt-8 text-sm font-semibold"
         style={{ color: C.textDim }}>
-        Se déconnecter
+        {tr('Se déconnecter')}
       </button>
     </div>
   )
@@ -216,11 +217,11 @@ export function PageAccordParental({ jeton }) {
     setEnCours(true); setErreur(null)
     const { error } = await supabase.rpc('confirmer_accord_parental', { p_token: jeton, p_nom: nom.trim() })
     setEnCours(false)
-    if (error) { setErreur(error.message || 'Réessayez dans un instant.'); return }
+    if (error) { setErreur(trServeur(error.message) || tr('Réessayez dans un instant.')); return }
     setEtat('merci')
   }
 
-  const enfant = infos?.prenom || 'Votre enfant'
+  const enfant = infos?.prenom || tr('Votre enfant')
 
   return (
     <div className="min-h-screen px-5 pt-14 pb-12" style={{ backgroundColor: C.bg }}>
@@ -237,10 +238,9 @@ export function PageAccordParental({ jeton }) {
 
         {etat === 'invalide' && (
           <>
-            <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>Lien non valide</h1>
+            <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>{tr('Lien non valide')}</h1>
             <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
-              Ce lien d'accord parental n'existe pas ou a été mal copié. Demandez à votre enfant de
-              vous le renvoyer depuis l'application.
+              {tr("Ce lien d'accord parental n'existe pas ou a été mal copié. Demandez à votre enfant de vous le renvoyer depuis l'application.")}
             </p>
           </>
         )}
@@ -248,11 +248,9 @@ export function PageAccordParental({ jeton }) {
         {etat === 'merci' && (
           <>
             <Icone><Check size={20} style={{ color: C.green }} /></Icone>
-            <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>Merci, c'est fait</h1>
+            <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>{tr("Merci, c'est fait")}</h1>
             <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
-              Le compte de {enfant} est activé. Sur son téléphone, il suffit de toucher
-              « Mon parent a confirmé ». Vous pouvez à tout moment demander la suppression du compte
-              en écrivant à <a href="mailto:contact@yatsai.app" style={{ color: C.gold }}>contact@yatsai.app</a>.
+              {tr('Le compte de {0} est activé. Sur son téléphone, il suffit de toucher « Mon parent a confirmé ». Vous pouvez à tout moment demander la suppression du compte en écrivant à {1}.', enfant, <a href="mailto:contact@yatsai.app" style={{ color: C.gold }}>{tr('contact@yatsai.app')}</a>)}
             </p>
           </>
         )}
@@ -260,27 +258,25 @@ export function PageAccordParental({ jeton }) {
         {etat === 'formulaire' && (
           <>
             <h1 className="text-2xl font-extrabold mb-3" style={{ color: C.text }}>
-              {enfant}{infos?.age != null ? ` (${infos.age} ans)` : ''} souhaite utiliser Yatsai
+              {tr('{0} souhaite utiliser Yatsai', infos?.age != null ? `${enfant} (${tr('{0} ans', infos.age)})` : enfant)}
             </h1>
             <p className="text-sm leading-relaxed mb-6" style={{ color: C.textDim }}>
-              Yatsai permet aux jeunes sportifs de publier de courtes vidéos de leurs actions (30 secondes
-              au plus), pour se faire repérer par des clubs et des recruteurs. En France, un enfant de moins
-              de 15 ans ne peut pas s'y inscrire sans l'accord d'un parent.
+              {tr("Yatsai permet aux jeunes sportifs de publier de courtes vidéos de leurs actions (30 secondes au plus), pour se faire repérer par des clubs et des recruteurs. En France, un enfant de moins de 15 ans ne peut pas s'y inscrire sans l'accord d'un parent.")}
             </p>
             <div className="rounded-2xl p-4 mb-6 space-y-2"
               style={{ backgroundColor: C.surface, border: `1px solid ${C.border}` }}>
-              <p className="text-xs font-bold mb-1" style={{ color: C.text }}>Ce que cela implique</p>
+              <p className="text-xs font-bold mb-1" style={{ color: C.text }}>{tr('Ce que cela implique')}</p>
               {[
-                'Ses vidéos et son profil (prénom, nom, sport, club, âge) sont visibles des autres membres.',
-                'Des recruteurs peuvent lui écrire dans l\'application. Aucun ne doit demander d\'argent ni proposer de poursuivre la conversation ailleurs.',
-                'Tout rendez-vous (essai, visite) se fait avec votre accord.',
-                'Chacun peut signaler un contenu ou bloquer un compte ; nous traitons les signalements sous 24 heures.',
+                tr('Ses vidéos et son profil (prénom, nom, sport, club, âge) sont visibles des autres membres.'),
+                tr("Des recruteurs peuvent lui écrire dans l'application. Aucun ne doit demander d'argent ni proposer de poursuivre la conversation ailleurs."),
+                tr('Tout rendez-vous (essai, visite) se fait avec votre accord.'),
+                tr('Chacun peut signaler un contenu ou bloquer un compte ; nous traitons les signalements sous 24 heures.'),
               ].map(t => (
                 <p key={t} className="text-xs leading-relaxed" style={{ color: C.textDim }}>• {t}</p>
               ))}
             </div>
 
-            <label className="block text-xs font-semibold mb-2" style={{ color: C.textDim }}>Votre nom</label>
+            <label className="block text-xs font-semibold mb-2" style={{ color: C.textDim }}>{tr('Votre nom')}</label>
             <input value={nom} onChange={(e) => setNom(e.target.value)} maxLength={120}
               className={champ + ' mb-4'} style={styleChamp} />
 
@@ -288,11 +284,7 @@ export function PageAccordParental({ jeton }) {
               <input type="checkbox" checked={autorite} onChange={(e) => setAutorite(e.target.checked)}
                 className="mt-0.5 w-5 h-5 flex-shrink-0" style={{ accentColor: C.gold }} />
               <span className="text-xs leading-relaxed" style={{ color: C.textDim }}>
-                J'exerce l'autorité parentale sur {enfant}. J'ai lu les{' '}
-                <a href="/conditions.html" target="_blank" rel="noopener" style={{ color: C.text, textDecoration: 'underline' }}>conditions d'utilisation</a>
-                {' '}et la{' '}
-                <a href="/privacy.html" target="_blank" rel="noopener" style={{ color: C.text, textDecoration: 'underline' }}>politique de confidentialité</a>,
-                et j'autorise son inscription sur Yatsai.
+                {tr("J'exerce l'autorité parentale sur {0}. J'ai lu les {1} et la {2}, et j'autorise son inscription sur Yatsai.", enfant, <a href="/conditions.html" target="_blank" rel="noopener" style={{ color: C.text, textDecoration: 'underline' }}>{tr("conditions d'utilisation")}</a>, <a href="/privacy.html" target="_blank" rel="noopener" style={{ color: C.text, textDecoration: 'underline' }}>{tr('politique de confidentialité')}</a>)}
               </span>
             </label>
 
@@ -302,11 +294,10 @@ export function PageAccordParental({ jeton }) {
               style={{ backgroundColor: C.text, color: C.bg,
                        opacity: (enCours || !autorite || nom.trim().length < 2) ? 0.4 : 1 }}>
               {enCours && <Loader2 size={16} className="animate-spin" />}
-              Je donne mon accord
+              {tr('Je donne mon accord')}
             </button>
             <p className="text-xs leading-relaxed mt-4" style={{ color: C.textMute }}>
-              Vous ne souhaitez pas donner votre accord ? Ne faites rien : le compte reste inactif.
-              Pour le faire supprimer, écrivez à contact@yatsai.app.
+              {tr('Vous ne souhaitez pas donner votre accord ? Ne faites rien : le compte reste inactif. Pour le faire supprimer, écrivez à contact@yatsai.app.')}
             </p>
           </>
         )}

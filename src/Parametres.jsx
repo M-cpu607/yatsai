@@ -1,3 +1,4 @@
+import { tr, LOCALE, DROITE_A_GAUCHE, LANGUES, choixLangue, choisirLangue } from './langue.js'
 import { useEffect, useState } from 'react'
 import { ArrowLeft, BadgeCheck, ChevronDown, ChevronRight, Loader2, Shield } from 'lucide-react'
 import { supabase } from './supabase'
@@ -27,7 +28,7 @@ function Ligne({ titre, detail, droite, onClick, rouge, ...props }) {
   const Balise = onClick ? 'button' : 'div'
   return (
     <Balise {...(onClick ? { type: 'button', onClick } : {})} {...props}
-      className="w-full min-h-[52px] flex items-center gap-3 px-4 py-3 text-left">
+      className="w-full min-h-[52px] flex items-center gap-3 px-4 py-3 text-start">
       <span className="flex-1 min-w-0">
         <span className="block text-[15px] font-semibold" style={{ color: rouge ? C.red : C.text }}>{titre}</span>
         {detail && <span className="block text-[13px] leading-snug mt-0.5 break-words" style={{ color: C.textDim }}>{detail}</span>}
@@ -48,8 +49,8 @@ function Interrupteur({ titre, detail, actif, onChange }) {
         <span className="rounded-full relative flex-shrink-0" aria-hidden="true"
           style={{ width: 48, height: 28, backgroundColor: actif ? C.text : C.surface2, transition: 'background-color 0.2s' }}>
           <span className="absolute rounded-full" style={{
-            top: 3, left: 3, width: 22, height: 22, backgroundColor: actif ? C.bg : C.textDim,
-            transform: actif ? 'translateX(20px)' : 'none', transition: 'transform 0.2s',
+            top: 3, insetInlineStart: 3, width: 22, height: 22, backgroundColor: actif ? C.bg : C.textDim,
+            transform: actif ? `translateX(${DROITE_A_GAUCHE ? -20 : 20}px)` : 'none', transition: 'transform 0.2s',
           }} />
         </span>
       )} />
@@ -86,13 +87,13 @@ function BoutonModeration({ onClick }) {
     return () => { annule = true }
   }, [])
   return (
-    <button type="button" onClick={onClick} className="w-full rounded-2xl px-4 py-3.5 flex items-center gap-3 text-left" style={{ backgroundColor: C.surface }}>
+    <button type="button" onClick={onClick} className="w-full rounded-2xl px-4 py-3.5 flex items-center gap-3 text-start" style={{ backgroundColor: C.surface }}>
       <Shield size={19} strokeWidth={2} style={{ color: C.textDim }} />
       <span className="flex-1 min-w-0">
-        <span className="block text-[15px] font-bold" style={{ color: C.text }}>Modération</span>
-        <span className="block text-[13px]" style={{ color: C.textDim }}>Signalements, comptes, vidéos</span>
+        <span className="block text-[15px] font-bold" style={{ color: C.text }}>{tr('Modération')}</span>
+        <span className="block text-[13px]" style={{ color: C.textDim }}>{tr('Signalements, comptes, vidéos')}</span>
       </span>
-      {n > 0 && <span className="text-sm font-bold" style={{ color: C.gold }}>{n} en attente</span>}
+      {n > 0 && <span className="text-sm font-bold" style={{ color: C.gold }}>{tr('{0} en attente', n)}</span>}
       <ChevronRight size={18} style={{ color: C.textDim }} />
     </button>
   )
@@ -122,30 +123,30 @@ function CompteVerifie({ profil }) {
       .insert({ recruiter_id: profil.id, motivation: texte.trim() || null })
       .select('id, status, created_at').single()
     setOccupe(false)
-    if (error) { setErreur(error.code === '23505' ? 'Tu as déjà une demande en cours.' : "La demande n'est pas partie. Réessaie."); return }
+    if (error) { setErreur(error.code === '23505' ? tr('Tu as déjà une demande en cours.') : tr("La demande n'est pas partie. Réessaie.")); return }
     setDemande(data); setOuvert(false)
   }
 
   if (demande === undefined) return null
   const badge = <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />
-  if (profil.verified) return <Groupe><Ligne titre="Compte vérifié" detail={`Ton badge vaut pour ${profil.organization}.`} droite={badge} /></Groupe>
-  if (profil.structure === 'agence') return <Groupe><Ligne titre="Badge vérifié" detail="Réservé aux clubs et aux fédérations pour l'instant." /></Groupe>
+  if (profil.verified) return <Groupe><Ligne titre={tr('Compte vérifié')} detail={tr('Ton badge vaut pour {0}.', profil.organization)} droite={badge} /></Groupe>
+  if (profil.structure === 'agence') return <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Réservé aux clubs et aux fédérations pour l'instant.")} /></Groupe>
   if (!profil.structure) return (
-    <Groupe><Ligne titre="Badge vérifié" detail="Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier »." /></Groupe>
+    <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier ».")} /></Groupe>
   )
   if (demande?.status === 'pending') return (
-    <Groupe><Ligne titre="Demande de badge envoyée" detail={`Le ${new Date(demande.created_at).toLocaleDateString('fr-FR')}. En cours d'examen.`} /></Groupe>
+    <Groupe><Ligne titre={tr('Demande de badge envoyée')} detail={tr("Le {0}. En cours d'examen.", new Date(demande.created_at).toLocaleDateString(LOCALE))} /></Groupe>
   )
   return (
     <Groupe>
-      <Ligne titre="Demander le badge vérifié" aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />}
-        detail={demande?.status === 'rejected' ? 'Ta dernière demande a été refusée. Tu peux en refaire une.' : 'Il rassure les joueurs, et permet de créer les codes de ton club.'} />
+      <Ligne titre={tr('Demander le badge vérifié')} aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />}
+        detail={demande?.status === 'rejected' ? tr('Ta dernière demande a été refusée. Tu peux en refaire une.') : tr('Il rassure les joueurs, et permet de créer les codes de ton club.')} />
       {ouvert && (
         <div className="px-4 pb-4 space-y-3 fade-in">
           <textarea {...champ} className={`${champ.className} resize-none`} rows={3} maxLength={1000} value={texte} onChange={(e) => setTexte(e.target.value)}
-            aria-label="Ton poste et qui appeler" placeholder="Ton poste, et qui appeler au club pour confirmer" />
+            aria-label={tr('Ton poste et qui appeler')} placeholder={tr('Ton poste, et qui appeler au club pour confirmer')} />
           <Retour>{erreur}</Retour>
-          <Bouton occupe={occupe} onClick={envoyer}>Envoyer la demande</Bouton>
+          <Bouton occupe={occupe} onClick={envoyer}>{tr('Envoyer la demande')}</Bouton>
         </div>
       )}
     </Groupe>
@@ -153,10 +154,10 @@ function CompteVerifie({ profil }) {
 }
 
 const CONTACT = [
-  { id: 'all', nom: 'Tout le monde' },
-  { id: 'recruiters', nom: 'Recruteurs' },
-  { id: 'followers', nom: 'Mes abonnés' },
-  { id: 'none', nom: 'Personne' },
+  { id: 'all', nom: tr('Tout le monde') },
+  { id: 'recruiters', nom: tr('Recruteurs') },
+  { id: 'followers', nom: tr('Mes abonnés') },
+  { id: 'none', nom: tr('Personne') },
 ]
 
 function Confidentialite({ profil, onSave, comptesBloques }) {
@@ -180,11 +181,11 @@ function Confidentialite({ profil, onSave, comptesBloques }) {
   const choix = CONTACT.filter(c => c.id === (profil.messaging_pref || 'all')
     || (c.id !== 'followers' && !(c.id === 'recruiters' && profil.is_recruiter)))
   return (
-    <Groupe titre="Confidentialité" a={erreur && <span role="alert" style={{ color: C.red }}>Pas enregistré, réessaie</span>}>
+    <Groupe titre={tr('Confidentialité')} a={erreur && <span role="alert" style={{ color: C.red }}>{tr('Pas enregistré, réessaie')}</span>}>
       <div className="px-4 pt-3.5 pb-3">
-        <div className="text-[15px] font-semibold" style={{ color: C.text }}>Qui peut m'écrire</div>
-        <div className="text-[13px] mt-0.5" style={{ color: C.textDim }}>Ceux à qui tu as déjà écrit peuvent toujours te répondre.</div>
-        <div role="radiogroup" aria-label="Qui peut m'écrire" className="flex flex-wrap gap-2 mt-3">
+        <div className="text-[15px] font-semibold" style={{ color: C.text }}>{tr("Qui peut m'écrire")}</div>
+        <div className="text-[13px] mt-0.5" style={{ color: C.textDim }}>{tr('Ceux à qui tu as déjà écrit peuvent toujours te répondre.')}</div>
+        <div role="radiogroup" aria-label={tr("Qui peut m'écrire")} className="flex flex-wrap gap-2 mt-3">
           {choix.map(c => {
             const actif = reglages.messaging_pref === c.id
             return (
@@ -195,10 +196,10 @@ function Confidentialite({ profil, onSave, comptesBloques }) {
           })}
         </div>
       </div>
-      {joueur && <Interrupteur titre="Masquer mon âge" actif={reglages.hide_age} onChange={(v) => changer('hide_age', v)} />}
-      <Interrupteur titre="Masquer ma ville" actif={reglages.hide_location} onChange={(v) => changer('hide_location', v)} />
+      {joueur && <Interrupteur titre={tr('Masquer mon âge')} actif={reglages.hide_age} onChange={(v) => changer('hide_age', v)} />}
+      <Interrupteur titre={tr('Masquer ma ville')} actif={reglages.hide_location} onChange={(v) => changer('hide_location', v)} />
       {(joueur || profil.is_private) && (
-        <Interrupteur titre="Compte privé" detail="Tu disparais de la recherche. Seuls ceux qui te suivent déjà voient ton profil et tes vidéos."
+        <Interrupteur titre={tr('Compte privé')} detail={tr('Tu disparais de la recherche. Seuls ceux qui te suivent déjà voient ton profil et tes vidéos.')}
           actif={reglages.is_private} onChange={(v) => changer('is_private', v)} />
       )}
       {comptesBloques}
@@ -214,27 +215,27 @@ function MotDePasse() {
   const [retour, setRetour] = useState(null) // { ok, texte }
 
   const changer = async () => {
-    if (mdp.length < 6) { setRetour({ texte: 'Il faut au moins 6 caractères.' }); return }
-    if (mdp !== encore) { setRetour({ texte: 'Les deux mots de passe sont différents.' }); return }
+    if (mdp.length < 6) { setRetour({ texte: tr('Il faut au moins 6 caractères.') }); return }
+    if (mdp !== encore) { setRetour({ texte: tr('Les deux mots de passe sont différents.') }); return }
     setOccupe(true); setRetour(null)
     const { error } = await supabase.auth.updateUser({ password: mdp })
     setOccupe(false)
     if (error) {
-      setRetour({ texte: error.code === 'same_password' ? "C'est déjà ton mot de passe actuel."
-        : error.code === 'weak_password' ? 'Ce mot de passe est trop facile à deviner.' : "Le mot de passe n'a pas été changé. Réessaie." })
+      setRetour({ texte: error.code === 'same_password' ? tr("C'est déjà ton mot de passe actuel.")
+        : error.code === 'weak_password' ? tr('Ce mot de passe est trop facile à deviner.') : tr("Le mot de passe n'a pas été changé. Réessaie.") })
       return
     }
-    setMdp(''); setEncore(''); setRetour({ ok: true, texte: 'Mot de passe changé.' })
+    setMdp(''); setEncore(''); setRetour({ ok: true, texte: tr('Mot de passe changé.') })
   }
   return (
     <>
-      <Ligne titre="Changer mon mot de passe" aria-expanded={ouvert} onClick={() => { setOuvert(o => !o); setRetour(null) }} droite={<Fleche ouvert={ouvert} />} />
+      <Ligne titre={tr('Changer mon mot de passe')} aria-expanded={ouvert} onClick={() => { setOuvert(o => !o); setRetour(null) }} droite={<Fleche ouvert={ouvert} />} />
       {ouvert && (
         <div className="px-4 pb-4 space-y-3 fade-in">
-          <input {...champ} type="password" autoComplete="new-password" value={mdp} onChange={(e) => setMdp(e.target.value)} aria-label="Nouveau mot de passe" placeholder="Nouveau mot de passe" />
-          <input {...champ} type="password" autoComplete="new-password" value={encore} onChange={(e) => setEncore(e.target.value)} aria-label="Le même, encore une fois" placeholder="Le même, encore une fois" />
+          <input {...champ} type="password" autoComplete="new-password" value={mdp} onChange={(e) => setMdp(e.target.value)} aria-label={tr('Nouveau mot de passe')} placeholder={tr('Nouveau mot de passe')} />
+          <input {...champ} type="password" autoComplete="new-password" value={encore} onChange={(e) => setEncore(e.target.value)} aria-label={tr('Le même, encore une fois')} placeholder={tr('Le même, encore une fois')} />
           <Retour ok={retour?.ok}>{retour?.texte}</Retour>
-          <Bouton occupe={occupe} disabled={!mdp || !encore} onClick={changer}>Changer</Bouton>
+          <Bouton occupe={occupe} disabled={!mdp || !encore} onClick={changer}>{tr('Changer')}</Bouton>
         </div>
       )}
     </>
@@ -275,10 +276,10 @@ function MesDonnees({ profil, email }) {
     setTimeout(() => URL.revokeObjectURL(url), 1000)
     setEtat('repos')
   }
-  if (etat instanceof File) return <Ligne titre="Ton fichier est prêt" detail="Touche ici pour l'enregistrer" onClick={enregistrer} droite={<Fleche />} />
+  if (etat instanceof File) return <Ligne titre={tr('Ton fichier est prêt')} detail={tr("Touche ici pour l'enregistrer")} onClick={enregistrer} droite={<Fleche />} />
   return (
-    <Ligne titre="Télécharger mes données" onClick={etat === 'occupe' ? undefined : preparer}
-      detail={etat === 'erreur' ? "Ça n'a pas marché. Touche pour réessayer." : null}
+    <Ligne titre={tr('Télécharger mes données')} onClick={etat === 'occupe' ? undefined : preparer}
+      detail={etat === 'erreur' ? tr("Ça n'a pas marché. Touche pour réessayer.") : null}
       droite={etat === 'occupe' ? <Loader2 size={18} className="animate-spin" style={{ color: C.textDim }} /> : <Fleche />} />
   )
 }
@@ -293,24 +294,39 @@ function SupprimerCompte() {
     const { data, error } = await supabase.functions.invoke('delete-account', { method: 'POST' })
     if (error || data?.error) {
       console.error('Suppression du compte :', error || data.error)
-      setOccupe(false); setErreur("Le compte n'a pas été supprimé. Réessaie."); return
+      setOccupe(false); setErreur(tr("Le compte n'a pas été supprimé. Réessaie.")); return
     }
     await supabase.auth.signOut()
   }
   return (
     <>
-      <Ligne titre="Supprimer mon compte" rouge aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />} />
+      <Ligne titre={tr('Supprimer mon compte')} rouge aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />} />
       {ouvert && (
         <div className="px-4 pb-4 space-y-3 fade-in">
           <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
-            Ton profil, tes vidéos et tes messages seront effacés. C'est définitif. Pour confirmer, écris SUPPRIMER.
+            {tr("Ton profil, tes vidéos et tes messages seront effacés. C'est définitif. Pour confirmer, écris SUPPRIMER.")}
           </p>
-          <input {...champ} type="text" autoCapitalize="characters" autoCorrect="off" value={mot} onChange={(e) => setMot(e.target.value)} aria-label="Écris SUPPRIMER" placeholder="SUPPRIMER" />
+          <input {...champ} type="text" autoCapitalize="characters" autoCorrect="off" value={mot} onChange={(e) => setMot(e.target.value)} aria-label={tr('Écris SUPPRIMER')} placeholder={tr('SUPPRIMER')} />
           <Retour>{erreur}</Retour>
-          <Bouton rouge occupe={occupe} disabled={mot.trim().toUpperCase() !== 'SUPPRIMER'} onClick={supprimer}>Supprimer définitivement</Bouton>
+          <Bouton rouge occupe={occupe} disabled={mot.trim().toUpperCase() !== tr('SUPPRIMER')} onClick={supprimer}>{tr('Supprimer définitivement')}</Bouton>
         </div>
       )}
     </>
+  )
+}
+
+// Chacun sa langue : celle du téléphone, ou une autre. Chaque langue est
+// écrite dans la sienne, pour que l'on s'y retrouve même après une erreur.
+function ChoixLangue() {
+  return (
+    <label className="min-h-14 px-4 py-2 flex items-center justify-between flex-wrap gap-x-3 gap-y-2">
+      <span className="text-[15px] font-semibold" style={{ color: C.text }}>{tr("Langue de l'application")}</span>
+      <select value={choixLangue ?? ''} onChange={(e) => choisirLangue(e.target.value || null)} aria-label={tr("Langue de l'application")}
+        className="h-11 max-w-full rounded-full px-4 text-base outline-none" style={{ backgroundColor: C.surface2, color: C.text }}>
+        <option value="">{tr('Celle du téléphone')}</option>
+        {LANGUES.map((l) => <option key={l.id} value={l.id}>{l.nom}</option>)}
+      </select>
+    </label>
   )
 }
 
@@ -319,10 +335,10 @@ export function Parametres({ profil, email, comptesBloques, onClose, onSave, onD
   return (
     <div className="fixed inset-0 z-[88] overflow-y-auto" style={{ backgroundColor: C.bg }}>
       <div className="sticky top-0 z-10 px-4 py-3 flex items-center gap-3" style={{ backgroundColor: C.bg }}>
-        <button type="button" onClick={onClose} aria-label="Retour" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+        <button type="button" onClick={onClose} aria-label={tr('Retour')} className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <ArrowLeft size={18} style={{ color: C.text }} />
         </button>
-        <h1 className="text-xl font-extrabold" style={{ color: C.text }}>Paramètres</h1>
+        <h1 className="text-xl font-extrabold" style={{ color: C.text }}>{tr('Paramètres')}</h1>
       </div>
 
       <div className="px-4 py-4 space-y-7 pb-32">
@@ -334,17 +350,20 @@ export function Parametres({ profil, email, comptesBloques, onClose, onSave, onD
           </div>
         )}
         <Confidentialite profil={profil} onSave={onSave} comptesBloques={comptesBloques} />
-        <Groupe titre="Compte">
-          <Ligne titre="E-mail" detail={email} />
+        <Groupe titre={tr('Langue')}>
+          <ChoixLangue />
+        </Groupe>
+        <Groupe titre={tr('Compte')}>
+          <Ligne titre={tr('E-mail')} detail={email} />
           <MotDePasse />
           <MesDonnees profil={profil} email={email} />
         </Groupe>
-        <Groupe titre="À lire">
-          <Ligne titre="Conditions d'utilisation" onClick={() => setDoc({ url: '/conditions.html', titre: "Conditions d'utilisation" })} droite={<Fleche />} />
-          <Ligne titre="Politique de confidentialité" onClick={() => setDoc({ url: '/privacy.html', titre: 'Confidentialité' })} droite={<Fleche />} />
+        <Groupe titre={tr('À lire')}>
+          <Ligne titre={tr("Conditions d'utilisation")} onClick={() => setDoc({ url: '/conditions.html', titre: tr("Conditions d'utilisation") })} droite={<Fleche />} />
+          <Ligne titre={tr('Politique de confidentialité')} onClick={() => setDoc({ url: '/privacy.html', titre: tr('Confidentialité') })} droite={<Fleche />} />
         </Groupe>
         <Groupe>
-          <Ligne titre="Se déconnecter" onClick={onDeconnexion} />
+          <Ligne titre={tr('Se déconnecter')} onClick={onDeconnexion} />
           <SupprimerCompte />
         </Groupe>
       </div>

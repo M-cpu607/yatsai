@@ -10,7 +10,7 @@ const ok = (n, c, d = '') => { res.push({ n, c, d }); console.log(`${c ? 'OK   '
 
 const nav = await chromium.launch(
   process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-const ctx = await nav.newContext({ viewport: { width: 420, height: 900 } });
+const ctx = await nav.newContext({ locale: 'fr-FR', viewport: { width: 420, height: 900 } });
 const page = await ctx.newPage();
 page.setDefaultTimeout(8000);
 

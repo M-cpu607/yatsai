@@ -1,6 +1,7 @@
 // Le halo : l'anneau de lumière qui désigne le joueur. C'est à la fois le
 // marqueur posé sur les vidéos, le point du « i » du logo, et le repère de
 // l'onglet actif. Un seul dessin, partout.
+import { tr } from './langue.js'
 import { useId } from 'react'
 import { C } from './theme'
 
@@ -35,10 +36,10 @@ export function Halo({ size = 48, vivant = false, className = '', style, ...rest
 // Yatsai, avec le halo à la place du point du « i ».
 export function Logo({ size = 26, vivant = false, className = '' }) {
   return (
-    <span role="img" aria-label="Yatsai" data-mot className={`etendu inline-flex select-none ${className}`}
+    <span role="img" aria-label={tr('Yatsai')} dir="ltr" data-mot className={`etendu inline-flex select-none ${className}`}
       style={{ fontSize: size, fontWeight: 800, lineHeight: 1, letterSpacing: '-0.035em', color: C.text }}>
       {/* Une lettre par élément : l'ouverture les fait monter une à une. */}
-      {[...'Yatsa'].map((l, i) => <span key={i} aria-hidden="true" data-lettre className="inline-block">{l}</span>)}
+      {[.../* fr */ 'Yatsa'].map((l, i) => <span key={i} aria-hidden="true" data-lettre className="inline-block">{l}</span>)}
       <span aria-hidden="true" className="relative" style={{ marginLeft: '0.02em' }}>
         <span data-lettre className="inline-block">{'\u0131'}</span>
         <Halo size={size * 0.6} vivant={vivant} data-halo=""

@@ -5,8 +5,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import '@fontsource-variable/archivo/wdth.css'
 import './index.css'
-import App from './App.jsx'
-import { PageAccordParental } from './EcranAccordParental.jsx'
+import { chargerLangue } from './langue'
 
 // ─── Nettoyage des service workers (TOUTES plateformes) ───────────
 // Le service worker (PWA) a été retiré du build : il provoquait des écrans
@@ -71,8 +70,12 @@ initNative()
 // compte : le parent n'a pas à installer l'application.
 const jetonAccord = new URLSearchParams(window.location.search).get('accord')
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    {jetonAccord ? <PageAccordParental jeton={jetonAccord} /> : <App />}
-  </StrictMode>,
-)
+// La langue d'abord : les écrans lisent leurs textes dès leur chargement.
+chargerLangue().then(() => Promise.all([import('./App.jsx'), import('./EcranAccordParental.jsx')]))
+  .then(([{ default: App }, { PageAccordParental }]) => {
+    createRoot(document.getElementById('root')).render(
+      <StrictMode>
+        {jetonAccord ? <PageAccordParental jeton={jetonAccord} /> : <App />}
+      </StrictMode>,
+    )
+  })

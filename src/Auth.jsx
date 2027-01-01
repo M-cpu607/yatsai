@@ -1,3 +1,4 @@
+import { tr, LANGUE } from './langue.js'
 import React, { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 import { ChampVille } from './ChampVille'
@@ -44,17 +45,17 @@ function Section({ title, hint, children }) {
 
 // Les refus de Supabase arrivent en anglais.
 const ERREURS = {
-  invalid_credentials: 'E-mail ou mot de passe incorrect.',
-  user_banned: 'Ton compte est suspendu. Pour en parler : contact@yatsai.app',
-  otp_expired: 'Code incorrect ou expiré. Vérifie-le, ou demande-en un autre.',
-  over_email_send_rate_limit: 'Trop de demandes. Attends quelques minutes avant de réessayer.',
-  over_request_rate_limit: 'Trop de tentatives. Attends quelques minutes avant de réessayer.',
-  email_address_not_authorized: "L'e-mail n'a pas pu être envoyé. Écris-nous si cela continue.",
-  same_password: "C'est déjà ton mot de passe actuel. Choisis-en un autre.",
-  weak_password: 'Ce mot de passe est trop facile à deviner. Choisis-en un plus long.',
-  user_already_exists: 'Un compte existe déjà avec cette adresse.',
+  invalid_credentials: tr('E-mail ou mot de passe incorrect.'),
+  user_banned: tr('Ton compte est suspendu. Pour en parler : contact@yatsai.app'),
+  otp_expired: tr('Code incorrect ou expiré. Vérifie-le, ou demande-en un autre.'),
+  over_email_send_rate_limit: tr('Trop de demandes. Attends quelques minutes avant de réessayer.'),
+  over_request_rate_limit: tr('Trop de tentatives. Attends quelques minutes avant de réessayer.'),
+  email_address_not_authorized: tr("L'e-mail n'a pas pu être envoyé. Écris-nous si cela continue."),
+  same_password: tr("C'est déjà ton mot de passe actuel. Choisis-en un autre."),
+  weak_password: tr('Ce mot de passe est trop facile à deviner. Choisis-en un plus long.'),
+  user_already_exists: tr('Un compte existe déjà avec cette adresse.'),
 }
-const messageErreur = (err) => ERREURS[err?.code] || err?.message || 'Une erreur est survenue. Réessaie.'
+const messageErreur = (err) => ERREURS[err?.code] || err?.message || tr('Une erreur est survenue. Réessaie.')
 
 // ─── MOT DE PASSE OUBLIÉ ─────────────────────────────────────────
 // Deux écrans, volontairement séparés du grand formulaire : ils ne
@@ -68,8 +69,8 @@ function CadreAuth({ sousTitre, onRetour, children }) {
       <div className="w-full max-w-sm h-11 flex items-center justify-between">
         <Logo size={25} />
         {onRetour && (
-          <button type="button" onClick={onRetour} aria-label="Fermer"
-            className="w-11 h-11 -mr-2 rounded-full flex items-center justify-center" style={{ color: C.textDim }}>
+          <button type="button" onClick={onRetour} aria-label={tr('Fermer')}
+            className="w-11 h-11 -me-2 rounded-full flex items-center justify-center" style={{ color: C.textDim }}>
             <X size={21} />
           </button>
         )}
@@ -136,13 +137,12 @@ function MotDePasseOublie({ emailInitial, onRetour }) {
   if (envoye) {
     const pret = code.length >= 6
     return (
-      <CadreAuth sousTitre="Tape ton code" onRetour={onRetour}>
+      <CadreAuth sousTitre={tr('Tape ton code')} onRetour={onRetour}>
         <form onSubmit={verifier} className="flex flex-col gap-3">
           <p className="text-[15px] leading-relaxed mb-2" style={{ color: C.textDim }}>
-            Si un compte existe pour <strong className="break-words" style={{ color: C.text }}>{email.trim()}</strong>, il vient
-            de recevoir un code à 6 chiffres. Regarde aussi dans les indésirables.
+            {tr('Si un compte existe pour {0}, il vient de recevoir un code à 6 chiffres. Regarde aussi dans les indésirables.', <strong className="break-words" style={{ color: C.text }}>{email.trim()}</strong>)}
           </p>
-          <input type="text" inputMode="numeric" autoComplete="one-time-code" autoFocus aria-label="Code reçu par e-mail"
+          <input type="text" inputMode="numeric" autoComplete="one-time-code" autoFocus aria-label={tr('Code reçu par e-mail')}
             value={code} onChange={(e) => { setCode(e.target.value.replace(/\D/g, '').slice(0, 8)); setError(null) }}
             placeholder="000000"
             className="code w-full h-16 rounded-2xl text-center text-[28px] font-bold outline-none"
@@ -151,14 +151,14 @@ function MotDePasseOublie({ emailInitial, onRetour }) {
           <button type="submit" disabled={loading || !pret}
             className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2 mt-1"
             style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !pret ? 0.5 : 1 }}>
-            {loading && <Loader2 size={16} className="animate-spin" />} Continuer
+            {loading && <Loader2 size={16} className="animate-spin" />}{' '}{tr('Continuer')}
           </button>
           <button type="button" onClick={() => envoyer()} disabled={loading || attente > 0}
             className="h-11 text-sm font-semibold" style={{ color: attente > 0 ? C.textMute : C.text }}>
-            {attente > 0 ? `Renvoyer un code dans ${attente} s` : 'Renvoyer un code'}
+            {attente > 0 ? tr('Renvoyer un code dans {0} s', attente) : tr('Renvoyer un code')}
           </button>
           <button type="button" onClick={() => { setEnvoye(false); setError(null) }} className="h-11 text-sm" style={{ color: C.textDim }}>
-            Changer d'adresse
+            {tr("Changer d'adresse")}
           </button>
         </form>
       </CadreAuth>
@@ -166,26 +166,26 @@ function MotDePasseOublie({ emailInitial, onRetour }) {
   }
 
   return (
-    <CadreAuth sousTitre="Mot de passe oublié" onRetour={onRetour}>
+    <CadreAuth sousTitre={tr('Mot de passe oublié')} onRetour={onRetour}>
       <form onSubmit={envoyer} className="flex flex-col gap-3">
         <p className="text-[15px] leading-relaxed mb-2" style={{ color: C.textDim }}>
-          Donne l'adresse de ton compte. Tu recevras un code à 6 chiffres pour choisir un nouveau mot de passe.
+          {tr("Donne l'adresse de ton compte. Tu recevras un code à 6 chiffres pour choisir un nouveau mot de passe.")}
         </p>
         <div className="relative">
-          <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
+          <Mail size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
           <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)}
-            placeholder="ton@email.com" required autoFocus aria-label="Adresse e-mail"
-            className="w-full h-14 pl-10 pr-3 rounded-2xl text-base outline-none"
+            placeholder={tr('ton@email.com')} required autoFocus aria-label={tr('Adresse e-mail')}
+            className="w-full h-14 ps-10 pe-3 rounded-2xl text-base outline-none"
             style={{ backgroundColor: C.surface, color: C.text }} />
         </div>
         {error && <p role="alert" className="text-sm font-semibold text-center" style={{ color: C.red }}>{error}</p>}
         <button type="submit" disabled={loading || !email.trim()}
           className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2 mt-1"
           style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !email.trim() ? 0.5 : 1 }}>
-          {loading && <Loader2 size={16} className="animate-spin" />} Recevoir un code
+          {loading && <Loader2 size={16} className="animate-spin" />}{' '}{tr('Recevoir un code')}
         </button>
         <button type="button" onClick={onRetour} className="h-11 text-sm" style={{ color: C.textDim }}>
-          Retour à la connexion
+          {tr('Retour à la connexion')}
         </button>
       </form>
     </CadreAuth>
@@ -220,30 +220,30 @@ function NouveauMotDePasse({ onTermine }) {
   }
 
   return (
-    <CadreAuth sousTitre="Choisis un nouveau mot de passe">
+    <CadreAuth sousTitre={tr('Choisis un nouveau mot de passe')}>
       <form onSubmit={enregistrer} className="flex flex-col gap-3">
         <div className="relative">
-          <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
+          <Lock size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
           <input type="password" value={motDePasse} onChange={(e) => setMotDePasse(e.target.value)}
-            placeholder="Nouveau mot de passe (6 caractères min)" required minLength={6} autoFocus
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+            placeholder={tr('Nouveau mot de passe (6 caractères min)')} required minLength={6} autoFocus
+            className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
             style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         </div>
         <div className="relative">
-          <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
+          <Lock size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2" style={{ color: C.textDim }} />
           <input type="password" value={confirmation} onChange={(e) => setConfirmation(e.target.value)}
-            placeholder="Confirme le mot de passe" required
-            className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+            placeholder={tr('Confirme le mot de passe')} required
+            className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
             style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         </div>
-        {tropCourt && <Alerte type="err">Six caractères au minimum.</Alerte>}
-        {different && <Alerte type="err">Les deux saisies ne correspondent pas.</Alerte>}
+        {tropCourt && <Alerte type="err">{tr('Six caractères au minimum.')}</Alerte>}
+        {different && <Alerte type="err">{tr('Les deux saisies ne correspondent pas.')}</Alerte>}
         {error && <Alerte type="err">{error}</Alerte>}
         <button type="submit" disabled={loading || !pret}
           className="w-full h-14 rounded-full font-bold text-base flex items-center justify-center gap-2"
           style={{ backgroundColor: C.text, color: C.bg, opacity: loading || !pret ? 0.5 : 1 }}>
           {loading ? <Loader2 size={16} className="animate-spin" /> : null}
-          Enregistrer et entrer
+          {tr('Enregistrer et entrer')}
         </button>
       </form>
     </CadreAuth>
@@ -358,8 +358,8 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
 
   // L'observateur n'a que 2 étapes : Profil → Identifiants (skip "pratique").
   const STEP_LABELS = isObserver
-    ? ['Profil', 'Identifiants']
-    : ['Profil', isAthlete ? 'Ta pratique' : 'Ton activité', 'Finalisation']
+    ? [tr('Profil'), tr('Identifiants')]
+    : [tr('Profil'), isAthlete ? tr('Ta pratique') : tr('Ton activité'), tr('Finalisation')]
   const stepReady = isObserver
     ? [step0Ready, step2Ready]
     : [step0Ready, step1Ready, step2Ready]
@@ -426,7 +426,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
-          options: { data: metadata },
+          options: { data: { ...metadata, langue: LANGUE } },
         })
         if (error) throw error
 
@@ -504,7 +504,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
         // des metadata (role, birthdate, sport, niveau…). L'utilisateur est donc
         // auto-connecté avec un profil correct : on le laisse entrer directement
         // dans l'app, sans le forcer à se reconnecter.
-        setMessage('Compte créé ! Bienvenue')
+        setMessage(tr('Compte créé ! Bienvenue'))
         // (la session active déclenche le rendu de l'app principale dans App.jsx)
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email, password })
@@ -529,15 +529,15 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   // Moins de 15 ans : qui devra donner l'accord. Le compte sera créé, mais
   // restera inactif jusqu'à la confirmation du parent.
   const blocParent = estMineur && (
-    <Section title="L'accord d'un parent"
-      hint="Tu as moins de 15 ans : ton compte sera activé quand ce parent aura donné son accord. Tu pourras lui envoyer le lien juste après l'inscription.">
+    <Section title={tr("L'accord d'un parent")}
+      hint={tr("Tu as moins de 15 ans : ton compte sera activé quand ce parent aura donné son accord. Tu pourras lui envoyer le lien juste après l'inscription.")}>
       <div className="space-y-2">
         <input type="text" value={parentNom} onChange={(e) => setParentNom(e.target.value)}
-          placeholder="Nom de ton parent" maxLength={120}
+          placeholder={tr('Nom de ton parent')} maxLength={120}
           className="w-full px-3.5 py-3 rounded-xl text-base outline-none"
           style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
         <input type="email" value={parentEmail} onChange={(e) => setParentEmail(e.target.value)}
-          placeholder="Son adresse e-mail"
+          placeholder={tr('Son adresse e-mail')}
           className="w-full px-3.5 py-3 rounded-xl text-base outline-none"
           style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
       </div>
@@ -545,12 +545,12 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
   )
 
   return (
-    <CadreAuth onRetour={onRetour} sousTitre={mode === 'login' ? 'Content de te revoir'
-      : signupStep === STEP_LABELS.length - 1 ? 'Dernière étape'
-        : signupStep > 0 ? (isAthlete ? 'Ton sport' : 'Ce que tu cherches') : 'Qui es-tu\u00a0?'}>
+    <CadreAuth onRetour={onRetour} sousTitre={mode === 'login' ? tr('Content de te revoir')
+      : signupStep === STEP_LABELS.length - 1 ? tr('Dernière étape')
+        : signupStep > 0 ? (isAthlete ? tr('Ton sport') : tr('Ce que tu cherches')) : tr('Qui es-tu ?')}>
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         {mode === 'signup' && (
-          <ol className="flex gap-1.5 -mt-2 mb-2" aria-label={`Étape ${signupStep + 1} sur ${STEP_LABELS.length}`}>
+          <ol className="flex gap-1.5 -mt-2 mb-2" aria-label={tr('Étape {0} sur {1}', signupStep + 1, STEP_LABELS.length)}>
             {STEP_LABELS.map((l, n) => (
               <li key={l} className="h-1.5 rounded-full" style={{ width: n === signupStep ? 34 : 14, backgroundColor: n <= signupStep ? C.gold : C.surface2, transition: 'width .3s ease' }} />
             ))}
@@ -563,9 +563,9 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {/* Étape 0 : rôle + nom (visibles uniquement à l'étape 0) */}
             {signupStep === 0 && (
               <>
-                <Section title="Je suis">
+                <Section title={tr('Je suis')}>
               <div className="grid grid-cols-2 gap-2">
-                {[{ id: 'athlete', label: 'Athlète' }, { id: 'recruiter', label: 'Recruteur' }].map(o => (
+                {[{ id: 'athlete', label: tr('Athlète') }, { id: 'recruiter', label: tr('Recruteur') }].map(o => (
                   <button key={o.id} type="button" aria-pressed={role === o.id} onClick={() => setRole(o.id)}
                     className="h-14 rounded-full text-base font-bold transition-colors"
                     style={{ backgroundColor: role === o.id ? C.text : C.surface, color: role === o.id ? C.bg : C.text }}>
@@ -576,13 +576,13 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             </Section>
 
                 {/* Nom */}
-                <Section title="Ton nom">
+                <Section title={tr('Ton nom')}>
                   <div className="relative">
-                    <UserIcon size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
+                    <UserIcon size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2"
                       style={{ color: C.textDim }} />
                     <input type="text" value={fullName} onChange={(e) => setFullName(e.target.value)}
-                      placeholder="Ton nom complet" required maxLength={80}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      placeholder={tr('Ton nom complet')} required maxLength={80}
+                      className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
@@ -591,8 +591,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                     <input type="checkbox" checked={au15ans} onChange={(e) => setAu15ans(e.target.checked)}
                       className="mt-0.5 w-5 h-5 flex-shrink-0" style={{ accentColor: C.gold }} />
                     <span className="text-xs leading-relaxed" style={{ color: C.textDim }}>
-                      J'ai 15 ans ou plus. En dessous, inscris-toi comme athlète : un parent
-                      devra donner son accord.
+                      {tr("J'ai 15 ans ou plus. En dessous, inscris-toi comme athlète : un parent devra donner son accord.")}
                     </span>
                   </label>
                 )}
@@ -603,12 +602,12 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {isAthlete && signupStep === 0 && (
               <>
                 {/* Genre */}
-                <Section title="Genre">
+                <Section title={tr('Genre')}>
                   <div className="grid grid-cols-3 gap-2">
                     {[
-                      { id: 'M', label: 'Homme' },
-                      { id: 'F', label: 'Femme' },
-                      { id: 'O', label: 'Autre' },
+                      { id: 'M', label: tr('Homme') },
+                      { id: 'F', label: tr('Femme') },
+                      { id: 'O', label: tr('Autre') },
                     ].map(opt => {
                       const active = gender === opt.id
                       return (
@@ -627,38 +626,38 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                 </Section>
 
                 {/* Date de naissance (non modifiable après inscription) */}
-                <Section title="Ta date de naissance"
-                  hint="Elle ne pourra plus être changée.">
+                <Section title={tr('Ta date de naissance')}
+                  hint={tr('Elle ne pourra plus être changée.')}>
                   <div className="relative">
-                    <Calendar size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                    <Calendar size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                       style={{ color: C.textDim }} />
                     <input type="date" value={birthdate}
                       onChange={(e) => setBirthdate(e.target.value)}
                       required
                       max={maxBirthdate}
                       min="1925-01-01"
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent', colorScheme: 'dark' }} />
                   </div>
                   {birthdate && (
                     <p className="text-[13px] mt-1.5"
                       style={{ color: ageOk ? C.gold : C.red }}>
                       {ageOk
-                        ? `Âge actuel : ${computedAge} ans`
-                        : `Âge invalide (doit être entre 10 et 100 ans)`}
+                        ? tr('Âge actuel : {0} ans', computedAge)
+                        : tr('Âge invalide (doit être entre 10 et 100 ans)')}
                     </p>
                   )}
                 </Section>
                 {blocParent}
 
                 {/* Nationalité */}
-                <Section title="Ta nationalité">
+                <Section title={tr('Ta nationalité')}>
                   <div className="relative">
-                    <Flag size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
+                    <Flag size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2"
                       style={{ color: C.textDim }} />
                     <input type="text" value={nationality} onChange={(e) => setNationality(e.target.value)}
-                      placeholder="Ex : Française, Sénégalaise…" maxLength={60}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      placeholder={tr('Ex : Française, Sénégalaise…')} maxLength={60}
+                      className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
@@ -669,11 +668,11 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {isAthlete && signupStep === 1 && (
               <>
                 {/* Sport */}
-                <Section title="Ton sport principal">
+                <Section title={tr('Ton sport principal')}>
                   <select value={sport} onChange={(e) => { setSport(e.target.value); setPositionId('') }}
                     className="w-full px-3 py-3 rounded-xl text-base outline-none"
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
-                    <option value="">— Choisir un sport —</option>
+                    <option value="">{tr('— Choisir un sport —')}</option>
                     <OptionsSport />
                   </select>
                 </Section>
@@ -683,24 +682,24 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   const postes = refs.postesParSport[sport] ?? []
                   if (postes.length === 0) return null   // sport sans poste : on ne demande rien
                   return (
-                    <Section title="Ton poste / ta spécialité (optionnel)">
+                    <Section title={tr('Ton poste / ta spécialité (optionnel)')}>
                       <select value={positionId} onChange={(e) => setPositionId(e.target.value)}
                         className="w-full px-3 py-3 rounded-xl text-base outline-none"
                         style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
-                        <option value="">— Choisir un poste —</option>
+                        <option value="">{tr('— Choisir un poste —')}</option>
                         {postes.map(p => (
                           <option key={p.id} value={p.id}>{p.label}</option>
                         ))}
                       </select>
                       <p className="text-xs mt-1.5" style={{ color: C.textMute }}>
-                        C'est ce qui permet aux recruteurs de te trouver en filtrant par poste.
+                        {tr("C'est ce qui permet aux recruteurs de te trouver en filtrant par poste.")}
                       </p>
                     </Section>
                   )
                 })()}
 
                 {/* Inscrit en club ? */}
-                <Section title="Es-tu inscrit en club ?">
+                <Section title={tr('Es-tu inscrit en club ?')}>
                   <div className="grid grid-cols-2 gap-2">
                     <button type="button" onClick={() => { setHasClub(true) }}
                       className="py-3 rounded-xl text-sm font-semibold"
@@ -708,7 +707,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                         backgroundColor: hasClub === true ? C.text : C.surface,
                         color: hasClub === true ? C.bg : C.text,
                       }}>
-                      Oui
+                      {tr('Oui')}
                     </button>
                     <button type="button" onClick={() => { setHasClub(false); setClub('') }}
                       className="py-3 rounded-xl text-sm font-semibold"
@@ -716,33 +715,33 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                         backgroundColor: hasClub === false ? C.text : C.surface,
                         color: hasClub === false ? C.bg : C.text,
                       }}>
-                      Non
+                      {tr('Non')}
                     </button>
                   </div>
                 </Section>
 
                 {/* Si en club : nom du club */}
                 {hasClub === true && (
-                  <Section title="Code de ton club (si tu en as un)">
+                  <Section title={tr('Code de ton club (si tu en as un)')}>
                     <ChampCodeClub trouve={codeClub} onTrouve={setCodeClub} />
                   </Section>
                 )}
                 {hasClub === true && !parCode && (
-                  <Section title="Nom de ton club">
+                  <Section title={tr('Nom de ton club')}>
                     <ChampOrganisation valeur={club} onChange={setClub} sport={sport} pays={ville.country}
-                      placeholder="Écris son nom" libelle="Nom de ton club" />
+                      placeholder={tr('Écris son nom')} libelle={tr('Nom de ton club')} />
                   </Section>
                 )}
 
                 {hasClub !== null && parCode !== 'pro' && (
-                  <Section title={hasClub ? 'Dans quel championnat joues-tu ?' : 'Quel est le dernier championnat où tu as joué ?'}>
+                  <Section title={hasClub ? tr('Dans quel championnat joues-tu ?') : tr('Quel est le dernier championnat où tu as joué ?')}>
                     <ChoixNiveau level={level} centreFormation={centreFormation} parCode={!!parCode}
                       onLevel={setLevel} onCentreFormation={setCentreFormation} />
                   </Section>
                 )}
 
                 {needsProof && (
-                  <Section title="Preuve">
+                  <Section title={tr('Preuve')}>
                     <PreuveNiveau fichier={levelProofFile} onFichier={setLevelProofFile} onErreur={(m) => setError(m || null)} />
                   </Section>
                 )}
@@ -754,12 +753,12 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {isRecruiter && signupStep === 0 && (
               <>
                 {/* Identité recruteur */}
-                <Section title="Genre">
+                <Section title={tr('Genre')}>
                   <div className="grid grid-cols-3 gap-2">
                     {[
-                      { id: 'M', label: 'Homme' },
-                      { id: 'F', label: 'Femme' },
-                      { id: 'O', label: 'Autre' },
+                      { id: 'M', label: tr('Homme') },
+                      { id: 'F', label: tr('Femme') },
+                      { id: 'O', label: tr('Autre') },
                     ].map(opt => {
                       const active = gender === opt.id
                       return (
@@ -777,37 +776,37 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   </div>
                 </Section>
 
-                <Section title="Ta date de naissance"
-                  hint="Elle ne pourra plus être changée.">
+                <Section title={tr('Ta date de naissance')}
+                  hint={tr('Elle ne pourra plus être changée.')}>
                   <div className="relative">
-                    <Calendar size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                    <Calendar size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                       style={{ color: C.textDim }} />
                     <input type="date" value={birthdate}
                       onChange={(e) => setBirthdate(e.target.value)}
                       required
                       max={maxBirthdate}
                       min="1925-01-01"
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent', colorScheme: 'dark' }} />
                   </div>
                   {birthdate && (
                     <p className="text-[13px] mt-1.5"
                       style={{ color: ageOk ? C.gold : C.red }}>
                       {ageOk
-                        ? `Âge actuel : ${computedAge} ans`
-                        : `Âge invalide (doit être entre 10 et 100 ans)`}
+                        ? tr('Âge actuel : {0} ans', computedAge)
+                        : tr('Âge invalide (doit être entre 10 et 100 ans)')}
                     </p>
                   )}
                 </Section>
                 {blocParent}
 
-                <Section title="Ta nationalité">
+                <Section title={tr('Ta nationalité')}>
                   <div className="relative">
-                    <Flag size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
+                    <Flag size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2"
                       style={{ color: C.textDim }} />
                     <input type="text" value={nationality} onChange={(e) => setNationality(e.target.value)}
-                      placeholder="Ex : Française, Sénégalaise…" maxLength={60}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                      placeholder={tr('Ex : Française, Sénégalaise…')} maxLength={60}
+                      className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                 </Section>
@@ -817,22 +816,22 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             {/* ===== RECRUTEUR — ÉTAPE 1 (activité) ===== */}
             {isRecruiter && signupStep === 1 && (
               <>
-                <Section title="Pour qui recrutes-tu ?">
+                <Section title={tr('Pour qui recrutes-tu ?')}>
                   <ChoixStructure valeur={structure} onChange={setStructure} />
                 </Section>
 
-                <Section title="Ton sport principal">
+                <Section title={tr('Ton sport principal')}>
                   <select value={sport} onChange={(e) => setSport(e.target.value)}
                     className="w-full px-3 py-3 rounded-xl text-base outline-none"
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
-                    <option value="">— Choisir un sport —</option>
+                    <option value="">{tr('— Choisir un sport —')}</option>
                     <OptionsSport />
                   </select>
                 </Section>
 
-                <Section title="Pour quelle organisation ?">
+                <Section title={tr('Pour quelle organisation ?')}>
                   <ChampOrganisation valeur={organization} onChange={setOrganization} sport={sport} structure={structure || 'club'} requis
-                    placeholder={infosStructure(structure)?.exemple || 'Ex : Paris Saint-Germain'} libelle="Pour quelle organisation ?" />
+                    placeholder={infosStructure(structure)?.exemple || tr('Ex : Paris Saint-Germain')} libelle={tr('Pour quelle organisation ?')} />
                 </Section>
 
                 {/* Critères de recrutement */}
@@ -840,17 +839,17 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   style={{ backgroundColor: C.goldSoft, border: `1px solid ${C.borderGold}` }}>
                   <Trophy size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
                   <p className="text-[13px]" style={{ color: C.textDim }}>
-                    <strong style={{ color: C.text }}>Tes critères de recrutement</strong> : tu seras affiché aux athlètes correspondants et tu pourras filtrer tes recherches.
+                    {tr('{0} : tu seras affiché aux athlètes correspondants et tu pourras filtrer tes recherches.', <strong style={{ color: C.text }}>{tr('Tes critères de recrutement')}</strong>)}
                   </p>
                 </div>
 
-                <Section title="Athlètes recherchés (genre)">
+                <Section title={tr('Athlètes recherchés (genre)')}>
                   <div className="grid grid-cols-4 gap-2">
                     {[
-                      { id: 'all', label: 'Tous' },
-                      { id: 'M',   label: 'Hommes' },
-                      { id: 'F',   label: 'Femmes' },
-                      { id: 'O',   label: 'Autre' },
+                      { id: 'all', label: tr('Tous') },
+                      { id: 'M',   label: tr('Hommes') },
+                      { id: 'F',   label: tr('Femmes') },
+                      { id: 'O',   label: tr('Autre') },
                     ].map(opt => {
                       const active = recruitingGender === opt.id
                       return (
@@ -870,23 +869,23 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
 
                 <ChoixNiveauRecherche {...criteresNiveau} onChange={(c) => setCriteresNiveau(p => ({ ...p, ...c }))} />
 
-                <Section title="Tranche d'âge ciblée">
+                <Section title={tr("Tranche d'âge ciblée")}>
                   <div className="grid grid-cols-2 gap-2">
                     <input type="number" value={recruitingAgeMin}
                       onChange={(e) => setRecruitingAgeMin(e.target.value)}
-                      placeholder="Âge min" min={10} max={100}
+                      placeholder={tr('Âge min')} min={10} max={100}
                       className="px-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                     <input type="number" value={recruitingAgeMax}
                       onChange={(e) => setRecruitingAgeMax(e.target.value)}
-                      placeholder="Âge max" min={10} max={100}
+                      placeholder={tr('Âge max')} min={10} max={100}
                       className="px-3 py-3 rounded-xl text-base outline-none"
                       style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
                   </div>
                   {recruitingAgeMin !== '' && recruitingAgeMax !== ''
                     && Number(recruitingAgeMin) > Number(recruitingAgeMax) && (
                     <p className="text-xs mt-1" style={{ color: C.red }}>
-                      L'âge min doit être inférieur ou égal à l'âge max
+                      {tr("L'âge min doit être inférieur ou égal à l'âge max")}
                     </p>
                   )}
                 </Section>
@@ -895,7 +894,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
 
             {/* ===== Localisation (athlètes + recruteurs) — demandée dès l'étape 1 (Profil) ===== */}
             {!isObserver && signupStep === 0 && (
-              <Section title="Où es-tu basé ?" hint="Pour que l'on te trouve près de chez toi.">
+              <Section title={tr('Où es-tu basé ?')} hint={tr("Pour que l'on te trouve près de chez toi.")}>
                 <ChampVille valeur={ville} onChange={setVille} />
               </Section>
             )}
@@ -904,23 +903,23 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
 
         {/* Email + password — visibles en login OU à la dernière étape de l'inscription */}
         {(mode === 'login' || signupStep === STEP_LABELS.length - 1) && (
-          <Section title={mode === 'signup' ? 'Tes identifiants' : ''}>
+          <Section title={mode === 'signup' ? tr('Tes identifiants') : ''}>
             <div className="flex flex-col gap-2">
               <div className="relative">
-                <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
+                <Mail size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2"
                   style={{ color: C.textDim }} />
                 <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
-                  placeholder="ton@email.com" required
-                  className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                  placeholder={tr('ton@email.com')} required
+                  className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                   style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
               </div>
 
               <div className="relative">
-                <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
+                <Lock size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2"
                   style={{ color: C.textDim }} />
                 <input type="password" value={password} onChange={(e) => setPassword(e.target.value)}
-                  placeholder="Mot de passe (6 caractères min)" required minLength={6}
-                  className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
+                  placeholder={tr('Mot de passe (6 caractères min)')} required minLength={6}
+                  className="w-full ps-10 pe-3 py-3 rounded-xl text-base outline-none"
                   style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
               </div>
             </div>
@@ -953,7 +952,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                 onClick={() => { setError(null); setSignupStep(s => Math.max(0, s - 1)) }}
                 className="h-14 px-6 rounded-full text-sm font-semibold"
                 style={{ backgroundColor: 'transparent', color: C.text, border: '1px solid transparent' }}>
-                Retour
+                {tr('Retour')}
               </button>
             )}
             {signupStep < STEP_LABELS.length - 1 ? (
@@ -965,7 +964,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   backgroundColor: C.text, color: C.bg,
                   opacity: stepReady[signupStep] ? 1 : 0.5,
                 }}>
-                Continuer
+                {tr('Continuer')}
               </button>
             ) : (
               <button type="submit" disabled={loading || !canSubmit}
@@ -975,7 +974,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   opacity: loading || !canSubmit ? 0.5 : 1,
                 }}>
                 {loading ? <Loader2 size={16} className="animate-spin" /> : null}
-                Créer mon compte
+                {tr('Créer mon compte')}
               </button>
             )}
           </div>
@@ -985,21 +984,21 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
             style={{ backgroundColor: C.text, color: C.bg,
                      opacity: loading || !canSubmit ? 0.5 : 1 }}>
             {loading ? <Loader2 size={16} className="animate-spin" /> : null}
-            Se connecter
+            {tr('Se connecter')}
           </button>
         )}
 
         {mode === 'login' && (
           <button type="button" onClick={() => { setMode('forgot'); setError(null); setMessage(null) }}
             className="text-xs mt-2" style={{ color: C.textDim }}>
-            Mot de passe oublié ?
+            {tr('Mot de passe oublié ?')}
           </button>
         )}
 
         <button type="button" onClick={() => { setMode(mode === 'login' ? 'signup' : 'login'); setError(null); setMessage(null); setSignupStep(0) }}
           className="text-xs mt-2 mb-8"
           style={{ color: C.textDim }}>
-          {mode === 'login' ? "Pas encore de compte ? S'inscrire" : 'Déjà un compte ? Se connecter'}
+          {mode === 'login' ? tr("Pas encore de compte ? S'inscrire") : tr('Déjà un compte ? Se connecter')}
         </button>
       </form>
     </CadreAuth>

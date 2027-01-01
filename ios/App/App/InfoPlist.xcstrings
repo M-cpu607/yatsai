@@ -1,0 +1,241 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Yatsai الكاميرا لتصوير فيديوهاتك الرياضية ونشرها."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai nutzt die Kamera, um deine Sportvideos zu filmen und zu posten."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai uses the camera to film your sports videos and post them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa la cámara para grabar y publicar tus vídeos deportivos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai utilise la caméra pour filmer et publier tes performances sportives."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa la fotocamera per filmare e pubblicare i tuoi video sportivi."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Yatsai usa a câmara para filmar e publicar os teus vídeos desportivos."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Yatsai موقعك مرة واحدة فقط لمعرفة مدينتك، ولا يحفظه."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai nutzt deinen Standort nur einmal, um deine Stadt zu finden. Er wird nicht gespeichert."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai uses your location just once, to find your city. It is not saved."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa tu ubicación una sola vez, para encontrar tu ciudad. No se guarda."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai utilise ta position une seule fois, pour trouver ta ville. Elle n'est pas enregistrée."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa la tua posizione una sola volta, per trovare la tua città. Non viene salvata."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Yatsai usa a tua localização uma única vez, para encontrar a tua cidade. Não é guardada."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Yatsai الميكروفون لتسجيل صوت فيديوهاتك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai nutzt das Mikrofon, um den Ton deiner Videos aufzunehmen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai uses the microphone to record the sound of your videos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa el micrófono para grabar el sonido de tus vídeos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai utilise le micro pour enregistrer le son de tes vidéos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai usa il microfono per registrare l'audio dei tuoi video."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Yatsai usa o microfone para gravar o som dos teus vídeos."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكن لـ Yatsai حفظ الصور والفيديوهات في مكتبتك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai kann Fotos und Videos in deiner Mediathek sichern."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai can save photos and videos to your library."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai puede guardar fotos y vídeos en tu fototeca."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai peut enregistrer des médias dans ta photothèque."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai può salvare foto e video nella tua libreria."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Yatsai pode guardar fotografias e vídeos na tua fototeca."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يصل Yatsai إلى صورك وفيديوهاتك لتتمكن من نشرها."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai greift auf deine Fotos und Videos zu, damit du sie posten kannst."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai accesses your photos and videos so you can post them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai accede a tus fotos y vídeos para que puedas publicarlos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai accède à tes photos et vidéos pour que tu puisses les publier."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yatsai accede alle tue foto e ai tuoi video perché tu possa pubblicarli."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Yatsai acede às tuas fotografias e vídeos para que os possas publicar."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

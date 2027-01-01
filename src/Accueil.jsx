@@ -5,6 +5,7 @@
 // pose sur un joueur. Une onde part alors de ses pieds et change le terrain :
 // le sport change, la personne qu'on regarde reste la même. La vidéo et la
 // position du joueur sont calculées par outils/scenes/rendre-ouverture.mjs.
+import { tr } from './langue.js'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { C } from './theme'
 import { Halo, Logo } from './Halo'
@@ -12,9 +13,9 @@ import { TAILLE_LOGO, calme } from './reglagesOuverture'
 import scene from './intro-points.json'
 
 const ETAPES = [
-  { titre: 'Filme', texte: '30 secondes de jeu, pas plus.' },
-  { titre: 'Touche-toi', texte: 'Le halo te suit tout seul.' },
-  { titre: 'Sois repéré', texte: 'Les recruteurs savent qui regarder.' },
+  { titre: tr('Filme'), texte: tr('30 secondes de jeu, pas plus.') },
+  { titre: tr('Touche-toi'), texte: tr('Le halo te suit tout seul.') },
+  { titre: tr('Sois repéré'), texte: tr('Les recruteurs savent qui regarder.') },
 ]
 const TAILLE_ENTETE = 27
 const TAILLE_HALO = 58
@@ -121,15 +122,15 @@ export default function Accueil({ onStart }) {
         <span ref={entete} className="inline-flex"><Logo size={TAILLE_ENTETE} vivant /></span>
         <button onClick={() => onStart('login')} className="h-11 px-4 rounded-full text-sm font-semibold"
           style={{ color: C.text, backgroundColor: 'rgba(7,8,12,0.45)', backdropFilter: 'blur(14px)', ...entre(900) }}>
-          Se connecter
+          {tr('Se connecter')}
         </button>
       </div>
 
       <div className="relative mt-auto px-5 w-full max-w-lg mx-auto"
         style={{ paddingBottom: 'max(24px, calc(env(safe-area-inset-bottom, 0px) + 12px))' }}>
         <h1 className="font-extrabold" style={{ fontSize: 'clamp(34px, 10.4vw, 52px)', lineHeight: 1, color: C.text }}>
-          <span className="block" style={entre(850)}>On ne verra</span>
-          <span className="block" style={entre(950)}>que toi.</span>
+          <span className="block" style={entre(850)}>{tr('On ne verra')}</span>
+          <span className="block" style={entre(950)}>{tr('que toi.')}</span>
         </h1>
 
         <ol className="grid grid-cols-3 gap-4 mt-6 mb-7" style={entre(1100)}>
@@ -147,12 +148,12 @@ export default function Accueil({ onStart }) {
           <button onClick={() => onStart('signup', 'athlete')}
             className="gold-tap w-full h-14 rounded-full font-bold text-base"
             style={{ backgroundColor: C.text, color: C.bg }}>
-            Je suis athlète
+            {tr('Je suis athlète')}
           </button>
           <button onClick={() => onStart('signup', 'recruiter')}
             className="gold-tap w-full h-14 mt-2.5 rounded-full font-bold text-base"
             style={{ backgroundColor: 'rgba(255,255,255,0.09)', color: C.text }}>
-            Je recrute
+            {tr('Je recrute')}
           </button>
         </div>
       </div>

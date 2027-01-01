@@ -1,3 +1,4 @@
+import { tr, poste } from './langue.js'
 import { useState, useEffect } from 'react';
 import { supabase } from './supabase';
 
@@ -33,7 +34,7 @@ export function chargerReferentiels() {
     // Postes regroupés par sport, pour n'afficher que ceux du sport choisi.
     const postesParSport = {};
     for (const r of pos.data ?? []) {
-      (postesParSport[r.sport_id] ||= []).push({ id: r.id, label: r.label });
+      (postesParSport[r.sport_id] ||= []).push({ id: r.id, label: poste(r.sport_id, r.label), origine: r.label });
     }
     // Le référentiel va de 2015-2016 à 2034-2035. Présenté tel quel, il
     // ouvrirait la liste sur une saison dix ans dans le futur. On met donc
@@ -47,9 +48,9 @@ export function chargerReferentiels() {
     ];
     return {
       postesParSport,
-      categoriesAge: ages.data ?? [],
+      categoriesAge: (ages.data ?? []).map(x => ({ ...x, label: tr(x.label) })),
       saisons,
-      niveauxCompetition: levels.data ?? [],
+      niveauxCompetition: (levels.data ?? []).map(x => ({ ...x, label: tr(x.label) })),
       // La base refuse un numéro de maillot sur un sport qui n'en porte
       // pas (trigger trg_check_jersey_number) : on lit la même source
       // plutôt que d'entretenir une seconde liste ici.

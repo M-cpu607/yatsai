@@ -1,3 +1,4 @@
+import { tr, trServeur, LOCALE, LANGUE, nVideos, pays, paysEnFrancais, poste as trPoste } from './langue.js'
 import React, { useState, useRef, useEffect, useMemo, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import {
@@ -73,6 +74,8 @@ const FontStyles = () => (
     .heart-pop { animation: heartPop 0.4s ease-out; }
     @keyframes slideInRight { from { transform: translateX(100%); opacity: 0.6; } to { transform: translateX(0); opacity: 1; } }
     .slide-in-right { animation: slideInRight 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes slideInLeft { from { transform: translateX(-100%); opacity: 0.6; } to { transform: translateX(0); opacity: 1; } }
+    [dir="rtl"] .slide-in-right { animation-name: slideInLeft; }
     /* Trois points qui sautent (essai en cours) */
     @keyframes dotJump { 0%, 80%, 100% { transform: translateY(0); opacity: 0.5; } 40% { transform: translateY(-4px); opacity: 1; } }
     .dot-jump > span { display: inline-block; width: 4px; height: 4px; margin: 0 1px; border-radius: 50%; background: currentColor; animation: dotJump 1.2s infinite ease-in-out both; }
@@ -100,12 +103,12 @@ function LibelleChamp({ children, optionnel }) {
   return (
     <span className="flex items-baseline justify-between text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
       <span>{children}</span>
-      {optionnel && <span className="font-normal" style={{ color: C.textMute }}>facultatif</span>}
+      {optionnel && <span className="font-normal" style={{ color: C.textMute }}>{tr('facultatif')}</span>}
     </span>
   );
 }
 
-function ChampSelect({ label, icon, optionnel, value, onChange, options, placeholder = 'Indifférent', disabled, compact }) {
+function ChampSelect({ label, icon, optionnel, value, onChange, options, placeholder = tr('Indifférent'), disabled, compact }) {
   return (
     <div>
       {label && (
@@ -185,7 +188,7 @@ function canBookmarkVideos(profile) {
 
 // ─── MicButton (dictée vocale via Web Speech API) ────────────────
 // Capture la voix de l'utilisateur et appelle onTranscript avec le texte
-function MicButton({ onTranscript, lang = 'fr-FR', size = 38, title = 'Dictée vocale' }) {
+function MicButton({ onTranscript, lang = LOCALE.replace(/-u-.*/, ''), size = 38, title = tr('Dictée vocale') }) {
   const [listening, setListening] = useState(false);
   const [supported, setSupported] = useState(true);
   const recognitionRef = useRef(null);
@@ -225,7 +228,7 @@ function MicButton({ onTranscript, lang = 'fr-FR', size = 38, title = 'Dictée v
 
   return (
     <button onClick={toggle} type="button" title={title}
-      aria-label={listening ? 'Arrêter la dictée' : 'Démarrer la dictée'}
+      aria-label={listening ? tr('Arrêter la dictée') : tr('Démarrer la dictée')}
       className="rounded-full flex items-center justify-center gold-tap"
       style={{
         width: size, height: size,
@@ -368,7 +371,7 @@ async function extractFrameFromVideoFile(file, atTime = 0.5) {
           cleanup(); reject(e); return;
         }
         canvas.toBlob((blob) => {
-          if (!blob) { cleanup(); reject(new Error('toBlob a échoué')); return; }
+          if (!blob) { cleanup(); reject(new Error(tr('toBlob a échoué'))); return; }
           cleanup();
           resolve({ blob, dataUrl: canvas.toDataURL('image/jpeg', 0.78) });
         }, 'image/jpeg', 0.78);
@@ -602,7 +605,7 @@ function LandscapePlayerOverlay({ src, poster, points, color, shape, sizeScale, 
 
       {/* Icône lecture quand en pause (repère écran) */}
       {paused && (
-        <button onClick={togglePlay} aria-label="Lecture"
+        <button onClick={togglePlay} aria-label={tr('Lecture')}
           className="absolute inset-0 flex items-center justify-center" style={{ zIndex: 5 }}>
           <div className="w-20 h-20 rounded-full flex items-center justify-center"
             style={{ backgroundColor: 'rgba(255,255,255,0.92)' }}>
@@ -612,14 +615,14 @@ function LandscapePlayerOverlay({ src, poster, points, color, shape, sizeScale, 
       )}
 
       {/* Boutons (repère écran, toujours accessibles) */}
-      <button onClick={onClose} aria-label="Fermer"
-        className="absolute top-4 left-4 w-11 h-11 rounded-full flex items-center justify-center"
+      <button onClick={onClose} aria-label={tr('Fermer')}
+        className="absolute top-4 start-4 w-11 h-11 rounded-full flex items-center justify-center"
         style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                  border: '1px solid rgba(255,255,255,0.2)' }}>
         <X size={22} style={{ color: '#fff' }} />
       </button>
-      <button onClick={toggleMute} aria-label={muted ? 'Activer le son' : 'Couper le son'}
-        className="absolute top-4 right-4 w-11 h-11 rounded-full flex items-center justify-center"
+      <button onClick={toggleMute} aria-label={muted ? tr('Activer le son') : tr('Couper le son')}
+        className="absolute top-4 end-4 w-11 h-11 rounded-full flex items-center justify-center"
         style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                  border: '1px solid rgba(255,255,255,0.2)' }}>
         {muted ? <VolumeX size={20} style={{ color: '#fff' }} /> : <Volume2 size={20} style={{ color: '#fff' }} />}
@@ -627,7 +630,7 @@ function LandscapePlayerOverlay({ src, poster, points, color, shape, sizeScale, 
       {portrait && (
         <div className="absolute bottom-5 left-1/2 -translate-x-1/2 px-3 py-1.5 rounded-full text-[11px] font-semibold whitespace-nowrap"
           style={{ zIndex: 10, backgroundColor: 'rgba(7,8,12,0.7)', color: '#fff', backdropFilter: 'blur(10px)' }}>
-          ↻ Tourne ton téléphone
+          {tr('↻ Tourne ton téléphone')}
         </div>
       )}
     </div>
@@ -720,19 +723,19 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
   };
 
   const auteur = data.profiles || {};
-  const authorName = auteur.full_name || 'Athlète';
+  const authorName = auteur.full_name || tr('Athlète');
   const age = computeAge(auteur.birthdate) ?? auteur.age;
   const stats = engagement || { likes: 0, comments: 0, shares: 0, likedByMe: false };
   const isShortlisted = !!shortlistStatus;
   // Une ligne sous le nom : tout ce qu'il faut pour situer le joueur.
-  const identite = [posteLisible(data), age ? `${age} ans` : null, data.city || auteur.club].filter(Boolean).join(' · ');
+  const identite = [posteLisible(data), age ? tr('{0} ans', age) : null, data.city || auteur.club].filter(Boolean).join(' · ');
   // Le contexte de l'action, montré seulement si on le demande.
   const contexte = [
-    ['Sport', SPORTS.find(x => x.id === data.sport)?.label],
-    ['Type', VIDEO_TYPE_LABELS[data.video_type]?.label],
-    ['Club', auteur.club],
-    ['Date', data.match_date ? new Date(data.match_date + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null],
-    ['Adversaire', data.opponent_level],
+    [tr('Sport'), SPORTS.find(x => x.id === data.sport)?.label],
+    [tr('Type'), VIDEO_TYPE_LABELS[data.video_type]?.label],
+    [tr('Club'), auteur.club],
+    [tr('Date'), data.match_date ? new Date(data.match_date + 'T00:00:00').toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric' }) : null],
+    [tr('Adversaire'), data.opponent_level],
   ].filter(([, v]) => v);
 
   return (
@@ -755,7 +758,7 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
               style={{ objectFit: paysage === false ? 'cover' : 'contain', backgroundColor: '#000' }} />
             {/* Icône play affichée uniquement quand l'utilisateur a mis en pause */}
             {isPaused && (
-              <button onClick={togglePlay} aria-label="Lecture"
+              <button onClick={togglePlay} aria-label={tr('Lecture')}
                 className="absolute inset-0 flex items-center justify-center">
                 <div className="w-20 h-20 rounded-full flex items-center justify-center"
                   style={{ backgroundColor: 'rgba(255,255,255,0.92)' }}>
@@ -769,7 +772,7 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
           // déjà ; cette branche n'est qu'un filet de sécurité.
           <div className="absolute inset-0 flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
-            <span className="text-sm" style={{ color: C.textDim }}>Vidéo indisponible</span>
+            <span className="text-sm" style={{ color: C.textDim }}>{tr('Vidéo indisponible')}</span>
           </div>
         )}
 
@@ -782,16 +785,16 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
 
         {/* Son, et plein écran pour les vidéos horizontales */}
         {isUpload && (
-          <div className="absolute right-4 z-10 flex flex-col gap-2" style={{ top: 'max(104px, calc(env(safe-area-inset-top, 0px) + 72px))' }}>
+          <div className="absolute end-4 z-10 flex flex-col gap-2" style={{ top: 'max(104px, calc(env(safe-area-inset-top, 0px) + 72px))' }}>
             <button onClick={(e) => { e.stopPropagation(); onToggleMute?.(); }}
-              aria-label={muted ? 'Activer le son' : 'Couper le son'}
+              aria-label={muted ? tr('Activer le son') : tr('Couper le son')}
               className="w-11 h-11 rounded-full flex items-center justify-center"
               style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)', color: C.text }}>
               {muted ? <VolumeX size={18} strokeWidth={2} /> : <Volume2 size={18} strokeWidth={2} />}
             </button>
             {paysage && (
               <button onClick={(e) => { e.stopPropagation(); openFullscreen(); }}
-                aria-label="Plein écran paysage"
+                aria-label={tr('Plein écran paysage')}
                 className="w-11 h-11 rounded-full flex items-center justify-center"
                 style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)' }}>
                 <FitToggleIcon size={18} color={C.text} />
@@ -802,30 +805,30 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
       </div>
 
       {/* À droite : ce qu'on peut faire de cette vidéo */}
-      <div className="absolute right-3 z-10 flex flex-col gap-4" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
-        <IconButton icon={Heart} label="J'aime" active={stats.likedByMe}
+      <div className="absolute end-3 z-10 flex flex-col gap-4" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
+        <IconButton icon={Heart} label={tr("J'aime")} active={stats.likedByMe}
           onClick={(e) => { e?.stopPropagation?.(); onLike?.(data.id); }}
           count={formatCount(stats.likes)} />
-        <IconButton icon={MessageCircle} label="Commentaires"
+        <IconButton icon={MessageCircle} label={tr('Commentaires')}
           onClick={(e) => { e?.stopPropagation?.(); onOpenComments?.(data); }}
           count={formatCount(stats.comments)} />
-        <IconButton icon={Share2} label="Partager"
+        <IconButton icon={Share2} label={tr('Partager')}
           onClick={(e) => { e?.stopPropagation?.(); onOpenShare?.(data); }} />
         {/* Garder : un seul geste. Pour un recruteur c'est sa sélection,
             pour les autres une vidéo mise de côté. */}
         {isRecruiter && !isOwnVideo ? (
-          <IconButton icon={Bookmark} label={isShortlisted ? 'Dans ma sélection' : 'Ajouter à ma sélection'} active={isShortlisted}
+          <IconButton icon={Bookmark} label={isShortlisted ? tr('Dans ma sélection') : tr('Ajouter à ma sélection')} active={isShortlisted}
             onClick={(e) => { e?.stopPropagation?.(); onAddShortlist?.(data); }} />
         ) : canBookmark && !isOwnVideo ? (
-          <IconButton icon={Bookmark} label="Enregistrer" active={isSaved}
+          <IconButton icon={Bookmark} label={tr('Enregistrer')} active={isSaved}
             onClick={(e) => { e?.stopPropagation?.(); onToggleSave?.(data.id); }} />
         ) : null}
       </div>
 
       {/* En bas : qui, en deux lignes. Le reste se déplie. */}
-      <div className="absolute left-5 right-20 z-10 fade-in" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
+      <div className="absolute start-5 end-20 z-10 fade-in" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 116px)' }}>
         <button onClick={(e) => { e.stopPropagation(); if (data.profiles) onSelectProfile?.(data.profiles); }}
-          aria-label={`Voir le profil de ${authorName}`} className="flex items-center gap-3 text-left max-w-full">
+          aria-label={tr('Voir le profil de {0}', authorName)} className="flex items-center gap-3 text-start max-w-full">
           <Avatar profile={auteur} size={46} />
           <span className="min-w-0">
             <span className="flex items-center gap-1.5">
@@ -837,8 +840,8 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
         </button>
 
         <button onClick={(e) => { e.stopPropagation(); setDetails(d => !d); }} aria-expanded={details}
-          className="mt-3 flex items-center gap-1.5 text-left max-w-full text-sm" style={{ color: C.text }}>
-          <span className="truncate">{data.title}</span>
+          className="mt-3 flex items-center gap-1.5 text-start max-w-full text-sm" style={{ color: C.text }}>
+          <span className="truncate" dir="auto">{data.title}</span>
           <ChevronDown size={16} strokeWidth={2.2} className="flex-shrink-0"
             style={{ color: C.textDim, transform: details ? 'none' : 'rotate(180deg)', transition: 'transform .2s ease' }} />
         </button>
@@ -860,7 +863,7 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
           <button onClick={(e) => { e.stopPropagation(); onContact(data.profiles); }}
             className="gold-tap mt-4 h-11 px-5 rounded-full text-sm font-bold inline-flex items-center gap-2"
             style={{ backgroundColor: C.text, color: C.bg }}>
-            <MessageCircle size={16} strokeWidth={2.3} /> Contacter
+            <MessageCircle size={16} strokeWidth={2.3} />{' '}{tr('Contacter')}
           </button>
         )}
       </div>
@@ -923,7 +926,7 @@ function LecteurVideo({ video, onClose }) {
             style={{ backgroundColor: '#000', objectFit: 'contain' }}
           />
         ) : (
-          <div style={{ color: C.textDim }}>Vidéo introuvable</div>
+          <div style={{ color: C.textDim }}>{tr('Vidéo introuvable')}</div>
         )}
         {/* Flèche de suivi du joueur */}
         {isUpload && <VideoTrackingArrow videoRef={vidRef} points={video.tracking_points} color={video.tracking_color} shape={video.tracking_shape} sizeScale={video.tracking_size} />}
@@ -999,8 +1002,8 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
           <div>
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Commentaires</div>
-            <div className="text-[11px]" style={{ color: C.textDim }}>{comments.length} commentaire{comments.length > 1 ? 's' : ''}</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Commentaires')}</div>
+            <div className="text-[11px]" style={{ color: C.textDim }}>{comments.length > 1 ? tr('{0} commentaires', comments.length) : tr('{0} commentaire', comments.length)}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -1016,14 +1019,14 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
           ) : comments.length === 0 ? (
             <div className="text-center py-12">
               <MessageCircle size={32} style={{ color: C.textMute }} className="mx-auto mb-2" />
-              <p className="text-sm" style={{ color: C.textDim }}>Aucun commentaire pour l'instant</p>
-              <p className="text-xs mt-1" style={{ color: C.textMute }}>Sois le premier à réagir !</p>
+              <p className="text-sm" style={{ color: C.textDim }}>{tr("Aucun commentaire pour l'instant")}</p>
+              <p className="text-xs mt-1" style={{ color: C.textMute }}>{tr('Sois le premier à réagir !')}</p>
             </div>
           ) : (
             <div className="flex flex-col gap-3">
               {comments.map(c => {
                 const isMine = c.user_id === currentUserId;
-                const author = c.profiles?.full_name || 'Utilisateur';
+                const author = c.profiles?.full_name || tr('Utilisateur');
                 return (
                   <div key={c.id} className="flex gap-2.5">
                     <Avatar profile={c.profiles} size={36} />
@@ -1034,24 +1037,24 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
                           <span className="text-xs font-bold" style={{ color: C.text }}>{author}</span>
                           {c.profiles?.is_recruiter && (
                             <span className="px-1.5 py-0.5 rounded-full text-[11px] font-semibold"
-                              style={{ backgroundColor: C.surface2, color: C.textDim }}>Recruteur</span>
+                              style={{ backgroundColor: C.surface2, color: C.textDim }}>{tr('Recruteur')}</span>
                           )}
                         </div>
-                        <p className="text-sm leading-relaxed" style={{ color: C.text }}>{c.body}</p>
+                        <p className="text-sm leading-relaxed" dir="auto" style={{ color: C.text }}>{c.body}</p>
                       </div>
                       <div className="flex items-center gap-3 mt-1 px-1">
                         <span className="text-[11px]" style={{ color: C.textMute }}>
-                          {new Date(c.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })}
+                          {new Date(c.created_at).toLocaleDateString(LOCALE, { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })}
                         </span>
                         {isMine ? (
                           <button onClick={() => handleDelete(c.id)}
                             className="text-[11px]" style={{ color: C.red }}>
-                            Supprimer
+                            {tr('Supprimer')}
                           </button>
                         ) : (
                           <button onClick={() => onReport?.('comment', c.id, c.body)}
                             className="text-[11px] inline-flex items-center gap-1" style={{ color: C.textDim }}>
-                            <Flag size={10} /> Signaler
+                            <Flag size={10} />{' '}{tr('Signaler')}
                           </button>
                         )}
                       </div>
@@ -1066,7 +1069,7 @@ function CommentsModal({ video, currentUserId, onClose, onAdd, onDelete, onRepor
         <div className="px-4 py-3 border-t flex gap-2" style={{ borderColor: C.border }}>
           <input type="text" value={draft} onChange={(e) => setDraft(e.target.value)}
             onKeyDown={(e) => { if (e.key === 'Enter') handlePost(); }}
-            placeholder="Ajouter un commentaire…" maxLength={500} disabled={posting}
+            placeholder={tr('Ajouter un commentaire…')} maxLength={500} disabled={posting}
             className="flex-1 px-3.5 py-2.5 rounded-xl text-sm outline-none"
             style={{ backgroundColor: C.surface, color: C.text }} />
           <button onClick={handlePost} disabled={!draft.trim() || posting}
@@ -1134,7 +1137,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
     // Lien partageable : l'URL publique de la vidéo
     const url = video.video_url;
     const title = video.title;
-    const text = `Regarde cette vidéo sur Yatsai : ${title}`;
+    const text = tr('Regarde cette vidéo sur Yatsai : {0}', title);
 
     // 1) Web Share API (mobile principalement)
     if (navigator.share) {
@@ -1176,7 +1179,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
     const { error } = await supabase.from('messages').insert({
       sender_id: currentUserId,
       receiver_id: contactId,
-      content: `Regarde cette vidéo : "${video.title}"`,
+      content: /* fr */ `Regarde cette vidéo : "${video.title}"`,
       video_id: video.id,
     });
     if (error) { console.error('Erreur envoi message:', error); return; }
@@ -1196,7 +1199,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>Partager</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Partager')}</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -1211,15 +1214,15 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
               color: copyState === 'idle' ? C.bg : C.text,
             }}>
             <Share2 size={16} strokeWidth={2.4} />
-            {copyState === 'success' ? 'Lien copié'
-              : copyState === 'failed' ? 'Copie bloquée'
-              : (typeof navigator !== 'undefined' && navigator.share ? 'Partager via…' : 'Copier le lien')}
+            {copyState === 'success' ? tr('Lien copié')
+              : copyState === 'failed' ? tr('Copie bloquée')
+              : (typeof navigator !== 'undefined' && navigator.share ? tr('Partager via…') : tr('Copier le lien'))}
           </button>
 
           {copyState === 'failed' && (
             <div className="mt-2 fade-in">
               <p className="text-[11px] mb-1.5" style={{ color: C.textDim }}>
-                Sélectionne et copie le lien manuellement :
+                {tr('Sélectionne et copie le lien manuellement :')}
               </p>
               <input type="text" readOnly value={video.video_url || ''}
                 onFocus={(e) => e.target.select()}
@@ -1238,20 +1241,20 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
               className="w-full py-2.5 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold"
               style={{ backgroundColor: 'transparent', color: C.textDim, border: `1px solid ${C.border}` }}>
               <Flag size={13} strokeWidth={2.2} />
-              Signaler cette vidéo
+              {tr('Signaler cette vidéo')}
             </button>
           </div>
         )}
 
         <div className="px-4 mt-2">
           <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
-            Envoyer à un contact
+            {tr('Envoyer à un contact')}
           </div>
           <div className="relative mb-2">
-            <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2" style={{ color: C.textMute }} />
+            <Search size={14} className="absolute start-3 top-1/2 -translate-y-1/2" style={{ color: C.textMute }} />
             <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
-              placeholder="Rechercher…"
-              className="w-full pl-9 pr-3 py-2 rounded-lg text-sm outline-none"
+              placeholder={tr('Rechercher…')}
+              className="w-full ps-9 pe-3 py-2 rounded-lg text-sm outline-none"
               style={{ backgroundColor: C.surface, color: C.text }} />
           </div>
         </div>
@@ -1263,7 +1266,7 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
             </div>
           ) : filtered.length === 0 ? (
             <div className="text-center py-8 text-sm" style={{ color: C.textDim }}>
-              Aucun contact trouvé
+              {tr('Aucun contact trouvé')}
             </div>
           ) : (
             <div className="flex flex-col gap-1">
@@ -1271,19 +1274,19 @@ function ShareModal({ video, currentUserId, onClose, onShare, isOwnVideo, onRepo
                 const sent = sentTo.has(c.id);
                 return (
                   <button key={c.id} onClick={() => sendToContact(c.id)} disabled={sent}
-                    className="flex items-center gap-3 p-2 rounded-lg text-left"
+                    className="flex items-center gap-3 p-2 rounded-lg text-start"
                     style={{ backgroundColor: C.surface, opacity: sent ? 0.6 : 1 }}>
                     <Avatar profile={c} size={40} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
-                        {c.full_name || 'Utilisateur'}
+                        {c.full_name || tr('Utilisateur')}
                       </div>
                       {c.is_recruiter && (
-                        <div className="text-[11px]" style={{ color: C.textDim }}>Recruteur</div>
+                        <div className="text-[11px]" style={{ color: C.textDim }}>{tr('Recruteur')}</div>
                       )}
                     </div>
                     <span className="text-xs font-bold" style={{ color: sent ? C.green : C.gold }}>
-                      {sent ? 'Envoyé' : 'Envoyer'}
+                      {sent ? tr('Envoyé') : tr('Envoyer')}
                     </span>
                   </button>
                 );
@@ -1337,15 +1340,15 @@ function FeedView({ videos, onView,
   return (
     <>
       {/* En haut : le nom, et la cloche. La recherche a son onglet. */}
-      <div className="fixed left-0 right-0 top-0 z-20 px-5 flex items-center justify-between pointer-events-none"
+      <div className="fixed start-0 end-0 top-0 z-20 px-5 flex items-center justify-between pointer-events-none"
         style={{ paddingTop: 'max(44px, calc(env(safe-area-inset-top, 0px) + 10px))' }}>
         <Logo size={23} />
-        <button onClick={onOpenNotifications} aria-label="Notifications"
-          className="pointer-events-auto w-11 h-11 -mr-1 rounded-full flex items-center justify-center relative"
+        <button onClick={onOpenNotifications} aria-label={tr('Notifications')}
+          className="pointer-events-auto w-11 h-11 -me-1 rounded-full flex items-center justify-center relative"
           style={{ backgroundColor: 'rgba(7,8,12,0.4)', backdropFilter: 'blur(14px)' }}>
           <Bell size={19} style={{ color: C.text }} strokeWidth={2} />
           {notifUnreadCount > 0 && (
-            <span className="absolute top-1.5 right-1.5 min-w-[16px] h-4 rounded-full text-[11px] font-bold flex items-center justify-center px-1"
+            <span className="absolute top-1.5 end-1.5 min-w-[16px] h-4 rounded-full text-[11px] font-bold flex items-center justify-center px-1"
               style={{ backgroundColor: C.red, color: C.text }}>
               {notifUnreadCount > 9 ? '9+' : notifUnreadCount}
             </span>
@@ -1358,10 +1361,10 @@ function FeedView({ videos, onView,
           style={{ backgroundColor: C.bg, height: '100dvh' }}>
           <Halo size={96} vivant className="mb-7" />
           <h2 className="text-xl font-extrabold mb-2 text-center" style={{ color: C.text }}>
-            Aucune vidéo encore
+            {tr('Aucune vidéo encore')}
           </h2>
           <p className="text-sm text-center" style={{ color: C.textDim }}>
-            Le fil se remplit dès la première publication.
+            {tr('Le fil se remplit dès la première publication.')}
           </p>
         </div>
       ) : (
@@ -1399,7 +1402,7 @@ function FeedView({ videos, onView,
           )}
           {feedTermine && videos.length > 0 && (
             <div className="text-center text-[11px] py-6" style={{ color: 'rgba(255,255,255,0.35)' }}>
-              Tu as tout vu.
+              {tr('Tu as tout vu.')}
             </div>
           )}
         </div>
@@ -1412,7 +1415,7 @@ function FeedView({ videos, onView,
         <button onClick={() => { onRechargerFeed?.(); window.scrollTo?.({ top: 0 }); }}
           className="fixed top-24 left-1/2 -translate-x-1/2 z-30 px-4 py-2 rounded-full text-xs font-bold shadow-lg"
           style={{ backgroundColor: 'rgba(255,255,255,0.94)', color: C.bg }}>
-          ↑ {nouvellesVideos} nouvelle{nouvellesVideos > 1 ? 's' : ''} vidéo{nouvellesVideos > 1 ? 's' : ''}
+          ↑ {nouvellesVideos > 1 ? tr('{0} nouvelles vidéos', nouvellesVideos) : tr('{0} nouvelle vidéo', nouvellesVideos)}
         </button>
       )}
 
@@ -1630,7 +1633,7 @@ function PlayerTrackingEditor({ src, points, onChange }) {
     const v = vref.current; if (!v || !v.videoWidth) return;
     const frame = grabFrame();
     if (frame === 'tainted') {
-      setWarn('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.');
+      setWarn(tr('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.'));
       const t = v.currentTime || 0;
       pointsRef.current = [...pointsRef.current.filter(p => Math.abs(p.t - t) > 0.25), { t, x: fx, y: fy }].sort((a, b) => a.t - b.t);
       onChange(pointsRef.current.slice());
@@ -1769,7 +1772,7 @@ function PlayerTrackingEditor({ src, points, onChange }) {
     if (trackRef.current.active) stopTrack();
     try { v.pause(); } catch { /* déjà arrêtée */ }
     setWarn('');
-    const introuvable = 'On ne te voit pas bien ici. Choisis un autre moment et touche-toi de nouveau.';
+    const introuvable = tr('On ne te voit pas bien ici. Choisis un autre moment et touche-toi de nouveau.');
     const touche = { t: startT, x: fx, y: fy };
     const avant = touchesRef.current;
     touchesRef.current = [...avant.filter(p => Math.abs(p.t - startT) > 0.3), touche];
@@ -1820,7 +1823,7 @@ function PlayerTrackingEditor({ src, points, onChange }) {
       console.error('Suivi automatique:', e);
       if (!active()) return;
       analyzeRef.current = false; setAnalyzing(false); imagesRef.current = []; touchesRef.current = [];
-      setWarn('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.');
+      setWarn(tr('Le suivi automatique ne marche pas sur cette vidéo : glisse ton doigt pour te suivre.'));
       return;
     }
     if (!active() || !vref.current) return;
@@ -1866,7 +1869,7 @@ function PlayerTrackingEditor({ src, points, onChange }) {
         {!suivi && !enCours && (
           <div className="absolute inset-x-0 bottom-4 flex justify-center pointer-events-none" style={{ zIndex: 5 }}>
             <span className="h-11 px-5 rounded-full text-[15px] font-bold inline-flex items-center"
-              style={{ backgroundColor: C.text, color: C.bg }}>Touche-toi sur la vidéo</span>
+              style={{ backgroundColor: C.text, color: C.bg }}>{tr('Touche-toi sur la vidéo')}</span>
           </div>
         )}
         {analyzing && (
@@ -1877,26 +1880,26 @@ function PlayerTrackingEditor({ src, points, onChange }) {
       </div>
 
       <div className="flex items-center gap-3 mt-3">
-        <button type="button" onClick={lireOuArreter} aria-label={enCours ? 'Arrêter le suivi' : 'Lire ou mettre en pause'}
+        <button type="button" onClick={lireOuArreter} aria-label={enCours ? tr('Arrêter le suivi') : tr('Lire ou mettre en pause')}
           className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface2, color: C.text }}>
           {enCours ? <Pause size={17} /> : <Play size={17} fill={C.text} />}
         </button>
-        <input type="range" min={0} max={dur || 0} step={0.05} value={cur} aria-label="Position dans la vidéo"
+        <input type="range" min={0} max={dur || 0} step={0.05} value={cur} aria-label={tr('Position dans la vidéo')}
           onChange={(e) => { const v = vref.current; const val = Number(e.target.value); if (v) { v.currentTime = val; } setCur(val); }}
           className="flex-1" />
         {suivi && !enCours && (
           <button type="button" onClick={() => { stopTrack(); pointsRef.current = []; touchesRef.current = []; manuelRef.current = []; onChange([]); }}
             className="h-11 px-3 text-sm font-semibold flex-shrink-0" style={{ color: C.textDim }}>
-            Refaire
+            {tr('Refaire')}
           </button>
         )}
       </div>
       <p className="text-sm mt-2 min-h-[2.6em] leading-snug" style={{ color: warn ? C.text : C.textDim }} aria-live="polite">
-        {warn || (analyzing ? `Le halo te suit… ${Math.round(progress * 100)} %`
-          : dragging ? 'Garde ton doigt sur toi, puis relâche.'
-            : tracking ? 'Le halo te suit…'
-              : suivi ? 'Relis la vidéo. S\'il te perd, mets en pause à cet endroit et touche-toi de nouveau.'
-                : 'Choisis un moment où l\'on te voit bien.')}
+        {warn || (analyzing ? tr('Le halo te suit… {0} %', Math.round(progress * 100))
+          : dragging ? tr('Garde ton doigt sur toi, puis relâche.')
+            : tracking ? tr('Le halo te suit…')
+              : suivi ? tr("Relis la vidéo. S'il te perd, mets en pause à cet endroit et touche-toi de nouveau.")
+                : tr("Choisis un moment où l'on te voit bien."))}
       </p>
     </div>
   );
@@ -1908,7 +1911,7 @@ function BlocPublication({ titre, resume, defautOuvert = false, children }) {
   return (
     <section className="rounded-2xl" style={{ backgroundColor: C.surface }}>
       <button type="button" onClick={() => setOuvert(o => !o)} aria-expanded={ouvert}
-        className="w-full px-4 py-4 flex items-center justify-between gap-3 text-left">
+        className="w-full px-4 py-4 flex items-center justify-between gap-3 text-start">
         <span className="min-w-0">
           <span className="block text-[15px] font-semibold" style={{ color: C.text }}>{titre}</span>
           {resume && <span className="block text-[13px] mt-0.5" style={{ color: C.textDim }}>{resume}</span>}
@@ -2020,22 +2023,22 @@ function PublishView({ userProfile, setTab }) {
     setError('');
     if (!file) return;
     if (!file.type.startsWith('video/')) {
-      setError('Le fichier sélectionné n\'est pas une vidéo.');
+      setError(tr("Le fichier sélectionné n'est pas une vidéo."));
       return;
     }
     const limite = peutCompresser ? MAX_VIDEO_ORIGINALE : MAX_VIDEO_BYTES;
     if (file.size > limite) {
-      setError(`Vidéo trop lourde (${(file.size / (1024 * 1024)).toFixed(0)} Mo, ${Math.round(limite / (1024 * 1024))} Mo au plus). Filme en 1080p plutôt qu'en 4K : Réglages → Appareil photo → Enregistrement vidéo.`);
+      setError(tr("Vidéo trop lourde ({0} Mo, {1} Mo au plus). Filme en 1080p plutôt qu'en 4K : Réglages → Appareil photo → Enregistrement vidéo.", (file.size / (1024 * 1024)).toFixed(0), Math.round(limite / (1024 * 1024))));
       return;
     }
     // La durée d'abord : inutile d'aller plus loin avec une vidéo trop longue.
     const duree = await lireDureeVideo(file);
     if (duree == null) {
-      setError('Impossible de lire la durée de cette vidéo. Essaie avec une autre.');
+      setError(tr('Impossible de lire la durée de cette vidéo. Essaie avec une autre.'));
       return;
     }
     if (duree > DUREE_MAX_VIDEO_S + 0.9) {
-      setError(`Une vidéo dure ${DUREE_MAX_VIDEO_S} secondes au plus. Celle-ci en dure ${Math.round(duree)} : coupe-la dans Photos (Modifier), puis choisis-la à nouveau.`);
+      setError(tr('Une vidéo dure {0} secondes au plus. Celle-ci en dure {1} : coupe-la dans Photos (Modifier), puis choisis-la à nouveau.', DUREE_MAX_VIDEO_S, Math.round(duree)));
       return;
     }
     // Reset preview précédente
@@ -2102,7 +2105,7 @@ function PublishView({ userProfile, setTab }) {
     if (insertError) {
       // P0001 : un refus des règles de publication (durée, quota du jour),
       // dont le message est écrit pour être montré tel quel.
-      setError(insertError.code === 'P0001' ? insertError.message : 'Erreur : ' + insertError.message);
+      setError(insertError.code === 'P0001' ? trServeur(insertError.message) : tr('Erreur : {0}', insertError.message));
       return null;
     }
     return data.needs_review ? 'en_attente' : 'en_ligne'; // la base décide
@@ -2126,7 +2129,7 @@ function PublishView({ userProfile, setTab }) {
       if (compressee) aEnvoyer = compressee;
     }
     if (aEnvoyer.size > MAX_VIDEO_BYTES) {
-      setError(`Cette vidéo pèse ${(aEnvoyer.size / (1024 * 1024)).toFixed(0)} Mo et n'a pas pu être allégée sur ce téléphone (80 Mo au plus). Filme en 1080p plutôt qu'en 4K : Réglages → Appareil photo → Enregistrement vidéo.`);
+      setError(tr("Cette vidéo pèse {0} Mo et n'a pas pu être allégée sur ce téléphone (80 Mo au plus). Filme en 1080p plutôt qu'en 4K : Réglages → Appareil photo → Enregistrement vidéo.", (aEnvoyer.size / (1024 * 1024)).toFixed(0)));
       setLoading(false);
       return;
     }
@@ -2161,15 +2164,15 @@ function PublishView({ userProfile, setTab }) {
     setError('');
 
     if (!title.trim()) {
-      setError('Donne un titre à ta vidéo.');
+      setError(tr('Donne un titre à ta vidéo.'));
       return;
     }
     if (!videoFile) {
-      setError('Sélectionne ou filme une vidéo avant de publier.');
+      setError(tr('Sélectionne ou filme une vidéo avant de publier.'));
       return;
     }
     if (quotaEpuise) {
-      setError('Tu as publié le maximum de vidéos pour aujourd\'hui. Tu pourras publier à nouveau demain.');
+      setError(tr("Tu as publié le maximum de vidéos pour aujourd'hui. Tu pourras publier à nouveau demain."));
       return;
     }
 
@@ -2178,21 +2181,21 @@ function PublishView({ userProfile, setTab }) {
   };
 
   const lourde = compression?.etat === 'en_cours' && videoFile?.size > 10 * 1024 * 1024;
-  const libelleEnvoi = !loading ? (quotaEpuise ? 'Reviens demain' : 'Publier')
-    : uploadProgress > 0 && uploadProgress < 100 ? `Envoi ${uploadProgress} %`
-      : lourde ? `Préparation ${Math.round((compression.progression || 0) * 100)} %` : 'Publication…';
+  const libelleEnvoi = !loading ? (quotaEpuise ? tr('Reviens demain') : tr('Publier'))
+    : uploadProgress > 0 && uploadProgress < 100 ? tr('Envoi {0} %', uploadProgress)
+      : lourde ? tr('Préparation {0} %', Math.round((compression.progression || 0) * 100)) : tr('Publication…');
 
   if (success) {
     return (
       <div className="flex flex-col items-center justify-center px-6 text-center" style={{ height: '100dvh', backgroundColor: C.bg }}>
         <Halo size={120} vivant className="mb-9" />
-        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>{success === 'en_ligne' ? "C'est en ligne" : 'Bien reçue'}</h1>
+        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>{success === 'en_ligne' ? tr("C'est en ligne") : tr('Bien reçue')}</h1>
         <p className="text-base mt-3 max-w-[300px] leading-relaxed" style={{ color: C.textDim }}>
-          {success === 'en_ligne' ? 'Les recruteurs peuvent te voir.'
-            : 'On regarde ta vidéo avant de la mettre en ligne. Tu recevras une notification.'}
+          {success === 'en_ligne' ? tr('Les recruteurs peuvent te voir.')
+            : tr('On regarde ta vidéo avant de la mettre en ligne. Tu recevras une notification.')}
         </p>
         {success === 'en_attente' && (
-          <button type="button" onClick={finir} className="h-14 px-10 mt-9 rounded-full text-base font-bold" style={{ backgroundColor: C.text, color: C.bg }}>Compris</button>
+          <button type="button" onClick={finir} className="h-14 px-10 mt-9 rounded-full text-base font-bold" style={{ backgroundColor: C.text, color: C.bg }}>{tr('Compris')}</button>
         )}
       </div>
     );
@@ -2211,37 +2214,38 @@ function PublishView({ userProfile, setTab }) {
 
       <form onSubmit={handlePublish} className="px-5 max-w-lg mx-auto flex flex-col" style={{ minHeight: 'calc(100% - 8px)' }}>
         <div className="flex items-center justify-between h-11 mb-4">
-          <ol className="flex gap-1.5" aria-label={`Étape ${numero} sur 3`}>
+          <ol className="flex gap-1.5" aria-label={tr('Étape {0} sur 3', numero)}>
             {[1, 2, 3].map(n => (
               <li key={n} className="h-1.5 rounded-full" style={{ width: n === numero ? 34 : 14, backgroundColor: n <= numero ? C.gold : C.surface2, transition: 'width .3s ease' }} />
             ))}
           </ol>
           {videoFile && !loading && (
             <button type="button" onClick={etape === 3 ? () => setEtape(2) : clearUpload}
-              className="h-11 px-2 -mr-2 text-sm font-semibold" style={{ color: C.textDim }}>
-              {etape === 3 ? 'Retour' : 'Changer de vidéo'}
+              className="h-11 px-2 -me-2 text-sm font-semibold" style={{ color: C.textDim }}>
+              {etape === 3 ? tr('Retour') : tr('Changer de vidéo')}
             </button>
           )}
         </div>
 
         {numero === 1 && (
           <div className="flex-1 flex flex-col">
-            <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>Ta meilleure action</h1>
+            <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>{tr('Ta meilleure action')}</h1>
             <p className="text-base mt-3" style={{ color: C.textDim }}>
-              30 secondes au plus.
-              {restantes != null && !quotaEpuise && ` Encore ${restantes} publication${restantes > 1 ? 's' : ''} aujourd'hui.`}
-              {quotaEpuise && " Tu as publié tes vidéos du jour : reviens demain."}
+              {[tr('30 secondes au plus.'),
+                quotaEpuise ? tr('Tu as publié tes vidéos du jour : reviens demain.')
+                  : restantes > 1 ? tr("Encore {0} publications aujourd'hui.", restantes)
+                    : restantes != null && tr("Encore {0} publication aujourd'hui.", restantes)].filter(Boolean).join(' ')}
             </p>
             <div className="flex-1 flex items-center justify-center py-12"><Halo size={150} vivant /></div>
             <button type="button" disabled={quotaEpuise} onClick={() => captureInputRef.current?.click()}
               className="gold-tap w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2.5"
               style={{ backgroundColor: C.text, color: C.bg, opacity: quotaEpuise ? 0.4 : 1 }}>
-              <Camera size={19} strokeWidth={2.2} /> Filmer
+              <Camera size={19} strokeWidth={2.2} />{' '}{tr('Filmer')}
             </button>
             <button type="button" disabled={quotaEpuise} onClick={() => fileInputRef.current?.click()}
               className="gold-tap w-full h-14 mt-2.5 rounded-full text-base font-bold"
               style={{ backgroundColor: C.surface, color: C.text, opacity: quotaEpuise ? 0.4 : 1 }}>
-              Choisir dans mes vidéos
+              {tr('Choisir dans mes vidéos')}
             </button>
           </div>
         )}
@@ -2249,7 +2253,7 @@ function PublishView({ userProfile, setTab }) {
         {numero === 2 && (
           <div className="flex-1 flex flex-col">
             <h1 className="text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>
-              {trackingPoints.length ? 'On ne voit que toi' : 'C\'est lequel, toi\u00a0?'}
+              {trackingPoints.length ? tr('On ne voit que toi') : tr("C'est lequel, toi ?")}
             </h1>
             <PlayerTrackingEditor src={videoPreviewUrl} points={trackingPoints} onChange={setTrackingPoints} />
             <button type="button" onClick={() => {
@@ -2258,7 +2262,7 @@ function PublishView({ userProfile, setTab }) {
             }}
               className="gold-tap w-full h-14 mt-auto rounded-full text-base font-bold"
               style={trackingPoints.length ? { backgroundColor: C.text, color: C.bg } : { backgroundColor: C.surface, color: C.text }}>
-              {trackingPoints.length ? 'Continuer' : 'Continuer sans halo'}
+              {trackingPoints.length ? tr('Continuer') : tr('Continuer sans halo')}
             </button>
           </div>
         )}
@@ -2268,49 +2272,49 @@ function PublishView({ userProfile, setTab }) {
             <div className="flex items-center gap-4">
               {thumbDataUrl && <img src={thumbDataUrl} alt="" className="w-16 h-20 rounded-xl object-cover flex-shrink-0" />}
               <div className="min-w-0">
-                <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>Raconte</h1>
+                <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>{tr('Raconte')}</h1>
                 <p className="text-sm mt-2" style={{ color: C.textDim }}>
                   {videoDuration ? `${Math.round(videoDuration)} s` : ''}
-                  {trackingPoints.length ? ' · halo activé' : ' · sans halo'}
-                  {lourde ? ` · préparation ${Math.round((compression.progression || 0) * 100)} %`
-                    : compression?.resultat ? ` · allégée à ${(compression.resultat.size / 1048576).toFixed(1).replace('.', ',')} Mo` : ''}
+                  {' · '}{trackingPoints.length ? tr('halo activé') : tr('sans halo')}
+                  {lourde ? ` · ${tr('préparation {0} %', Math.round((compression.progression || 0) * 100))}`
+                    : compression?.resultat ? ` · ${tr('allégée à {0} Mo', (compression.resultat.size / 1048576).toLocaleString(LOCALE, { maximumFractionDigits: 1 }))}` : ''}
                 </p>
               </div>
             </div>
 
             <label className="block">
-              <LibelleChamp>Titre</LibelleChamp>
+              <LibelleChamp>{tr('Titre')}</LibelleChamp>
               <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} required maxLength={80}
-                placeholder="But du gauche en demi-finale" className={classeChamp} style={champ} />
+                placeholder={tr('But du gauche en demi-finale')} className={classeChamp} style={champ} />
             </label>
 
-            <div className="flex gap-2" role="group" aria-label="Type de vidéo">
-              {[{ id: 'match', label: 'Match' }, { id: 'training', label: 'Entraînement' }].map(o => (
+            <div className="flex gap-2" role="group" aria-label={tr('Type de vidéo')}>
+              {[{ id: 'match', label: tr('Match') }, { id: 'training', label: tr('Entraînement') }].map(o => (
                 <button key={o.id} type="button" aria-pressed={videoType === o.id} onClick={() => setVideoType(o.id)}
                   className="h-12 flex-1 rounded-full text-[15px] font-semibold" style={styleChoix(videoType === o.id)}>{o.label}</button>
               ))}
             </div>
 
             <label className="block">
-              <LibelleChamp>Sport</LibelleChamp>
+              <LibelleChamp>{tr('Sport')}</LibelleChamp>
               <select value={sport} onChange={(e) => setSport(e.target.value)} className={classeChamp} style={champ}>
                 <OptionsSport />
               </select>
             </label>
 
-            <BlocPublication titre="Ajouter des détails" resume="Poste, adversaire, date : ce que regarde un recruteur.">
+            <BlocPublication titre={tr('Ajouter des détails')} resume="Poste, adversaire, date : ce que regarde un recruteur.">
               {postesDuSport.length > 0 && (
-                <ChampSelect label="Poste" value={posteChoisi} onChange={setPositionId} options={postesDuSport} placeholder="Choisir un poste" />
+                <ChampSelect label={tr('Poste')} value={posteChoisi} onChange={setPositionId} options={postesDuSport} placeholder={tr('Choisir un poste')} />
               )}
-              <ChampSelect label="Niveau de l'adversaire" value={opponentLevelId} onChange={setOpponentLevelId}
-                options={refs.niveauxCompetition} placeholder="Choisir un niveau" />
+              <ChampSelect label={tr("Niveau de l'adversaire")} value={opponentLevelId} onChange={setOpponentLevelId}
+                options={refs.niveauxCompetition} placeholder={tr('Choisir un niveau')} />
               <label className="block">
-                <LibelleChamp>Date du match</LibelleChamp>
+                <LibelleChamp>{tr('Date du match')}</LibelleChamp>
                 <input type="date" value={matchDate} max={new Date().toISOString().slice(0, 10)}
                   onChange={(e) => setMatchDate(e.target.value)} className={classeChamp} style={{ ...champ, backgroundColor: C.surface2 }} />
               </label>
               <label className="block">
-                <LibelleChamp>Quelques mots</LibelleChamp>
+                <LibelleChamp>{tr('Quelques mots')}</LibelleChamp>
                 <textarea value={description} onChange={(e) => setDescription(e.target.value)} rows={3} maxLength={300}
                   className="w-full px-4 py-3 rounded-xl text-base outline-none resize-none" style={{ ...champ, backgroundColor: C.surface2 }} />
               </label>
@@ -2356,17 +2360,17 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
     <div className="fixed inset-0 z-[88] flex items-start justify-end fade-in"
       style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}
       onClick={onClose}>
-      <div className="w-full rounded-l-2xl flex flex-col slide-in-right"
+      <div className="w-full rounded-s-2xl flex flex-col slide-in-right"
         style={{
           backgroundColor: C.bg, maxWidth: 420, height: '100dvh',
-          borderLeft: `1px solid ${C.border}`,
+          borderInlineStart: `1px solid ${C.border}`,
         }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
             <Bell size={16} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Notifications</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Notifications')}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -2378,9 +2382,9 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
           {notifications.length === 0 ? (
             <div className="px-6 py-16 text-center">
               <Bell size={36} style={{ color: C.textMute }} className="mx-auto mb-3" />
-              <h3 className="text-base font-bold mb-1" style={{ color: C.text }}>Aucune notification</h3>
+              <h3 className="text-base font-bold mb-1" style={{ color: C.text }}>{tr('Aucune notification')}</h3>
               <p className="text-xs" style={{ color: C.textDim }}>
-                Tu seras prévenu·e quand quelqu'un commente, te suit, ou publie une vidéo.
+                {tr("Tu seras prévenu·e quand quelqu'un commente, te suit, ou publie une vidéo.")}
               </p>
             </div>
           ) : (
@@ -2401,14 +2405,14 @@ function NotificationsPanel({ notifications, onClose, onMarkAllRead, onDelete,
                       <div className="flex items-start gap-1.5">
                         {(() => { const I = ICONS[n.type] || Bell; return <I size={15} strokeWidth={2.2} className="flex-shrink-0" style={{ color: C.textDim }} />; })()}
                         <p className="text-xs leading-relaxed flex-1" style={{ color: C.text }}>
-                          {n.body}
+                          {trServeur(n.body)}
                         </p>
                       </div>
                       <div className="text-[11px] mt-1.5" style={{ color: C.textMute }}>
                         {timeAgo(n.created_at)}
                       </div>
                     </div>
-                    <button onClick={() => onDelete(n.id)} aria-label="Supprimer"
+                    <button onClick={() => onDelete(n.id)} aria-label={tr('Supprimer')}
                       className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 opacity-50"
                       style={{ color: C.textMute }}>
                       <X size={13} />
@@ -2431,16 +2435,16 @@ function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) 
   const garde = !!shortlistStatus;
   const age = profile.hide_age ? null : (computeAge(profile.birthdate) ?? profile.age);
   const l1 = profile.is_recruiter ? [fonction(profile), profile.organization]
-    : [posteLisible(profile), age ? `${age} ans` : null];
-  const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club || (profile.has_club === false && 'Sans club'), lieuCourt(profile)?.split(',')[0]];
+    : [posteLisible(profile), age ? tr('{0} ans', age) : null];
+  const l2 = profile.is_recruiter ? [lieuCourt(profile)] : [profile.club || (profile.has_club === false && tr('Sans club')), lieuCourt(profile)?.split(',')[0]];
   const ligne = (parts) => parts.filter(Boolean).join(' · ');
   return (
     <li className="flex items-center gap-1 fade-in">
-      <button onClick={onSelect} className="flex-1 min-w-0 flex items-center gap-3.5 py-3 text-left active:opacity-70">
+      <button onClick={onSelect} className="flex-1 min-w-0 flex items-center gap-3.5 py-3 text-start active:opacity-70">
         <Avatar profile={profile} size={58} />
         <span className="min-w-0">
           <span className="flex items-center gap-1.5">
-            <span className="etendu text-[16px] font-bold truncate" style={{ color: C.text }}>{profile.full_name || 'Utilisateur'}</span>
+            <span className="etendu text-[16px] font-bold truncate" style={{ color: C.text }}>{profile.full_name || tr('Utilisateur')}</span>
             {profile.verified && <BadgeCheck size={15} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
           </span>
           <span className="block text-sm truncate mt-0.5" style={{ color: C.text }}>{ligne(l1)}</span>
@@ -2448,7 +2452,7 @@ function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) 
         </span>
       </button>
       {onToggleShortlist && (
-        <button onClick={onToggleShortlist} aria-label={garde ? 'Retirer de ma sélection' : 'Ajouter à ma sélection'}
+        <button onClick={onToggleShortlist} aria-label={garde ? tr('Retirer de ma sélection') : tr('Ajouter à ma sélection')}
           aria-pressed={garde} className="w-11 h-11 flex items-center justify-center flex-shrink-0 active:opacity-70">
           <Bookmark size={21} strokeWidth={1.9} fill={garde ? C.text : 'transparent'} style={{ color: garde ? C.text : C.textDim }} />
         </button>
@@ -2464,9 +2468,9 @@ function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) 
 // comprise sur le téléphone (src/comprendreRecherche.js), affichée telle
 // que comprise, puis envoyée au serveur sous forme de critères.
 const EXEMPLES_RECHERCHE = [
-  'Un attaquant de moins de 18 ans',
-  'Une gardienne à Rennes',
-  'Un meneur de basket',
+  tr('Un attaquant de moins de 18 ans'),
+  tr('Une gardienne à Rennes'),
+  tr('Un meneur de basket'),
 ];
 const FILTRES_VIDES = { sport: null, positionId: null, niveauMin: null, sansClub: false, centreFormation: false, ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
 const TAILLE_PAGE_PROFILS = 20;
@@ -2519,7 +2523,7 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
           p_age_max: criteres.ageMax,
           p_limit: TAILLE_PAGE_PROFILS,
           p_offset: pageProfils * TAILLE_PAGE_PROFILS,
-          p_country: criteres.country || null,
+          p_country: paysEnFrancais(criteres.country) || null,
           p_region: null,
           p_city: criteres.city || null,
           p_nationality: null,
@@ -2566,10 +2570,10 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
   const poste = postesDuSport.find(o => o.id === posteFiltre);
   if (poste && !lu.filtres.positionIds) pastilles.push({ cle: 'poste', texte: poste.label, retirer: () => maj({ positionId: null }) });
   if (filters.niveauMin && !lu.filtres.niveauMin) pastilles.push({ cle: 'niveau', texte: libelleAPartirDe(filters.niveauMin), retirer: () => maj({ niveauMin: null }) });
-  if (filters.sansClub && !lu.filtres.sansClub) pastilles.push({ cle: 'sans-club', texte: 'Sans club', retirer: () => maj({ sansClub: false }) });
-  if (filters.centreFormation && !lu.filtres.centreFormation) pastilles.push({ cle: 'centre', texte: 'En centre de formation', retirer: () => maj({ centreFormation: false }) });
+  if (filters.sansClub && !lu.filtres.sansClub) pastilles.push({ cle: 'sans-club', texte: tr('Sans club'), retirer: () => maj({ sansClub: false }) });
+  if (filters.centreFormation && !lu.filtres.centreFormation) pastilles.push({ cle: 'centre', texte: tr('En centre de formation'), retirer: () => maj({ centreFormation: false }) });
   if (lu.filtres.ageMin == null && (filters.ageMin !== FILTRES_VIDES.ageMin || filters.ageMax !== FILTRES_VIDES.ageMax)) {
-    pastilles.push({ cle: 'age', texte: `${filters.ageMin} à ${filters.ageMax} ans`, retirer: () => maj({ ageMin: FILTRES_VIDES.ageMin, ageMax: FILTRES_VIDES.ageMax }) });
+    pastilles.push({ cle: 'age', texte: tr('{0} à {1} ans', filters.ageMin, filters.ageMax), retirer: () => maj({ ageMin: FILTRES_VIDES.ageMin, ageMax: FILTRES_VIDES.ageMax }) });
   }
   if (filters.city.trim() && !lu.filtres.city) pastilles.push({ cle: 'ville', texte: filters.city.trim(), retirer: () => maj({ city: '' }) });
   if (filters.country.trim()) pastilles.push({ cle: 'pays', texte: filters.country.trim(), retirer: () => maj({ country: '' }) });
@@ -2577,58 +2581,60 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
 
   const nomSport = lu.filtres.sport && SPORTS.find(x => x.id === lu.filtres.sport)?.label;
   const compris = [...lu.compris, nomSport].filter(Boolean);
-  const labelKind = athletesOnly || lu.aCompris ? 'athlète' : 'profil';
-  const pluriel = profiles.length > 1 ? 's' : '';
+  const nb = `${profiles.length}${finProfils ? '' : '+'}`;
+  const un = profiles.length < 2;
+  const athletes = athletesOnly || lu.aCompris;
+  const affiches = athletes ? (un ? tr('{0} athlète affiché', nb) : tr('{0} athlètes affichés', nb)) : (un ? tr('{0} profil affiché', nb) : tr('{0} profils affichés', nb));
+  const voir = athletes ? (un ? tr('Voir {0} athlète', nb) : tr('Voir {0} athlètes', nb)) : (un ? tr('Voir {0} profil', nb) : tr('Voir {0} profils', nb));
   const champ = { backgroundColor: C.surface, color: C.text };
 
   return (
     <div className="pb-36 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
       <div className="px-5">
         <h1 className="text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>
-          {athletesOnly ? 'Qui cherches-tu ?' : 'Rechercher'}
+          {athletesOnly ? tr('Qui cherches-tu ?') : tr('Rechercher')}
         </h1>
 
-        <div className="rounded-2xl p-2 pl-4" style={{ backgroundColor: C.surface }}>
+        <div className="rounded-2xl p-2 ps-4" style={{ backgroundColor: C.surface }}>
           <textarea value={query} onChange={(e) => setQuery(e.target.value.replace(/\n/g, ' '))} rows={2}
-            aria-label="Décris qui tu cherches"
-            placeholder={athletesOnly ? 'Décris le joueur, comme tu le dirais à voix haute' : 'Un nom, un club, ou qui tu cherches'}
-            className="recherche w-full pt-2.5 pr-2 bg-transparent text-[17px] leading-snug outline-none resize-none"
+            aria-label={tr('Décris qui tu cherches')}
+            placeholder={athletesOnly ? tr('Décris le joueur, comme tu le dirais à voix haute') : tr('Un nom, un club, ou qui tu cherches')}
+            className="recherche w-full pt-2.5 pe-2 bg-transparent text-[17px] leading-snug outline-none resize-none"
             style={{ color: C.text }} />
           <div className="flex items-center justify-end gap-1.5">
             {query && (
-              <button onClick={() => setQuery('')} aria-label="Effacer"
+              <button onClick={() => setQuery('')} aria-label={tr('Effacer')}
                 className="w-11 h-11 rounded-full flex items-center justify-center" style={{ color: C.textDim }}>
                 <X size={19} />
               </button>
             )}
-            <button onClick={() => setFiltersOpen(true)} aria-label={`Filtres${pastilles.length ? `, ${pastilles.length} actif${pastilles.length > 1 ? 's' : ''}` : ''}`}
+            <button onClick={() => setFiltersOpen(true)} aria-label={pastilles.length ? tr('Filtres, actifs : {0}', pastilles.length) : tr('Filtres')}
               className="h-11 px-4 rounded-full flex items-center gap-2 text-sm font-semibold"
               style={{ backgroundColor: C.surface2, color: C.text }}>
-              <SlidersHorizontal size={16} strokeWidth={2.1} /> Filtres
+              <SlidersHorizontal size={16} strokeWidth={2.1} />{' '}{tr('Filtres')}
             </button>
-            <MicButton onTranscript={(text) => setQuery(text)} size={44} title="Dicter ma recherche" />
+            <MicButton onTranscript={(text) => setQuery(text)} size={44} title={tr('Dicter ma recherche')} />
           </div>
         </div>
 
         {/* Ce que l'application a compris de la phrase */}
         {lu.aCompris && (
           <p className="mt-4 text-sm leading-relaxed" style={{ color: C.textDim }} aria-live="polite">
-            Je cherche{' '}
-            {compris.map((c, i) => (
+            {tr('Je cherche {0}', compris.map((c, i) => (
               <React.Fragment key={c}>
                 {i > 0 && ', '}<strong className="font-semibold" style={{ color: C.gold }}>{c}</strong>
               </React.Fragment>
-            ))}
-            {ignore && <>. Rien pour « {ignore} » : voici les plus proches.</>}
+            )))}
+            {ignore && <>. {tr('Rien pour « {0} » : voici les plus proches.', ignore)}</>}
           </p>
         )}
 
         {onOpenAutour && !phrase && pastilles.length === 0 && (
-          <button onClick={onOpenAutour} className="w-full mt-4 rounded-2xl p-4 flex items-center gap-4 text-left" style={{ backgroundColor: C.surface }}>
+          <button onClick={onOpenAutour} className="w-full mt-4 rounded-2xl p-4 flex items-center gap-4 text-start" style={{ backgroundColor: C.surface }}>
             <span className="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface2 }}><Halo size={30} /></span>
             <span className="flex-1 min-w-0">
-              <span className="block text-base font-bold" style={{ color: C.text }}>Recruteurs autour de toi</span>
-              <span className="block text-sm" style={{ color: C.textDim }}>Trouve-les et envoie ton dossier</span>
+              <span className="block text-base font-bold" style={{ color: C.text }}>{tr('Recruteurs autour de toi')}</span>
+              <span className="block text-sm" style={{ color: C.textDim }}>{tr('Trouve-les et envoie ton dossier')}</span>
             </span>
             <ChevronRight size={18} style={{ color: C.textDim }} />
           </button>
@@ -2650,8 +2656,8 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
         {pastilles.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-2">
             {pastilles.map(pa => (
-              <button key={pa.cle} onClick={pa.retirer} aria-label={`Retirer le filtre ${pa.texte}`}
-                className="h-9 pl-3.5 pr-2.5 rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5"
+              <button key={pa.cle} onClick={pa.retirer} aria-label={tr('Retirer le filtre {0}', pa.texte)}
+                className="h-9 ps-3.5 pe-2.5 rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5"
                 style={{ backgroundColor: C.surface2, color: C.text }}>
                 {pa.texte} <X size={13} strokeWidth={2.4} style={{ color: C.textDim }} />
               </button>
@@ -2662,19 +2668,19 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
         <p className="mt-6 mb-1 text-[13px]" style={{ color: C.textDim }}>
           {/* « affichés », pas « trouvés » : la liste est paginée, le compte à
               l'écran n'est pas le total. */}
-          {!texteUtilisable ? 'Encore une lettre ou deux…'
-            : loading && profiles.length === 0 ? 'Recherche…'
-              : `${profiles.length}${finProfils ? '' : '+'} ${labelKind}${pluriel} affiché${pluriel}`}
+          {!texteUtilisable ? tr('Encore une lettre ou deux…')
+            : loading && profiles.length === 0 ? tr('Recherche…')
+              : affiches}
         </p>
 
         {texteUtilisable && !loading && profiles.length === 0 ? (
           <div className="py-10">
-            <p className="text-base font-semibold" style={{ color: C.text }}>Personne ne correspond pour l'instant.</p>
-            <p className="text-sm mt-1" style={{ color: C.textDim }}>Enlève un critère : une ville, un âge ou un niveau.</p>
+            <p className="text-base font-semibold" style={{ color: C.text }}>{tr("Personne ne correspond pour l'instant.")}</p>
+            <p className="text-sm mt-1" style={{ color: C.textDim }}>{tr('Enlève un critère : une ville, un âge ou un niveau.')}</p>
             {(phrase || pastilles.length > 0) && (
               <button onClick={() => { setQuery(''); resetFilters(); }} className="h-11 mt-4 px-5 rounded-full text-sm font-bold"
                 style={{ backgroundColor: C.surface2, color: C.text }}>
-                Tout effacer
+                {tr('Tout effacer')}
               </button>
             )}
           </div>
@@ -2697,7 +2703,7 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
           <button onClick={() => setPageProfils(n => n + 1)} disabled={loading}
             className="w-full h-12 mt-4 rounded-full text-sm font-semibold"
             style={{ backgroundColor: C.surface, color: C.text, opacity: loading ? 0.5 : 1 }}>
-            {loading ? 'Recherche…' : 'Voir plus'}
+            {loading ? tr('Recherche…') : tr('Voir plus')}
           </button>
         )}
       </div>
@@ -2705,15 +2711,15 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
       {filtersOpen && createPortal(
         <div className="fixed inset-0 z-[90] flex items-end fade-in"
           style={{ backgroundColor: 'rgba(0,0,0,0.6)' }} onClick={() => setFiltersOpen(false)}>
-          <div className="w-full rounded-t-2xl flex flex-col monte" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Filtres"
+          <div className="w-full rounded-t-2xl flex flex-col monte" onClick={(e) => e.stopPropagation()} role="dialog" aria-label={tr('Filtres')}
             style={{ backgroundColor: C.surface, maxHeight: '88dvh' }}>
             <div className="flex items-center justify-between px-5 pt-5 pb-3">
-              <h2 className="text-xl font-extrabold" style={{ color: C.text }}>Filtres</h2>
+              <h2 className="text-xl font-extrabold" style={{ color: C.text }}>{tr('Filtres')}</h2>
               <div className="flex items-center gap-1">
                 {pastilles.length > 0 && (
-                  <button onClick={resetFilters} className="h-11 px-3 text-sm font-semibold" style={{ color: C.textDim }}>Tout effacer</button>
+                  <button onClick={resetFilters} className="h-11 px-3 text-sm font-semibold" style={{ color: C.textDim }}>{tr('Tout effacer')}</button>
                 )}
-                <button onClick={() => setFiltersOpen(false)} aria-label="Fermer les filtres"
+                <button onClick={() => setFiltersOpen(false)} aria-label={tr('Fermer les filtres')}
                   className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface2 }}>
                   <X size={18} style={{ color: C.text }} />
                 </button>
@@ -2722,7 +2728,7 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
 
             <div className="flex-1 overflow-y-auto px-5 pb-5 flex flex-col gap-6">
               <div>
-                <LibelleChamp>Sport</LibelleChamp>
+                <LibelleChamp>{tr('Sport')}</LibelleChamp>
                 <div className="flex gap-2 overflow-x-auto scrollbar-none -mx-5 px-5">
                   {sportsEnTete.map(x => {
                     const active = filters.sport === x.id;
@@ -2736,31 +2742,31 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
                     );
                   })}
                 </div>
-                <select value={sportsEnTete.some(x => x.id === filters.sport) ? '' : filters.sport ?? ''} aria-label="Tous les sports"
+                <select value={sportsEnTete.some(x => x.id === filters.sport) ? '' : filters.sport ?? ''} aria-label={tr('Tous les sports')}
                   onChange={(e) => maj({ sport: e.target.value || null, positionId: null })}
                   className="w-full h-12 px-4 mt-3 rounded-xl text-base outline-none" style={{ backgroundColor: C.surface2, color: C.text }}>
-                  <option value="">Tous les sports ({SPORTS.length})</option>
+                  <option value="">{tr('Tous les sports ({0})', SPORTS.length)}</option>
                   <OptionsSport />
                 </select>
               </div>
 
               {filters.sport && postesDuSport.length > 0 && (
-                <ChampSelect label="Poste" value={posteFiltre} onChange={(id) => maj({ positionId: id })}
-                  options={postesDuSport} placeholder="Tous les postes" />
+                <ChampSelect label={tr('Poste')} value={posteFiltre} onChange={(id) => maj({ positionId: id })}
+                  options={postesDuSport} placeholder={tr('Tous les postes')} />
               )}
 
               <div>
-                <LibelleChamp>Âge</LibelleChamp>
+                <LibelleChamp>{tr('Âge')}</LibelleChamp>
                 <div className="flex items-center gap-3 text-sm" style={{ color: C.textDim }}>
-                  <span>De</span>
-                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMin} aria-label="Âge minimum"
+                  <span>{tr('De')}</span>
+                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMin} aria-label={tr('Âge minimum')}
                     onChange={(e) => maj({ ageMin: Number(e.target.value) || 10 })}
                     className="w-20 h-12 rounded-xl text-base text-center outline-none" style={{ ...champ, backgroundColor: C.surface2 }} />
-                  <span>à</span>
-                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMax} aria-label="Âge maximum"
+                  <span>{tr('à')}</span>
+                  <input type="number" inputMode="numeric" min={10} max={100} value={filters.ageMax} aria-label={tr('Âge maximum')}
                     onChange={(e) => maj({ ageMax: Number(e.target.value) || 100 })}
                     className="w-20 h-12 rounded-xl text-base text-center outline-none" style={{ ...champ, backgroundColor: C.surface2 }} />
-                  <span>ans</span>
+                  <span>{tr('ans')}</span>
                 </div>
               </div>
 
@@ -2768,7 +2774,7 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
                 centreFormation={filters.centreFormation} onChange={maj} />
 
               <div className="grid grid-cols-2 gap-3">
-                {[{ libelle: 'Ville', champ: 'city', exemple: 'Rennes' }, { libelle: 'Pays', champ: 'country', exemple: 'France' }].map(ch => (
+                {[{ libelle: tr('Ville'), champ: 'city', exemple: tr('Rennes') }, { libelle: tr('Pays'), champ: 'country', exemple: tr('France') }].map(ch => (
                   <label key={ch.champ} className="block min-w-0">
                     <LibelleChamp>{ch.libelle}</LibelleChamp>
                     <input type="text" value={filters[ch.champ]} placeholder={ch.exemple}
@@ -2779,9 +2785,9 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
               </div>
 
               <div>
-                <LibelleChamp>Genre</LibelleChamp>
+                <LibelleChamp>{tr('Genre')}</LibelleChamp>
                 <div className="flex gap-2">
-                  {[{ id: null, label: 'Tous' }, { id: 'M', label: 'Hommes' }, { id: 'F', label: 'Femmes' }].map(g => {
+                  {[{ id: null, label: tr('Tous') }, { id: 'M', label: tr('Hommes') }, { id: 'F', label: tr('Femmes') }].map(g => {
                     const active = (filters.gender ?? null) === g.id;
                     return (
                       <button key={String(g.id)} aria-pressed={active} onClick={() => maj({ gender: g.id })}
@@ -2795,7 +2801,7 @@ function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, on
             <div className="px-5 pt-3" style={{ paddingBottom: 'max(24px, calc(env(safe-area-inset-bottom, 0px) + 12px))' }}>
               <button onClick={() => setFiltersOpen(false)} className="w-full h-14 rounded-full text-base font-bold"
                 style={{ backgroundColor: C.text, color: C.bg }}>
-                {loading ? 'Voir les résultats' : `Voir ${profiles.length}${finProfils ? '' : '+'} ${labelKind}${pluriel}`}
+                {loading ? tr('Voir les résultats') : voir}
               </button>
             </div>
           </div>
@@ -2817,11 +2823,13 @@ function DiscoveryView(props) {
 function timeAgo(iso) {
   if (!iso) return '';
   const diff = (Date.now() - new Date(iso).getTime()) / 1000;
-  if (diff < 60) return 'maintenant';
-  if (diff < 3600) return `${Math.floor(diff / 60)}min`;
-  if (diff < 86400) return `${Math.floor(diff / 3600)}h`;
-  if (diff < 604800) return `${Math.floor(diff / 86400)}j`;
-  return new Date(iso).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short' });
+  if (diff < 60) return tr('maintenant');
+  // « 12min », « 3h », « 1j » : l'abréviation de chaque langue.
+  const court = (n, unit) => new Intl.NumberFormat(LOCALE, { style: 'unit', unit, unitDisplay: 'narrow' }).format(Math.floor(n));
+  if (diff < 3600) return court(diff / 60, 'minute');
+  if (diff < 86400) return court(diff / 3600, 'hour');
+  if (diff < 604800) return court(diff / 86400, 'day');
+  return new Date(iso).toLocaleDateString(LOCALE, { day: '2-digit', month: 'short' });
 }
 
 // ─── NEW CONVERSATION MODAL ─────────────────────────────────────
@@ -2858,7 +2866,7 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
         style={{ backgroundColor: C.bg, height: '80dvh', border: `1px solid ${C.border}` }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>Nouvelle conversation</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Nouvelle conversation')}</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -2867,10 +2875,10 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
 
         <div className="px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="relative">
-            <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2" style={{ color: C.textMute }} />
+            <Search size={14} className="absolute start-3 top-1/2 -translate-y-1/2" style={{ color: C.textMute }} />
             <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
-              placeholder="Rechercher un utilisateur…"
-              className="w-full pl-9 pr-3 py-2 rounded-lg text-sm outline-none"
+              placeholder={tr('Rechercher un utilisateur…')}
+              className="w-full ps-9 pe-3 py-2 rounded-lg text-sm outline-none"
               style={{ backgroundColor: C.surface, color: C.text }} />
           </div>
         </div>
@@ -2882,7 +2890,7 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
             </div>
           ) : filtered.length === 0 ? (
             <div className="text-center py-8 text-sm" style={{ color: C.textDim }}>
-              Aucun utilisateur trouvé
+              {tr('Aucun utilisateur trouvé')}
             </div>
           ) : (
             <div className="flex flex-col gap-1">
@@ -2892,20 +2900,20 @@ function NewConversationModal({ currentUserId, onClose, onSelect, onSelectProfil
                   style={{ backgroundColor: C.surface }}>
                   {/* Tap sur l'utilisateur → voir son profil complet (avec bannière) */}
                   <button onClick={() => onSelectProfile?.(u)}
-                    className="flex items-center gap-3 flex-1 min-w-0 text-left">
+                    className="flex items-center gap-3 flex-1 min-w-0 text-start">
                     <Avatar profile={u} size={44} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
-                        {u.full_name || 'Utilisateur'}
+                        {u.full_name || tr('Utilisateur')}
                       </div>
                       <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                        {u.is_recruiter ? `${u.organization || 'Recruteur'}` : 'Athlète'}
+                        {u.is_recruiter ? `${u.organization || tr('Recruteur')}` : tr('Athlète')}
                       </div>
                     </div>
                   </button>
                   {/* Bouton message direct */}
                   <button onClick={() => onSelect(u)}
-                    aria-label="Envoyer un message"
+                    aria-label={tr('Envoyer un message')}
                     className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
                     style={{ backgroundColor: C.surface, color: C.text }}>
                     <Send size={16} strokeWidth={2.2} />
@@ -2942,7 +2950,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
       <div className="w-full rounded-t-2xl" style={{ backgroundColor: C.bg, border: '1px solid ' + C.border }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>Proposer un essai</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Proposer un essai')}</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -2953,7 +2961,7 @@ function ProposalModal({ athlete, onClose, onSend }) {
             <div className="py-8 text-center">
               <CheckCircle2 size={40} style={{ color: C.green }} className="mx-auto mb-2" />
               <div className="text-sm font-bold" style={{ color: C.text }}>
-                Proposition envoyée à {athlete?.full_name || "l'athlète"} !
+                {tr('Proposition envoyée à {0} !', athlete?.full_name || tr("l'athlète"))}
               </div>
             </div>
           ) : (
@@ -2961,14 +2969,14 @@ function ProposalModal({ athlete, onClose, onSend }) {
               <div className="flex items-center gap-3">
                 <Avatar profile={athlete} size={44} />
                 <div className="min-w-0">
-                  <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
+                  <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || tr('Athlète')}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                     {posteLisible(athlete)}
                   </div>
                 </div>
               </div>
               <textarea value={message} onChange={(e) => setMessage(e.target.value)} rows={5}
-                placeholder="Présente ton club / ton projet et ce que tu proposes à cet athlète…"
+                placeholder={tr('Présente ton club / ton projet et ce que tu proposes à cet athlète…')}
                 className="w-full rounded-xl px-3 py-2.5 text-sm resize-none"
                 style={{ backgroundColor: C.surface, color: C.text, border: '1px solid ' + C.border, outline: 'none' }} />
               {error && (
@@ -2978,10 +2986,10 @@ function ProposalModal({ athlete, onClose, onSend }) {
               <button onClick={submit} disabled={loading || !message.trim()}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
                 style={{ backgroundColor: C.text, color: C.bg, opacity: (loading || !message.trim()) ? 0.6 : 1 }}>
-                {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer
+                {loading ? <Loader2 size={16} className="animate-spin" /> : null}{' '}{tr('Envoyer')}
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
-                L'athlète recevra ta proposition dans sa messagerie et pourra l'accepter ou la refuser.
+                {tr("L'athlète recevra ta proposition dans sa messagerie et pourra l'accepter ou la refuser.")}
               </p>
             </>
           )}
@@ -3005,9 +3013,9 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
 
   const submit = async () => {
     if (loading) return;
-    if (!date || !time) { setError('Choisis une date et une heure.'); return; }
+    if (!date || !time) { setError(tr('Choisis une date et une heure.')); return; }
     const dt = new Date(`${date}T${time}`);
-    if (isNaN(dt.getTime())) { setError('Date ou heure invalide.'); return; }
+    if (isNaN(dt.getTime())) { setError(tr('Date ou heure invalide.')); return; }
     setLoading(true); setError('');
     const res = await onCreate(athlete.id, dt.toISOString(), location, note);
     setLoading(false);
@@ -3023,7 +3031,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
       <div className="w-full rounded-t-2xl" style={{ backgroundColor: C.bg, border: '1px solid ' + C.border }}
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>Fixer un essai</div>
+          <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Fixer un essai')}</div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
@@ -3034,7 +3042,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
             <div className="py-8 text-center">
               <CheckCircle2 size={40} style={{ color: C.green }} className="mx-auto mb-2" />
               <div className="text-sm font-bold" style={{ color: C.text }}>
-                Essai proposé à {athlete?.full_name || "l'athlète"} !
+                {tr('Essai proposé à {0} !', athlete?.full_name || tr("l'athlète"))}
               </div>
             </div>
           ) : (
@@ -3042,7 +3050,7 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
               <div className="flex items-center gap-3">
                 <Avatar profile={athlete} size={44} />
                 <div className="min-w-0">
-                  <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</div>
+                  <div className="text-sm font-bold truncate" style={{ color: C.text }}>{athlete?.full_name || tr('Athlète')}</div>
                   <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                     {posteLisible(athlete)}
                   </div>
@@ -3050,26 +3058,26 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
               </div>
               <div className="flex gap-2">
                 <div className="flex-1">
-                  <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>Date</label>
+                  <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>{tr('Date')}</label>
                   <input type="date" value={date} min={todayStr} onChange={(e) => setDate(e.target.value)}
                     className="w-full rounded-xl px-3 py-2.5 text-sm" style={inputStyle} />
                 </div>
                 <div className="flex-1">
-                  <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>Heure</label>
+                  <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>{tr('Heure')}</label>
                   <input type="time" value={time} onChange={(e) => setTime(e.target.value)}
                     className="w-full rounded-xl px-3 py-2.5 text-sm" style={inputStyle} />
                 </div>
               </div>
               <div>
-                <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>Lieu</label>
+                <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>{tr('Lieu')}</label>
                 <input type="text" value={location} onChange={(e) => setLocation(e.target.value)}
-                  placeholder="Ex : Stade Léo-Lagrange, terrain n°2…"
+                  placeholder={tr('Ex : Stade Léo-Lagrange, terrain n°2…')}
                   className="w-full rounded-xl px-3 py-2.5 text-sm" style={inputStyle} />
               </div>
               <div>
-                <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>Note (facultatif)</label>
+                <label className="text-[11px] font-semibold block mb-1" style={{ color: C.textDim }}>{tr('Note (facultatif)')}</label>
                 <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={2}
-                  placeholder="Crampons, arriver 15 min avant…"
+                  placeholder={tr('Crampons, arriver 15 min avant…')}
                   className="w-full rounded-xl px-3 py-2.5 text-sm resize-none" style={inputStyle} />
               </div>
               {error && (
@@ -3079,10 +3087,10 @@ function AppointmentModal({ athlete, onClose, onCreate }) {
               <button onClick={submit} disabled={loading}
                 className="w-full py-3 rounded-xl text-sm font-extrabold flex items-center justify-center gap-2"
                 style={{ backgroundColor: C.text, color: C.bg, opacity: loading ? 0.6 : 1 }}>
-                {loading ? <Loader2 size={16} className="animate-spin" /> : null} Envoyer l'invitation
+                {loading ? <Loader2 size={16} className="animate-spin" /> : null}{' '}{tr("Envoyer l'invitation")}
               </button>
               <p className="text-[11px] text-center" style={{ color: C.textDim }}>
-                L'athlète recevra l'invitation et pourra la confirmer ou la décliner. Le rendez-vous s'ajoutera à ton emploi du temps.
+                {tr("L'athlète recevra l'invitation et pourra la confirmer ou la décliner. Le rendez-vous s'ajoutera à ton emploi du temps.")}
               </p>
             </>
           )}
@@ -3097,21 +3105,21 @@ function AppointmentCard({ item, isRecruiterViewer, onDecide, onSelectProfile, o
   const p = item.otherProfile;
   const status = item.status || 'proposed';
   const dt = new Date(item.starts_at);
-  const quand = dt.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
-  const heure = dt.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+  const quand = dt.toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long' });
+  const heure = dt.toLocaleTimeString(LOCALE, { hour: '2-digit', minute: '2-digit' });
   const isPast = dt.getTime() < Date.now();
   const [label, couleur] = {
-    accepted: ['Confirmé', C.green], declined: ['Décliné', C.textDim], cancelled: ['Annulé', C.textDim],
-  }[status] || ['En attente', C.gold];
+    accepted: [tr('Confirmé'), C.green], declined: [tr('Décliné'), C.textDim], cancelled: [tr('Annulé'), C.textDim],
+  }[status] || [tr('En attente'), C.gold];
   return (
     <div className="rounded-2xl p-4 fade-in" style={{ backgroundColor: C.surface }}>
       <div className="flex items-center gap-3">
-        <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label="Voir le profil">
+        <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label={tr('Voir le profil')}>
           <Avatar profile={p} size={46} />
         </button>
-        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-left" aria-label="Ouvrir la conversation">
-          <span className="block text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
-          <span className="block text-[13px]" style={{ color: C.textDim }}>Essai{isPast ? ' passé' : ''}</span>
+        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-start" aria-label={tr('Ouvrir la conversation')}>
+          <span className="block text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || tr('Utilisateur')}</span>
+          <span className="block text-[13px]" style={{ color: C.textDim }}>{isPast ? tr('Essai passé') : tr('Essai')}</span>
         </button>
         <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: couleur }}>{label}</span>
       </div>
@@ -3120,11 +3128,11 @@ function AppointmentCard({ item, isRecruiterViewer, onDecide, onSelectProfile, o
         <p className="mt-1 text-[15px] leading-snug" style={{ color: C.textDim }}>{[item.location, item.note].filter(Boolean).join(' · ')}</p>
       )}
       {!isRecruiterViewer && status === 'proposed' && onDecide && (
-        <BoutonsReponse oui="J'y serai" non="Décliner" onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'declined')} />
+        <BoutonsReponse oui={tr("J'y serai")} non={tr('Décliner')} onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'declined')} />
       )}
       {isRecruiterViewer && (status === 'proposed' || status === 'accepted') && !isPast && onDecide && (
         <button onClick={() => onDecide(item.id, 'cancelled')} className="h-11 mt-2 text-sm font-semibold" style={{ color: C.textDim }}>
-          Annuler l'essai
+          {tr("Annuler l'essai")}
         </button>
       )}
     </div>
@@ -3133,8 +3141,8 @@ function AppointmentCard({ item, isRecruiterViewer, onDecide, onSelectProfile, o
 
 function DecisionBadge({ status }) {
   const [label, couleur] = {
-    accepted: ['Acceptée', C.green], refused: ['Refusée', C.textDim], later: ['Plus tard', C.textDim],
-  }[status] || ['En attente', C.gold];
+    accepted: [tr('Acceptée'), C.green], refused: [tr('Refusée'), C.textDim], later: [tr('Plus tard'), C.textDim],
+  }[status] || [tr('En attente'), C.gold];
   return <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: couleur }}>{label}</span>;
 }
 
@@ -3155,26 +3163,26 @@ function CarteDossier({ item, isRecruiterViewer, onOuvrir }) {
   const nVid = item.video_ids?.length || 0;
   const aLire = isRecruiterViewer && item.status === 'sent';
   const qui = isRecruiterViewer
-    ? [posteLisible(p || item), p?.age && !p.hide_age && `${p.age} ans`, !p?.hide_location && p?.city].filter(Boolean).join(' · ')
-    : p?.organization || 'Recruteur';
+    ? [posteLisible(p || item), p?.age && !p.hide_age && tr('{0} ans', p.age), !p?.hide_location && p?.city].filter(Boolean).join(' · ')
+    : p?.organization || tr('Recruteur');
   return (
-    <button onClick={() => onOuvrir(item.id)} className="w-full rounded-2xl p-4 text-left fade-in" style={{ backgroundColor: C.surface }}>
+    <button onClick={() => onOuvrir(item.id)} className="w-full rounded-2xl p-4 text-start fade-in" style={{ backgroundColor: C.surface }}>
       <span className="flex items-center gap-3">
         <Avatar profile={p} size={46} />
         <span className="flex-1 min-w-0">
           <span className="flex items-center gap-1.5">
-            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
+            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || tr('Utilisateur')}</span>
             {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
           </span>
           <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
         </span>
         {aLire ? <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(item.created_at)}</span>
-          : <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: etat.fort ? C.green : C.textDim }}>{isRecruiterViewer && etat.fort ? 'À voir' : etat.texte}</span>}
+          : <span className="text-[13px] font-semibold flex-shrink-0" style={{ color: etat.fort ? C.green : C.textDim }}>{isRecruiterViewer && etat.fort ? tr('À voir') : etat.texte}</span>}
       </span>
       {aLire && item.message && <span className="block mt-3.5 text-[15px] leading-snug line-clamp-2" style={{ color: C.text }}>{item.message}</span>}
       {aLire && (
         <span className="mt-4 h-12 rounded-full flex items-center justify-center text-[15px] font-bold" style={{ backgroundColor: C.text, color: C.bg }}>
-          {item.viewed_at ? 'Répondre' : 'Ouvrir le dossier'}{nVid > 0 && `, ${nVid} vidéo${nVid > 1 ? 's' : ''}`}
+          {item.viewed_at ? tr('Répondre') : tr('Ouvrir le dossier')}{nVid > 0 && `, ${nVideos(nVid)}`}
         </span>
       )}
     </button>
@@ -3186,26 +3194,26 @@ function RequestCard({ item, isRecruiterViewer, onDecide, onSelectProfile, onOpe
   const status = item.status || 'sent';
   const nVid = Array.isArray(item.video_ids) ? item.video_ids.length : 0;
   const canDecide = !isRecruiterViewer && status === 'sent' && !!onDecide;
-  const qui = p?.is_recruiter ? (p.organization || 'Recruteur')
+  const qui = p?.is_recruiter ? (p.organization || tr('Recruteur'))
     : [posteLisible(p || item), !p?.hide_location && p?.city].filter(Boolean).join(' · ');
   return (
     <div className="rounded-2xl p-4 fade-in" style={{ backgroundColor: C.surface }}>
       <div className="flex items-center gap-3">
-        <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label="Voir le profil">
+        <button onClick={() => p && onSelectProfile?.(p)} className="flex-shrink-0" aria-label={tr('Voir le profil')}>
           <Avatar profile={p} size={46} />
         </button>
-        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-left" aria-label="Ouvrir la conversation">
+        <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-start" aria-label={tr('Ouvrir la conversation')}>
           <span className="flex items-center gap-1.5">
-            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || 'Utilisateur'}</span>
+            <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || tr('Utilisateur')}</span>
             {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
           </span>
           <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
         </button>
         {canDecide ? <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(item.created_at)}</span> : <DecisionBadge status={status} />}
       </div>
-      {item.message && <p className="mt-3.5 text-[15px] leading-snug whitespace-pre-wrap" style={{ color: C.text }}>{item.message}</p>}
-      {nVid > 0 && <p className="mt-2 text-[13px]" style={{ color: C.textDim }}>{nVid} vidéo{nVid > 1 ? 's' : ''} jointe{nVid > 1 ? 's' : ''}</p>}
-      {canDecide && <BoutonsReponse oui="Accepter" non="Refuser" onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'refused')} />}
+      {item.message && <p dir="auto" className="mt-3.5 text-[15px] leading-snug whitespace-pre-wrap" style={{ color: C.text }}>{item.message}</p>}
+      {nVid > 0 && <p className="mt-2 text-[13px]" style={{ color: C.textDim }}>{nVid > 1 ? tr('{0} vidéos jointes', nVid) : tr('{0} vidéo jointe', nVid)}</p>}
+      {canDecide && <BoutonsReponse oui={tr('Accepter')} non={tr('Refuser')} onOui={() => onDecide(item.id, 'accepted')} onNon={() => onDecide(item.id, 'refused')} />}
     </div>
   );
 }
@@ -3256,8 +3264,8 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
   return (
     <div className="pb-36 px-5 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
       <div className="flex items-center justify-between">
-        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>Messages</h1>
-        <button onClick={onNewConversation} aria-label="Nouvelle conversation"
+        <h1 className="text-[32px] font-extrabold leading-none" style={{ color: C.text }}>{tr('Messages')}</h1>
+        <button onClick={onNewConversation} aria-label={tr('Nouvelle conversation')}
           className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface, color: C.text }}>
           <Edit3 size={18} strokeWidth={2.1} />
         </button>
@@ -3267,12 +3275,12 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
         <div className="flex flex-col items-center text-center pt-24">
           <Halo size={84} vivant className="mb-7" />
           <p className="etendu text-lg font-bold" style={{ color: C.text }}>
-            {isRecruiter ? 'Contacte un athlète' : 'Personne ne t\'a encore écrit'}
+            {isRecruiter ? tr('Contacte un athlète') : tr("Personne ne t'a encore écrit")}
           </p>
           <p className="text-sm mt-1.5 max-w-[30ch]" style={{ color: C.textDim }}>
-            {isRecruiter ? 'Ouvre un profil et touche « Contacter ». Vos échanges arriveront ici.'
-              : isAthlete ? 'Une vidéo de plus, c\'est une chance de plus. Tu peux aussi faire le premier pas.'
-                : 'Ouvre un profil et écris-lui.'}
+            {isRecruiter ? tr('Ouvre un profil et touche « Contacter ». Vos échanges arriveront ici.')
+              : isAthlete ? tr("Une vidéo de plus, c'est une chance de plus. Tu peux aussi faire le premier pas.")
+                : tr('Ouvre un profil et écris-lui.')}
           </p>
         </div>
       )}
@@ -3281,32 +3289,32 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
         <button onClick={onOpenAutour}
           className={`w-full h-14 rounded-full text-[15px] font-bold flex items-center justify-center gap-2 ${vide ? 'mt-7' : 'mt-6'}`}
           style={{ backgroundColor: vide ? C.text : C.surface, color: vide ? C.bg : C.text }}>
-          <PinIcon size={17} strokeWidth={2.2} /> Recruteurs autour de toi
+          <PinIcon size={17} strokeWidth={2.2} />{' '}{tr('Recruteurs autour de toi')}
         </button>
       )}
 
       {enAttente.length > 0 && (<>
-        {titreSection('En attente de réponse')}
+        {titreSection(tr('En attente de réponse'))}
         <div className="flex flex-col gap-2">{enAttente.map(carteDemande)}</div>
       </>)}
 
       {conversations.length > 0 && (<>
-        {demandes.length > 0 ? titreSection('Conversations') : <div className="h-4" />}
+        {demandes.length > 0 ? titreSection(tr('Conversations')) : <div className="h-4" />}
         <ul>
           {conversations.map(c => {
             const lastFromMe = c.lastMessage.sender_id === currentUserId;
-            const preview = (lastFromMe ? 'Toi : ' : '') + (c.lastMessage.content || '');
+            const preview = (lastFromMe ? tr('Toi :') + ' ' : '') + trServeur(c.lastMessage.content || '');
             const reqStatus = requestStatusFor(c.otherId);
             const nonLu = c.unreadCount > 0;
             return (
               <li key={c.otherId} className="flex items-center gap-3.5 fade-in">
                 <button onClick={() => onSelectProfile?.(c.otherProfile)} className="flex-shrink-0"
-                  aria-label={`Voir le profil de ${c.otherProfile.full_name || 'cette personne'}`}>
+                  aria-label={tr('Voir le profil de {0}', c.otherProfile.full_name || tr('cette personne'))}>
                   <Avatar profile={c.otherProfile} size={54} />
                 </button>
-                <button onClick={() => onOpenChat(c)} className="flex-1 min-w-0 text-left py-3.5">
+                <button onClick={() => onOpenChat(c)} className="flex-1 min-w-0 text-start py-3.5">
                   <span className="flex items-baseline justify-between gap-2">
-                    <span className="text-base font-semibold truncate" style={{ color: C.text }}>{c.otherProfile.full_name || 'Utilisateur'}</span>
+                    <span className="text-base font-semibold truncate" style={{ color: C.text }}>{c.otherProfile.full_name || tr('Utilisateur')}</span>
                     <span className="text-xs flex-shrink-0" style={{ color: C.textDim }}>{timeAgo(c.lastMessage.created_at)}</span>
                   </span>
                   <span className="flex items-center justify-between gap-2 mt-0.5">
@@ -3327,7 +3335,7 @@ function MessagesView({ conversations, currentUserId, onOpenChat, onNewConversat
         <div className="mt-6">
           <button onClick={() => setVoirTraitees(v => !v)} aria-expanded={voirTraitees}
             className="h-11 flex items-center gap-1.5 text-sm font-semibold" style={{ color: C.textDim }}>
-            Demandes terminées ({traitees.length})
+            {tr('Demandes terminées ({0})', traitees.length)}
             <ChevronDown size={16} style={{ transform: voirTraitees ? 'rotate(180deg)' : 'none' }} />
           </button>
           {voirTraitees && <div className="flex flex-col gap-2 mt-1">{traitees.map(carteDemande)}</div>}
@@ -3504,10 +3512,10 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
   };
 
   const subtitle = otherProfile.is_recruiter
-    ? (otherProfile.organization || 'Recruteur')
+    ? (otherProfile.organization || tr('Recruteur'))
     : (() => {
         const sp = SPORTS.find(s => s.id === otherProfile.sport);
-        return posteLisible(otherProfile) || sp?.label || 'Athlète';
+        return posteLisible(otherProfile) || sp?.label || tr('Athlète');
       })();
 
   // Éléments EN ATTENTE avec cet interlocuteur → actions directes dans le chat.
@@ -3519,9 +3527,9 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
     ? appointments.filter(a => a.recruiter_id === otherProfile.id && (a.status || 'proposed') === 'proposed') : [];
   const apptLabel = (a) => {
     const d = new Date(a.starts_at);
-    return d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'long' }) + ' à '
-      + d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
-      + (a.location ? ' · ' + a.location : '');
+    const jour = d.toLocaleDateString(LOCALE, { day: '2-digit', month: 'long' });
+    const heure = d.toLocaleTimeString(LOCALE, { hour: '2-digit', minute: '2-digit' });
+    return tr('{0} à {1}', jour, heure) + (a.location ? ' · ' + a.location : '');
   };
 
   return (
@@ -3533,11 +3541,11 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
           <ArrowLeft size={17} strokeWidth={2.2} />
         </button>
         <button onClick={() => onSelectProfile?.(otherProfile)}
-          className="flex items-center gap-3 flex-1 min-w-0 text-left">
+          className="flex items-center gap-3 flex-1 min-w-0 text-start">
           <Avatar profile={otherProfile} size={40} />
           <div className="flex-1 min-w-0">
             <div className="text-sm font-bold truncate flex items-center gap-1.5" style={{ color: C.text }}>
-              {otherProfile.full_name || 'Utilisateur'}
+              {otherProfile.full_name || tr('Utilisateur')}
               {otherProfile.is_recruiter && (
                 <span className="px-1.5 py-0.5 rounded-full text-[11px] font-semibold"
                   style={{ backgroundColor: C.surface2, color: C.textDim }}>{fonction(otherProfile)}</span>
@@ -3549,7 +3557,7 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
         {/* Recruteur ↔ athlète : proposer un essai (Phase 3) */}
         {viewerIsRecruiter && onProposeTrial && refus === ''
           && (otherProfile.role ? otherProfile.role === 'athlete' : !otherProfile.is_recruiter) && (
-          <button onClick={() => onProposeTrial(otherProfile)} aria-label="Proposer un essai"
+          <button onClick={() => onProposeTrial(otherProfile)} aria-label={tr('Proposer un essai')}
             className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
             style={{ backgroundColor: C.surface, color: C.text }}>
             <Calendar size={16} strokeWidth={2.2} />
@@ -3561,20 +3569,20 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       {(pendingApp || pendingProp || pendingAppts.length > 0) && (
         <div className="px-4 pt-3 flex flex-col gap-2">
           {pendingApp && (
-            <button onClick={() => onOuvrirDossier?.(pendingApp.id)} className="w-full min-h-14 rounded-2xl px-4 flex items-center justify-between text-left" style={{ backgroundColor: C.surface }}>
-              <span className="text-[15px] font-semibold" style={{ color: C.text }}>Son dossier attend ta réponse</span>
+            <button onClick={() => onOuvrirDossier?.(pendingApp.id)} className="w-full min-h-14 rounded-2xl px-4 flex items-center justify-between text-start" style={{ backgroundColor: C.surface }}>
+              <span className="text-[15px] font-semibold" style={{ color: C.text }}>{tr('Son dossier attend ta réponse')}</span>
               <ChevronRight size={18} style={{ color: C.textDim }} />
             </button>
           )}
           {pendingProp && (
-            <ActionBanner title="Proposition reçue" subtitle={pendingProp.message}
-              acceptLabel="Accepter" refuseLabel="Refuser"
+            <ActionBanner title={tr('Proposition reçue')} subtitle={pendingProp.message}
+              acceptLabel={tr('Accepter')} refuseLabel={tr('Refuser')}
               onAccept={() => onDecideProposal?.(pendingProp.id, 'accepted')}
               onRefuse={() => onDecideProposal?.(pendingProp.id, 'refused')} />
           )}
           {pendingAppts.map(appt => (
-            <ActionBanner key={appt.id} title="Essai proposé" subtitle={apptLabel(appt)}
-              acceptLabel="Confirmer" refuseLabel="Décliner"
+            <ActionBanner key={appt.id} title={tr('Essai proposé')} subtitle={apptLabel(appt)}
+              acceptLabel={tr('Confirmer')} refuseLabel={tr('Décliner')}
               onAccept={() => onDecideAppointment?.(appt.id, 'accepted')}
               onRefuse={() => onDecideAppointment?.(appt.id, 'declined')} />
           ))}
@@ -3589,28 +3597,28 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
         ) : messages.length === 0 ? (
           <div className="text-center mt-12">
             <MessageCircle size={32} style={{ color: C.textMute }} className="mx-auto mb-2" />
-            <p className="text-xs" style={{ color: C.textDim }}>Démarrez la conversation.</p>
+            <p className="text-xs" style={{ color: C.textDim }}>{tr('Démarrez la conversation.')}</p>
           </div>
         ) : messages.map((m) => {
           const me = m.sender_id === currentUserId;
-          const time = new Date(m.created_at).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+          const time = new Date(m.created_at).toLocaleTimeString(LOCALE, { hour: '2-digit', minute: '2-digit' });
           const selected = selectedMsgId === m.id;
           const deleting = deletingMsgId === m.id;
           return (
             <div key={m.id} className={`flex ${me ? 'justify-end' : 'justify-start'}`}>
               <div className="max-w-[80%] flex flex-col" style={{ alignItems: me ? 'flex-end' : 'flex-start' }}>
                 <button onClick={() => setSelectedMsgId(prev => prev === m.id ? null : m.id)}
-                  className="px-4 py-2.5 rounded-2xl text-[15px] leading-snug whitespace-pre-wrap break-words text-left"
+                  className="px-4 py-2.5 rounded-2xl text-[15px] leading-snug whitespace-pre-wrap break-words text-start"
                   style={{
                     backgroundColor: me ? C.text : C.surface,
                     color: me ? C.bg : C.text,
-                    borderBottomRightRadius: me ? 6 : undefined,
-                    borderBottomLeftRadius: !me ? 6 : undefined,
+                    borderEndEndRadius: me ? 6 : undefined,
+                    borderEndStartRadius: !me ? 6 : undefined,
                     border: me ? 'none' : `1px solid ${C.border}`,
                     opacity: deleting ? 0.5 : 1,
                     cursor: 'pointer',
                   }}>
-                  {m.content}
+                  <span dir="auto" className="block">{trServeur(m.content)}</span>
                 </button>
                 <span className="text-[11px] mt-0.5 px-1"
                   style={{ color: C.textMute }}>
@@ -3626,20 +3634,20 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                         className="px-3 py-1.5 text-[11px] font-semibold flex items-center gap-1.5"
                         style={{ color: C.red }}>
                         {deleting ? <Loader2 size={11} className="animate-spin" /> : <Trash2 size={11} />}
-                        {deleting ? 'Suppression…' : 'Supprimer'}
+                        {deleting ? tr('Suppression…') : tr('Supprimer')}
                       </button>
                     ) : (
                       <button onClick={() => { setSelectedMsgId(null); onReport?.('message', m.id, m.content); }}
                         className="px-3 py-1.5 text-[11px] font-semibold flex items-center gap-1.5"
                         style={{ color: C.red }}>
                         <Flag size={11} />
-                        Signaler
+                        {tr('Signaler')}
                       </button>
                     )}
                     <button onClick={() => setSelectedMsgId(null)}
                       className="px-3 py-1.5 text-[11px] font-semibold"
-                      style={{ color: C.textDim, borderLeft: `1px solid ${C.border}` }}>
-                      Annuler
+                      style={{ color: C.textDim, borderInlineStart: `1px solid ${C.border}` }}>
+                      {tr('Annuler')}
                     </button>
                   </div>
                 )}
@@ -3658,14 +3666,13 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
               <Trophy size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
               <div className="flex-1 min-w-0">
                 <div className="text-xs font-extrabold mb-1" style={{ color: C.text }}>
-                  Demande de confirmation de signature
+                  {tr('Demande de confirmation de signature')}
                 </div>
                 <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-                  Ce recruteur déclare t'avoir signé. <strong style={{ color: C.text }}>Confirme</strong> ou{' '}
-                  <strong style={{ color: C.text }}>refuse</strong> pour éviter les fausses déclarations.
+                  {tr("Ce recruteur déclare t'avoir signé. {0} ou {1} pour éviter les fausses déclarations.", <strong style={{ color: C.text }}>{tr('Confirme')}</strong>, <strong style={{ color: C.text }}>{tr('refuse')}</strong>)}
                 </p>
                 {pendingSign?.recruiter_message && (
-                  <div className="mt-2 px-2 py-1.5 rounded text-[11px] italic"
+                  <div className="mt-2 px-2 py-1.5 rounded text-[11px] italic" dir="auto"
                     style={{ backgroundColor: C.surface, color: C.text }}>
                     « {pendingSign.recruiter_message} »
                   </div>
@@ -3678,15 +3685,15 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                 <textarea value={signReply} onChange={(e) => setSignReply(e.target.value)}
                   rows={2} maxLength={500}
                   placeholder={signResponseOpen === 'confirm'
-                    ? 'Ajoute un message (facultatif)…'
-                    : 'Précise la raison du refus (facultatif)…'}
+                    ? tr('Ajoute un message (facultatif)…')
+                    : tr('Précise la raison du refus (facultatif)…')}
                   className="w-full px-2.5 py-2 rounded-lg text-[12px] outline-none resize-none"
                   style={{ backgroundColor: C.surface, color: C.text }} />
                 <div className="flex gap-2 mt-2">
                   <button onClick={() => { setSignResponseOpen(null); setSignReply(''); }}
                     className="flex-1 py-2 rounded-lg text-xs font-semibold"
                     style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-                    Annuler
+                    {tr('Annuler')}
                   </button>
                   <button onClick={() => handleRespond(signResponseOpen === 'confirm')}
                     disabled={signSubmitting}
@@ -3696,8 +3703,8 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                       color: C.text,
                     }}>
                     {signSubmitting ? <Loader2 size={12} className="animate-spin" />
-                      : signResponseOpen === 'confirm' ? <><CheckCircle2 size={12} /> Confirmer</>
-                      : <><X size={12} /> Refuser</>}
+                      : signResponseOpen === 'confirm' ? <><CheckCircle2 size={12} />{' '}{tr('Confirmer')}</>
+                      : <><X size={12} />{' '}{tr('Refuser')}</>}
                   </button>
                 </div>
               </div>
@@ -3706,12 +3713,12 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
                 <button onClick={() => setSignResponseOpen('refuse')}
                   className="flex-1 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1"
                   style={{ backgroundColor: 'transparent', color: C.red, border: `1px solid ${C.red}` }}>
-                  <X size={12} /> Refuser
+                  <X size={12} />{' '}{tr('Refuser')}
                 </button>
                 <button onClick={() => setSignResponseOpen('confirm')}
                   className="flex-1 py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1"
                   style={{ backgroundColor: C.green, color: C.text }}>
-                  <CheckCircle2 size={12} /> Confirmer
+                  <CheckCircle2 size={12} />{' '}{tr('Confirmer')}
                 </button>
               </div>
             )}
@@ -3725,10 +3732,10 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
       <div className="px-3 py-3 flex gap-2 items-center" style={{ borderTop: `1px solid ${C.border}` }}>
         <input type="text" value={draft} onChange={(e) => setDraft(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter') send(); }}
-          placeholder="Écrire un message…" disabled={sending}
+          placeholder={tr('Écrire un message…')} disabled={sending}
           className="flex-1 px-3.5 py-2.5 rounded-xl text-sm outline-none"
           style={{ backgroundColor: C.surface, color: C.text }} />
-        <MicButton size={44} title="Dictée vocale"
+        <MicButton size={44} title={tr('Dictée vocale')}
           onTranscript={(text) => setDraft(prev => prev ? `${prev} ${text}` : text)} />
         <button onClick={send} disabled={!draft.trim() || sending}
           className="w-11 h-11 rounded-full flex items-center justify-center"
@@ -3747,10 +3754,10 @@ function ChatView({ otherProfile: otherProfileProp, currentUserId, onBack, onSen
 
 // ─── SHORTLIST SUPABASE (recruteur) ─────────────────────────────
 const SHORTLIST_TABS = [
-  { id: 'en_attente', label: 'Repérés' },
-  { id: 'essai_en_cours', label: "À l'essai" },
-  { id: 'essai_termine', label: 'Essai terminé' },
-  { id: 'signe', label: 'Signés' },
+  { id: 'en_attente', label: tr('Repérés') },
+  { id: 'essai_en_cours', label: tr("À l'essai") },
+  { id: 'essai_termine', label: tr('Essai terminé') },
+  { id: 'signe', label: tr('Signés') },
 ];
 
 // ─── SIGN REQUEST MODAL (recruteur déclare une signature) ────────
@@ -3775,7 +3782,7 @@ function SignRequestModal({ athlete, onClose, onConfirm }) {
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
             <Trophy size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Déclarer la signature</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Déclarer la signature')}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -3788,21 +3795,19 @@ function SignRequestModal({ athlete, onClose, onConfirm }) {
             style={{ backgroundColor: 'rgba(255,219,122,0.08)', border: `1px solid ${C.borderGold}` }}>
             <AlertTriangle size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-              <strong style={{ color: C.text }}>{athlete?.full_name || 'Ce joueur'}</strong> recevra une demande de
-              confirmation. Le statut <strong style={{ color: C.textDim }}>« Signé »</strong> ne sera officiel
-              qu'après sa validation.
+              {tr("{0} recevra une demande de confirmation. Le statut {1} ne sera officiel qu'après sa validation.", <strong style={{ color: C.text }}>{athlete?.full_name || tr('Ce joueur')}</strong>, <strong style={{ color: C.textDim }}>{tr('« Signé »')}</strong>)}
             </p>
           </div>
 
           <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-            Message (conditions, club, durée…) — facultatif
+            {tr('Message (conditions, club, durée…) — facultatif')}
           </label>
           <textarea value={message} onChange={(e) => setMessage(e.target.value)}
             rows={4} maxLength={1000}
-            placeholder="Ex : Contrat 2 ans avec ton club, à compter de juillet 2026…"
+            placeholder={tr('Ex : Contrat 2 ans avec ton club, à compter de juillet 2026…')}
             className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
             style={{ backgroundColor: C.surface, color: C.text }} />
-          <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
+          <div className="text-[11px] mt-1 text-end" style={{ color: C.textMute }}>
             {message.length}/1000
           </div>
 
@@ -3822,7 +3827,7 @@ function SignRequestModal({ athlete, onClose, onConfirm }) {
               color: C.text,
             }}>
             {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
-            {submitting ? 'Envoi…' : 'Envoyer la demande'}
+            {submitting ? tr('Envoi…') : tr('Envoyer la demande')}
           </button>
         </div>
       </div>
@@ -3881,7 +3886,7 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
   }, [activeTab, athleteIds, profiles, dbShortlist]);
 
   const entete = (
-    <h1 className="px-5 text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>Ma sélection</h1>
+    <h1 className="px-5 text-[32px] font-extrabold leading-none mb-5" style={{ color: C.text }}>{tr('Ma sélection')}</h1>
   );
   if (athleteIds.length === 0) {
     return (
@@ -3889,9 +3894,9 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
         {entete}
         <div className="flex flex-col items-center text-center pt-20 px-5">
           <Halo size={84} vivant className="mb-7" />
-          <p className="etendu text-lg font-bold" style={{ color: C.text }}>Garde ceux qui te plaisent</p>
+          <p className="etendu text-lg font-bold" style={{ color: C.text }}>{tr('Garde ceux qui te plaisent')}</p>
           <p className="text-sm mt-1.5 max-w-[30ch]" style={{ color: C.textDim }}>
-            Touche le signet sur une vidéo ou un profil : tu les retrouveras ici, de l'essai à la signature.
+            {tr("Touche le signet sur une vidéo ou un profil : tu les retrouveras ici, de l'essai à la signature.")}
           </p>
         </div>
       </div>
@@ -3907,7 +3912,7 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
         {SHORTLIST_TABS.map(tab => (
           <button key={tab.id} onClick={() => setActiveTab(tab.id)} aria-pressed={activeTab === tab.id}
             className="h-11 px-4 rounded-full text-sm font-semibold whitespace-nowrap flex-shrink-0" style={styleChoix(activeTab === tab.id)}>
-            {tab.label}{counts[tab.id] > 0 && <span className="ml-1.5" style={{ opacity: 0.6 }}>{counts[tab.id]}</span>}
+            {tab.label}{counts[tab.id] > 0 && <span className="ms-1.5" style={{ opacity: 0.6 }}>{counts[tab.id]}</span>}
           </button>
         ))}
       </div>
@@ -3919,7 +3924,7 @@ function ShortlistView({ dbShortlist, onUpdateStatus, onRemove, onSelectProfile,
             <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
           </div>
         ) : filteredAthletes.length === 0 ? (
-          <p className="py-8 text-sm" style={{ color: C.textDim }}>Personne à cette étape.</p>
+          <p className="py-8 text-sm" style={{ color: C.textDim }}>{tr('Personne à cette étape.')}</p>
         ) : (
           <div className="flex flex-col gap-2">
             {filteredAthletes.map(athlete => {
@@ -3993,7 +3998,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
             <Share2 size={16} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Partager cette note</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Partager cette note')}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -4006,12 +4011,11 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
             style={{ backgroundColor: C.surface }}>
             <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
             <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-              Les utilisateurs sélectionnés pourront <strong style={{ color: C.text }}>lire ET modifier</strong> cette note.
-              Idéal pour collaborer entre recruteurs sur un même joueur.
+              {tr('Les utilisateurs sélectionnés pourront {0} cette note. Idéal pour collaborer entre recruteurs sur un même joueur.', <strong style={{ color: C.text }}>{tr('lire ET modifier')}</strong>)}
             </p>
           </div>
           <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
-            placeholder="Rechercher un utilisateur…"
+            placeholder={tr('Rechercher un utilisateur…')}
             className="w-full px-3 py-2 rounded-lg text-sm outline-none"
             style={{ backgroundColor: C.surface, color: C.text }} />
         </div>
@@ -4022,14 +4026,14 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
               <Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} />
             </div>
           ) : filtered.length === 0 ? (
-            <p className="text-center text-sm py-8" style={{ color: C.textDim }}>Aucun utilisateur trouvé</p>
+            <p className="text-center text-sm py-8" style={{ color: C.textDim }}>{tr('Aucun utilisateur trouvé')}</p>
           ) : (
             <div className="flex flex-col gap-1.5">
               {filtered.map(u => {
                 const isSel = selected.has(u.id);
                 return (
                   <button key={u.id} onClick={() => toggle(u.id)}
-                    className="flex items-center gap-3 p-2.5 rounded-xl text-left"
+                    className="flex items-center gap-3 p-2.5 rounded-xl text-start"
                     style={{
                       backgroundColor: isSel ? C.surface2 : C.surface,
                       border: `1px solid ${isSel ? C.text : C.border}`,
@@ -4037,10 +4041,10 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
                     <Avatar profile={u} size={40} ringWidth={1.5} />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
-                        {u.full_name || 'Utilisateur'}
+                        {u.full_name || tr('Utilisateur')}
                       </div>
                       <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                        {u.is_recruiter ? `${u.organization || 'Recruteur'}` : 'Athlète'}
+                        {u.is_recruiter ? `${u.organization || tr('Recruteur')}` : tr('Athlète')}
                       </div>
                     </div>
                     <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
@@ -4062,7 +4066,7 @@ function NoteShareModal({ noteId, currentSharedWith, currentUserId, onClose, onU
             className="w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2"
             style={{ backgroundColor: saving ? 'rgba(255,255,255,0.35)' : C.text, color: C.bg }}>
             {saving ? <Loader2 size={16} className="animate-spin" /> : <Share2 size={14} />}
-            {saving ? 'Sauvegarde…' : `Partager avec ${selected.size} utilisateur${selected.size > 1 ? 's' : ''}`}
+            {saving ? tr('Sauvegarde…') : selected.size > 1 ? tr('Partager avec {0} utilisateurs', selected.size) : tr('Partager avec {0} utilisateur', selected.size)}
           </button>
         </div>
       </div>
@@ -4106,18 +4110,18 @@ function AthleteNotesEditor({ athlete, currentUserId, onClose, onLoad, onSave, o
   return (
     <div className="fixed inset-0 z-[95] flex flex-col px-5" style={{ backgroundColor: C.bg, paddingTop: 'max(20px, calc(env(safe-area-inset-top, 0px) + 12px))' }}>
       <div className="flex items-center justify-between gap-2">
-        <button onClick={onClose} aria-label="Retour" className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface }}>
+        <button onClick={onClose} aria-label={tr('Retour')} className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: C.surface }}>
           <ArrowLeft size={18} style={{ color: C.text }} />
         </button>
         {note?.id && note.recruiter_id === currentUserId && (
           <button onClick={() => setShareOpen(true)} className="h-11 px-4 rounded-full text-sm font-semibold" style={{ backgroundColor: C.surface, color: C.text }}>
-            {note.shared_with?.length > 0 ? `Partagée avec ${note.shared_with.length}` : 'Partager'}
+            {note.shared_with?.length > 0 ? tr('Partagée avec {0}', note.shared_with.length) : tr('Partager')}
           </button>
         )}
       </div>
-      <h1 className="text-[28px] font-extrabold leading-none mt-6" style={{ color: C.text }}>{athlete?.full_name || 'Athlète'}</h1>
+      <h1 className="text-[28px] font-extrabold leading-none mt-6" style={{ color: C.text }}>{athlete?.full_name || tr('Athlète')}</h1>
       <p className="text-sm mt-2 mb-4" style={{ color: C.textDim }}>
-        {note?.shared_with?.length > 0 ? 'Visible par toi et les personnes choisies.' : 'Tes notes. Toi seul peux les lire.'}
+        {note?.shared_with?.length > 0 ? tr('Visible par toi et les personnes choisies.') : tr('Tes notes. Toi seul peux les lire.')}
       </p>
 
       {shareOpen && note?.id && (
@@ -4137,14 +4141,14 @@ function AthleteNotesEditor({ athlete, currentUserId, onClose, onLoad, onSave, o
       {loading ? (
         <div className="flex-1 flex items-center justify-center"><Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} /></div>
       ) : (
-        <textarea value={body} onChange={(e) => { setBody(e.target.value); setModifie(true); }} aria-label="Mes notes"
-          placeholder="Ses points forts, ce qu'il doit travailler, ce que tu as vu sur le terrain"
+        <textarea value={body} onChange={(e) => { setBody(e.target.value); setModifie(true); }} aria-label={tr('Mes notes')}
+          placeholder={tr("Ses points forts, ce qu'il doit travailler, ce que tu as vu sur le terrain")}
           className="flex-1 w-full p-4 rounded-2xl text-base leading-relaxed outline-none resize-none" style={{ backgroundColor: C.surface, color: C.text }} />
       )}
       <div className="py-4">
         <button onClick={handleSave} disabled={saving || !modifie} className="w-full h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
           style={{ backgroundColor: modifie ? C.text : C.surface, color: modifie ? C.bg : C.textDim }}>
-          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? 'Enregistrement…' : modifie ? 'Enregistrer' : note ? 'Enregistré' : 'Écris ta première note'}
+          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? tr('Enregistrement…') : modifie ? tr('Enregistrer') : note ? tr('Enregistré') : tr('Écris ta première note')}
         </button>
       </div>
     </div>
@@ -4169,27 +4173,27 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
           <Avatar profile={athlete} size={48} />
         </button>
 
-        <button onClick={() => onSelectProfile?.(athlete)} className="flex-1 min-w-0 text-left">
+        <button onClick={() => onSelectProfile?.(athlete)} className="flex-1 min-w-0 text-start">
           <div className="flex items-center gap-1 flex-wrap">
             <div className="font-semibold text-sm truncate" style={{ color: C.text }}>
-              {athlete.full_name || 'Athlète'}
+              {athlete.full_name || tr('Athlète')}
             </div>
             {athlete.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
             {isPendingSign && (
               <span className="px-1.5 py-0.5 rounded text-[11px] font-bold font-mono inline-flex items-center gap-1"
                 style={{ backgroundColor: C.surface2, color: C.textDim }}>
-                <Hourglass size={8} strokeWidth={2.6} /> EN ATTENTE
+                <Hourglass size={8} strokeWidth={2.6} />{' '}{tr('EN ATTENTE')}
               </span>
             )}
           </div>
           <div className="text-xs truncate" style={{ color: C.textDim }}>
-            {athlete.position || sport?.label || 'Sport'}
+            {(athlete.position && trPoste(athlete.sport, athlete.position)) || sport?.label || tr('Sport')}
             {athlete.club && ` · ${athlete.club}`}
           </div>
         </button>
 
         {onOpenNotes && (
-          <button onClick={() => onOpenNotes(athlete)} aria-label="Notes"
+          <button onClick={() => onOpenNotes(athlete)} aria-label={tr('Notes')}
             className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0"
             style={{ backgroundColor: C.surface2, color: C.text }}>
             <NotebookPen size={14} strokeWidth={2.2} />
@@ -4210,7 +4214,7 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
             style={{ backgroundColor: C.bg, border: `1px solid ${C.border}` }}>
             <div className="text-[11px] font-semibold mb-1 px-1"
               style={{ color: C.textDim }}>
-              Changer le statut
+              {tr('Changer le statut')}
             </div>
             {otherStatuses.map(t => {
               // Statut "signe" : on passe par le workflow de confirmation
@@ -4223,12 +4227,12 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
                     if (isSign) onRequestSign?.(athlete);
                     else onUpdateStatus(athlete.id, t.id);
                   }}
-                  className="flex items-center gap-2 px-2 py-2 rounded text-left text-sm"
+                  className="flex items-center gap-2 px-2 py-2 rounded text-start text-sm"
                   style={{ color: C.text, backgroundColor: 'transparent', opacity: disabled ? 0.5 : 1 }}>
                   <span style={{ color: C.text }} className="font-semibold">{t.label}</span>
                   {isSign && (
                     <span className="ml-auto text-[11px] font-mono" style={{ color: C.textMute }}>
-                      {disabled ? 'demande déjà envoyée' : 'demande la confirmation'}
+                      {disabled ? tr('demande déjà envoyée') : tr('demande la confirmation')}
                     </span>
                   )}
                 </button>
@@ -4240,20 +4244,20 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
                 <button onClick={() => { onRemove(athlete.id); setMenuOpen(false); }}
                   className="flex-1 py-2 rounded text-xs font-bold"
                   style={{ backgroundColor: C.red, color: C.text }}>
-                  Confirmer suppression
+                  {tr('Confirmer suppression')}
                 </button>
                 <button onClick={() => setConfirmRemove(false)}
                   className="px-3 py-2 rounded text-xs"
                   style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-                  Annuler
+                  {tr('Annuler')}
                 </button>
               </div>
             ) : (
               <button onClick={() => setConfirmRemove(true)}
-                className="flex items-center gap-2 px-2 py-2 rounded text-left text-sm"
+                className="flex items-center gap-2 px-2 py-2 rounded text-start text-sm"
                 style={{ color: C.red }}>
                 <Trash2 size={14} />
-                <span className="font-semibold">Retirer de ma sélection</span>
+                <span className="font-semibold">{tr('Retirer de ma sélection')}</span>
               </button>
             )}
           </div>
@@ -4292,7 +4296,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
   };
 
   const handleSubmit = async () => {
-    if (!file) { setError('Choisis une photo'); return; }
+    if (!file) { setError(tr('Choisis une photo')); return; }
     setError(''); setSubmitting(true);
     const { error: err } = await onCreate(file, caption, taggedAthleteId || null);
     setSubmitting(false);
@@ -4308,7 +4312,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
             <Trophy size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Publier une photo</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Publier une photo')}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -4323,17 +4327,17 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
             style={{ aspectRatio: '4/3', backgroundColor: C.surface, border: `1px dashed ${C.border}` }}>
             {previewUrl ? (
               <>
-                <img loading="lazy" decoding="async" src={previewUrl} alt="Aperçu" className="w-full h-full object-cover" />
-                <div className="absolute top-2 right-2 px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1"
+                <img loading="lazy" decoding="async" src={previewUrl} alt={tr('Aperçu')} className="w-full h-full object-cover" />
+                <div className="absolute top-2 end-2 px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1"
                   style={{ backgroundColor: 'rgba(7,8,12,0.85)', color: C.textDim, backdropFilter: 'blur(10px)' }}>
-                  <Camera size={11} /> Changer
+                  <Camera size={11} />{' '}{tr('Changer')}
                 </div>
               </>
             ) : (
               <div className="w-full h-full flex flex-col items-center justify-center gap-2">
                 <Camera size={28} style={{ color: C.textDim }} />
-                <span className="text-sm font-semibold" style={{ color: C.text }}>Ajouter une photo</span>
-                <span className="text-[11px]" style={{ color: C.textDim }}>JPG, PNG, WebP — max 10 Mo</span>
+                <span className="text-sm font-semibold" style={{ color: C.text }}>{tr('Ajouter une photo')}</span>
+                <span className="text-[11px]" style={{ color: C.textDim }}>{tr('JPG, PNG, WebP — max 10 Mo')}</span>
               </div>
             )}
             <input ref={fileInputRef} type="file" accept="image/*" hidden onChange={handlePick} />
@@ -4342,20 +4346,20 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
           {/* Tag athlète signé */}
           <div>
             <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              <Tag size={11} strokeWidth={2.4} className="inline align-[-1px] mr-1" />Tag un joueur signé (facultatif)
+              <Tag size={11} strokeWidth={2.4} className="inline align-[-1px] me-1" />{tr('Tag un joueur signé (facultatif)')}
             </label>
             {athletes.length === 0 ? (
               <p className="text-[11px]" style={{ color: C.textMute }}>
-                Aucun joueur signé pour le moment. Tu pourras tagger après une signature confirmée.
+                {tr('Aucun joueur signé pour le moment. Tu pourras tagger après une signature confirmée.')}
               </p>
             ) : (
               <select value={taggedAthleteId} onChange={(e) => setTaggedAthleteId(e.target.value)}
                 className="w-full px-3 py-2.5 rounded-xl text-sm outline-none"
                 style={{ backgroundColor: C.surface, color: C.text }}>
-                <option value="">— Aucun tag —</option>
+                <option value="">{tr('— Aucun tag —')}</option>
                 {athletes.map(a => (
                   <option key={a.id} value={a.id}>
-                    {a.full_name || 'Athlète'}
+                    {a.full_name || tr('Athlète')}
                   </option>
                 ))}
               </select>
@@ -4365,14 +4369,14 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
           {/* Caption */}
           <div>
             <label className="text-xs font-semibold mb-2 block" style={{ color: C.textDim }}>
-              Légende (facultatif)
+              {tr('Légende (facultatif)')}
             </label>
             <textarea value={caption} onChange={(e) => setCaption(e.target.value)}
               rows={3} maxLength={500}
-              placeholder="Ex : Signature officielle avec [Nom], saison 2026/27 !"
+              placeholder={tr('Ex : Signature officielle avec [Nom], saison 2026/27 !')}
               className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
               style={{ backgroundColor: C.surface, color: C.text }} />
-            <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>{caption.length}/500</div>
+            <div className="text-[11px] mt-1 text-end" style={{ color: C.textMute }}>{caption.length}/500</div>
           </div>
 
           {error && (
@@ -4391,7 +4395,7 @@ function SignedPostModal({ currentUserId, onClose, onCreate, onLoadSignedAthlete
               color: C.bg,
             }}>
             {submitting ? <Loader2 size={16} className="animate-spin" /> : <Send size={14} />}
-            {submitting ? 'Publication…' : 'Publier'}
+            {submitting ? tr('Publication…') : tr('Publier')}
           </button>
         </div>
       </div>
@@ -4433,14 +4437,14 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
     <div>
       <div className="flex items-center justify-between mb-3">
         <h3 className="text-sm font-bold" style={{ color: C.text }}>
-          Signatures
-          {posts.length > 0 && <span className="font-normal ml-1.5" style={{ color: C.textDim }}>{posts.length}</span>}
+          {tr('Signatures')}
+          {posts.length > 0 && <span className="font-normal ms-1.5" style={{ color: C.textDim }}>{posts.length}</span>}
         </h3>
         {isOwn && onAdd && (
           <button onClick={() => onAdd(() => setReloadKey(k => k + 1))}
             className="px-3 py-1.5 rounded-full text-[11px] font-bold flex items-center gap-1"
             style={{ backgroundColor: 'transparent', color: C.text, border: `1px solid ${C.border}` }}>
-            <Plus size={11} strokeWidth={2.6} /> Publier
+            <Plus size={11} strokeWidth={2.6} />{' '}{tr('Publier')}
           </button>
         )}
       </div>
@@ -4450,14 +4454,14 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
           <Loader2 size={18} className="animate-spin" style={{ color: C.textDim }} />
         </div>
       ) : posts.length === 0 ? (
-        <p className="text-sm" style={{ color: C.textDim }}>Annonce ici les athlètes que tu signes.</p>
+        <p className="text-sm" style={{ color: C.textDim }}>{tr('Annonce ici les athlètes que tu signes.')}</p>
       ) : (
         <div className="grid grid-cols-2 gap-2">
           {posts.map(p => (
             <div key={p.id} className="rounded-xl overflow-hidden relative fade-in"
               style={{ backgroundColor: C.surface }}>
               <button onClick={() => setPreviewPost(p)}
-                aria-label="Afficher la photo en grand"
+                aria-label={tr('Afficher la photo en grand')}
                 className="relative block w-full"
                 style={{ aspectRatio: '1', backgroundColor: '#000' }}>
                 <img loading="lazy" decoding="async" src={p.image_url} alt={p.caption || ''} className="w-full h-full object-cover"
@@ -4466,8 +4470,8 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
                   <span role="button" tabIndex={0}
                     onClick={(e) => { e.stopPropagation(); setConfirmDeleteId(p.id); }}
                     onKeyDown={(e) => { if (e.key === 'Enter') { e.stopPropagation(); setConfirmDeleteId(p.id); } }}
-                    aria-label="Supprimer"
-                    className="absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center cursor-pointer"
+                    aria-label={tr('Supprimer')}
+                    className="absolute top-2 end-2 w-7 h-7 rounded-full flex items-center justify-center cursor-pointer"
                     style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)' }}>
                     <Trash2 size={12} style={{ color: C.red }} />
                   </span>
@@ -4476,9 +4480,9 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
               <div className="p-2">
                 {p.athlete && (
                   <button onClick={() => onSelectAthlete?.(p.athlete)}
-                    className="flex items-center gap-1.5 text-[11px] font-semibold mb-1 text-left"
+                    className="flex items-center gap-1.5 text-[11px] font-semibold mb-1 text-start"
                     style={{ color: C.textDim }}>
-                    <Tag size={10} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{p.athlete.full_name || 'Athlète'}
+                    <Tag size={10} strokeWidth={2.4} className="inline align-[-1px] me-1" />{p.athlete.full_name || tr('Athlète')}
                   </button>
                 )}
                 {p.caption && (
@@ -4486,7 +4490,7 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
                 )}
                 <div className="text-[11px] mt-1 flex items-center gap-1" style={{ color: C.textDim }}>
                   <Calendar size={10} strokeWidth={2.4} />
-                  <span>Signé le {new Date(p.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' })}</span>
+                  <span>{tr('Signé le {0}', new Date(p.created_at).toLocaleDateString(LOCALE, { day: '2-digit', month: 'long', year: 'numeric' }))}</span>
                 </div>
               </div>
 
@@ -4494,17 +4498,17 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
                 <div className="absolute inset-0 z-10 flex items-center justify-center p-3"
                   style={{ backgroundColor: 'rgba(7,8,12,0.92)', backdropFilter: 'blur(4px)' }}>
                   <div className="text-center">
-                    <p className="text-xs font-semibold mb-2" style={{ color: C.text }}>Supprimer cette publication ?</p>
+                    <p className="text-xs font-semibold mb-2" style={{ color: C.text }}>{tr('Supprimer cette publication ?')}</p>
                     <div className="flex gap-2 justify-center">
                       <button onClick={() => setConfirmDeleteId(null)}
                         className="px-3 py-1.5 rounded-lg text-[11px] font-bold"
                         style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-                        Annuler
+                        {tr('Annuler')}
                       </button>
                       <button onClick={() => handleDelete(p.id)}
                         className="px-3 py-1.5 rounded-lg text-[11px] font-bold"
                         style={{ backgroundColor: C.red, color: C.text }}>
-                        Supprimer
+                        {tr('Supprimer')}
                       </button>
                     </div>
                   </div>
@@ -4522,9 +4526,9 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
           onClick={() => setPreviewPost(null)}>
           <div className="flex items-center justify-between px-4 py-3">
             <div className="text-sm font-semibold truncate" style={{ color: C.text }}>
-              {previewPost.athlete?.full_name ? <><Tag size={12} strokeWidth={2.4} className="inline align-[-1px] mr-1" />{previewPost.athlete.full_name}</> : 'Signature'}
+              {previewPost.athlete?.full_name ? <><Tag size={12} strokeWidth={2.4} className="inline align-[-1px] me-1" />{previewPost.athlete.full_name}</> : tr('Signature')}
             </div>
-            <button onClick={() => setPreviewPost(null)} aria-label="Fermer"
+            <button onClick={() => setPreviewPost(null)} aria-label={tr('Fermer')}
               className="w-10 h-10 rounded-full flex items-center justify-center"
               style={{ backgroundColor: 'rgba(255,255,255,0.1)' }}>
               <X size={18} style={{ color: C.text }} />
@@ -4543,7 +4547,7 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
             </div>
           )}
           <div className="px-6 pb-6 text-center text-[11px]" style={{ color: C.textDim }}>
-            <Calendar size={11} strokeWidth={2.4} className="inline align-[-1px] mr-1" />Signé le {new Date(previewPost.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' })}
+            <Calendar size={11} strokeWidth={2.4} className="inline align-[-1px] me-1" />{tr('Signé le {0}', new Date(previewPost.created_at).toLocaleDateString(LOCALE, { day: '2-digit', month: 'long', year: 'numeric' }))}
           </div>
         </div>
       )}
@@ -4553,8 +4557,8 @@ function SignedPostsGallery({ recruiterId, currentUserId, onLoad, onDelete, onAd
 
 // ─── Labels type vidéo ────────────────────────────────────────────
 const VIDEO_TYPE_LABELS = {
-  match:    { label: 'Match' },
-  training: { label: 'Entraînement' },
+  match:    { label: tr('Match') },
+  training: { label: tr('Entraînement') },
 };
 
 
@@ -4575,7 +4579,7 @@ function shouldShowSeasonReminder(userProfile) {
 
 function SeasonReminderBanner({ onEdit, onDismiss }) {
   return (
-    <div className="fixed top-0 left-0 right-0 z-[76] px-3 pt-3 fade-in pointer-events-none">
+    <div className="fixed top-0 start-0 end-0 z-[76] px-3 pt-3 fade-in pointer-events-none">
       <div className="rounded-xl p-3 flex items-start gap-2.5 pointer-events-auto"
         style={{
           backgroundColor: C.surface,
@@ -4589,23 +4593,22 @@ function SeasonReminderBanner({ onEdit, onDismiss }) {
         </div>
         <div className="flex-1 min-w-0">
           <div className="text-xs font-extrabold mb-0.5" style={{ color: C.text }}>
-            Nouvelle saison !
+            {tr('Nouvelle saison !')}
           </div>
           <p className="text-[11px] leading-relaxed mb-2" style={{ color: C.textDim }}>
-            Pense à <strong style={{ color: C.text }}>mettre à jour ton championnat</strong> dans
-            ton profil pour que les recruteurs te trouvent.
+            {tr('Pense à {0} dans ton profil pour que les recruteurs te trouvent.', <strong style={{ color: C.text }}>{tr('mettre à jour ton championnat')}</strong>)}
           </p>
           <div className="flex gap-2">
             <button onClick={onDismiss}
               className="px-3 py-1.5 rounded-lg text-[11px] font-semibold"
               style={{ color: C.textDim, border: `1px solid ${C.border}` }}>
-              Plus tard
+              {tr('Plus tard')}
             </button>
             <button onClick={onEdit}
               className="flex-1 px-3 py-1.5 rounded-lg text-[11px] font-bold flex items-center justify-center gap-1"
               style={{ backgroundColor: C.text, color: C.bg }}>
               <Edit3 size={11} strokeWidth={2.6} />
-              Modifier mon profil
+              {tr('Modifier mon profil')}
             </button>
           </div>
         </div>
@@ -4642,7 +4645,7 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
     setBusyId(video.id); setErreur(null);
     const { error } = await supabase.rpc('decider_video', { p_video: video.id, p_accepter: accepter });
     setBusyId(null);
-    if (error) { setErreur({ id: video.id, texte: error.message }); return; }
+    if (error) { setErreur({ id: video.id, texte: trServeur(error.message) }); return; }
     if (!accepter) effacerFichiers(video.video_url, video.thumbnail_url);
     setARefuser(null);
     setVideos(prev => prev.filter(v => v.id !== video.id));
@@ -4651,11 +4654,11 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
   return (
     <div className="fixed inset-0 z-[70] flex flex-col" style={{ backgroundColor: C.bg, paddingTop: 'max(12px, env(safe-area-inset-top, 0px))' }}>
       <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={onClose} aria-label="Fermer la modération" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+        <button onClick={onClose} aria-label={tr('Fermer la modération')} className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <X size={20} style={{ color: C.text }} />
         </button>
-        <h1 className="text-base font-bold" style={{ color: C.text }}>Modération</h1>
-        <button onClick={() => { setPassage(n => n + 1); load(); }} aria-label="Rafraîchir" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+        <h1 className="text-base font-bold" style={{ color: C.text }}>{tr('Modération')}</h1>
+        <button onClick={() => { setPassage(n => n + 1); load(); }} aria-label={tr('Rafraîchir')} className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
           <RotateCcw size={17} style={{ color: C.text }} />
         </button>
       </div>
@@ -4663,22 +4666,22 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
         <Signalements key={`s${passage}`} onProfil={onSelectProfile} onLire={onPlayVideo} />
         <FileDeVerification key={passage} onSelectProfile={onSelectProfile} sports={SPORTS} />
         <h2 className="text-xl font-bold mb-3" style={{ color: C.text }}>
-          Vidéos à vérifier{videos.length > 0 && <span className="ml-2" style={{ color: C.gold }}>{videos.length}</span>}
+          {tr('Vidéos à vérifier')}{videos.length > 0 && <span className="ms-2" style={{ color: C.gold }}>{videos.length}</span>}
         </h2>
         {loading ? (
           <div className="flex justify-center py-12"><Loader2 size={20} className="animate-spin" style={{ color: C.textDim }} /></div>
         ) : videos.length === 0 ? (
-          <p className="text-sm" style={{ color: C.textDim }}>Aucune vidéo à vérifier.</p>
+          <p className="text-sm" style={{ color: C.textDim }}>{tr('Aucune vidéo à vérifier.')}</p>
         ) : (
           <div className="flex flex-col gap-3">
             <p className="text-sm leading-relaxed" style={{ color: C.textDim }}>
-              Personne ne voit ces vidéos tant que tu n'as pas décidé. Une fois la première acceptée, les suivantes du même compte passent seules.
+              {tr("Personne ne voit ces vidéos tant que tu n'as pas décidé. Une fois la première acceptée, les suivantes du même compte passent seules.")}
             </p>
             {videos.map(v => {
               const thumb = getVideoThumb(v);
               return (
                 <div key={v.id} className="rounded-2xl overflow-hidden" style={{ backgroundColor: C.surface }}>
-                  <button onClick={() => onPlayVideo?.(v)} aria-label={`Regarder ${v.title || 'la vidéo'}`} className="relative w-full" style={{ aspectRatio: '4/3', backgroundColor: '#000' }}>
+                  <button onClick={() => onPlayVideo?.(v)} aria-label={tr('Regarder {0}', v.title || tr('la vidéo'))} className="relative w-full" style={{ aspectRatio: '4/3', backgroundColor: '#000' }}>
                     {thumb ? <img loading="lazy" decoding="async" src={thumb} alt={v.title} className="w-full h-full object-contain" />
                       : <div className="w-full h-full flex items-center justify-center"><Play size={24} style={{ color: C.textDim }} /></div>}
                     <div className="absolute inset-0 flex items-center justify-center">
@@ -4688,26 +4691,26 @@ function ModerationView({ onClose, onSelectProfile, onPlayVideo }) {
                     </div>
                   </button>
                   <div className="p-4">
-                    <div className="text-base font-bold" style={{ color: C.text }}>{v.title}</div>
-                    <button onClick={() => v.profiles && onSelectProfile?.(v.profiles)} className="text-sm mt-0.5 text-left" style={{ color: C.textDim }}>
-                      par {v.profiles?.full_name || 'Utilisateur'} · {SPORTS.find(s => s.id === v.sport)?.label || v.sport || '—'}
+                    <div className="text-base font-bold" dir="auto" style={{ color: C.text }}>{v.title}</div>
+                    <button onClick={() => v.profiles && onSelectProfile?.(v.profiles)} className="text-sm mt-0.5 text-start" style={{ color: C.textDim }}>
+                      {tr('par {0} · {1}', v.profiles?.full_name || tr('Utilisateur'), SPORTS.find(s => s.id === v.sport)?.label || v.sport || '—')}
                     </button>
                     {v.description && <p className="text-sm mt-1 line-clamp-3" style={{ color: C.textDim }}>{v.description}</p>}
                     <p className="text-sm mt-2" style={{ color: C.textDim }}>
-                      {v.profiles?.videos_count ? 'Aucun joueur reconnu sur la vidéo' : 'Première vidéo de ce compte'}
+                      {v.profiles?.videos_count ? tr('Aucun joueur reconnu sur la vidéo') : tr('Première vidéo de ce compte')}
                     </p>
                     {erreur?.id === v.id && <p role="alert" className="text-sm font-semibold mt-2" style={{ color: C.red }}>{erreur.texte}</p>}
-                    {aRefuser === v.id && <p className="text-sm mt-3" style={{ color: C.text }}>Elle sera supprimée, et son auteur prévenu.</p>}
+                    {aRefuser === v.id && <p className="text-sm mt-3" style={{ color: C.text }}>{tr('Elle sera supprimée, et son auteur prévenu.')}</p>}
                     <div className="grid grid-cols-2 gap-2 mt-3">
                       <button type="button" onClick={() => (aRefuser === v.id ? decider(v, false) : setARefuser(v.id))} disabled={busyId === v.id}
                         className="h-12 rounded-full text-sm font-bold"
                         style={{ backgroundColor: aRefuser === v.id ? C.red : C.surface2, color: C.text, opacity: busyId === v.id ? 0.5 : 1 }}>
-                        {aRefuser === v.id ? 'Supprimer' : 'Refuser'}
+                        {aRefuser === v.id ? tr('Supprimer') : tr('Refuser')}
                       </button>
                       <button type="button" onClick={() => (aRefuser === v.id ? setARefuser(null) : decider(v, true))} disabled={busyId === v.id}
                         className="h-12 rounded-full text-sm font-bold flex items-center justify-center gap-2"
                         style={{ backgroundColor: C.text, color: C.bg, opacity: busyId === v.id ? 0.5 : 1 }}>
-                        {busyId === v.id && <Loader2 size={16} className="animate-spin" />}{aRefuser === v.id ? 'Annuler' : 'Mettre en ligne'}
+                        {busyId === v.id && <Loader2 size={16} className="animate-spin" />}{aRefuser === v.id ? tr('Annuler') : tr('Mettre en ligne')}
                       </button>
                     </div>
                   </div>
@@ -4750,12 +4753,12 @@ function ComptesBloques({ currentUserId, onUnblock }) {
   return (
     <div>
       <button type="button" onClick={ouvrir}
-        aria-expanded={ouvert} className="w-full min-h-[52px] flex items-center gap-3 px-4 py-3 text-left">
+        aria-expanded={ouvert} className="w-full min-h-[52px] flex items-center gap-3 px-4 py-3 text-start">
         <div className="flex-1 min-w-0">
-          <div className="text-[15px] font-semibold" style={{ color: C.text }}>Comptes bloqués</div>
+          <div className="text-[15px] font-semibold" style={{ color: C.text }}>{tr('Comptes bloqués')}</div>
           {liste && (
             <div className="text-[11px]" style={{ color: C.textDim }}>
-              {liste.length === 0 ? 'Aucun' : `${liste.length} compte${liste.length > 1 ? 's' : ''}`}
+              {liste.length === 0 ? tr('Aucun') : (liste.length > 1 ? tr('{0} comptes', liste.length) : tr('{0} compte', liste.length))}
             </div>
           )}
         </div>
@@ -4767,18 +4770,18 @@ function ComptesBloques({ currentUserId, onUnblock }) {
             <div className="flex justify-center py-3"><Loader2 size={16} className="animate-spin" style={{ color: C.textDim }} /></div>
           ) : liste.length === 0 ? (
             <p className="text-xs py-2" style={{ color: C.textDim }}>
-              Tu n'as bloqué personne. Pour bloquer un compte : sur son profil, bouton ⋯ puis « Bloquer ce compte ».
+              {tr("Tu n'as bloqué personne. Pour bloquer un compte : sur son profil, bouton ⋯ puis « Bloquer ce compte ».")}
             </p>
           ) : liste.map(r => (
             <div key={r.blocked_id} className="flex items-center gap-3 py-2">
               <Avatar profile={r.profil} size={36} />
               <div className="flex-1 min-w-0 text-sm font-semibold truncate" style={{ color: C.text }}>
-                {r.profil.full_name || r.profil.username || 'Utilisateur'}
+                {r.profil.full_name || r.profil.username || tr('Utilisateur')}
               </div>
               <button onClick={() => debloquer(r.blocked_id)} disabled={enCours === r.blocked_id}
                 className="px-3 py-1.5 rounded-full text-xs font-bold"
                 style={{ color: C.text, border: `1px solid ${C.border}`, opacity: enCours === r.blocked_id ? 0.6 : 1 }}>
-                Débloquer
+                {tr('Débloquer')}
               </button>
             </div>
           ))}
@@ -4830,7 +4833,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="text-base font-extrabold" style={{ color: C.text }}>
-            {kind === 'followers' ? 'Abonnés' : 'Abonnements'}
+            {kind === 'followers' ? tr('Abonnés') : tr('Abonnements')}
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -4847,7 +4850,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
             <div className="text-center py-12">
               <User size={32} style={{ color: C.textMute }} className="mx-auto mb-2" />
               <p className="text-sm" style={{ color: C.textDim }}>
-                {kind === 'followers' ? 'Aucun abonné' : 'Aucun abonnement'}
+                {kind === 'followers' ? tr('Aucun abonné') : tr('Aucun abonnement')}
               </p>
             </div>
           ) : (
@@ -4859,15 +4862,15 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                   <div key={p.id} className="flex items-center gap-3 p-2.5 rounded-xl"
                     style={{ backgroundColor: C.surface }}>
                     <button onClick={() => { onSelectProfile(p); onClose(); }}
-                      className="flex items-center gap-3 flex-1 min-w-0 text-left">
+                      className="flex items-center gap-3 flex-1 min-w-0 text-start">
                       <Avatar profile={p} size={44} />
                       <div className="flex-1 min-w-0">
                         <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
-                          {p.full_name || 'Utilisateur'}
+                          {p.full_name || tr('Utilisateur')}
                           {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                         </div>
                         <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                          {p.is_recruiter ? `${p.organization || 'Recruteur'}` : 'Athlète'}
+                          {p.is_recruiter ? `${p.organization || tr('Recruteur')}` : tr('Athlète')}
                         </div>
                       </div>
                     </button>
@@ -4879,7 +4882,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                           color: isFollowed ? C.gold : C.bg,
                           border: `1.5px solid ${C.gold}`,
                         }}>
-                        {isFollowed ? 'Suivi' : 'Suivre'}
+                        {isFollowed ? tr('Suivi') : tr('Suivre')}
                       </button>
                     )}
                   </div>
@@ -4895,12 +4898,12 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
 
 // ═══ REPORT MODAL ═══════════════════════════════════════════════════
 const REPORT_REASONS = [
-  { id: 'spam',          label: 'Spam ou contenu commercial' },
-  { id: 'harassment',    label: 'Harcèlement ou menaces' },
-  { id: 'inappropriate', label: 'Contenu inapproprié' },
-  { id: 'violence',      label: 'Violence ou contenu choquant' },
-  { id: 'fake',          label: 'Faux compte / usurpation' },
-  { id: 'other',         label: 'Autre' },
+  { id: 'spam',          label: tr('Spam ou contenu commercial') },
+  { id: 'harassment',    label: tr('Harcèlement ou menaces') },
+  { id: 'inappropriate', label: tr('Contenu inapproprié') },
+  { id: 'violence',      label: tr('Violence ou contenu choquant') },
+  { id: 'fake',          label: tr('Faux compte / usurpation') },
+  { id: 'other',         label: tr('Autre') },
 ];
 
 function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
@@ -4911,14 +4914,14 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
   const [error, setError] = useState('');
 
   const handleSubmit = async () => {
-    if (!reason) { setError('Choisis un motif'); return; }
+    if (!reason) { setError(tr('Choisis un motif')); return; }
     setError(''); setSubmitting(true);
     const { error: err } = await onSubmit({ targetType, targetId, reason, description: description.trim() || null });
     setSubmitting(false);
     if (err) {
       // Si déjà signalé (UNIQUE constraint), message clair
       if (err.includes('duplicate') || err.includes('unique')) {
-        setError('Tu as déjà signalé ce contenu.');
+        setError(tr('Tu as déjà signalé ce contenu.'));
       } else {
         setError(err);
       }
@@ -4928,10 +4931,10 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
     setTimeout(onClose, 1800);
   };
 
-  const titleText = targetType === 'user' ? 'Signaler ce compte'
-    : targetType === 'message' ? 'Signaler ce message'
-    : targetType === 'comment' ? 'Signaler ce commentaire'
-    : 'Signaler cette vidéo';
+  const titleText = targetType === 'user' ? tr('Signaler ce compte')
+    : targetType === 'message' ? tr('Signaler ce message')
+    : targetType === 'comment' ? tr('Signaler ce commentaire')
+    : tr('Signaler cette vidéo');
 
   return (
     <div className="fixed inset-0 z-[95] flex items-end" style={{ backgroundColor: 'rgba(0,0,0,0.6)' }}
@@ -4953,9 +4956,9 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
         {done ? (
           <div className="px-6 py-12 text-center">
             <CheckCircle2 size={48} style={{ color: C.green }} className="mx-auto mb-3" />
-            <h3 className="text-lg font-extrabold mb-1" style={{ color: C.text }}>Signalement envoyé</h3>
+            <h3 className="text-lg font-extrabold mb-1" style={{ color: C.text }}>{tr('Signalement envoyé')}</h3>
             <p className="text-sm" style={{ color: C.textDim }}>
-              Notre équipe va examiner ton signalement.
+              {tr('Notre équipe va examiner ton signalement.')}
             </p>
           </div>
         ) : (
@@ -4963,19 +4966,19 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
             <div className="flex-1 overflow-y-auto px-4 py-4">
               {targetLabel && (
                 <div className="text-xs mb-3" style={{ color: C.textDim }}>
-                  Cible : <span style={{ color: C.text }}>{targetLabel}</span>
+                  {tr('Cible : {0}', <span style={{ color: C.text }}>{targetLabel}</span>)}
                 </div>
               )}
 
               <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
-                Motif du signalement
+                {tr('Motif du signalement')}
               </div>
               <div className="flex flex-col gap-1.5 mb-4">
                 {REPORT_REASONS.map(r => {
                   const active = reason === r.id;
                   return (
                     <button key={r.id} onClick={() => setReason(r.id)}
-                      className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-left text-sm"
+                      className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-start text-sm"
                       style={{
                         backgroundColor: active ? C.text : C.surface,
                         color: active ? C.bg : C.text,
@@ -4989,14 +4992,14 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
               </div>
 
               <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>
-                Détails (facultatif)
+                {tr('Détails (facultatif)')}
               </div>
               <textarea value={description} onChange={(e) => setDescription(e.target.value)}
                 rows={3} maxLength={1000}
-                placeholder="Décris ce qui pose problème…"
+                placeholder={tr('Décris ce qui pose problème…')}
                 className="w-full px-3 py-2.5 rounded-xl text-sm outline-none resize-none"
                 style={{ backgroundColor: C.surface, color: C.text }} />
-              <div className="text-[11px] mt-1 text-right" style={{ color: C.textMute }}>
+              <div className="text-[11px] mt-1 text-end" style={{ color: C.textMute }}>
                 {description.length}/1000
               </div>
 
@@ -5011,7 +5014,7 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                 style={{ backgroundColor: 'rgba(255,219,122,0.08)', border: `1px solid ${C.borderGold}` }}>
                 <AlertTriangle size={12} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
                 <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-                  Les signalements abusifs peuvent entraîner des restrictions sur ton compte.
+                  {tr('Les signalements abusifs peuvent entraîner des restrictions sur ton compte.')}
                 </p>
               </div>
             </div>
@@ -5024,7 +5027,7 @@ function ReportModal({ targetType, targetId, targetLabel, onClose, onSubmit }) {
                   color: C.text,
                 }}>
                 {submitting ? <Loader2 size={16} className="animate-spin" /> : <Flag size={14} />}
-                {submitting ? 'Envoi…' : 'Envoyer le signalement'}
+                {submitting ? tr('Envoi…') : tr('Envoyer le signalement')}
               </button>
             </div>
           </>
@@ -5063,7 +5066,7 @@ function SignedAthletesListModal({ recruiterId, onClose, onLoadSignedAthletes, o
         <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: C.border }}>
           <div className="flex items-center gap-2">
             <Trophy size={15} strokeWidth={2.2} style={{ color: C.textDim }} />
-            <div className="text-base font-extrabold" style={{ color: C.text }}>Athlètes signés</div>
+            <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Athlètes signés')}</div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
@@ -5079,27 +5082,27 @@ function SignedAthletesListModal({ recruiterId, onClose, onLoadSignedAthletes, o
           ) : profiles.length === 0 ? (
             <div className="text-center py-12">
               <Star size={32} style={{ color: C.textMute }} className="mx-auto mb-2" />
-              <p className="text-sm" style={{ color: C.textDim }}>Aucun athlète signé pour le moment</p>
+              <p className="text-sm" style={{ color: C.textDim }}>{tr('Aucun athlète signé pour le moment')}</p>
             </div>
           ) : (
             <div className="flex flex-col gap-2">
               {profiles.map(p => (
                 <button key={p.id} onClick={() => { onSelectProfile(p); onClose(); }}
-                  className="flex items-center gap-3 p-2.5 rounded-xl text-left"
+                  className="flex items-center gap-3 p-2.5 rounded-xl text-start"
                   style={{ backgroundColor: C.surface, border: `1px solid ${C.borderGold}` }}>
                   <Avatar profile={p} size={44} ringWidth={1.5} />
                   <div className="flex-1 min-w-0">
                     <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
-                      {p.full_name || 'Athlète'}
+                      {p.full_name || tr('Athlète')}
                       {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
                     </div>
                     <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                      {SPORTS.find(s => s.id === p.sport)?.label || p.sport || 'Sport'}
+                      {SPORTS.find(s => s.id === p.sport)?.label || p.sport || tr('Sport')}
                     </div>
                   </div>
                   <span className="text-[11px] font-mono font-bold flex-shrink-0 px-2 py-1 rounded-md"
                     style={{ backgroundColor: 'rgba(34,197,94,0.15)', color: C.green }}>
-                    Signé
+                    {tr('Signé')}
                   </span>
                 </button>
               ))}
@@ -5241,10 +5244,10 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
   const isOwn = profile.id === currentUserId;
   const isShortlisted = !!shortlistStatus;
   const STATUS_LABELS = {
-    en_attente: 'Dans ma sélection',
-    essai_en_cours: 'Essai en cours',
-    essai_termine: 'Essai terminé',
-    signe: 'Signé',
+    en_attente: tr('Dans ma sélection'),
+    essai_en_cours: tr('Essai en cours'),
+    essai_termine: tr('Essai terminé'),
+    signe: tr('Signé'),
   };
   const canShortlist = isViewerRecruiter && !profile.is_recruiter && !isOwn;
   const canPropose = refus === '' && isViewerRecruiter && !profile.is_recruiter && !isObserverRole(profile) && !isOwn;
@@ -5257,7 +5260,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
 
       {/* Bouton retour fixe en haut à gauche */}
       <button onClick={onClose}
-        className="fixed top-12 left-4 z-[91] w-11 h-11 rounded-full flex items-center justify-center"
+        className="fixed top-12 start-4 z-[91] w-11 h-11 rounded-full flex items-center justify-center"
         style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)', border: `1px solid ${C.border}` }}>
         <ArrowLeft size={18} style={{ color: C.text }} />
       </button>
@@ -5266,7 +5269,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
           menu « ⋯ » qui range partage et signalement. Le drapeau de
           signalement flottait seul au milieu du profil. */}
       {!isOwn && (
-        <div className="fixed top-12 right-4 z-[91] flex items-center gap-2">
+        <div className="fixed top-12 end-4 z-[91] flex items-center gap-2">
           {canShortlist && !bloque && (
             <button onClick={() => isShortlisted ? onRemoveFromShortlist?.(profile.id) : onAddToShortlist?.(profile.id)}
               className="px-4 h-11 rounded-full flex items-center gap-2"
@@ -5278,11 +5281,11 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
               }}>
               <Bookmark size={16} fill={isShortlisted ? C.bg : 'transparent'} strokeWidth={2.2} />
               <span className="text-sm font-semibold">
-                {isShortlisted ? STATUS_LABELS[shortlistStatus] : 'Garder'}
+                {isShortlisted ? STATUS_LABELS[shortlistStatus] : tr('Garder')}
               </span>
             </button>
           )}
-          <button onClick={() => setMenuOuvert(true)} aria-label="Plus d'options"
+          <button onClick={() => setMenuOuvert(true)} aria-label={tr("Plus d'options")}
             className="w-11 h-11 rounded-full flex items-center justify-center"
             style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(10px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
@@ -5302,18 +5305,18 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
               <button onClick={() => { setMenuOuvert(false); setPartageOuvert(true); }}
                 className="w-full flex items-center gap-3 py-3 text-sm font-semibold"
                 style={{ color: C.text, borderBottom: `1px solid ${C.border}` }}>
-                <Share2 size={16} strokeWidth={2.2} /> Partager ce profil
+                <Share2 size={16} strokeWidth={2.2} />{' '}{tr('Partager ce profil')}
               </button>
             )}
             <button onClick={() => { setMenuOuvert(false); if (bloque) basculerBlocage(); else setConfirmBlocage(true); }}
               className="w-full flex items-center gap-3 py-3 text-sm font-semibold"
               style={{ color: C.text, borderBottom: `1px solid ${C.border}` }}>
-              <Ban size={16} strokeWidth={2.2} /> {bloque ? 'Débloquer ce compte' : 'Bloquer ce compte'}
+              <Ban size={16} strokeWidth={2.2} /> {bloque ? tr('Débloquer ce compte') : tr('Bloquer ce compte')}
             </button>
             <button onClick={() => { setMenuOuvert(false); onReport?.('user', profile.id, profile.full_name); }}
               className="w-full flex items-center gap-3 py-3 text-sm font-semibold"
               style={{ color: C.red }}>
-              <Flag size={16} strokeWidth={2.2} /> Signaler ce profil
+              <Flag size={16} strokeWidth={2.2} />{' '}{tr('Signaler ce profil')}
             </button>
           </div>
         </div>,
@@ -5326,23 +5329,21 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
           <div className="w-full rounded-t-2xl p-5 pb-8" onClick={(e) => e.stopPropagation()}
             style={{ backgroundColor: C.surface, borderTop: `1px solid ${C.border}` }}>
             <p className="text-base font-extrabold mb-2" style={{ color: C.text }}>
-              Bloquer {profile.full_name || 'ce compte'} ?
+              {tr('Bloquer {0} ?', profile.full_name || tr('ce compte'))}
             </p>
             <p className="text-sm leading-relaxed mb-5" style={{ color: C.textDim }}>
-              Ce compte ne pourra plus te suivre ni t'écrire, et vous ne verrez plus
-              vos vidéos, commentaires et messages respectifs. Il n'en sera pas prévenu.
-              Tu peux le débloquer à tout moment depuis Paramètres.
+              {tr("Ce compte ne pourra plus te suivre ni t'écrire, et vous ne verrez plus vos vidéos, commentaires et messages respectifs. Il n'en sera pas prévenu. Tu peux le débloquer à tout moment depuis Paramètres.")}
             </p>
             <button onClick={basculerBlocage} disabled={blocageEnCours}
               className="w-full py-3.5 rounded-xl text-sm font-extrabold mb-2 flex items-center justify-center gap-2"
               style={{ backgroundColor: C.red, color: '#fff', opacity: blocageEnCours ? 0.6 : 1 }}>
               {blocageEnCours ? <Loader2 size={16} className="animate-spin" /> : <Ban size={16} strokeWidth={2.4} />}
-              Bloquer
+              {tr('Bloquer')}
             </button>
             <button onClick={() => setConfirmBlocage(false)} disabled={blocageEnCours}
               className="w-full py-3 rounded-xl text-sm font-semibold"
               style={{ color: C.text, border: `1px solid ${C.border}` }}>
-              Annuler
+              {tr('Annuler')}
             </button>
           </div>
         </div>,
@@ -5361,7 +5362,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
           <button onClick={() => isFollowing ? onUnfollow?.(profile.id) : onFollow?.(profile.id)}
             className="px-5 h-11 rounded-full text-sm font-semibold"
             style={{ backgroundColor: isFollowing ? 'transparent' : C.surface, color: C.text, border: `1px solid ${isFollowing ? 'rgba(255,255,255,0.18)' : 'transparent'}` }}>
-            {isFollowing ? 'Suivi' : 'Suivre'}
+            {isFollowing ? tr('Suivi') : tr('Suivre')}
           </button>
         )}
       </div>
@@ -5372,12 +5373,12 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         {/* Sur le profil d'un athlète, ses abonnements n'aident pas à le
             recruter : on n'affiche que ses abonnés et ses vidéos. */}
         <CompteursProfil items={profile.is_recruiter ? [
-          { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(profile.id, 'following') },
-          { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(profile.id, 'followers') },
-          { n: signedCount, un: 'signé', plusieurs: 'signés', onClick: () => onShowSignedAthletes?.(profile.id) },
+          { n: counts.following, un: tr('abonnement'), plusieurs: tr('abonnements'), onClick: () => onShowFollowList?.(profile.id, 'following') },
+          { n: counts.followers, un: tr('abonné'), plusieurs: tr('abonnés'), onClick: () => onShowFollowList?.(profile.id, 'followers') },
+          { n: signedCount, un: tr('signé'), plusieurs: tr('signés'), onClick: () => onShowSignedAthletes?.(profile.id) },
         ] : [
-          { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(profile.id, 'followers') },
-          { n: videos.length, un: 'vidéo', plusieurs: 'vidéos' },
+          { n: counts.followers, un: tr('abonné'), plusieurs: tr('abonnés'), onClick: () => onShowFollowList?.(profile.id, 'followers') },
+          { n: videos.length, un: tr('vidéo'), plusieurs: tr('vidéos') },
         ]} />
       </div>
 
@@ -5389,19 +5390,19 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         <div className="px-5 mt-6 flex gap-2.5">
           <button onClick={onContact} className="gold-tap flex-1 h-14 rounded-full text-base font-bold flex items-center justify-center gap-2"
             style={{ backgroundColor: C.text, color: C.bg }}>
-            <MessageCircle size={18} strokeWidth={2.3} /> {profile.is_recruiter ? 'Écrire' : 'Contacter'}
+            <MessageCircle size={18} strokeWidth={2.3} /> {profile.is_recruiter ? tr('Écrire') : tr('Contacter')}
           </button>
           {canPropose && !proposalStatus && (
             <button onClick={() => onPropose?.(profile)} className="gold-tap flex-1 h-14 rounded-full text-base font-bold"
               style={{ backgroundColor: C.surface, color: C.text }}>
-              Proposer un essai
+              {tr('Proposer un essai')}
             </button>
           )}
         </div>
       )}
       {canPropose && !bloque && proposalStatus && (
         <p className="px-5 mt-3 text-sm" style={{ color: proposalStatus === 'accepted' ? C.green : C.textDim }}>
-          {proposalStatus === 'accepted' ? 'Proposition acceptée' : proposalStatus === 'refused' ? 'Proposition refusée' : 'Proposition envoyée, en attente de réponse'}
+          {proposalStatus === 'accepted' ? tr('Proposition acceptée') : proposalStatus === 'refused' ? tr('Proposition refusée') : tr('Proposition envoyée, en attente de réponse')}
         </p>
       )}
 
@@ -5432,14 +5433,14 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
           <div className="rounded-2xl p-5 text-center"
             style={{ backgroundColor: C.surface }}>
             <Ban size={22} strokeWidth={2.2} className="mx-auto mb-2" style={{ color: C.textDim }} />
-            <p className="text-sm font-bold mb-1" style={{ color: C.text }}>Tu as bloqué ce compte</p>
+            <p className="text-sm font-bold mb-1" style={{ color: C.text }}>{tr('Tu as bloqué ce compte')}</p>
             <p className="text-xs mb-4" style={{ color: C.textDim }}>
-              Ses vidéos et ses messages ne te sont plus montrés.
+              {tr('Ses vidéos et ses messages ne te sont plus montrés.')}
             </p>
             <button onClick={basculerBlocage} disabled={blocageEnCours}
               className="px-5 py-2.5 rounded-full text-sm font-bold"
               style={{ color: C.text, border: `1px solid ${C.border}`, opacity: blocageEnCours ? 0.6 : 1 }}>
-              Débloquer
+              {tr('Débloquer')}
             </button>
           </div>
         </div>
@@ -5450,7 +5451,7 @@ function UserProfileView({ profile: profileProp, currentUserId, isViewerRecruite
         style={{ display: (profile.is_recruiter || isObserverRole(profile) || bloque) ? 'none' : undefined }}>
         <GalerieVideos videos={videos} loading={loading} onPlay={setPlayingVideo}
           onDelete={isOwn ? onDeleteVideo : null}
-          vide="Aucune vidéo publiée pour l'instant." />
+          vide={tr("Aucune vidéo publiée pour l'instant.")} />
       </div>
 
       {playingVideo && (
@@ -5501,7 +5502,7 @@ async function compressImage(file, maxW, quality = 0.82) {
 }
 
 async function uploadImage(file, bucket, userId) {
-  if (!file || !userId) return { error: 'Fichier ou utilisateur manquant' };
+  if (!file || !userId) return { error: tr('Fichier ou utilisateur manquant') };
   // Compression adaptée au type de visuel
   const maxW = bucket === 'banners' ? 1280 : 512;
   const compressed = await compressImage(file, maxW, 0.82);
@@ -5559,7 +5560,7 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
           <div className="flex items-center gap-2">
             <Share2 size={16} style={{ color: C.textDim }} />
             <div className="text-base font-extrabold" style={{ color: C.text }}>
-              {autrui ? 'Partager ce profil' : 'Partager mon compte'}
+              {autrui ? tr('Partager ce profil') : tr('Partager mon compte')}
             </div>
           </div>
           <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
@@ -5580,14 +5581,14 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
               </div>
             )}
             <p className="text-xs mt-3 text-center font-semibold" style={{ color: C.bg }}>
-              {autrui ? 'Scanne pour ouvrir ce profil' : 'Scanne pour ouvrir mon profil'}
+              {autrui ? tr('Scanne pour ouvrir ce profil') : tr('Scanne pour ouvrir mon profil')}
             </p>
           </div>
 
           {/* Lien à copier */}
           <div>
             <div className="text-[11px] font-mono tracking-widest mb-2" style={{ color: C.textDim }}>
-              LIEN DE MON PROFIL
+              {tr('LIEN DE MON PROFIL')}
             </div>
             <div className="flex gap-2">
               <input type="text" readOnly value={profileUrl}
@@ -5597,12 +5598,12 @@ function ShareProfileModal({ userProfile, onClose, autrui = false }) {
               <button onClick={copyLink}
                 className="px-4 py-2.5 rounded-lg text-xs font-bold flex items-center gap-1"
                 style={{ backgroundColor: copied ? C.green : C.text, color: C.bg }}>
-                {copied ? 'Copié' : 'Copier'}
+                {copied ? tr('Copié') : tr('Copier')}
               </button>
             </div>
             {!autrui && (
               <p className="text-[11px] mt-2" style={{ color: C.textMute }}>
-                Tu peux coller ce lien dans ta bio Instagram, TikTok, ton message WhatsApp, etc.
+                {tr('Tu peux coller ce lien dans ta bio Instagram, TikTok, ton message WhatsApp, etc.')}
               </p>
             )}
           </div>
@@ -5642,7 +5643,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     if (userProfile?.position_id) return userProfile.position_id;
     const libelle = normaliserPoste(userProfile?.position);
     if (!libelle) return null;
-    return postesDuSport.find(o => normaliserPoste(o.label) === libelle)?.id ?? null;
+    return postesDuSport.find(o => normaliserPoste(o.origine) === libelle)?.id ?? null;
   }, [userProfile?.position_id, userProfile?.position, postesDuSport]);
   const [positionId, setPositionId] = useState(null);
   // `posteRattache` n'est connu qu'une fois les référentiels chargés ;
@@ -5707,7 +5708,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     setError(''); setUploadingAvatar(true);
     const { url, error: err } = await uploadImage(file, 'avatars', userProfile.id);
     setUploadingAvatar(false);
-    if (err) { setError('Photo : ' + err); return; }
+    if (err) { setError(tr('Photo : {0}', err)); return; }
     setAvatarUrl(url);
   };
 
@@ -5718,14 +5719,14 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
     setError(''); setUploadingBanner(true);
     const { url, error: err } = await uploadImage(file, 'banners', userProfile.id);
     setUploadingBanner(false);
-    if (err) { setError('Image de fond : ' + err); return; }
+    if (err) { setError(tr('Image de fond : {0}', err)); return; }
     setBannerUrl(url);
   };
 
   const handleSave = async () => {
     setError('');
     if (preuveExigee && affirmeDuNeuf && !levelProofFile) {
-      setError(`Joins une preuve pour « ${level === 'pro' ? 'Pro' : 'centre de formation'} ».`);
+      setError(tr('Joins une preuve pour « {0} ».', level === 'pro' ? tr('Pro') : tr('centre de formation')));
       return;
     }
     setSaving(true);
@@ -5785,14 +5786,14 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
             .from('level-proofs')
             .upload(path, levelProofFile, { cacheControl: '3600', upsert: false, contentType: levelProofFile.type });
           if (upErr) {
-            setError('Upload preuve : ' + upErr.message);
+            setError(tr('Upload preuve : {0}', upErr.message));
             setSaving(false);
             return;
           }
           updates.level_proof_url = path;
           updates.level_proof_status = 'pending';
         } catch (e) {
-          setError('Erreur preuve : ' + (e?.message || 'inconnue'));
+          setError(tr('Erreur preuve : {0}', (e?.message || 'inconnue')));
           setSaving(false);
           return;
         }
@@ -5818,8 +5819,8 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
         onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-4 py-3 border-b"
           style={{ borderColor: C.border }}>
-          <div className="text-base font-extrabold" style={{ color: C.text }}>Modifier mon profil</div>
-          <button onClick={onClose} aria-label="Fermer" className="w-11 h-11 rounded-full flex items-center justify-center"
+          <div className="text-base font-extrabold" style={{ color: C.text }}>{tr('Modifier mon profil')}</div>
+          <button onClick={onClose} aria-label={tr('Fermer')} className="w-11 h-11 rounded-full flex items-center justify-center"
             style={{ backgroundColor: C.surface }}>
             <X size={16} style={{ color: C.text }} />
           </button>
@@ -5830,9 +5831,9 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
           <div>
             {bannerUrl && (
               <div className="relative rounded-2xl overflow-hidden mb-4" style={{ height: 110 }}>
-                <img src={bannerUrl} alt="Image de fond" className="w-full h-full object-cover" />
-                <button type="button" onClick={() => setBannerUrl(null)} aria-label="Retirer l'image de fond"
-                  className="absolute top-2 right-2 w-10 h-10 rounded-full flex items-center justify-center"
+                <img src={bannerUrl} alt={tr('Image de fond')} className="w-full h-full object-cover" />
+                <button type="button" onClick={() => setBannerUrl(null)} aria-label={tr("Retirer l'image de fond")}
+                  className="absolute top-2 end-2 w-10 h-10 rounded-full flex items-center justify-center"
                   style={{ backgroundColor: 'rgba(7,8,12,0.75)', color: C.text }}>
                   <X size={16} />
                 </button>
@@ -5843,14 +5844,14 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               <div className="min-w-0">
                 <div className="text-lg font-bold truncate" style={{ color: C.text }}>{userProfile?.full_name}</div>
                 <div className="text-sm" style={{ color: C.textDim }}>
-                  {[computedAge !== null && `${computedAge} ans`, sportLisible].filter(Boolean).join(' · ')}
+                  {[computedAge !== null && tr('{0} ans', computedAge), sportLisible].filter(Boolean).join(' · ')}
                 </div>
               </div>
             </div>
             <div className="flex flex-wrap gap-2 mt-4">
               {[
-                { nom: avatarUrl ? 'Changer la photo' : 'Ajouter une photo', ref: avatarInputRef, occupe: uploadingAvatar, choisir: handlePickAvatar },
-                { nom: bannerUrl ? "Changer l'image de fond" : 'Ajouter une image de fond', ref: bannerInputRef, occupe: uploadingBanner, choisir: handlePickBanner },
+                { nom: avatarUrl ? tr('Changer la photo') : tr('Ajouter une photo'), ref: avatarInputRef, occupe: uploadingAvatar, choisir: handlePickAvatar },
+                { nom: bannerUrl ? tr("Changer l'image de fond") : tr('Ajouter une image de fond'), ref: bannerInputRef, occupe: uploadingBanner, choisir: handlePickBanner },
               ].map(b => (
                 <React.Fragment key={b.nom}>
                   <button type="button" onClick={() => b.ref.current?.click()} disabled={b.occupe}
@@ -5868,17 +5869,15 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
           {isAthleteEditor && (
             <div>
               <ChampSelect
-                label="Poste"
+                label={tr('Poste')}
                 value={posteCourant}
                 onChange={(id) => { setPosteTouche(true); setPositionId(id); }}
                 options={postesDuSport}
-                placeholder={postesDuSport.length ? 'Choisir un poste' : 'Aucun poste pour ce sport'}
+                placeholder={postesDuSport.length ? tr('Choisir un poste') : tr('Aucun poste pour ce sport')}
                 disabled={!postesDuSport.length} />
               {posteHeriteNonRattache && !posteTouche && (
                 <p className="text-[11px] mt-1" style={{ color: C.textMute }}>
-                  Poste actuellement enregistré : « {posteHeriteNonRattache} ». Il ne fait
-                  partie d'aucune liste officielle, donc les recruteurs ne te trouvent pas
-                  en filtrant par poste. Choisis l'équivalent ci-dessus pour y remédier.
+                  {tr("Poste actuellement enregistré : « {0} ». Il ne fait partie d'aucune liste officielle, donc les recruteurs ne te trouvent pas en filtrant par poste. Choisis l'équivalent ci-dessus pour y remédier.", posteHeriteNonRattache)}
                 </p>
               )}
             </div>
@@ -5887,17 +5886,17 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
           {isRecruiter ? (
             <>
               <div>
-                <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>Tu recrutes pour</div>
+                <div className="text-[13px] font-semibold mb-2" style={{ color: C.textDim }}>{tr('Tu recrutes pour')}</div>
                 <ChoixStructure valeur={maStructure} onChange={setMaStructure} actuelle={userProfile?.structure} />
               </div>
 
               <div>
-                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>Organisation</label>
+                <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>{tr('Organisation')}</label>
                 <ChampOrganisation valeur={organization} onChange={setOrganization} sport={userProfile?.sport} structure={maStructure || 'club'}
-                  pays={ville.country} placeholder={infosStructure(maStructure)?.exemple || 'Ex : Paris Saint-Germain'} libelle="Organisation" />
+                  pays={ville.country} placeholder={infosStructure(maStructure)?.exemple || tr('Ex : Paris Saint-Germain')} libelle={tr('Organisation')} />
                 {userProfile?.verified && (organization.trim() !== (userProfile.organization || '') || maStructure !== userProfile.structure) && (
                   <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: C.red }}>
-                    Ton badge vérifié vaut pour {userProfile.organization}. En changeant d'organisation, tu le perds et les codes de ton club s'arrêtent.
+                    {tr("Ton badge vérifié vaut pour {0}. En changeant d'organisation, tu le perds et les codes de ton club s'arrêtent.", userProfile.organization)}
                   </p>
                 )}
               </div>
@@ -5905,23 +5904,23 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {/* Critères de recrutement */}
               <div className="pt-2">
                 <div className="text-base font-extrabold flex items-center gap-2" style={{ color: C.text }}>
-                  <Target size={16} strokeWidth={2.4} /> Ce que je recherche
+                  <Target size={16} strokeWidth={2.4} />{' '}{tr('Ce que je recherche')}
                 </div>
                 <p className="text-xs mt-0.5" style={{ color: C.textDim }}>
-                  Affiché sur ton profil, et utilisé pour te proposer des athlètes.
+                  {tr('Affiché sur ton profil, et utilisé pour te proposer des athlètes.')}
                 </p>
               </div>
 
               <div>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  Genre
+                  {tr('Genre')}
                 </label>
                 <div className="grid grid-cols-4 gap-2">
                   {[
-                    { id: 'all', label: 'Tous' },
-                    { id: 'M',   label: 'Hommes' },
-                    { id: 'F',   label: 'Femmes' },
-                    { id: 'O',   label: 'Autre' },
+                    { id: 'all', label: tr('Tous') },
+                    { id: 'M',   label: tr('Hommes') },
+                    { id: 'F',   label: tr('Femmes') },
+                    { id: 'O',   label: tr('Autre') },
                   ].map(opt => {
                     const active = recruitingGender === opt.id;
                     return (
@@ -5940,24 +5939,24 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
               <div>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  Âge
+                  {tr('Âge')}
                 </label>
                 {/* « De 15 à 18 ans » : deux cases nues « 15 » et « 18 » ne
                     disaient pas laquelle était le minimum. */}
                 <div className="flex items-center gap-2 text-sm" style={{ color: C.textDim }}>
-                  <span>De</span>
+                  <span>{tr('De')}</span>
                   <input type="number" inputMode="numeric" value={recruitingAgeMin}
                     onChange={(e) => setRecruitingAgeMin(e.target.value)}
-                    placeholder="15" min={10} max={100} aria-label="Âge minimum"
+                    placeholder="15" min={10} max={100} aria-label={tr('Âge minimum')}
                     className="w-20 px-3 py-3 rounded-xl text-base text-center outline-none"
                     style={{ backgroundColor: C.surface, color: C.text }} />
-                  <span>à</span>
+                  <span>{tr('à')}</span>
                   <input type="number" inputMode="numeric" value={recruitingAgeMax}
                     onChange={(e) => setRecruitingAgeMax(e.target.value)}
-                    placeholder="18" min={10} max={100} aria-label="Âge maximum"
+                    placeholder="18" min={10} max={100} aria-label={tr('Âge maximum')}
                     className="w-20 px-3 py-3 rounded-xl text-base text-center outline-none"
                     style={{ backgroundColor: C.surface, color: C.text }} />
-                  <span>ans</span>
+                  <span>{tr('ans')}</span>
                 </div>
               </div>
             </>
@@ -5967,21 +5966,20 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {isAthleteEditor && (<>
               <div>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  {clubConfirme && !quitte && !nouveauCode ? 'Club confirmé' : 'Code de ton club (si tu en as un)'}
+                  {clubConfirme && !quitte && !nouveauCode ? tr('Club confirmé') : tr('Code de ton club (si tu en as un)')}
                 </label>
                 {clubConfirme && !quitte && !nouveauCode && (
                   <div className="mb-4">
-                    <CarteClub club={clubConfirme.club} statut={clubConfirme.statut} expireLe={clubConfirme.expire_le} action="Quitter"
+                    <CarteClub club={clubConfirme.club} statut={clubConfirme.statut} expireLe={clubConfirme.expire_le} action={tr('Quitter')}
                       onAction={() => { setQuitte(true); setCentreFormation(false); setLevel(l => (l === 'pro' ? '' : l)); }} />
-                    <p className="text-[13px] font-semibold mt-4" style={{ color: C.textDim }}>Tu as changé de club ? Saisis son code</p>
+                    <p className="text-[13px] font-semibold mt-4" style={{ color: C.textDim }}>{tr('Tu as changé de club ? Saisis son code')}</p>
                   </div>
                 )}
                 <ChampCodeClub trouve={nouveauCode} onTrouve={setNouveauCode} />
                 {quitte && !nouveauCode && (
                   <p role="status" className="text-[13px] mt-3 leading-relaxed" style={{ color: C.text }}>
-                    Tu quitteras {clubConfirme.club} en enregistrant.{' '}
-                    <button type="button" className="font-bold underline"
-                      onClick={() => { setQuitte(false); setLevel(userProfile?.level || ''); setCentreFormation(!!userProfile?.centre_formation); }}>Annuler</button>
+                    {tr('Tu quitteras {0} en enregistrant. {1}', clubConfirme.club, <button type="button" className="font-bold underline"
+                      onClick={() => { setQuitte(false); setLevel(userProfile?.level || ''); setCentreFormation(!!userProfile?.centre_formation); }}>{tr('Annuler')}</button>)}
                   </p>
                 )}
               </div>
@@ -5989,20 +5987,20 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {/* Inscrit en club ? */}
               {!parCode && <div>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  Inscrit en club ?
+                  {tr('Inscrit en club ?')}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
                   <button type="button" onClick={() => setHasClubLocal(true)}
                     className="h-11 rounded-full text-sm font-semibold"
                     aria-pressed={hasClubLocal === true}
                     style={styleChoix(hasClubLocal === true)}>
-                    Oui
+                    {tr('Oui')}
                   </button>
                   <button type="button" onClick={() => { setHasClubLocal(false); setClub(''); }}
                     className="h-11 rounded-full text-sm font-semibold"
                     aria-pressed={hasClubLocal === false}
                     style={styleChoix(hasClubLocal === false)}>
-                    Non
+                    {tr('Non')}
                   </button>
                 </div>
               </div>}
@@ -6011,15 +6009,15 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               {!parCode && hasClubLocal === true && (
                 <div>
                   <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                    Nom du club
+                    {tr('Nom du club')}
                   </label>
-                  <ChampOrganisation valeur={club} onChange={setClub} sport={userProfile?.sport} pays={ville.country} placeholder="Écris son nom" />
+                  <ChampOrganisation valeur={club} onChange={setClub} sport={userProfile?.sport} pays={ville.country} placeholder={tr('Écris son nom')} />
                 </div>
               )}
 
               {parCode !== 'pro' && <div ref={niveauRef}>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
-                  {hasClubLocal === false ? 'Quel est le dernier championnat où tu as joué ?' : 'Dans quel championnat joues-tu ?'}
+                  {hasClubLocal === false ? tr('Quel est le dernier championnat où tu as joué ?') : tr('Dans quel championnat joues-tu ?')}
                 </label>
                 <ChoixNiveau level={level} centreFormation={centreFormation} parCode={!!parCode}
                   onLevel={setLevel} onCentreFormation={setCentreFormation} />
@@ -6027,7 +6025,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
               {preuveExigee && (
                 <div>
-                  <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>Preuve</label>
+                  <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>{tr('Preuve')}</label>
                   <PreuveNiveau fichier={levelProofFile} onFichier={setLevelProofFile} onErreur={setError}
                     statut={affirmeDuNeuf ? 'none' : initialProofStatus} />
                 </div>
@@ -6037,12 +6035,12 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
           )}
 
           <label className="block">
-            <LibelleChamp optionnel>Quelques mots sur toi</LibelleChamp>
+            <LibelleChamp optionnel>{tr('Quelques mots sur toi')}</LibelleChamp>
             <textarea value={bio} onChange={(e) => setBio(e.target.value)} rows={3} maxLength={300}
-              placeholder={isAthleteEditor ? 'Ta taille, ton pied fort, tes qualités…' : isRecruiter ? 'Ton rôle, ce que ton club propose…' : ''}
+              placeholder={isAthleteEditor ? tr('Ta taille, ton pied fort, tes qualités…') : isRecruiter ? tr('Ton rôle, ce que ton club propose…') : ''}
               className="w-full px-4 py-3 rounded-xl text-base outline-none resize-none"
               style={{ backgroundColor: C.surface, color: C.text }} />
-            {bio.length > 240 && <span className="block text-[13px] mt-1 text-right" style={{ color: C.textDim }}>{bio.length}/300</span>}
+            {bio.length > 240 && <span className="block text-[13px] mt-1 text-end" style={{ color: C.textDim }}>{bio.length}/300</span>}
           </label>
 
           <ChampVille valeur={ville} onChange={setVille} />
@@ -6058,7 +6056,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
               color: C.bg,
             }}>
             {saving && <Loader2 size={18} className="animate-spin" />}
-            {saving ? 'Enregistrement…' : 'Enregistrer'}
+            {saving ? tr('Enregistrement…') : tr('Enregistrer')}
           </button>
         </div>
       </div>
@@ -6092,7 +6090,7 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
   return (
     <div className="relative fade-in rounded-xl overflow-hidden"
       style={{ aspectRatio: '9 / 16', backgroundColor: C.surface2, opacity: deleting ? 0.5 : 1 }}>
-      <button onClick={() => onPlay(video)} aria-label={video.title || 'Lire la vidéo'}
+      <button onClick={() => onPlay(video)} aria-label={video.title || tr('Lire la vidéo')}
         className="absolute inset-0 w-full h-full">
         {thumb ? (
           <img loading="lazy" decoding="async" src={thumb} alt="" className="w-full h-full object-cover" />
@@ -6102,9 +6100,9 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
         ) : null}
         <div className="absolute inset-x-0 bottom-0 h-1/3 pointer-events-none"
           style={{ background: 'linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.55) 100%)' }} />
-        <div className="absolute bottom-1.5 left-1.5 flex items-center gap-1 text-[11px] font-bold"
+        <div className="absolute bottom-1.5 start-1.5 flex items-center gap-1 text-[11px] font-bold"
           style={{ color: '#fff', textShadow: '0 1px 2px rgba(0,0,0,0.6)' }}>
-          {video.needs_review ? <><Hourglass size={11} /> En attente</>
+          {video.needs_review ? <><Hourglass size={11} />{' '}{tr('En attente')}</>
             : <><Play size={11} fill="#fff" strokeWidth={0} /> {formatCount(video.views || 0)}</>}
         </div>
         {video.tracking_points?.length > 0 && <Halo size={26} className="absolute" style={{ top: 9, left: 9, transform: 'rotate(-6deg)' }} />}
@@ -6112,8 +6110,8 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
 
       {onDelete && (
         <button onClick={(e) => { e.stopPropagation(); setMenuOpen(true); }}
-          aria-label="Options de la vidéo"
-          className="absolute top-1 right-1 w-7 h-7 rounded-full flex items-center justify-center"
+          aria-label={tr('Options de la vidéo')}
+          className="absolute top-1 end-1 w-7 h-7 rounded-full flex items-center justify-center"
           style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(6px)' }}>
           <MoreVertical size={13} style={{ color: C.text }} />
         </button>
@@ -6128,23 +6126,23 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
           <div className="w-full rounded-t-2xl p-4 pb-8" onClick={(e) => e.stopPropagation()}
             style={{ backgroundColor: C.surface, borderTop: `1px solid ${C.border}` }}>
             <div className="text-sm font-bold truncate mb-3" style={{ color: C.text }}>
-              {video.title || 'Vidéo'}
+              {video.title || tr('Vidéo')}
             </div>
             {confirm ? (
               <>
                 <p className="text-sm mb-4" style={{ color: C.textDim }}>
-                  Supprimer cette vidéo ? C'est définitif.
+                  {tr("Supprimer cette vidéo ? C'est définitif.")}
                 </p>
                 <div className="flex gap-2">
                   <button onClick={() => setConfirm(false)}
                     className="flex-1 py-3 rounded-xl text-sm font-semibold"
                     style={{ color: C.text, border: `1px solid ${C.border}` }}>
-                    Annuler
+                    {tr('Annuler')}
                   </button>
                   <button onClick={handleDelete} disabled={deleting}
                     className="flex-1 py-3 rounded-xl text-sm font-bold flex items-center justify-center"
                     style={{ backgroundColor: C.red, color: C.text }}>
-                    {deleting ? <Loader2 size={16} className="animate-spin" /> : 'Supprimer'}
+                    {deleting ? <Loader2 size={16} className="animate-spin" /> : tr('Supprimer')}
                   </button>
                 </div>
               </>
@@ -6154,13 +6152,13 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
                   <button onClick={() => { fermer(); onEditTracking(video); }}
                     className="flex items-center gap-3 py-3 text-sm font-semibold"
                     style={{ color: C.text, borderBottom: `1px solid ${C.border}` }}>
-                    <Target size={16} strokeWidth={2.2} /> Mon halo
+                    <Target size={16} strokeWidth={2.2} />{' '}{tr('Mon halo')}
                   </button>
                 )}
                 <button onClick={() => setConfirm(true)}
                   className="flex items-center gap-3 py-3 text-sm font-semibold"
                   style={{ color: C.red }}>
-                  <Trash2 size={16} strokeWidth={2.2} /> Supprimer la vidéo
+                  <Trash2 size={16} strokeWidth={2.2} />{' '}{tr('Supprimer la vidéo')}
                 </button>
               </div>
             )}
@@ -6177,7 +6175,7 @@ function OwnVideoThumb({ video, onPlay, onDelete, onEditTracking }) {
 function GalerieVideos({ videos, loading = false, vide, onPlay, onDelete, onEditTracking }) {
   return (
     <section className="mt-8">
-      <h2 className="sr-only">Vidéos</h2>
+      <h2 className="sr-only">{tr('Vidéos')}</h2>
       {loading ? (
         <div className="flex items-center justify-center py-8">
           <Loader2 size={20} className="animate-spin" style={{ color: C.textMute }} />
@@ -6211,8 +6209,8 @@ function TrackingEditorModal({ video, onClose, onSaved }) {
     };
     const { data, error: err } = await supabase.from('videos').update(champs).eq('id', video.id).select('id');
     setSaving(false);
-    if (err) { setError(err.message); return; }
-    if (!data || data.length === 0) { setError('Modification refusée (autorisation manquante).'); return; }
+    if (err) { setError(trServeur(err.message)); return; }
+    if (!data || data.length === 0) { setError(tr('Modification refusée (autorisation manquante).')); return; }
     onSaved?.(video.id, champs);
   };
 
@@ -6220,8 +6218,8 @@ function TrackingEditorModal({ video, onClose, onSaved }) {
     <div className="fixed inset-0 z-[70] overflow-y-auto" style={{ backgroundColor: C.bg, paddingTop: 'max(52px, calc(env(safe-area-inset-top, 0px) + 16px))' }}>
       <div className="px-5 pb-10 max-w-lg mx-auto">
         <div className="flex items-center justify-between mb-5">
-          <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>Mon halo</h1>
-          <button onClick={onClose} aria-label="Fermer" className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
+          <h1 className="text-[28px] font-extrabold leading-none" style={{ color: C.text }}>{tr('Mon halo')}</h1>
+          <button onClick={onClose} aria-label={tr('Fermer')} className="w-11 h-11 rounded-full flex items-center justify-center" style={{ backgroundColor: C.surface }}>
             <X size={19} style={{ color: C.text }} />
           </button>
         </div>
@@ -6231,7 +6229,7 @@ function TrackingEditorModal({ video, onClose, onSaved }) {
         {error && <p role="alert" className="mb-3 px-4 py-3 rounded-xl text-sm" style={{ backgroundColor: 'rgba(255,90,95,0.14)', color: '#FFB3B5' }}>{error}</p>}
         <button onClick={handleSave} disabled={saving} className="w-full h-14 mt-4 rounded-full text-base font-bold flex items-center justify-center gap-2"
           style={{ backgroundColor: C.text, color: C.bg, opacity: saving ? 0.6 : 1 }}>
-          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? 'Enregistrement…' : 'Enregistrer'}
+          {saving && <Loader2 size={18} className="animate-spin" />}{saving ? tr('Enregistrement…') : tr('Enregistrer')}
         </button>
       </div>
     </div>
@@ -6264,7 +6262,7 @@ function lieuCourt(profile, { ignorerMasquage = false } = {}) {
   if (!profile || (profile.hide_location && !ignorerMasquage)) return null;
   const dejaDits = new Set([normaliserTexte(profile.club), normaliserTexte(profile.organization)]);
   const retenus = [];
-  for (const x of [profile.city, profile.region, profile.country]) {
+  for (const x of [profile.city, profile.region, pays(profile.country)]) {
     const n = normaliserTexte(x);
     if (!n || dejaDits.has(n)) continue;
     dejaDits.add(n);
@@ -6311,18 +6309,18 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
   const niveau = athlete ? niveauVisible(profile) : null;
   const sansClub = athlete && !profile.club && profile.has_club === false;
   const faits = athlete ? [
-    [age ? `${age}` : null, 'ans'],
-    [profile.position || sport?.label, profile.position ? sport?.label : 'sport'],
-    [niveau?.label, niveau?.verifie ? 'niveau vérifié' : 'niveau déclaré'],
+    [age ? `${age}` : null, tr('ans')],
+    [(profile.position && trPoste(profile.sport, profile.position)) || sport?.label, profile.position ? sport?.label : tr('sport')],
+    [niveau?.label, niveau?.verifie ? tr('niveau vérifié') : tr('niveau déclaré')],
   ].filter(([v]) => v) : [];
   return (
     <div className="px-5 mt-5 fade-in">
       <div className="flex items-start gap-2">
-        <h1 className="text-[34px] font-extrabold" style={{ color: C.text, lineHeight: 1 }}>{profile.full_name || 'Utilisateur'}</h1>
-        {profile.verified && <BadgeCheck aria-label="Vérifié" size={24} fill={C.gold} stroke={C.bg} strokeWidth={2.3} className="flex-shrink-0 mt-1" />}
+        <h1 className="text-[34px] font-extrabold" style={{ color: C.text, lineHeight: 1 }}>{profile.full_name || tr('Utilisateur')}</h1>
+        {profile.verified && <BadgeCheck aria-label={tr('Vérifié')} size={24} fill={C.gold} stroke={C.bg} strokeWidth={2.3} className="flex-shrink-0 mt-1" />}
       </div>
 
-      <LigneIdentite parts={athlete ? [sansClub ? 'Sans club' : profile.club, lieu]
+      <LigneIdentite parts={athlete ? [sansClub ? tr('Sans club') : profile.club, lieu]
         : recruteur ? [fonction(profile), profile.organization, lieu] : [lieu]} />
 
       {faits.length > 0 && (
@@ -6336,10 +6334,10 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
         </dl>
       )}
       <div className="flex flex-wrap gap-2 mt-4 empty:hidden">
-        {athlete && centreFormationVisible(profile) && <PastilleProfil>Centre de formation vérifié</PastilleProfil>}
+        {athlete && centreFormationVisible(profile) && <PastilleProfil>{tr('Centre de formation vérifié')}</PastilleProfil>}
         {extraPastilles}
       </div>
-      {profile.bio && <p className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{profile.bio}</p>}
+      {profile.bio && <p dir="auto" className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{profile.bio}</p>}
     </div>
   );
 }
@@ -6348,14 +6346,14 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
 // Les critères d'un recruteur, dits en une phrase et toujours visibles.
 // Ils étaient cachés dans un panneau doré à déplier, « 🎯 Critères de
 // recrutement », que personne n'ouvrait.
-const GENRES_RECHERCHES = { all: 'Hommes et femmes', M: 'Hommes', F: 'Femmes', O: 'Autres' };
+const GENRES_RECHERCHES = { all: tr('Hommes et femmes'), M: tr('Hommes'), F: tr('Femmes'), O: tr('Autres') };
 
 function trancheAge(min, max) {
   const a = min === '' || min == null ? null : Number(min);
   const b = max === '' || max == null ? null : Number(max);
-  if (a != null && b != null) return a === b ? `${a} ans` : `${a} à ${b} ans`;
-  if (a != null) return `dès ${a} ans`;
-  if (b != null) return `jusqu'à ${b} ans`;
+  if (a != null && b != null) return a === b ? tr('{0} ans', a) : tr('{0} à {1} ans', a, b);
+  if (a != null) return tr('dès {0} ans', a);
+  if (b != null) return tr("jusqu'à {0} ans", b);
   return null;
 }
 
@@ -6366,7 +6364,7 @@ function CarteCriteres({ profile }) {
   if (!genre && !age && niveaux.length === 0) return null;
   return (
     <div className="rounded-2xl px-5 py-4 mb-4" style={{ backgroundColor: C.surface }}>
-      <div className="text-[13px] font-semibold" style={{ color: C.textDim }}>Recherche</div>
+      <div className="text-[13px] font-semibold" style={{ color: C.textDim }}>{tr('Recherche')}</div>
       <div className="text-[17px] font-semibold mt-1 leading-snug" style={{ color: C.text }}>
         {[genre, age, ...niveaux].filter(Boolean).join(' · ')}
       </div>
@@ -6385,7 +6383,7 @@ function CompteursProfil({ items }) {
         const contenu = (
           <>
             <strong style={{ color: C.text }}>{formatCount(i.n)}</strong>
-            <span className="ml-1" style={{ color: C.textDim }}>{i.n > 1 ? i.plusieurs : i.un}</span>
+            <span className="ms-1" style={{ color: C.textDim }}>{i.n > 1 ? i.plusieurs : i.un}</span>
           </>
         );
         return i.onClick
@@ -6423,8 +6421,8 @@ function EditableAvatar({ userProfile, onUpdateProfile, size = 88 }) {
       {/* Bouton + (ajouter / changer la photo) */}
       <input ref={inputRef} type="file" accept="image/*" className="hidden" onChange={handlePick} />
       <button onClick={() => inputRef.current?.click()} disabled={uploading}
-        aria-label="Ajouter ou changer la photo de profil"
-        className="absolute bottom-0 right-0 rounded-full flex items-center justify-center active:opacity-70"
+        aria-label={tr('Ajouter ou changer la photo de profil')}
+        className="absolute bottom-0 end-0 rounded-full flex items-center justify-center active:opacity-70"
         style={{ width: 28, height: 28, backgroundColor: C.text, color: C.bg, border: `3px solid ${C.bg}` }}>
         {uploading ? <Loader2 size={14} className="animate-spin" /> : <Plus size={16} strokeWidth={3} />}
       </button>
@@ -6482,8 +6480,8 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
       <BanniereProfil bannerUrl={userProfile?.banner_url}>
         {/* Icône Partager en haut à droite */}
         {onShareProfile && (
-          <button onClick={onShareProfile} aria-label="Partager mon compte"
-            className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
+          <button onClick={onShareProfile} aria-label={tr('Partager mon compte')}
+            className="absolute top-3 end-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
             style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
@@ -6497,7 +6495,7 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
         <EditableAvatar userProfile={userProfile} onUpdateProfile={onUpdateProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
-            <button onClick={onOpenSettings} aria-label="Paramètres"
+            <button onClick={onOpenSettings} aria-label={tr('Paramètres')}
               className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
               style={{ backgroundColor: C.surface, color: C.text }}>
               <Settings size={18} strokeWidth={2} />
@@ -6506,7 +6504,7 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
           <button onClick={onEdit}
             className="px-5 h-11 rounded-full text-sm font-semibold"
             style={{ backgroundColor: C.surface, color: C.text }}>
-            Modifier
+            {tr('Modifier')}
           </button>
         </div>
       </div>
@@ -6514,22 +6512,22 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
       <IdentiteProfil profile={userProfile} vuParSoi extraPastilles={<>
         {/* Preuve de niveau en attente / refusée : visible de soi seul */}
         {exigePreuve(userProfile) && userProfile?.level_proof_status === 'pending' && (
-          <PastilleProfil icon={Hourglass}>Preuve en vérification</PastilleProfil>
+          <PastilleProfil icon={Hourglass}>{tr('Preuve en vérification')}</PastilleProfil>
         )}
         {exigePreuve(userProfile) && userProfile?.level_proof_status === 'rejected' && (
           <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold inline-flex items-center gap-1"
             style={{ backgroundColor: 'rgba(255,90,95,0.15)', color: C.red }}>
-            <CircleX size={10} strokeWidth={2.4} /> Preuve refusée
+            <CircleX size={10} strokeWidth={2.4} />{' '}{tr('Preuve refusée')}
           </span>
         )}
       </>} />
 
       {!userProfile?.level && (
-        <button onClick={() => onEdit('niveau')} className="mx-5 mt-5 rounded-2xl px-5 py-4 flex items-center gap-3 text-left"
+        <button onClick={() => onEdit('niveau')} className="mx-5 mt-5 rounded-2xl px-5 py-4 flex items-center gap-3 text-start"
           style={{ backgroundColor: C.surface, width: 'calc(100% - 40px)' }}>
           <span className="flex-1 min-w-0">
-            <span className="block text-[17px] font-semibold leading-snug" style={{ color: C.text }}>Dans quel championnat joues-tu ?</span>
-            <span className="block text-sm mt-1" style={{ color: C.textDim }}>Les recruteurs filtrent par niveau. Réponds pour qu'ils te trouvent.</span>
+            <span className="block text-[17px] font-semibold leading-snug" style={{ color: C.text }}>{tr('Dans quel championnat joues-tu ?')}</span>
+            <span className="block text-sm mt-1" style={{ color: C.textDim }}>{tr("Les recruteurs filtrent par niveau. Réponds pour qu'ils te trouvent.")}</span>
           </span>
           <ChevronRight size={20} className="flex-shrink-0" style={{ color: C.textDim }} />
         </button>
@@ -6539,16 +6537,16 @@ function ProfileView({ userProfile, userEmail, onLogout, onEdit, onShowFollowLis
 
       <div className="px-5">
         <CompteursProfil items={[
-          { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
-          { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
-          { n: videosCount, un: 'vidéo', plusieurs: 'vidéos' },
+          { n: counts.following, un: tr('abonnement'), plusieurs: tr('abonnements'), onClick: () => onShowFollowList?.(userProfile.id, 'following') },
+          { n: counts.followers, un: tr('abonné'), plusieurs: tr('abonnés'), onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
+          { n: videosCount, un: tr('vidéo'), plusieurs: tr('vidéos') },
         ]} />
       </div>
 
       <div className="px-5 mb-6">
         <GalerieVideos videos={myVideos} onPlay={setPlayingVideo} onDelete={onDeleteVideo}
           onEditTracking={setTrackingEditVideo}
-          vide="Ta première vidéo apparaîtra ici. Touche + pour filmer." />
+          vide={tr('Ta première vidéo apparaîtra ici. Touche + pour filmer.')} />
       </div>
 
       {playingVideo && (
@@ -6604,15 +6602,15 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
   return (
     <div className="mb-6">
       <h3 className="text-sm font-bold mb-2" style={{ color: C.text }}>
-        Vidéos enregistrées
-        {!loading && count > 0 && <span className="font-normal ml-1.5" style={{ color: C.textDim }}>{count}</span>}
+        {tr('Vidéos enregistrées')}
+        {!loading && count > 0 && <span className="font-normal ms-1.5" style={{ color: C.textDim }}>{count}</span>}
       </h3>
 
       {/* Carte "dossier" cliquable */}
       <button
         onClick={() => !loading && setOpen(true)}
         disabled={loading}
-        className="w-full rounded-xl p-4 flex items-center gap-3 text-left active:opacity-80 transition-opacity"
+        className="w-full rounded-xl p-4 flex items-center gap-3 text-start active:opacity-80 transition-opacity"
         style={{
           backgroundColor: C.surface,
           border: `1px solid ${C.border}`,
@@ -6639,14 +6637,14 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
 
         <div className="flex-1 min-w-0">
           <div className="text-sm font-bold truncate" style={{ color: C.text }}>
-            Mes vidéos enregistrées
+            {tr('Mes vidéos enregistrées')}
           </div>
           <div className="text-xs" style={{ color: C.textDim }}>
             {loading
-              ? 'Chargement…'
+              ? tr('Chargement…')
               : count === 0
-                ? "Aucune vidéo · touche le signet d'une vidéo du fil"
-                : `${count} vidéo${count > 1 ? 's' : ''} · Cliquer pour ouvrir`}
+                ? tr("Aucune vidéo · touche le signet d'une vidéo du fil")
+                : `${nVideos(count)} · ${tr('Cliquer pour ouvrir')}`}
           </div>
         </div>
 
@@ -6668,7 +6666,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
             style={{ borderBottom: `1px solid ${C.border}`, backgroundColor: C.bg }}>
             <button
               onClick={() => setOpen(false)}
-              aria-label="Retour"
+              aria-label={tr('Retour')}
               className="w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
               style={{ backgroundColor: C.surface }}
             >
@@ -6678,10 +6676,10 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
               <FolderOpen size={20} style={{ color: C.textDim }} className="shrink-0" />
               <div className="min-w-0">
                 <div className="text-base font-extrabold truncate" style={{ color: C.text }}>
-                  Mes vidéos enregistrées
+                  {tr('Mes vidéos enregistrées')}
                 </div>
                 <div className="text-[11px]" style={{ color: C.textDim }}>
-                  {count} vidéo{count > 1 ? 's' : ''}
+                  {nVideos(count)}
                 </div>
               </div>
             </div>
@@ -6694,10 +6692,10 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
                 style={{ backgroundColor: C.surface }}>
                 <Bookmark size={32} style={{ color: C.textMute }} className="mx-auto mb-3" />
                 <p className="text-sm font-bold mb-1" style={{ color: C.text }}>
-                  Aucune vidéo enregistrée
+                  {tr('Aucune vidéo enregistrée')}
                 </p>
                 <p className="text-xs" style={{ color: C.textDim }}>
-                  Touche le signet d'une vidéo du fil pour l'ajouter ici.
+                  {tr("Touche le signet d'une vidéo du fil pour l'ajouter ici.")}
                 </p>
               </div>
             ) : (
@@ -6710,7 +6708,7 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
                       style={{ backgroundColor: C.surface }}>
                       <button
                         onClick={() => { setOpen(false); onPlay?.(v); }}
-                        className="relative w-full text-left"
+                        className="relative w-full text-start"
                         style={{ aspectRatio: '1', backgroundColor: '#000' }}
                       >
                         {thumb
@@ -6732,16 +6730,16 @@ function SavedVideosSection({ currentUserId, onLoad, onPlay, onUnsave }) {
                           onUnsave?.(v.id);
                           setVids(prev => prev.filter(x => x.id !== v.id));
                         }}
-                        aria-label="Retirer des favoris"
-                        className="absolute top-1.5 right-1.5 w-7 h-7 rounded-full flex items-center justify-center"
+                        aria-label={tr('Retirer des favoris')}
+                        className="absolute top-1.5 end-1.5 w-7 h-7 rounded-full flex items-center justify-center"
                         style={{ backgroundColor: 'rgba(7,8,12,0.7)', backdropFilter: 'blur(6px)' }}
                       >
                         <Bookmark size={13} fill={C.text} stroke={C.text} />
                       </button>
                       <div className="p-2">
-                        <div className="text-xs font-bold truncate" style={{ color: C.text }}>{v.title}</div>
+                        <div className="text-xs font-bold truncate" dir="auto" style={{ color: C.text }}>{v.title}</div>
                         <div className="text-[11px] truncate" style={{ color: C.textDim }}>
-                          par {v.profiles?.full_name || 'Athlète'}
+                          {tr('par {0}', v.profiles?.full_name || tr('Athlète'))}
                         </div>
                       </div>
                     </div>
@@ -6795,8 +6793,8 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
     <div className="pb-32 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg }}>
       <BanniereProfil bannerUrl={userProfile?.banner_url}>
         {onShareProfile && (
-          <button onClick={onShareProfile} aria-label="Partager mon compte"
-            className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
+          <button onClick={onShareProfile} aria-label={tr('Partager mon compte')}
+            className="absolute top-3 end-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
             style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
@@ -6810,7 +6808,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
         <EditableAvatar userProfile={userProfile} onUpdateProfile={onUpdateProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
-            <button onClick={onOpenSettings} aria-label="Paramètres"
+            <button onClick={onOpenSettings} aria-label={tr('Paramètres')}
               className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
               style={{ backgroundColor: C.surface, color: C.text }}>
               <Settings size={18} strokeWidth={2} />
@@ -6821,7 +6819,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
               className="px-4 h-10 rounded-full text-sm font-extrabold flex items-center gap-1.5"
               style={{ backgroundColor: 'transparent', color: C.text, border: `1.5px solid ${C.border}` }}>
               <Edit3 size={14} strokeWidth={2.4} />
-              Modifier
+              {tr('Modifier')}
             </button>
           )}
         </div>
@@ -6831,8 +6829,8 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
 
       <div className="px-5">
         <CompteursProfil items={[
-          { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
-          { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
+          { n: counts.following, un: tr('abonnement'), plusieurs: tr('abonnements'), onClick: () => onShowFollowList?.(userProfile.id, 'following') },
+          { n: counts.followers, un: tr('abonné'), plusieurs: tr('abonnés'), onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
         ]} />
       </div>
 
@@ -6849,8 +6847,7 @@ function ObserverProfileView({ userProfile, onEdit, onShowFollowList, onLoadFoll
           style={{ backgroundColor: C.surface }}>
           <Lock size={14} style={{ color: C.textDim }} className="mt-0.5 flex-shrink-0" />
           <p className="text-[11px] leading-relaxed" style={{ color: C.textDim }}>
-            En tant qu'observateur, ton dossier de vidéos enregistrées est <strong style={{ color: C.text }}>privé</strong>.
-            Personne d'autre que toi ne peut le voir.
+            {tr("En tant qu'observateur, ton dossier de vidéos enregistrées est {0}. Personne d'autre que toi ne peut le voir.", <strong style={{ color: C.text }}>{tr('privé')}</strong>)}
           </p>
         </div>
       </div>
@@ -6919,8 +6916,8 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
     <div className="pb-32 overflow-y-auto" style={{ height: '100dvh', backgroundColor: C.bg }}>
       <BanniereProfil bannerUrl={userProfile?.banner_url}>
         {onShareProfile && (
-          <button onClick={onShareProfile} aria-label="Partager mon compte"
-            className="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
+          <button onClick={onShareProfile} aria-label={tr('Partager mon compte')}
+            className="absolute top-3 end-3 w-10 h-10 rounded-full flex items-center justify-center active:opacity-70"
             style={{ backgroundColor: 'rgba(7,8,12,0.55)', backdropFilter: 'blur(8px)',
                      border: `1px solid ${C.border}`, color: C.text }}>
             <Share2 size={16} strokeWidth={2.4} />
@@ -6934,7 +6931,7 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
         <AvatarProfil profile={userProfile} />
         <div className="flex items-center gap-2 mb-1">
           {onOpenSettings && (
-            <button onClick={onOpenSettings} aria-label="Paramètres"
+            <button onClick={onOpenSettings} aria-label={tr('Paramètres')}
               className="w-11 h-11 rounded-full flex items-center justify-center active:opacity-70"
               style={{ backgroundColor: C.surface, color: C.text }}>
               <Settings size={18} strokeWidth={2} />
@@ -6943,7 +6940,7 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
           <button onClick={onEdit}
             className="px-5 h-11 rounded-full text-sm font-semibold"
             style={{ backgroundColor: C.surface, color: C.text }}>
-            Modifier
+            {tr('Modifier')}
           </button>
         </div>
       </div>
@@ -6952,9 +6949,9 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
 
       <div className="px-5">
         <CompteursProfil items={[
-          { n: counts.following, un: 'abonnement', plusieurs: 'abonnements', onClick: () => onShowFollowList?.(userProfile.id, 'following') },
-          { n: counts.followers, un: 'abonné', plusieurs: 'abonnés', onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
-          { n: signedCount, un: 'signé', plusieurs: 'signés', onClick: () => onShowSignedAthletes?.(userProfile.id) },
+          { n: counts.following, un: tr('abonnement'), plusieurs: tr('abonnements'), onClick: () => onShowFollowList?.(userProfile.id, 'following') },
+          { n: counts.followers, un: tr('abonné'), plusieurs: tr('abonnés'), onClick: () => onShowFollowList?.(userProfile.id, 'followers') },
+          { n: signedCount, un: tr('signé'), plusieurs: tr('signés'), onClick: () => onShowSignedAthletes?.(userProfile.id) },
         ]} />
       </div>
 
@@ -6991,17 +6988,17 @@ function RecruiterProfileView({ userProfile, userEmail, onLogout, onEdit, onShow
 function BottomNav({ tab, setTab, mode }) {
   const recherche = mode === 'recruiter' ? 'discover' : 'search';
   const items = [
-    { id: 'feed', icon: Play, label: 'Fil' },
-    { id: recherche, icon: Search, label: 'Chercher' },
-    mode === 'recruiter' ? { id: 'shortlist', icon: Bookmark, label: 'Sélection' }
+    { id: 'feed', icon: Play, label: tr('Fil') },
+    { id: recherche, icon: Search, label: tr('Chercher') },
+    mode === 'recruiter' ? { id: 'shortlist', icon: Bookmark, label: tr('Sélection') }
       : mode === 'observer' ? null
-        : { id: 'publish', icon: Plus, label: 'Filmer' },
-    { id: 'messages', icon: MessageCircle, label: 'Messages' },
-    { id: 'profile', icon: User, label: 'Profil' },
+        : { id: 'publish', icon: Plus, label: tr('Filmer') },
+    { id: 'messages', icon: MessageCircle, label: tr('Messages') },
+    { id: 'profile', icon: User, label: tr('Profil') },
   ].filter(Boolean);
 
   return (
-    <nav className="fixed left-3 right-3 z-40 max-w-md mx-auto h-[68px] px-1.5 rounded-full flex items-center justify-around"
+    <nav className="fixed start-3 end-3 z-40 max-w-md mx-auto h-[68px] px-1.5 rounded-full flex items-center justify-around"
       style={{
         bottom: 'max(14px, calc(env(safe-area-inset-bottom, 0px) - 6px))',
         backgroundColor: 'rgba(24,27,36,0.78)',
@@ -7012,7 +7009,7 @@ function BottomNav({ tab, setTab, mode }) {
         const active = tab === item.id;
         if (item.id === 'publish') {
           return (
-            <button key={item.id} onClick={() => setTab(item.id)} aria-label="Filmer" aria-current={active ? 'page' : undefined}
+            <button key={item.id} onClick={() => setTab(item.id)} aria-label={tr('Filmer')} aria-current={active ? 'page' : undefined}
               className="gold-tap w-[54px] h-[54px] rounded-full flex items-center justify-center flex-shrink-0"
               style={{ backgroundColor: C.text }}>
               <Plus size={26} strokeWidth={2.4} style={{ color: C.bg }} />
@@ -7221,7 +7218,7 @@ export default function App() {
     const code = data && prendreCodeInscription();
     if (code) {
       const { error: refus } = await utiliserCode(code);
-      if (refus) alert("Ton compte est créé, mais le code de ton club n'a pas été pris en compte. Saisis-le à nouveau dans « Modifier mon profil ».");
+      if (refus) alert(tr("Ton compte est créé, mais le code de ton club n'a pas été pris en compte. Saisis-le à nouveau dans « Modifier mon profil »."));
       else data = (await supabase.rpc('get_my_profile')).data || data;
     }
     // Auto-sync de l'âge en cache si birthdate existe (l'âge change chaque année)
@@ -7261,6 +7258,10 @@ export default function App() {
       setSession(session);
       if (session) loadProfile(session.user.id);
       else setUserProfile(null);
+      // Les e-mails partent dans la langue de l'application.
+      if (event === 'INITIAL_SESSION' && session && session.user.user_metadata?.langue !== LANGUE) {
+        setTimeout(() => supabase.auth.updateUser({ data: { langue: LANGUE } }), 0);
+      }
     });
 
     return () => subscription.unsubscribe();
@@ -7405,14 +7406,14 @@ export default function App() {
 
   // ─── PROFIL : mise à jour ────────────────────────────────────
   const updateProfile = async (updates) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     // `.select()` sans argument demanderait toutes les colonnes, ce que la
     // base refuse désormais. On relit par `get_my_profile()`, qui rend en
     // prime les colonnes privées et les colonnes générées (ville et âge
     // masqués) recalculées après l'écriture.
     const { error } = await supabase.from('profiles')
       .update(updates).eq('id', userProfile.id);
-    if (error) { console.error('Erreur update profil:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur update profil:', error); return { error: trServeur(error.message) }; }
     const { data, error: relecture } = await supabase.rpc('get_my_profile');
     if (relecture) { console.error('Erreur relecture profil:', relecture); return { error: relecture.message }; }
     setUserProfile(data);
@@ -7614,14 +7615,14 @@ export default function App() {
   // Recruteur : cible de la proposition en cours (ouvre le modal)
   const [proposeTarget, setProposeTarget] = useState(null);
   const sendProposal = async (athleteId, message) => {
-    if (!userProfile?.id || !athleteId) return { error: 'Données manquantes' };
+    if (!userProfile?.id || !athleteId) return { error: tr('Données manquantes') };
     const { error } = await supabase.from('proposals').insert({
       recruiter_id: userProfile.id, athlete_id: athleteId,
       message: (message || '').trim() || null, sport: userProfile.sport || null,
     });
     if (error) {
-      if (error.code === '23505') return { error: 'Tu as déjà fait une proposition à cet athlète.' };
-      return { error: error.message };
+      if (error.code === '23505') return { error: tr('Tu as déjà fait une proposition à cet athlète.') };
+      return { error: trServeur(error.message) };
     }
     loadProposals(userProfile);
     return { ok: true };
@@ -7631,7 +7632,7 @@ export default function App() {
       .update({ status, decided_at: new Date().toISOString() }).eq('id', propId).select();
     if (error || !data || data.length === 0) {
       console.error('Erreur décision proposition:', error);
-      alert("La décision n'a pas pu être enregistrée. Réessaie dans un instant.");
+      alert(tr("La décision n'a pas pu être enregistrée. Réessaie dans un instant."));
       return;
     }
     setProposals(prev => prev.map(p => p.id === propId ? { ...p, ...data[0] } : p));
@@ -7680,12 +7681,12 @@ export default function App() {
 
   const [trialTarget, setTrialTarget] = useState(null); // athlète ciblé par un essai
   const createAppointment = async (athleteId, startsAtISO, location, note) => {
-    if (!userProfile?.id || !athleteId || !startsAtISO) return { error: 'Données manquantes' };
+    if (!userProfile?.id || !athleteId || !startsAtISO) return { error: tr('Données manquantes') };
     const { error } = await supabase.from('appointments').insert({
       recruiter_id: userProfile.id, athlete_id: athleteId, starts_at: startsAtISO,
       location: (location || '').trim() || null, note: (note || '').trim() || null,
     });
-    if (error) return { error: error.message };
+    if (error) return { error: trServeur(error.message) };
     loadAppointments(userProfile);
     return { ok: true };
   };
@@ -7694,7 +7695,7 @@ export default function App() {
       .update({ status, decided_at: new Date().toISOString() }).eq('id', apptId).select();
     if (error || !data || data.length === 0) {
       console.error('Erreur décision essai:', error);
-      alert("La décision n'a pas pu être enregistrée. Réessaie dans un instant.");
+      alert(tr("La décision n'a pas pu être enregistrée. Réessaie dans un instant."));
       return;
     }
     setAppointments(prev => prev.map(a => a.id === apptId ? { ...a, ...data[0] } : a));
@@ -7732,28 +7733,28 @@ export default function App() {
 
   // Mettre à jour le partage d'une note (le owner uniquement)
   const updateNoteShare = async (noteId, sharedWithArr) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     const { error } = await supabase.from('notes')
       .update({ shared_with: sharedWithArr })
       .eq('id', noteId);
-    if (error) { console.error('Erreur updateNoteShare:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur updateNoteShare:', error); return { error: trServeur(error.message) }; }
     return {};
   };
 
   const saveAthleteNote = async (athleteId, body, existingId) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     if (existingId) {
       const { data, error } = await supabase.from('notes')
         .update({ body, updated_at: new Date().toISOString() })
         .eq('id', existingId)
         .select().single();
-      if (error) { console.error('Erreur saveAthleteNote update:', error); return { error: error.message }; }
+      if (error) { console.error('Erreur saveAthleteNote update:', error); return { error: trServeur(error.message) }; }
       return { data };
     } else {
       const { data, error } = await supabase.from('notes')
         .insert({ recruiter_id: userProfile.id, athlete_id: athleteId, body })
         .select().single();
-      if (error) { console.error('Erreur saveAthleteNote insert:', error); return { error: error.message }; }
+      if (error) { console.error('Erreur saveAthleteNote insert:', error); return { error: trServeur(error.message) }; }
       return { data };
     }
   };
@@ -7817,14 +7818,14 @@ export default function App() {
   };
 
   const deleteVideo = async (videoId) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     // Les adresses des fichiers, avant que la ligne disparaisse.
     const { data: vRow } = await supabase.from('videos')
       .select('video_url, thumbnail_url, user_id')
       .eq('id', videoId).maybeSingle();
 
     const { error } = await supabase.from('videos').delete().eq('id', videoId);
-    if (error) { console.error('Erreur deleteVideo:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur deleteVideo:', error); return { error: trServeur(error.message) }; }
 
     effacerFichiers(vRow?.video_url, vRow?.thumbnail_url);
 
@@ -7834,9 +7835,9 @@ export default function App() {
   };
 
   const deleteMessage = async (messageId) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     const { error } = await supabase.from('messages').delete().eq('id', messageId);
-    if (error) { console.error('Erreur deleteMessage:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur deleteMessage:', error); return { error: trServeur(error.message) }; }
     return {};
   };
 
@@ -7924,7 +7925,7 @@ export default function App() {
   };
 
   const createSignedPost = async (file, caption, athleteId) => {
-    if (!userProfile?.id || !file) return { error: 'Données manquantes' };
+    if (!userProfile?.id || !file) return { error: tr('Données manquantes') };
     const { url, error: upErr } = await uploadImage(file, 'signed-posts', userProfile.id);
     if (upErr) return { error: upErr };
     const { data, error: insErr } = await supabase.from('signed_posts').insert({
@@ -7939,7 +7940,7 @@ export default function App() {
 
   const deleteSignedPost = async (postId) => {
     const { error } = await supabase.from('signed_posts').delete().eq('id', postId);
-    if (error) { console.error('Erreur suppression signed post:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur suppression signed post:', error); return { error: trServeur(error.message) }; }
     return {};
   };
 
@@ -7980,7 +7981,7 @@ export default function App() {
 
   // Recruteur demande une confirmation de signature
   const requestSigningConfirmation = async (athleteId, message) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     // 1. Créer la demande
     const { data: conf, error: insErr } = await supabase
       .from('signing_confirmations')
@@ -8004,9 +8005,11 @@ export default function App() {
     });
 
     // 3. Envoyer un message au joueur
-    const recruiterName = userProfile.full_name || 'Un recruteur';
-    const body = `${recruiterName} a déclaré t'avoir signé. Confirme ou refuse depuis cette conversation.`
-      + (message?.trim() ? `\n\nMessage : « ${message.trim()} »` : '');
+    const recruiterName = userProfile.full_name || /* fr */ 'Un recruteur';
+    // Écrit en français, traduit à l'affichage (trServeur) : les deux personnes
+    // n'ont pas forcément la même langue.
+    const body = /* fr */ `${recruiterName} a déclaré t'avoir signé. Confirme ou refuse depuis cette conversation.`
+      + (message?.trim() ? /* fr */ `\n\nMessage : « ${message.trim()} »` : '');
     await supabase.from('messages').insert({
       sender_id: userProfile.id,
       receiver_id: athleteId,
@@ -8019,7 +8022,7 @@ export default function App() {
 
   // Athlete confirme ou refuse une signature
   const respondToSigning = async (confirmationId, accepted, reply) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     const newStatus = accepted ? 'confirmed' : 'refused';
 
     const { data: conf, error: upErr } = await supabase
@@ -8038,10 +8041,10 @@ export default function App() {
     // automatiquement côté serveur (l'athlète n'a pas les droits RLS pour le faire).
 
     // Envoyer un message de retour au recruteur
-    const playerName = userProfile.full_name || 'Le joueur';
+    const playerName = userProfile.full_name || /* fr */ 'Le joueur';
     const body = accepted
-      ? `${playerName} a confirmé sa signature.` + (reply?.trim() ? `\n\n« ${reply.trim()} »` : '')
-      : `${playerName} a refusé la déclaration de signature.` + (reply?.trim() ? `\n\nRaison : « ${reply.trim()} »` : '');
+      ? /* fr */ `${playerName} a confirmé sa signature.` + (reply?.trim() ? `\n\n« ${reply.trim()} »` : '')
+      : /* fr */ `${playerName} a refusé la déclaration de signature.` + (reply?.trim() ? /* fr */ `\n\nRaison : « ${reply.trim()} »` : '');
     await supabase.from('messages').insert({
       sender_id: userProfile.id,
       receiver_id: conf.recruiter_id,
@@ -8080,7 +8083,7 @@ export default function App() {
 
   // ─── SIGNALEMENTS ──────────────────────────────────────────
   const submitReport = async ({ targetType, targetId, reason, description }) => {
-    if (!userProfile?.id) return { error: 'Non connecté' };
+    if (!userProfile?.id) return { error: tr('Non connecté') };
     const { error } = await supabase.from('reports').insert({
       reporter_id: userProfile.id,
       target_type: targetType,
@@ -8088,7 +8091,7 @@ export default function App() {
       reason,
       description,
     });
-    if (error) { console.error('Erreur signalement:', error); return { error: error.message }; }
+    if (error) { console.error('Erreur signalement:', error); return { error: trServeur(error.message) }; }
     return {};
   };
 

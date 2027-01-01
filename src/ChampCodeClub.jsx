@@ -1,3 +1,4 @@
+import { tr } from './langue.js'
 import React, { useEffect, useRef, useState } from 'react'
 import { BadgeCheck, Loader2 } from 'lucide-react'
 import { C } from './theme'
@@ -6,12 +7,12 @@ import { LONGUEUR_CODE, STATUTS_CLUB, afficherCode, dateLongue, lireCode, nettoy
 // Le club confirmé par un code.
 export function CarteClub({ club, statut, expireLe, action, onAction }) {
   return (
-    <div className="rounded-2xl pl-4 pr-1.5 py-3 flex items-center gap-3" style={{ backgroundColor: C.surface }}>
+    <div className="rounded-2xl ps-4 pe-1.5 py-3 flex items-center gap-3" style={{ backgroundColor: C.surface }}>
       <BadgeCheck size={22} fill={C.gold} stroke={C.bg} strokeWidth={2.4} className="flex-shrink-0" />
       <span className="flex-1 min-w-0">
         <span className="block text-[15px] font-bold leading-tight break-words" style={{ color: C.text }}>{club}</span>
         <span className="block text-[13px] mt-0.5" style={{ color: C.textDim }}>
-          {STATUTS_CLUB[statut]}, jusqu'au {dateLongue(expireLe)}
+          {tr("{0}, jusqu'au {1}", STATUTS_CLUB[statut], dateLongue(expireLe))}
         </span>
       </span>
       <button type="button" onClick={onAction} className="h-11 px-3 text-sm font-semibold flex-shrink-0" style={{ color: C.red }}>{action}</button>
@@ -39,22 +40,22 @@ export function ChampCodeClub({ trouve, onTrouve }) {
     if (r) { setSaisie(''); onTrouve({ ...r, code }) }
   }
 
-  if (trouve) return <CarteClub club={trouve.club} statut={trouve.statut} expireLe={trouve.expire_le} action="Retirer" onAction={() => onTrouve(null)} />
+  if (trouve) return <CarteClub club={trouve.club} statut={trouve.statut} expireLe={trouve.expire_le} action={tr('Retirer')} onAction={() => onTrouve(null)} />
 
   return (
     <div>
       <div className="relative">
-        <input type="text" value={afficherCode(saisie)} aria-label="Code du club" placeholder="8 lettres et chiffres"
+        <input type="text" value={afficherCode(saisie)} aria-label={tr('Code du club')} placeholder={tr('8 lettres et chiffres')}
           autoCapitalize="characters" autoCorrect="off" autoComplete="off" spellCheck={false}
           onChange={(e) => { const c = nettoyerCode(e.target.value); setSaisie(c); verifier(c) }}
           className={`w-full h-14 px-4 rounded-2xl outline-none ${saisie ? 'text-lg font-bold' : 'text-base'}`}
           style={{ backgroundColor: C.surface, color: C.text, letterSpacing: saisie ? '0.12em' : 'normal' }} />
-        {etat === 'cherche' && <Loader2 size={18} className="animate-spin absolute right-4 top-[19px]" style={{ color: C.textDim }} />}
+        {etat === 'cherche' && <Loader2 size={18} className="animate-spin absolute end-4 top-[19px]" style={{ color: C.textDim }} />}
       </div>
       <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: etat === 'inconnu' || etat === 'panne' ? C.red : C.textDim }}>
-        {etat === 'inconnu' ? "Ce code n'est pas valable. Demande le code actuel à ton club."
-          : etat === 'panne' ? <>Le code n'a pas pu être vérifié. <button type="button" onClick={() => verifier(saisie)} className="font-bold underline">Réessayer</button></>
-          : 'Ton club le donne aux joueurs de son centre de formation et à ses pros.'}
+        {etat === 'inconnu' ? tr("Ce code n'est pas valable. Demande le code actuel à ton club.")
+          : etat === 'panne' ? <>{tr("Le code n'a pas pu être vérifié. {0}", <button type="button" onClick={() => verifier(saisie)} className="font-bold underline">{tr('Réessayer')}</button>)}</>
+          : tr('Ton club le donne aux joueurs de son centre de formation et à ses pros.')}
       </p>
     </div>
   )

@@ -1,0 +1,54 @@
+# Messages écrits par la base (raise exception, notifications). Un par ligne.
+Connexion requise.
+Action inconnue
+Ce code est réservé aux joueurs
+Ce code n'est pas valable. Demande le code actuel à ton club.
+Ce compte n'est pas un recruteur
+Ce contenu n'existe plus
+Ce contenu n'existe plus. Rafraîchis la page.
+Ce joueur n'est pas dans ton effectif
+Ce recruteur ne peut pas recevoir ton dossier
+Ce signalement est déjà traité. Rafraîchis la page.
+Cette personne n'accepte pas de nouveaux messages
+Cette vidéo n'a pas été envoyée par l'application. Réessaie.
+Cette vidéo n'est plus en attente. Rafraîchis la page.
+Il manque l'accord de ton parent
+La durée de la vidéo n'a pas pu être lue. Réessaie avec une autre vidéo.
+Le badge est réservé aux clubs et aux fédérations
+Le fichier d'une vidéo publiée ne change pas : publie une nouvelle vidéo.
+Le joueur a changé son dossier : recharge la liste
+Les codes sont réservés aux clubs et aux fédérations
+Les conditions ont changé entre-temps. Relance l'application pour lire la nouvelle version.
+Ce compte n'a pas besoin d'accord parental.
+Ce lien n'est pas valide. Demandez-en un nouveau à votre enfant.
+Cette adresse e-mail n'est pas valide.
+Indique le nom de ton parent.
+Indiquez votre nom.
+Réservé à l'administrateur
+Seul un joueur peut envoyer un dossier
+Seul un recruteur vérifié peut créer un code
+Seul un recruteur vérifié peut échanger avec un joueur de moins de 18 ans
+Seule la personne qui a reçu un message peut le signaler
+Ton compte attend l'accord de ton parent. Tu pourras publier dès qu'il l'aura donné.
+Ton compte est suspendu. Pour en parler : contact@yatsai.app
+Tu as déjà envoyé ton dossier à ce recruteur il y a moins de trois mois
+Tu as déjà envoyé ton dossier à ce recruteur
+Tu as envoyé tes 5 dossiers du jour. Reviens demain
+Tu as fait beaucoup de signalements aujourd'hui. Reviens demain
+Tu ne peux pas te signaler toi-même
+Un compte administrateur ne se suspend pas
+Une agence et un joueur de moins de 18 ans ne peuvent pas échanger sur Yatsai
+On a regardé ton signalement. Ce contenu respecte les règles, il reste en ligne.
+Merci pour ton signalement. On a agi.
+# Niveaux et catégories d'âge des référentiels.
+Loisir / non compétitif
+District
+Inter-régional
+National — 3e échelon
+National — 2e échelon
+National — 1er échelon
+Professionnel
+International
+U10 (moins de 10 ans)
+Senior
+Vétéran

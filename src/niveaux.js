@@ -1,3 +1,4 @@
+import { tr } from './langue.js'
 // Le niveau d'un athlète : une seule question, « dans quel championnat
 // joues-tu ? », et cinq réponses qui se suivent de la plus basse à la plus
 // haute. L'ordre du tableau EST l'ordre des niveaux : c'est lui qui permet à
@@ -10,11 +11,11 @@
 // Les identifiants sont ceux que la base accepte (contrainte
 // `profiles_level_check`).
 export const NIVEAUX = [
-  { id: 'loisir', label: 'Loisir', desc: 'Je joue pour le plaisir' },
-  { id: 'departemental', label: 'Départemental', desc: 'Championnat de mon département ou district' },
-  { id: 'regional', label: 'Régional', desc: 'Championnat de ma région ou province' },
-  { id: 'national', label: 'National', desc: 'Championnat national de mon pays' },
-  { id: 'pro', label: 'Pro', desc: "J'ai un contrat professionnel" },
+  { id: 'loisir', label: tr('Loisir'), desc: tr('Je joue pour le plaisir') },
+  { id: 'departemental', label: tr('Départemental'), desc: tr('Championnat de mon département ou district') },
+  { id: 'regional', label: tr('Régional'), desc: tr('Championnat de ma région ou province') },
+  { id: 'national', label: tr('National'), desc: tr('Championnat national de mon pays') },
+  { id: 'pro', label: tr('Pro'), desc: tr("J'ai un contrat professionnel") },
 ]
 
 export const libelleNiveau = (id) => NIVEAUX.find(n => n.id === id)?.label ?? null
@@ -27,7 +28,7 @@ export function niveauxAPartirDe(id) {
 }
 
 // Au-dessus de « Pro » il n'y a rien : « à partir de Pro » ne veut rien dire.
-export const libelleAPartirDe = (id) => (id === 'pro' ? 'Pro' : `À partir de ${libelleNiveau(id)}`)
+export const libelleAPartirDe = (id) => (id === 'pro' ? tr('Pro') : tr('À partir de {0}', libelleNiveau(id)))
 
 // ─── Preuve ───────────────────────────────────────────────────────
 // Deux affirmations seulement demandent un justificatif, parce que ce sont
@@ -62,6 +63,6 @@ export const ecrireCriteres = ({ niveauMin, sansClub, centreFormation }) =>
 
 export function libellesCriteres(liste) {
   const { niveauMin, sansClub, centreFormation } = lireCriteres(liste)
-  return [niveauMin && libelleAPartirDe(niveauMin), sansClub && 'Sans club',
-    centreFormation && 'En centre de formation'].filter(Boolean)
+  return [niveauMin && libelleAPartirDe(niveauMin), sansClub && tr('Sans club'),
+    centreFormation && tr('En centre de formation')].filter(Boolean)
 }

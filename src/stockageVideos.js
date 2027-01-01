@@ -1,3 +1,4 @@
+import { tr } from './langue.js'
 import { supabase } from './supabase'
 
 // Où vont les vidéos : chez Cloudflare R2 si la fonction `stockage-videos` a
@@ -7,7 +8,7 @@ import { supabase } from './supabase'
 
 const TYPES = { mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm', m4v: 'video/x-m4v', mkv: 'video/x-matroska' }
 const SUPABASE = /\/storage\/v1\/object\/public\/videos\/(.+)$/
-const COUPE = "L'envoi a été coupé. Vérifie ta connexion et réessaie."
+const COUPE = tr("L'envoi a été coupé. Vérifie ta connexion et réessaie.")
 
 function deposer({ envoi, entetes }, fichier, onProgression) {
   return new Promise((resoudre, rejeter) => {
@@ -15,8 +16,8 @@ function deposer({ envoi, entetes }, fichier, onProgression) {
     x.open('PUT', envoi)
     Object.entries(entetes).forEach(([nom, valeur]) => x.setRequestHeader(nom, valeur))
     x.upload.onprogress = (e) => { if (e.lengthComputable) onProgression?.(e.loaded / e.total) }
-    x.onload = () => (x.status < 300 ? resoudre() : rejeter(new Error(`Envoi refusé (${x.status})`)))
-    x.onerror = () => rejeter(new Error('Envoi coupé'))
+    x.onload = () => (x.status < 300 ? resoudre() : rejeter(new Error(tr('Envoi refusé ({0})', x.status))))
+    x.onerror = () => rejeter(new Error(tr('Envoi coupé')))
     x.send(fichier)
   })
 }
