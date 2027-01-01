@@ -1,0 +1,2254 @@
+Collingwood Football Club|AU
+Carlton Football Club|AU
+Sydney Swans|AU
+Essendon Football Club|AU
+Geelong Football Club|AU
+Brisbane Lions|AU
+Hawthorn Football Club|AU
+Melbourne Demons|AU
+Fremantle Football Club|AU
+Richmond Football Club|AU
+St Kilda Football Club|AU
+West Coast Eagles|AU
+Western Bulldogs|AU
+Adelaide Football Club|AU
+North Melbourne Football Club|AU||NMFC
+Greater Western Sydney Football Club|AU
+Port Adelaide Football Club|AU
+Adelaide Strikers|AU
+Gold Coast Football Club|AU
+Fitzroy Football Club|AU
+Melbourne University Football Club|AU
+Tasmania Football Club|AU
+Box Hill Hawks Football Club|AU
+Casey Demons|AU
+Fédération européenne de football australien||f
+Frankston Football Club|AU
+Glenelg Football Club|AU
+Greenvale Football Club|AU
+Kangaroos de Munich|DE
+Paris Cockerels|FR
+Port Melbourne Football Club|AU
+Preston Football Club (VFA)|AU
+Sandringham Football Club|AU
+Southport Australian Football Club|AU
+Strasbourg Kangourous|FR
+Sydney Uni Sport and Fitness|AU|f
+Tasmanian Devils|AU
+United States Australian Football League|US|f
+Werribee Football Club|AU
+West Adelaide Football Club|AU
+Williamstown Football Club|AU
+Aberfeldie Football Club|AU
+Adelaide University Football Club|AU
+AFL Canada|CA|f
+AFL Japan|JP
+Ainslie Football Club|AU
+Aldinga Football Club|AU
+Ararat Football Club|AU
+Aspley Australian Football Club|AU
+Ballarat Football Club|AU
+Ballarat Imperial Football Club|AU
+Balmain Australian Football Club|AU
+Beaufort Football Club|AU
+Belconnen Magpies Football Club|AU
+Bell Park Football Club|AU
+Benalla Football Club|AU
+Bendigo Football Club|AU
+Bendigo Pioneers|AU
+Birmingham Bears|GB
+Blighty Football Club|AU
+Bond University Bullsharks|AU
+Bordeaux Bombers|FR
+Braybrook Sporting Club|AU
+Brighton Districts & Old Scholars Football Club|AU
+Brighton Football Club|AU
+Broadbeach Australian Football Club|AU
+Brunswick Football Club|AU
+Bundoora Football Club|AU
+Burnie Dockers Football Club|AU
+Calder Cannons|AU
+Camberwell Football Club|AU
+Campbelltown Football Club|AU
+Camperdown Football Club|AU
+Canberra Demons|AU
+Caroline Springs Football Club|AU
+Castlemaine Football Club|AU
+Caulfield Grammarians Football Club|AU
+Central District Football Club|AU
+Christies Beach Football Club|AU
+Clarence Football Club|AU
+Cobden Football Club|AU
+Cobram Football Club|AU
+Coburg Football Club|AU
+Colac Football Club|AU
+Collegians Football Club|AU
+Coomera Magpies Australian Football Club|AU
+Corowa-Rutherglen Football Club|AU
+Cranbourne Football Club
+Dandenong Football Club|AU
+Dandenong Stingrays|AU
+Darwin Football Club|AU
+Daylesford Football Netball Club|AU
+Deer Park Football Club|AU
+Deniliquin Football Club|AU
+Deniliquin Rovers Football Club|AU
+Devonport Football Club|AU
+Diamond Creek Football Club|AU
+Dimboola Football Club|AU
+Donnybrook Football Club|AU
+Eaglehawk Football Netball Club|AU
+East Ballarat Football Club|AU
+East Geelong Football and Netball Club|AU
+East Sydney Australian Football Club|AU
+Eastern Ranges|AU
+Eastern Suburbs Australian Football Club|AU
+Echuca Football Club|AU
+Eltham Football Club|AU
+Emus de Stuttgart|DE
+Epping Football Club|AU
+Essendon Association Football Club|AU
+Essendon Doutta Stars Football Club|AU
+Etelä-Espoon Pallo|FI
+Euroa Football Club|AU
+Farum Cats|DK
+Finley Football Club|AU
+Flagstaff Hill Football Club|AU
+Geelong Amateur Football and Netball Club|AU
+Geelong Falcons|AU
+Geelong West Football Club|AU
+Glenorchy Football Club|AU
+Golden Point Football Club|AU
+Golden Square Football Netball Club|AU
+Greensborough Football Club|AU
+Happy Valley Football Club|AU
+Heidelberg Football Club|AU
+Hobart Football Club|AU
+Horsham Football Club|AU
+Imperials Football Club|AU
+Jacana Football Club|AU
+Jerilderie Football Club|AU
+Kalgoorlie City Football Club|AU
+Kangaroo Flat Football Club|AU
+Kedron Grange Football Club|AU
+Keilor Football Club|AU
+Knox Football Club|AU
+Kyabram Football Club|AU
+Kyneton Football Club|AU
+Labrador Australian Football Club|AU
+Lalor Football Club|AU
+Lara Sporting Club|AU
+Latrobe Football Club|AU
+Launceston Football Club|AU
+Lavington Football Club|AU
+Leongatha Football Netball Club|AU
+Leopold Football Netball Club|AU
+Lions de la Rhénanie|DE
+Longford Football Club|AU
+Mansfield Football Club|AU
+Maryborough Football Club|AU
+Mayne Australian Football Club|AU
+Melbourne City Football Club|AU
+Montmorency Football Club|AU
+Moorabbin Football Club|AU
+Mooroopna Football Club|AU
+Mordialloc Football Club|AU
+Morningside Australian Football Club|AU
+Mount Gravatt Australian Football Club|AU
+Murray Bushrangers|AU
+Myrtleford Football Club|AU
+New Norfolk District Football Club|AU
+New South Wales Australian rules football team|AU
+Newtown & Chilwell Football Club|AU
+Nhill & District Sporting Club|AU
+Nightcliff Football Club|AU
+North Adelaide Football Club|AU
+North Albury Football Club|AU
+North Ballarat Football Club|AU
+North Ballarat Rebels|AU
+North Fremantle Football Club|AU
+North Heidelberg Football Club|AU
+North Hobart Football Club|AU
+North Launceston Football Club|AU
+North Shore Bombers|AU
+North Shore Football Club|AU
+Northern Territory Australian rules football team|AU
+Norwood Football Club|AU
+NSW/ACT Rams|AU
+Numurkah Football Club|AU
+Oakleigh Chargers|AU
+Oakleigh Football Club|AU
+Old Geelong|AU
+Old Xaverians Football Club|AU
+Ormond Amateur Football Club|AU
+Palmerston Football Club|AU
+Pascoe Vale Football Club|AU
+Pennant Hills AFC|AU
+Perpignan Tigers|FR
+Picola United Football Club|AU
+Port District Football Club|AU
+Port Fairy Football Club|AU
+Portland Football Netball Cricket Club|AU
+Prahran Football Club|AU
+Redan Football Netball Club|AU
+Redbacks de Francfort|DE
+Redland Australian Football Club|AU
+Reynella Football Club|AU
+Rochester Football Club|AU
+Rovers Football Club|AU
+Sale Football Club|AU
+Sandgate Football Club|AU
+Sandhurst Football Club|AU
+Sandringham Dragons|AU
+Scottsdale Football Club|AU
+Seaford Football Club|AU
+Seymour Football Club|AU
+Shepparton Football Club|AU
+Shepparton Swans Football Club|AU
+Shepparton United Football Club|AU
+South Adelaide Football Club|AU
+South Australia Australian rules football team|AU
+South Ballarat Football Club|AU
+South Barwon Football Club|AU
+South Bendigo Football Club|AU
+South Broken Hill Football Club|AU
+South Bunbury Football Club|AU
+South Warrnambool Football Club|AU
+South Yarra Football Club|AU
+Southern Districts Football Club|AU
+St Albans Football Club|AU
+St George AFC|AU
+St Joseph's Football & Netball Club|AU
+St Mary's Sporting Club Inc|AU
+St Marys Football Club|AU
+Stawell Football Club|AU
+Strathmore Football Club|AU
+Sturt Football Club|AU
+Sydney Football Club|AU
+Sydney University Australian National Football Club|AU
+Tassie Mariners|AU
+Tiwi Bombers Football Club|AU
+Tocumwal Football Club|AU
+Tongala Football Club|AU
+Traralgon Football Club|AU
+Tuggeranong Valley Football Club|AU
+Ulverstone Football Club|AU
+UNSW-Eastern Suburbs Bulldogs|AU
+UTS Australian Football Club|AU
+Victoria Australian rules football team|AU
+Wanderers Football Club|AU
+Wangaratta Football Club|AU
+Wangaratta Rovers Football Club|AU
+Wantirna South Football Club|AU
+Waratah Football Club|AU
+Warragul Football Club|AU
+Warrnambool Football Club|AU
+West Footscray Football Club|AU
+West Melbourne Football Club|AU
+West Perth Football Club|AU
+West Preston Lakeside Football Club|AU
+West Torrens Football Club|AU
+Western Australia Australian rules football team|AU
+Western Giants|AU
+Western Jets|AU
+Wilston Grange Football Club|AU
+Wodonga Football Club|AU
+Woodville Football Club|AU
+Woodville-West Torrens Football Club|AU
+Wynyard Football Club|AU
+Yarrawonga Football Club|AU
+Zillmere Eagles Australian Football Club|AU
+Adelaide Football Club
+Adelaide Football Club (SANFL)|AU
+AFL Britain|GB|f
+AFL England|GB|f
+AFL Ontario|CA|f
+AFL South Africa|ZA|f
+AFL Switzerland|CH|f
+AFL Tasmania|AU|f
+AFL Victoria|AU|f
+Airport West Football Club|AU
+AJAX Football Club|AU
+Albanvale Football Club|AU
+Albert Park Football Club|AU
+Albion Football Club|AU
+Albury & Border Football Association|AU
+Alexandra Hills Australian Football Club|AU
+Altona Football Club|AU
+Alvie Football Netball Club|AU
+Amager Tigers|DK
+Anakie Football and Netball Club|AU
+Angaston Football Club|AU
+Anglesea Football Netball Club|AU
+Aquinas Old Collegians Football Club|AU
+Ardmona Football Club|AU
+Arizona Hawks|US
+Ashwood Football Club|AU
+Atlanta Kookaburras|US
+Auburn Tigers Australian Football Club|AU
+Aussie Rules UK|GB|f
+Austin Crows|US
+Australian Football Association of North America||f
+Australs Football Club|AU
+Avenel Football Club|AU
+Avondale Heights Football Club|AU
+Bacchus Marsh Football Club|AU
+Balranald Football Club
+Balwyn Football Club|AU
+Bankers Football Club|AU
+Bannockburn Football & Netball Club|AU
+Barmera-Monash Football club|AU
+Barooga Football Club|AU
+Barossa District Football Club
+Barwon Football Club|AU
+Barwon Heads Football Netball Club|AU
+Basel Dragons|CH
+Baton Rouge Tigers|US
+Bayswater Football Club|AU
+Beaconsfield Eagles Football Club
+Bears Lagoon Serpentine Football Club|AU
+Beechworth Football Club|AU
+Belgrave Football Club|AU
+Bell Post Hill Football Club|AU
+Belmont Lions Sports Club|AU
+Bentleigh Football Netball Club|AU
+Berrigan Football Club|AU
+Berwick Football Club|AU
+Beverley Football Club|AU
+Black Rock Football Club|AU
+Blackburn Football Club|AU
+Blacktown Magic Australian Football Club|AU
+Bogotá Bulldogs
+Border-Walwa Football Netball Club|AU
+Boroondara Football Club
+Boston Demons|US
+Bridgenorth Football Club|AU
+Bridgewater Football Club|AU
+Bristol Dockers|GB
+Britannia Football Club
+Brunswick Amateurs Football Club
+Budapest Bats|HU
+Bullioh Football Netball Club|AU
+Bunbury Football Club
+Bungaree Football Netball Club|AU
+Bunnaloo Football Club|AU
+Bunyip Football Club|AU
+Burleigh Bombers Australian Football Club|AU
+Burnaby Eagles|CA
+Burnie Dockers Football Club Women’s Team|AU
+Busselton Football Club|AU
+Byron Football Club|AU
+Caboolture Australian Football Club|AU
+Calgary Kangaroos|CA
+Calgary Kookaburras|CA
+Caloundra Australian Football Club|AU
+Camden Cats Senior Australian Football Club|AU
+Campbelltown-Magill Football Club|AU
+Canterbury Football Club|AU
+Cardiff Australian Football Club|AU
+Cardiff Double Blues|GB
+Carlton Imperial Football Club
+Carngham Linton Football Netball Club
+Carrara Saints|AU
+Carrum Football Club|AU
+Casterton-Sandford Football Club
+Castlemaine District Football Association|AU
+Caulfield Bears|AU
+Caulfield Football Club|AU
+Central Hawks|AU
+Centrals Football Club
+Chadstone Football Club|AU
+Charleston Saints|US
+Chelsea Heights Football Club|AU
+Cheltenham Football Club|AU
+Chicago Swans|US
+Chiltern & District Football Association|AU
+Chiltern Football Club|AU
+Chirnside Park Football Club|AU
+Cincinnati Dockers|US
+Circular Head Football Club|AU
+Clapham Demons|GB
+Claremont Football Club|AU
+Clarendon Football Club
+Clayton Football Club|AU
+Coburg Amateurs Football Club
+Coburg Districts Football Club|AU
+Colac Imperials Football Netball Club|AU
+Colbinabbin Football Club|AU
+Coldstream Football Club|AU
+Collingwood District Football Club
+Collingwood Football Club (VFL)|AU
+Collingwood Park Australian Football Club|AU
+Colonel Light Gardens Football Club|AU
+Columbus Jackaroos|US
+Commission Ouest-Australienne de Football|AU|f
+Congupna Football Club|AU
+Coolangatta Tweed Heads Australian Football Club|AU
+Coorparoo Australian Football Club|AU
+Coorparoo Football Club|AU
+Copenhagen Crocs|DK
+Corio Community Sports Club|AU
+Corryong Football Netball Club|AU
+Cove Football Club|AU
+Craigieburn Football Club|AU
+Creswick Football Club|AU
+Croydon Football Club|AU
+Cudgewa Football Netball Club|AU
+Dallas Magpies|US
+Dandenong Demons Football Club|AU
+Darley Football Club|AU
+Dederang-Mt Beauty Football Club|AU
+Denver Bulldogs|US
+Des Moines Roosters|US
+Devon Meadows Football Club|AU
+Diamond Creek Women's Football Club
+Diggers Rest Football Club|AU
+Dingley Football Club|AU
+Djarrak Football Club|AU
+Dodges Ferry Football Club|AU
+Doncaster East Football Club|AU
+Doncaster Football Club|AU
+Donvale Football Club|AU
+Dookie United Football Club|AU
+DOSA Football Club|AU
+Doveton Eagles Football Club|AU
+Doveton Football Club
+Drouin Football Club
+Drysdale Football Club|AU
+East Burwood Football Club|AU
+East Caulfield Football Club
+East Coast Football Club|AU
+East Fremantle Football Club|AU
+East Gambier Football Club|AU
+East Launceston Football Club|AU
+East Malvern Football Club|AU
+East Melbourne Football Club|AU
+East Perth Football Club|AU
+East Perth Football Club (1891)|AU
+East Point Football Club|AU
+East Ringwood Football Club|AU
+Eastern Devils Football Club|AU
+Eastern Park Football Club|AU
+Echunga Football Club|AU
+Edwardstown Football Club|AU
+Elmore Football Club|AU
+Elsternwick Amateur Football Club
+Encounter Bay Football Club|AU
+Etobicoke Kangaroos|CA
+Fairpark Football Club|AU
+Federal Football Netball Club|AU
+Ferryden Park Football Club|AU
+Fitzroy Reds|AU
+Fitzroy Stars Football Club|AU
+Flinders Park Football Club|AU
+Footscray Bulldogs|AU
+Footscray Tech Old Boys
+Forest Hill Football Club|AU
+Fort Lauderdale Fighting Squids|US
+Gawler Central Football Club
+Geelong Association Football Club|AU
+Geelong West Giants|AU
+Geelong West Sports Club|AU
+Girgarre Football Club|AU
+Gisborne Football Netball Club|AU
+Gisborne Giants Football Netball Club|AU
+Glasgow Sharks|GB
+Glen Waverley Hawks|AU
+Glenorden Football Club|AU
+Glenrowan Football Club
+Glenroy Football Club|AU
+Golden Gate Roos|US
+Golden Grove Football Club|AU
+Golden Rivers Football Netball League|AU|f
+Goodwood Saints Football Club|AU
+Googong Hogs|AU
+Gothenburg Berserkers
+Goulburn Football Club|AU
+Grovedale Football Club|AU
+Gungahlin Jets|AU
+Hadfield Football Club|AU
+Hallam Football Club|AU
+Hamburg Dockers|DE
+Hamilton Kangaroos Football Club|AU
+Hamilton Wildcats|CA
+Hamley Bridge Football Club|AU
+Hampton Park Football Club|AU
+Harrow Balmoral Football Netball Club|AU
+Hastings Football Club|AU
+Hatherleigh Football Club
+Heathcote Football Club|AU
+Heatherton Football Club|AU
+Heidelberg West Football Club|AU
+Helsingborg Saints|DK
+Henley Football Club|AU
+Hepburn Football Club|AU
+High Park Demons|CA
+Highett Football Club|AU
+Hillside Football Club|AU
+Hobart City Football Club|AU
+Hobson's Bay Railway Football Club
+Holroyd-Parramatta Blacktown AFC Goannas|AU
+Hoppers Crossing Football Club|AU
+Horsham Saints Football Club|AU
+Houston Lonestars|US
+Huddersfield Rams|GB
+Hummocks Watchman Eagles Football Club|AU
+Huntly Football Club|AU
+Huonville Football Club|AU
+Hurstbridge Football Club|AU
+Illawarra Lions|AU
+Imperial Football Club|AU
+Indigenous All-Stars|AU
+Inglewood Football Club|AU
+Inner West Magpies|AU
+International Australian Football Council|AU
+Inverleigh Football & Netball Club|AU
+Ipswich Australian Football Club|AU
+Ipswich Cats AFC|AU
+Irrewarra-Beeac Football Netball Club|AU
+Kangarilla Football Club|AU
+Kapunda Football Club|AU
+Katamatite Football Club|AU
+Katandra Football Club|AU
+Katunga Football Club|AU
+Kaurna Eagles Football Club|AU
+Keilor Park Football Club|AU
+Kenmore Australian Football Club|AU
+Kensington Football Club|AU
+Kew Football Club
+Keysborough Football Club|AU
+Kiewa-Sandy Creek Football Club|AU
+Killarney Vale Australian Football Club|AU
+Kilmore Football Club|AU
+Kilsyth Football Club|AU
+Kingborough Football Club|AU
+Kingdom Kangaroos|GB
+Kingswood Football Club|AU
+Koroit Football Club|AU
+Kyneton Women's Football Club
+Lake Wendouree Football Club|AU
+Lancaster Football Club|AU
+Langhorne Creek Football Club|AU
+Lauderdale Football Club|AU
+Laverton Magpies Football Club|AU
+Learmonth Football Netball Club|AU
+Lehigh Valley Crocs|US
+Leitchville Gunbower Football Club|AU
+Leopold Football Club|AU
+Lilydale Football Club|AU
+Lockhart Football Club
+Lockington Bamawm United Football Club
+London Swans|GB
+Longwood Football Club|AU
+Los Angeles Dragons|US
+Lower Plenty Football Club|AU
+Loxton Football Club|AU
+Macclesfield Football Club|AU
+Macedon Football Club|AU
+Macleod Football Club|AU
+Macquarie University AFC|AU
+Maiden Gully YCW Football Netball Club
+Maine Cats|US
+Maldon Football and Netball Club|AU
+Mallee Park Football Club|AU
+Mangoplah Football Club|AU
+Manjimup Imperials Recreation Club|AU
+Manly Warringah Wolves AFC|AU
+Manor Lakes Football Club|AU
+Manuka Football Club|AU
+Maribyrnong Park Football Club|AU
+Marion Football Club|AU
+Maroochy/North Shore Australian Football Club|AU
+Maroochydore Australian Football Club|AU
+Masala Football Club|AU
+Mathoura Football Club|AU
+McLaren Football Club|AU
+Meadows Football Club
+Melbourne Football Club (AFLW)|AU
+Melbourne High School Old Boys Association|AU
+Melton Central Football Club|AU
+Melton Football Club|AU
+Melton South Football Club|AU
+Mernda Football Club|AU
+Merrigum Football Club|AU
+Midland Junction Football Club|AU
+Millicent Football Club
+Milwaukee Bombers|US
+Mines Rovers Football Club|AU
+Minnesota Freeze|US
+Mitcham Football Club|AU
+Mitchell Park Football Club|AU
+Mitta United Football Club|AU
+Modbury Football Club|AU
+Modewarre Football Club|AU
+Moe Football Club|AU
+Monash Blues|AU
+Monash Whites Football Club|AU
+Monbulk Football Netball Club
+Moonee Valley Football Club|AU
+Moorabbin Football Club
+Moorebank Sports Magpies|AU
+Mooroolbark Football Club|AU
+Morphett Vale Football Club|AU
+Morphettville Park Football Club|AU
+Mount Barker Football Club|AU
+Mount Compass Football Club|AU
+Mount Gambier Football Club|AU
+Mount Lofty District Football Club|AU
+Mulwala Football Club|AU
+Murray Kangaroos Football Club|AU
+Murrumbeena Football Club|AU
+Myponga-Sellicks Football Club|AU
+Nagambie Football Club|AU
+Nashville Kangaroos|US
+Neerim-Neerim South Football Club|AU
+New York Magpies|US
+Newcastle City Australian Football Club|AU
+Newcomb Power Football Netball Club|AU
+Newlyn Football Netball Club|AU
+Noarlunga Football Club
+Noble Park Football Club|AU
+Noosa AFC|AU
+Nor-West Jets AFC|AU
+North Adelaide Football Club
+North Bendigo Football Club|AU
+North Copenhagen Barracudas|DK
+North Footscray Football Club|AU
+North Gambier Football Club|AU
+North Geelong Football Netball Club|AU
+North Ringwood Football Club|AU
+North Sunshine Football Club|AU
+North Wangaratta Football Club|AU
+North Warrnambool Football Club|AU
+Northcote Park Football Club|AU
+Northern Territory Academy
+Northern United Football Club|AU
+Northshore Jets Australian Football Club|AU
+Nunawading Football Club|AU
+Nyah Football Club|AU
+Nyah-Nyah West United Football Club|AU
+O'Sullivan Beach-Lonsdale Football Club|AU
+Oakleigh District Football Club|AU
+Oatlands District Football Association|AU|f
+Ocean Grove FC|AU
+Old Brighton Grammarians|AU
+Old Haileybury Football Club
+Old Melburnians Football Club|AU
+Old Scotch Football Club
+Olinda-Ferny Creek Football Club|AU
+Orange County Bombers|US
+Ottawa Swans|CA
+Oxford University Australian Rules Football Club|GB
+Palm Beach Currumbin Australian Football Club|AU
+Panton Hill Football Club|AU
+Park Orchards Football Club|AU
+Parkside Football Club|AU
+Peel Thunder Football Club|AU
+Penguin Football Club|AU
+Penleigh and Essendon Grammarians Football Club
+Penrith Australian Football Club|AU
+Perth Football Club|AU
+Philadelphia Hawks|US
+PHOS Camden Football Club|AU
+PINT Football Club
+Pittsburgh Wallabies|US
+Plympton Football Club|AU
+Point Cook Football Club|AU
+Port Douglas AFC|AU
+Port Malmö Football Club|SE
+Port Malmö Maulers|SE
+Port Melbourne Colts Football Club|AU
+Port Melbourne Railway United Football Club
+Port Noarlunga Football Club|AU
+Portarlington Football Netball Club|AU
+Portland Football Club|AU
+Preston Bullants Amateur Football Club
+Preston Districts Football Club
+Putney Magpies|GB
+Queanbeyan Tigers Australian Football Club|AU
+Queenscliff Football Netball Club|AU
+Railways Football Club|AU
+Rambler Football Club
+Randwick City Saints AFC|AU
+Redcliffe Tigers|AU
+Renmark Rovers FC|AU
+Rennie Football Club|AU
+Reservoir Football Club|AU
+Riddell Football Club|AU
+Ringwood Football Club|AU
+Robe Football Club|AU
+Robina Roos|AU
+Rockbank Football Club|AU
+Rokewood-Corindhap Football Netball Club
+Romsey Football Club|AU
+Rowville Football Club|AU
+Roxburgh Park Football Club|AU
+Royal Park Football Club
+Royals Football Club|AU
+Rupertswood Football Netball Club|AU
+Rutherglen Football Club|AU
+Sacramento Suns|US
+Sacred Heart Old Collegians|AU
+Salisbury Football Club|AU
+San Diego Lions|US
+Sandown Cobras Football Club|AU
+Scoresby Football Club|AU
+Scotch Old Collegians Football Club|AU
+Scottish Clansmen
+Seattle Grizzlies|US
+Sebastopol Football Netball Club|AU
+Sedan Cambrai Football Club|AU
+Shepherds Bush Raiders|GB
+Shepparton East Football Club|AU
+Skipton Football Netball Club|AU
+Sorell Football Club|AU
+South Australian Football Commission|AU|f
+South Brisbane Football Club|AU
+South Burnie Football Club|AU
+South Cardiff Panthers|GB
+South Caulfield Football Club
+South Croydon Football Club|AU
+South East London Giants
+South East Suns Australian Football Club|AU
+South Fremantle Football Club|AU
+South Gambier Football Club|AU
+South Gawler Football Club|AU
+South Launceston Football Club|AU
+South Melbourne Districts Football Club
+South Park Football Club|AU
+South St Kilda Football Club
+South West Sydney Blues AFC|AU
+South Williamstown Football Club
+South Yarra Football Club
+Southbank Football Club
+Southern Mallee Giants|AU
+Southern Power AFC|AU
+Southern Saints
+Spotswood Football Club|AU
+Springbank Football Netball Club|AU
+Springwood Australian Football Club|AU
+St Albans (Victoria) FC|AU
+St Albans Spurs|AU
+St Bernard's Football Club
+St Kevin's Old Boys Football Club
+St Kilda Football Club
+St Kilda Sharks Women's Football Club|AU
+St Leonards Football Club|AU
+St Mary's Senior Football Club|AU
+St Patrick's Old Collegians Football Club|AU
+St Paul's Old Scholars Football Club
+St Peter's Old Collegians Football Club|AU
+Stanhope Football Club|AU
+Strathfieldsaye Football Club|AU
+Subiaco Football Club|AU
+Sunbury Football Netball Club|AU
+Sunbury Kangaroos Football Club|AU
+Suncoast Lions Football Club|AU
+Suns Football Club
+Sunshine Football Club|AU
+Sunshine Heights Football Club|AU
+Surf Coast Suns
+Surrey Park Football Club|AU
+Swan Districts Football Club|AU
+TAA
+Tallangatta Football Club|AU
+Tallygaroopna Football Club|AU
+Tantanoola Football Club
+Tanunda Football Club|AU
+Tarneit Football Club|AU
+Tasmania Devils|AU
+Tatura Football Club|AU
+Taylors Lakes Football Club|AU
+Tea Tree Gully District Football Club|AU
+Tel Aviv Cheetahs|IL
+Terang Mortlake Football Club|AU
+Terrigal-Avoca Australian Football Club|AU
+Thomastown Football Club|AU
+Thomson Football & Netball Club|AU
+Thoona Football Club|AU
+Thornton-Eildon Football Club|AU
+Thurgoona Football Club|AU
+Tokyo Goannas|JP
+Toronto Eagles|CA
+Toronto Rebels|CA
+Torquay Football Club|AU
+Toulouse Hawks|FR
+Tullamarine Football Club|AU
+Tumbarumba Australian Football Netball Club|AU
+Tungamah Football Club|AU
+Tweed Coast Football Club|AU
+Two Wells Football Club|AU
+Tyne Tees Tigers|GB
+Tyntynder Football Club|AU
+Ultima Football Club
+Undera Football Club|AU
+Ungarie Football Club|AU
+University of New South Wales Australian National Football Club|AU
+University of Queensland Australian Football Club|AU
+Uraidla Districts Football Club|AU
+Valley Australian Football Club|AU
+Vermont Football Club|AU
+Victor Harbour Football Club|AU
+Victorian Football Club|AU
+Violet Town Football Club|AU
+Virginia Lions|US
+Waaia Football Club|AU
+Wagga Tigers|AU
+Wahgunyah Football Club|AU
+Waikerie Football Club|AU
+Walkerville Football Club|AU
+Walla Walla Football Club|AU
+Wallan Football Club|AU
+Wandsworth Demons|GB
+Waranga North East Football Association
+Warragul Industrials Football Club|AU
+Wasleys Football Club|AU
+Watsonia Football Club|AU
+Waubra Football Netball Club|AU
+Waverley Football Club|AU
+Welshpool Football Club|AU
+Werribee Centrals Sports Club|AU
+West Augusta Football Club|AU
+West Australian Football Club|AU
+West Canberra Football Club|AU
+West Coburg Football Club|AU
+West London Wildcats|GB
+West Melbourne Football Club
+Western Eagles Football Netball Club|AU
+Western Foxes|US
+Western Storm Football Club|AU
+Western Suburbs AFC|AU
+White Hills Football Club|AU
+Whittlesea Football Club|AU
+Willunga Football Club|AU
+Winchelsea Football & Netball Club|AU
+Wodonga Saints Football Club|AU
+Woodend/Hesket Football Club|AU
+Woomelang-Lascelles Football Club
+Wunghnu Football Club|AU
+Wyndhamvale Football Club|AU
+Wynnum Football Club|AU
+Wyong Lakes Australian Football Club|AU
+Yallourn Football Club|AU
+Yankalilla Football Club
+Yarraville Seddon Football Club|AU
+Yarroweyah Football Netball Club|AU
+Yea Football Club|AU
+Yeoman Football Club|AU
+Yeronga Football Club|AU
+Young Australian Football Club
+Zuffenhausen Giants
+Aberdare|AU
+Aberfeldie Abers|AU
+Adelaide Football Club (AFLW)|AU
+Adelaide Lutheran Bulldogs|AU
+Adelaide University Blacks|AU
+ADFA/RMC Rams Football Club|AU
+Ainslie Tricolours Football Club|AU
+Airport West Eagles|AU
+Albanvale Cobras|AU
+Albany Sharks|AU
+Albatross Australian Football Club|AU
+Albert Park Falcons|AU
+Albion Cats|AU
+Albury Tigers|AU
+Aldinga Sharks|AU
+Alexandra Hills Bombers|AU
+Alexandra Rebels|AU
+Ali Curung Kangaroos|AU
+Alkamilya|AU
+Allansford Cats|AU
+Alpurrurulam|AU
+Altona Vikings|AU
+Alvie Swans|AU
+Amata Bombers|AU
+Anakie Roos|AU
+Angaston Panthers|AU
+Angle Vale Owls|AU
+Anglesea Kangaroos|AU
+Angurugu Crocs|AU
+ANU Griffins Football Club|AU
+Apollo Bay Hawks|AU
+Aquinas Old Collegians Bloods|AU
+Ararat Eagles|AU
+Ararat Rats|AU
+Ardlethan Ariah Park Mirrool Northern Jets|AU
+Ardmona Cats|AU
+Ardrossan Kangaroos|AU
+Areyonga Tigers|AU
+Arnhem Crows|AU
+Ashwood Magpies|AU
+Athelstone Raggies|AU
+Augusta Margaret River Hawks|AU
+Avenel Swans|AU
+Avoca Bulldogs|AU
+Bacchus Marsh Cobras|AU
+Bairnsdale Redlegs|AU
+Bakers Creek Tigers|AU
+Balaklava Woodpeckers|AU
+Baldivis Brumbies|AU
+Ballan Blues|AU
+Ballarat Swans|AU
+Balmain Tigers|AU
+Balnarald Roos|AU
+Balwyn Tigers|AU
+Bambill Saints|AU
+Banks Bulldogs|AU
+Bannockburn Tigers|AU
+Banyule Bears|AU
+Barellan United Two Blues|AU
+Barmera Monash Roos|AU
+Barnawattha Tigers|AU
+Barooga Hawks|AU
+Barossa District Bulldogs|AU
+Barwon Heads Seagulls|AU
+Batemans Bay Seahawks|AU
+Bathurst Bushrangers|AU
+Bathurst Giants|AU
+Bay Power|AU
+Bayswater Waters|AU
+Bayulu Bulldogs|AU
+Baywara|AU
+Beacon Bombers|AU
+Beaufort Crows|AU
+Beaumaris Sharks|AU
+Beechworth Bushrangers|AU
+Beenleigh Buffaloes|AU
+Bega Bombers|AU
+Belgrave Magpies|AU
+Bell Park Dragons|AU
+Bell Post Hill Panthers|AU
+Belmont Lions|AU
+Benalla All Blacks Panthers|AU
+Benalla Saints|AU
+Bencubbin Demons|AU
+Bentleigh Demons|AU
+Bermagui Breakers|AU
+Berri Demons|AU
+Berrigan Saints|AU
+Beswick Bears|AU
+Beverley Redbacks|AU
+Bidyadanga Emus|AU
+Billabong Crows|AU
+Birchip Watchem Bulls|AU
+Birdwood Roosters|AU
+Birregurra Saints|AU
+Black Rock Jets|AU
+Blackburn Panthers|AU
+Blackfriars Old Scholars Hounds|AU
+Blackwood Woods|AU
+Blanchetown Swanreach Redbacks|AU
+Blighty Redeyes|AU
+Blyth Snowtown Cats|AU
+Boddington Eagles|AU
+Boisdale Briagolong Bombers|AU
+Bomaderry Tigers|AU
+Bonbeach Sharks|AU
+Bonnie Doon Bombers|AU
+Boolarra Demons|AU
+Booleroo Melrose Wilmington Lions|AU
+Boort Magpies|AU
+Borden Magpies|AU
+Border Districts Eagles|AU
+Border Downs Tintinara Crows|AU
+Border Walwa Magpies|AU
+Bordertown Roosters|AU
+Boronia Hawks|AU
+Boston Tigers|AU
+Bothwell Rabbits Football Club|AU
+Boulder City Tigers|AU
+Box Hill North Demons|AU
+Boxwood Hill Bombers|AU
+Boyne Island/Tannum Sands Saints|AU
+Boyup Brook Roos|AU
+Bracknell Redlegs Football Club|AU
+Brahma Lodge Tigers|AU
+Branxholme Wallacedale Saints|AU
+Braybrook Bombers|AU
+Bribie Island Bulldogs|AU
+Bridgenorth Parrots Football Club|AU
+Bridgetown Bulldogs|AU
+Bridgewater Callington Raiders|AU
+Bridgewater Mean Machine|AU
+Bridport Seagulls Football Club|AU
+Brigades Hawks|AU
+Bright Mountain Men|AU
+Brighton Bombers|AU
+Brighton Seahawks|AU
+Brinkworth Spalding Redhill Tigers|AU
+Brisbane Lions
+Broadbeach Cats|AU
+Broadford Kangaroos|AU
+Broadview Tigers|AU
+Brocklesby Burrumbuttock Saints|AU
+Brookton Pingelly Panthers|AU
+Broome Bulls|AU
+Broome Saints|AU
+Brothers Bulldogs|AU
+Broughton Mundoora Eagles|AU
+Browns Well Bombers|AU
+Bruce Rock Magpies|AU
+Brunswick North Old Boys St Pats|AU
+Bruthen Bulldogs|AU
+Buchan Cavemen|AU
+Bulleen Templestowe Bullants|AU
+Bullioh Bulldogs|AU
+Bullsbrook Saints|AU
+Buln Buln Lyrebirds|AU
+Bunbury Bulldogs|AU
+Bundoora Bulls|AU
+Bungaree Demons|AU
+Buninyong Bombers|AU
+Bunyip Bulldogs|AU
+Burnside Heights Bears|AU
+Burra Booborowie Hallett Rams|AU
+Burracoppin Cats|AU
+Busselton Magpies|AU
+Bute Roosters|AU
+Cable Beach Greenbacks|AU
+Cairns City Lions|AU
+Cairns Saints|AU
+Calingiri Cougars|AU
+Calivil United Demons|AU
+Caloundra Panthers|AU
+Camden Haven Bombers|AU
+Campania Wallabies Football Club|AU
+Campbells Creek Magpies|AU
+Campbelltown Blues|AU
+Camperdown Magpies|AU
+Canteen Creek Blues|AU
+Canterbury Cobras|AU
+Caramut Swans|AU
+Cardross Lions|AU
+Carey Park Panthers|AU
+Carisbrook Redbacks|AU
+Carnamah Perenjori Roos|AU
+Carnarvon Warriors|AU
+Carngham Linton Saints|AU
+Caroline Springs Lakers|AU
+Carrum Patterson Lakes Lions|AU
+Casterton Cats|AU
+Castlemaine Magpies|AU
+Catani Blues|AU
+Caulfield Grammarians|AU
+Cavendish Bloods|AU
+CBC Old Collegians Dolphins|AU
+CDHBU Power|AU
+Ceduna Blues|AU
+Central Augusta Bloods|AU
+Central District Bulldogs|AU
+Central Eyre Bulldogs|AU
+Central Football Club|AU
+Central Swans|AU
+Central United Bulldogs|AU
+Central Whyalla Roosters|AU
+Central Yorke Cougars|AU
+Centrals Trinity Beach Bulldogs|AU
+Cervantes Tiger Sharks|AU
+Channel Saints Football Club|AU
+Chapman Valley Royals|AU
+Charlton Blues|AU
+Chelsea Heights Demons|AU
+Chelsea Seagulls|AU
+Cheltenham Rosellas|AU
+Chidlow Cougars|AU
+Chiltern Swans|AU
+Chinchilla Suns|AU
+Chirnside Park Panthers|AU
+Christies Beach Saints|AU
+Churchill Cougars|AU
+Circular Head Giants Football Club|AU
+Claremont Magpies Football Club|AU
+Clarence Roos Football Club|AU
+Clayton Clays|AU
+Clunes Magpies|AU
+CMS Crows|AU
+Cobar Blues|AU
+Cobden Bombers|AU
+Cobdogla Eagles|AU
+Cobram Tigers|AU
+Coburg Districts Lions|AU
+Coffs Harbour Breakers|AU
+Cohuna Kangas|AU
+Colac Imperials Cats|AU
+Colac Tigers|AU
+Colbinabbin Grasshoppers|AU
+Coldstream Cougars|AU
+Coleambally Blues|AU
+Coleraine Maroons|AU
+Collegians Lions|AU
+Collie Eagles|AU
+Collingullie Glenfield Park Demons|AU
+Collingwood Football Club (AFLW)
+Collingwood Park Power|AU
+Colonel Light Gardens Lions|AU
+Condo Milby Kangaroos|AU
+Congupna The Road|AU
+Coober Pedy Saints|AU
+Coolamon Rovers|AU
+Coolangatta Blues|AU
+Coolaroo Roos|AU
+Coorow Latham Magpies|AU
+Coorparoo Kings|AU
+Cootamundra Blues|AU
+Cora Lynn Cobras|AU
+Corio Devils|AU
+Corowa Rutherglen Kangaroos|AU
+Corrigin Tigers|AU
+Corryong Demons|AU
+Cove Cobras|AU
+Cowell Cats|AU
+Cowra Blues|AU
+Cowwarr Saints|AU
+CQU Rockhampton Panthers|AU
+Craigieburn Eagles|AU
+Cranbourne Football Club|AU
+Creswick Wickers|AU
+Crib Point Magpies|AU
+Croydon Blues|AU
+Crystal Brook Roosters|AU
+CSU Bushpigs|AU
+Cudgewa Blues|AU
+Culcairn Lions|AU
+Cummins Kapinnie Cougars|AU
+Cummins Ramblers Magpies|AU
+Cunderdin Magpies|AU
+Cuprona Bulldogs Football Club|AU
+Curra Swans|AU
+Currie Robins Football Club|AU
+Cygnet Football Club|AU
+Dajarra Rhinos|AU
+Dalby Swans|AU
+Dalwallinu Bulldogs|AU
+Daly River Buffaloes|AU
+Dalyston Magpies|AU
+Dampier Sharks|AU
+Dandaragan Saints|AU
+Dandenong Demons Redlegs|AU
+Dapto City Stallions|AU
+Darley Devils|AU
+Dartmoor Giants|AU
+Darwin Buffaloes|AU
+Daylesford Bulldogs|AU
+De La Salle Old Collegians|AU
+Deakin University Sharks|AU
+Deanmill Hawks|AU
+Dederang Mt Beauty Bombers|AU
+Deer Park Lions|AU
+Deloraine Kangaroos Football Club|AU
+Deniliquin Rams|AU
+Deniliquin Rovers Roos|AU
+Denmark Walpole Magpies|AU
+Dennington Dogs|AU
+Derby Tigers|AU
+Devon Meadows Panthers|AU
+Devonport Magpies Football Club|AU
+Diamond Creek Demons|AU
+Diggers Rest Burras|AU
+Dimboola Roos|AU
+Dingley Dingoes|AU
+Djarrak Eagles|AU
+Dodges Ferry Sharks Football Club|AU
+Donald Royal Blues|AU
+Doncaster East Lions|AU
+Doncaster Sharks|AU
+Dongara Eagles|AU
+Donnybrook Dons|AU
+Donvale Magpies|AU
+Dookie United Dooks|AU
+DOSA Roosters Football Club|AU
+Dowerin Wyalkatchem Tigers|AU
+Dromana Tigers|AU
+Drouin Hawks|AU
+Drysdale Hawks|AU
+Dubbo Demons|AU
+Dudley United Eagles|AU
+Dunnstown Towners|AU
+Dunolly Eagles|AU
+DWWWW Allies|AU
+Eaglehawk Two Blues|AU
+East Brighton Football Club|AU
+East Brighton Vampires|AU
+East Burwood Rams|AU
+East Coast Swans Football Club|AU
+East Devonport Swans Football Club|AU
+East Gambier Bulldogs|AU
+East Geelong Eagles|AU
+East Keilor Cougars|AU
+East Malvern Panthers|AU
+East Point Kangaroos|AU
+East Ringwood Roos|AU
+East Roxby Roos|AU
+East Sunbury Thunder|AU
+East Ulverstone Crows Football Club|AU
+East Wagga Kooringal Hawks|AU
+East Warrnambool Bombers|AU
+Eastern Park Demons|AU
+Eastern Rangers Eagles|AU
+Eastern Swans|AU
+Eastside Blues|AU
+Eaton Boomers|AU
+Echuca Murray Bombers|AU
+Echuca United Eagles|AU
+Echunga Demons|AU
+Eden Whalers|AU
+Edenhope Apsley Saints|AU
+Edithvale Aspendale Sea Eagles|AU
+Edwardstown Towns|AU
+Eley Park Sharks|AU
+Elizabeth Eagles|AU
+Ellinbank Eagles|AU
+Elliott Hawks|AU
+Elliston Roosters|AU
+Elmore Bloods|AU
+Elsternwick Wickers|AU
+Eltham Panthers|AU
+Emerald Bombers|AU
+Emmaus St Leo's Old Collegians|AU
+Encounter Bay Eagles|AU
+Endeavour Hills Falcons|AU
+Epping Blues|AU
+Esperance Bulldogs|AU
+Eudunda Robertstown Southern Saints|AU
+Euroa Magpies|AU
+Evandale Eagles Football Club|AU
+Exmouth Eagles|AU
+Eyre United Saints|AU
+Fairpark Lions|AU
+Federal Demons|AU
+Federals Swans|AU
+Ferntree Gully Eagles|AU
+Ferny Grove Falcons|AU
+Figtree Kangaroos|AU
+Fingal Valley Kangaroos Football Club|AU
+Finley Cats|AU
+Fish Creek Kangaroos|AU
+Fitzroy Stars|AU
+Flagstaff Hill Falcons|AU
+Flinders Park Reds|AU
+Flinders University Crabs|AU
+Forest Hill Zebras|AU
+Forest Stanley Demons Football Club|AU
+Forrest Lions|AU
+Forth Magpies Football Club|AU
+Foster Tigers|AU
+Frankston Bombers|AU
+Frankston YCW Stonecats|AU
+Freeling Redlegs|AU
+Fregon Bulldogs|AU
+Fremantle Football Club (AFLW)|AU
+Ganmain GGM Lions|AU
+Gapuwiyak|AU
+Garfield Stars|AU
+Garrak Bombers|AU
+Gascoyne Hawks|AU
+Gawler Central Tigers|AU
+Gaza Eagles|AU
+Geelong Amateur|AU
+Geelong West Cheetahs|AU
+Geelong West St Peters Roosters|AU
+Gembrook Cockatoo Brookers|AU
+George Town Saints Football Club|AU
+Gepps Cross Rams|AU
+Gibson Tigers|AU
+Gidgegannup Bulldogs|AU
+Gingin Eagles|AU
+Girgarre Kangaroos|AU
+Gisborne Bulldogs|AU
+Gladstone Suns|AU
+Glebe Greyhounds|AU
+Glen Eira Gryphons|AU
+Glencoe Murphies|AU
+Glenelg Tigers|AU
+Glengarry Magpies|AU
+Glenmore Bulls|AU
+Glenorchy Magpies Football Club|AU
+Glenorden Hawks|AU
+Glenrowan Kelly Tigers|AU
+Glenroy Wallabies|AU
+Glenthompson Dunkeld Rams|AU
+Glenunga Rams|AU
+Gnowangerup Bulldogs|AU
+Gol Gol Hawks|AU
+Gold Coast Football Club (AFLW)
+Golden Square Bulldogs|AU
+Goolwa Port Elliott Magpies|AU
+Goomalling Blues|AU
+Goondiwindi Hawks|AU
+Goorambat Bats|AU
+Gopu Crocs|AU
+Gordon Eagles|AU
+Gormandale Tigers|AU
+Gosford Tigers|AU
+Goulburn Swans|AU
+Grafton Tigers|AU
+Grassy Hawks Football Club|AU
+Great Western Lions|AU
+Greenacres Dragons|AU
+Greensborough Boro|AU
+Greenvale Jets|AU
+Greta Blues|AU
+Griffith Moorooka Roosters|AU
+Griffith Swans|AU
+Groote Eylandt Stingrays|AU
+Grovedale Tigers|AU
+Gumeracha Magpies|AU
+Gungahlin Jets Football Club|AU
+Gunnedah & District Bulldogs|AU
+Hackham Hawks|AU
+Hadfield Hawks|AU
+Hahndorf Magpies|AU
+Hallam Hawks|AU
+Halls Creek Hawks|AU
+Halls Head Lightning|AU
+Hamley Bridge Bombers|AU
+Hampton Hammers|AU
+Hampton Rovers|AU
+Happy Valley Vikings|AU
+Harcourt Lions|AU
+Harrow Balmoral Kangaroos|AU
+Harvey Brunswick Leschenault Lions|AU
+Harvey Bulls|AU
+Hastings Blues|AU
+Hatherleigh Eagles|AU
+Hawkesbury Jets|AU
+Hawkesdale Macarthur Eagles|AU
+Hawthorn Amateur Hawks|AU
+Hay Lions|AU
+Healesville Bloods|AU
+Heathcote Saints|AU
+Heatherton Tunners|AU
+Heathmere Magpies|AU
+Heathmont Jets|AU
+Hectorville Hounds|AU
+Heidelberg Tigers|AU
+Heidelberg West Hawks|AU
+Henley Sharks|AU
+Henty Swampies|AU
+Hepburn Burras|AU
+Hermannsburg Bulldogs|AU
+Hermit Park Tigers|AU
+Hervey Bay Bombers|AU
+Heyfield Kangaroos|AU
+Heywood Lions|AU
+Highett Bulldogs|AU
+Highfields Lions|AU
+Hill End Rovers|AU
+Hillside Sharks|AU
+Hillston Swans|AU
+Hillwood Sharks Football Club|AU
+Hinterland Blues|AU
+Holbrook Brookers|AU
+Hope Valley Demons|AU
+Hoppers Crossing Warriors|AU
+Hornridge Magpies|AU
+Horsham Demons|AU
+Horsham Saints|AU
+Houghton Districts Raiders|AU
+Howlong Spiders|AU
+Hummocks Watchman Eagles|AU
+Huntly Hawks|AU
+Huonville Lions Football Club|AU
+Hurstbridge Bridges|AU
+Hutchins School Old Boys Football Club|AU
+Hyden Karlgarin Saints|AU
+Imalu Tigers|AU
+Imperial Blues|AU
+Imperials Imps|AU
+Indulkana Tigers|AU
+Ingle Farm Bulldogs|AU
+Inglewood Blues|AU
+Inverell Saints|AU
+Inverloch Kongwak Sea Eagles|AU
+Ipswich Eagles|AU
+Irishtown Canaries Football Club|AU
+Ironbank Cherry Gardens Thunderers|AU
+Ironbank-Cherry Gardens Football Club|AU
+Irrewarra Beeac Bombers|AU
+Irymple Swallows|AU
+Ispwich Cats|AU
+Ivanhoe|AU
+Jabiru Bombers|AU
+Jacana Jaguars|AU
+Jamestown Peterborough Magpies|AU
+Janapurlalki Eagles|AU
+Jeparit Rainbow Storm|AU
+Jerilderie Demons|AU
+Jerramungup Eagles|AU
+Jervois Bluds|AU
+Jikilarruwu Dockers|AU
+Jilkminggan Blues|AU
+Jimboomba Redbacks|AU
+Jindalee Jags|AU
+Jindera Bulldogs|AU
+Junjuwa Magpies|AU
+Jurien Bay Bulldogs|AU
+Kadina Bloodhounds|AU
+Kalangadoo Magpies|AU
+Kalannie Bulldogs|AU
+Kalano Bombers|AU
+Kalgoorlie City Kangaroos|AU
+Kalgoorlie Railways Panthers|AU
+Kalkee Killers|AU
+Kambalda Eagles|AU
+Kangarilla Double Blues|AU
+Kangaroo Flat Roos|AU
+Kangaroos Brothers AFC|AU
+Kaniva Leeor Cougars|AU
+Karingal Bulls|AU
+Karoonda Districts Magpies|AU
+Karratha Falcons|AU
+Karratha Kats|AU
+Katamatite Tigers|AU
+Katandra Kats|AU
+Katanning Wanderers Tigers|AU
+Katherine Camels|AU
+Katunga Swans|AU
+Kedron Lions|AU
+Keilor Blues|AU
+Keilor Park Devils|AU
+Keith Crows|AU
+Kellerberrin Tammin Kats|AU
+Kenilworth Kookaburras|AU
+Kenmore Bears|AU
+Kerang Blues|AU
+Kersbrook Blues|AU
+Kew Bears|AU
+Keysborough Burras|AU
+Kiama Power|AU
+Kiewa Sandy Creek Hawks|AU
+Kilburn Magpies|AU
+Kilcunda Bass Panthers|AU
+Killarney Vale Bombers|AU
+Kilmore Blues|AU
+Kimba Districts Tigers|AU
+King Valley Kangaroos|AU
+Kinglake Lakers|AU
+Kingscote Hounds|AU
+Kingston Saints|AU
+Knox Falcons|AU
+Kojonup Cougars|AU
+Kolora Noorat Power|AU
+Kongorong Hawks|AU
+Koo Wee Rup Demons|AU
+Koondrook Barham River Raiders|AU
+Koonibba Roosters|AU
+Koorda Kangaroos|AU
+Koroit Saints|AU
+Korumburra Bena Giants|AU
+Kukerin Dumbleyung Cougars|AU
+Kulin Kondinin Blues|AU
+Kundat Djaru Cats|AU
+Kununurra Demons|AU
+Kururrungku Roos|AU
+Kyabram Bombers|AU
+Kybybolite Tigers|AU
+Kyneton Tigers|AU
+La Trobe University|AU
+Labrador Tigers|AU
+Laharum Mountain Men|AU
+Lake Boga Magpies|AU
+Lake Cargelligo Tigers|AU
+Lake Grace Pingrup Bombers|AU
+Lake Macquarie Dockers|AU
+Lakes Entrance Seagulls|AU
+Lakes Football Club|AU
+Lalor Bloods|AU
+Lameroo Hawks|AU
+Lancaster Wombats|AU
+Lancefield Tigers|AU
+Lancelin Ledge Pirates|AU
+Lang Lang Tigers|AU
+Langhorne Creek Hawks|AU
+Langwarrin Kangaroos|AU
+Lara Cats|AU
+Laramba Cowboys|AU
+Latrobe Demons Football Club|AU
+Lauderdale Bombers Football Club|AU
+Launceston Blues Football Club|AU
+Lavington Panthers|AU
+Learmonth Lakers|AU
+Leeton Whitton Crows|AU
+Leichhardt Cygnets|AU
+Leitchville Gunbower Bombers|AU
+Leongatha Parrots|AU
+Leopold Lions|AU
+Lexton Tigers|AU
+Lilydale Demons Football Club|AU
+Lilydale Falcons|AU
+Lincoln South Eagles|AU
+Lindenow Cats|AU
+Lindenow South Swampies|AU
+Lindisfarne Two Blues Football Club|AU
+Lismore Derinallum Demons|AU
+Lobethal Tigers|AU
+Lock Kangaroos|AU
+Lockhart Demons|AU
+Lockington Bamawm United Cats|AU
+Lockleys Demons|AU
+Lockyer Valley Demons|AU
+Longford Tigers Football Club|AU
+Longwarry Crows|AU
+Longwood Redlegs|AU
+Looma Eagles|AU
+Lorne Dolphins|AU
+Lower Plenty Bears|AU
+Loxton North Panthers|AU
+Loxton Tigers|AU
+Ltyentye Apurte Saints|AU
+Lucindale Kangaroos|AU
+Lucknow Magpies|AU
+Lyndale Football Club|AU
+Lyndale Pumas|AU
+Lyndhurst Lightning|AU
+Lyrup Lions|AU
+Macclesfield Blood & Tars|AU
+Macedon Cats|AU
+Mackay City Hawks|AU
+Mackay Magpies|AU
+Macleod Kangaroos|AU
+Macorna Tigers|AU
+Macquarie University Warriors|AU
+Maffra Eagles|AU
+Maiden Gully YCW Eagles|AU
+Maitland Saints|AU
+Maldon Bombers|AU
+Mallala Magpies|AU
+Mallee Eagles|AU
+Mallee Park Peckers|AU
+Mandurah Mustangs|AU
+Mangoplah CUE Goannas|AU
+Manjimup Imperials Magpies|AU
+Manjimup Tigers|AU
+Manningham Cobras|AU
+Mannum Roos|AU
+Manor Lakes Storm|AU
+Mansfield Eagles|AU
+Manunda Hawks|AU
+Marble Range Magpies|AU
+Marcellin Old Boys|AU
+Marcellin Old Collegians|AU
+Maribyrnong Park Lions|AU
+Marion Rams|AU
+Marist Football Club|AU
+Marong Panthers|AU
+Maroochydore Roos|AU
+Marrar Bombers|AU
+Maryborough Bears|AU
+Maryborough Magpies|AU
+Maryborough Rovers|AU
+Masala Tigers|AU
+Mathoura Timbercutters|AU
+Mawson Lakes Saints|AU
+Mayne Tigers|AU
+Mazenod Old Collegians|AU
+McLaren Eagles|AU
+Meadows Bulldogs|AU
+Meander Valley Suns Football Club|AU
+Meeniyan Dumbalk Demons|AU
+Melton Bloods|AU
+Melton Centrals Blues|AU
+Melton South Panthers|AU
+Meningie Bears|AU
+Merbein Magpies|AU
+Merimbula Diggers|AU
+Meringur Kangaroos|AU
+Mernda Demons|AU
+Merrigum Bulldogs|AU
+Merrivale Tigers|AU
+Milawa Demons|AU
+Mildura Demons|AU
+Millicent Saints|AU
+Mimili Blues|AU
+Mindil Sharks|AU
+Mingenew Bulldogs|AU
+Mintaro Manoora Eagles|AU
+Minyerri Tigers|AU
+Minyip Murtoa Kookaburras|AU
+Mirboo North Tigers|AU
+Mitcham Hawks|AU
+Mitcham Tigers|AU
+Mitchell Park Lions|AU
+Mitiamo Superoos|AU
+Mitta United Mountain Men|AU
+Moama Magpies|AU
+Modbury Hawks|AU
+Modewarre Warriors|AU
+Moe Lions|AU
+Molonglo Juggernauts Football Club|AU
+Monbulk Hawks|AU
+Montmorency Magpies|AU
+Montrose Demons|AU
+Moonee Valley Magpies|AU
+Moonta Demons|AU
+Moora Mavericks|AU
+Moorabbin Kangaroos|AU
+Moorook Kingston Warriors|AU
+Mooroolbark Mustangs|AU
+Mooroopna Cats|AU
+Moranbah Bulldogs|AU
+Morawa Tigers|AU
+Moree Suns|AU
+Moreton Bay Lions|AU
+Morningside Panthers|AU
+Mornington Bulldogs|AU
+Morphett Vale Emus|AU
+Morwell East Hawks|AU
+Morwell Tigers|AU
+Motton Preston Demons Football Club|AU
+Moulamein Swans|AU
+Mount Barker Bulls|AU
+Mount Barker Roos|AU
+Mount Burr Mozzies|AU
+Mount Compass Bulldogs|AU
+Mount Eliza Redlegs|AU
+Mount Evelyn Rovers|AU
+Mount Isa Buffaloes|AU
+Mount Isa Rovers|AU
+Mount Isa Tigers|AU
+Mount Lawley Hawks|AU
+Mount Pleasant Blues Football Club|AU
+Moyhu Hoppers|AU
+Moyston Willaura Pumas|AU
+Mt Gravatt Vultures|AU
+Mt Helena Lions|AU
+Mt Lofty Mountain Devils|AU
+Mudgee Black Swans|AU
+Mukinbudin Rams|AU
+Mulga Bore Magpies|AU
+Mulgrave Lions|AU
+Mullewa Saints|AU
+Muluwurri Magpies|AU
+Mulwala Lions|AU
+Mundaring Roos|AU
+Mundijong Centrals Blues|AU
+Mundulla Tigers|AU
+Murchison Grasshoppers|AU
+Murputja Eagles|AU
+Murrabit Blues|AU
+Murray Magpies|AU
+Murrayville Bulldogs|AU
+Murrumbateman Eagles|AU
+Murrumbeena Lions|AU
+Musgrave|AU
+Muswellbrook Cats|AU
+Mutitjulu Cats|AU
+Mypolonga Tigers|AU
+Myponga Sellicks Mudlarks|AU
+Myrtleford Alpine Saints|AU
+Nagambie Lakers|AU
+Nairne Bremer United Rams|AU
+Nambucca Valley Lions|AU
+Nangiloc Demons|AU
+Nangwarry Saints|AU
+Nar Nar Goon|AU
+Naracoorte Demons|AU
+Narembeen Hawks|AU
+Narooma Lions|AU
+Narrabri Eagles|AU
+Narrandera Eagles|AU
+Narrogin Hawks|AU
+Nathalia Purples|AU
+Natimuk United Rams|AU
+Natone Magpies Football Club|AU
+Natte Bealiba Swans|AU
+Navarre Grasshoppers|AU
+Neerim Neerim South Cats|AU
+Nelson Bay Marlins|AU
+New England Nomads|AU
+New Norfolk Eagles Football Club|AU
+Newborough Bulldogs|AU
+Newbridge Maroons|AU
+Newcomb Power|AU
+Newdegate Lions|AU
+Newlyn Cats|AU
+Newman Centrals Football Club|AU
+Newman Pioneers Football Club|AU
+Newman Saints Football Club|AU
+Newman Tigers|AU
+Newstead Kangaroos|AU
+Newtown & Chilwell Eagles|AU
+Newtown Breakaways|AU
+Newtown Condingup Lions|AU
+Ngukurr Bulldogs|AU
+Nguykal Football Club|AU
+Nhill Tigers|AU
+Nhulunbuy Saints|AU
+Nightcliff Spartans|AU
+Nightcliff Tigers|AU
+Nilma Darnum Bombers|AU
+Nirranda Blues|AU
+Noarlunga Shoes|AU
+Noble Park Bulls|AU
+Noonkanbah Blues|AU
+Noosa Tigers|AU
+Noradjuha Quantong Bombers|AU
+Noranda Hawks|AU
+North Albany Kangas|AU
+North Albury Hoppers|AU
+North Ballarat Roosters|AU
+North Beach Tigers|AU
+North Bendigo Bulldogs|AU
+North Brunswick Bulls|AU
+North Bulldogs Football Club|AU
+North Cairns Tigers|AU
+North Clare Roosters|AU
+North Football Club|AU
+North Footscray Devils|AU
+North Fremantle Magpies|AU
+North Gambier Tigers|AU
+North Geelong Magpies|AU
+North Haven Magpies|AU
+North Heidelberg Bulldogs|AU
+North Hobart Demons Football Club|AU
+North Mackay Saints|AU
+North Melbourne Kangaroos (AFLW)
+North Pines Redbacks|AU
+North Ringwood Saints|AU
+North Shore Seagulls|AU
+North Sunshine Roadrunners|AU
+North Wagga Saints|AU
+North Wangaratta Hawks|AU
+North Warrnambool Eagles|AU
+North Whyalla Magpies|AU
+Northam Federals|AU
+Northam Railways Bombers|AU
+Northampton Rams|AU
+Northcote Park Cougars|AU
+Northern Beaches Suns|AU
+Northern Districts Tigers|AU
+Northern Saints|AU
+Northern Warlpiri Swans|AU
+Northwest Sydney Redbacks|AU
+Nowra Albatross Vikings|AU
+Nowra Blues|AU
+Nukarni Demons|AU
+Nullawil Maroons|AU
+Numurkah Blues|AU
+Nunawading Titans|AU
+Nungarin Towns Panthers|AU
+Nuriootpa Tigers|AU
+Nyah Nyah West United Demons|AU
+Nyora Saints|AU
+Nyrippi Demons|AU
+O'Sullivan Beach Lonsdale Lions|AU
+Oak Park Kangaroos|AU
+Oakleigh Amateur Krushers|AU
+Oatlands Tigers Football Club|AU
+Ocean Grove Grubbers|AU
+Ocean Ridge Eagles|AU
+Old Camberwell Grammarians|AU
+Old Carey Grammarians Panthers|AU
+Old Collegians Warriors|AU
+Old Eltham Collegians Turtles|AU
+Old Haileyburians Bloods|AU
+Old Hobart Ships Football Club|AU
+Old Ignatians|AU
+Old Ivanhoe Grammarians|AU
+Old Launcestonians Blues Football Club|AU
+Old Mentonians Panthers|AU
+Old Paradians Raiders|AU
+Old Peninsula Pirates|AU
+Old Scotch Cardinals|AU
+Old Scotch Collegians Football Club|AU
+Old Trinity Grammarians|AU
+Olinda Ferny Creek Bloods|AU
+Olympic Dam Devils|AU
+Omeo Benambra Alpine Ranges|AU
+Onkaparinga Bulldogs|AU
+Orange Tigers|AU
+Orbost Snowy Rovers|AU
+Ord River Magpies|AU
+Ormeau Bulldogs|AU
+Orroroo Kangaroos|AU
+Osborne Cats|AU
+Osborne Park|AU
+Otway Districts Demons|AU
+Ouyen United Kangas|AU
+Padthaway Lions|AU
+Pakenham Football Club|AU
+Palm Beach Currumbin Lions|AU
+Palmerston Magpies|AU
+Pambula Panthers|AU
+Panmure Bulldogs|AU
+Pannawonica Sporting Club Inc|AU
+Panton Hill Redbacks|AU
+Papunya Eagles|AU
+Para Hills Big Reds|AU
+Paraburdoo Saints|AU
+Paringa Swans|AU
+Park Orchards Sharks|AU
+Park Ridge Pirates|AU
+Parkdale Vultures|AU
+Parkerville Bushrangers|AU
+Parkes Panthers|AU
+Parkside Devils|AU
+Parkside Magpies|AU
+Parndana Roosters|AU
+Pascoe Vale Panthers|AU
+Paskeville Magpies|AU
+Payneham Norwood Union Falcons|AU
+Paynesville Seagulls|AU
+Peake & Districts Lions|AU
+Pearcedale Panthers|AU
+Pemberton Southerners|AU
+Pembroke Old Scholars Kings|AU
+Penguin Two Blues Football Club|AU
+Peninsula Bombers|AU
+Penleigh & Essendon Grammar School|AU
+Pennant Hills Demons|AU
+Penola Eagles|AU
+Penrith Rams|AU
+Penshurst Bombers|AU
+Perth Magpies Football Club|AU
+Phillip Island Bulldogs|AU
+PHOS Camden Phantoms|AU
+Pickering Brook Hawks|AU
+Picola United Blues|AU
+Pimpinio Tigers|AU
+Pine Rivers Swans|AU
+Pines Pythons|AU
+Pinjarra Tigers|AU
+Pinnaroo Supa Roos|AU
+PINT Greenants|AU
+Pioneers Eagles|AU
+Pipalyatjara Lions|AU
+Pirie Lions|AU
+Plenty Highway|AU
+Plympton Bulldogs|AU
+Point Cook Bulldogs|AU
+Point Cook Centrals Sharks|AU
+Pooraka Bulls|AU
+Poowong Magpies|AU
+Port Adelaide Magpies|AU
+Port Bulldogs|AU
+Port District Magpies|AU
+Port Douglas Crocs|AU
+Port Fairy Seagulls|AU
+Port Hedland Rovers|AU
+Port Kembla Blacks|AU
+Port MacDonnell Demons|AU
+Port Macquarie Magpies|AU
+Port Noarlunga Cockle Divers|AU
+Port Wyndham Crocs|AU
+Portarlington Demons|AU
+Ports Blues|AU
+Ports Magpies|AU
+Powelltown Demons|AU
+Power House Amateur Football Club|AU
+Prahran Assumption Two Blues|AU
+Prince Alfred Old Collegians Reds|AU
+Prospect Hawks Football Club|AU
+Pukatja Magpies|AU
+Pulteney Navy Blues|AU
+Pumarali Thunder & Lightning|AU
+Pyramid Hill Bulldogs|AU
+Quairading Bulls|AU
+Quambatook Saints|AU
+Queenstown Crows Football Club|AU
+Quinns Districts Bulls|AU
+Railways Blues|AU
+Railways Tigers|AU
+Rambler Roosters|AU
+Ramblers Tigers|AU
+Ramco Roosters|AU
+Rand Walbundrie Tigers|AU
+Rand Walbundrie Walla Giants|AU
+Ranku Eagles|AU
+Ravensthorpe Tigers|AU
+Red Cliffs Tigers|AU
+Red Hill Hillmen|AU
+Redan Lions|AU
+Redpa Redlegs Football Club|AU
+Rennie Hoppers|AU
+Reservoir Mustangs|AU
+Reynella Wineflies|AU
+Richmond Blues Football Club|AU
+Richmond Central Snakes|AU
+Riddell Bombers|AU
+Ridgley Saints Football Club|AU
+Ringwood Redbacks|AU
+Riverton Saddleworth Marrabel United Hawks|AU
+Robe Roosters|AU
+Robinvale Euston Eagles|AU
+Rocherlea Tigers Football Club|AU
+Rochester Tigers|AU
+Rockbank Rams|AU
+Rockingham Rams|AU
+Rokewood Corindhap Grasshoppers|AU
+Roleystone Tigers|AU
+Romsey Redbacks|AU
+Roopena Roos|AU
+Rosebery Toorak Hawks Football Club|AU
+Rosebud Buds|AU
+Rosedale Blues|AU
+Rosewater Bulldogs|AU
+Rossmoyne Rhinos|AU
+Rostrevor Old Collegians|AU
+Rovers Blues|AU
+Rovers Demons|AU
+Rowville Hawks|AU
+Roxburgh Park Magpies|AU
+Roxby Districts Miners|AU
+Royal Park Tigers|AU
+Royals Lions|AU
+Rumbalara Rumba|AU
+Rupanyup Panthers|AU
+Rupertswood Rupos|AU
+Rushworth Tigers|AU
+Russell's Creek Kangaroos|AU
+Rutherglen Cats|AU
+Rye Demons|AU
+Safety Bay Stingers|AU
+Sale City Bulldogs|AU
+Sale Magpies|AU
+Salisbury Magpies|AU
+Salisbury North Hawks|AU
+Salisbury West Tigers|AU
+Sandhurst Dragons|AU
+Sawtell Toormina Saints|AU
+Scarborough Eagles|AU
+Scoresby Magpies|AU
+Scotchtown Tigers Football Club|AU
+Scottsdale Magpies Football Club|AU
+Sea Lake Nandaly Tigers|AU
+Seaford Tigers|AU
+Seaton Ramblers Rams|AU
+Sebastopol Burras|AU
+Secret Harbour Dockers|AU
+Seville Blues|AU
+Seymour Lions|AU
+Sheffield Robins Football Club|AU
+Shellharbour City Suns|AU
+Shepparton Bears|AU
+Shepparton East Eagles|AU
+Shepparton Swans|AU
+Shepparton United Demons|AU
+Silvan Cats|AU
+Simpson Tigers|AU
+Singleton Roosters|AU
+Skipton Emus|AU
+Skye Bombers|AU
+Smithfield Panthers|AU
+SMOSH West Lakes Lions|AU
+SMW Rovers|AU
+Smythesdale Bulldogs|AU
+Solomontown Cats|AU
+Somerset Roos Football Club|AU
+Somerville Eagles|AU
+Sorell Eagles Football Club|AU
+Sorrento Sharks|AU
+South Adelaide Panthers|AU
+South Augusta Bulldogs|AU
+South Barwon Swans|AU
+South Belgrave Saints|AU
+South Bendigo Bloods|AU
+South Bunbury Tigers|AU
+South Burnett Saints|AU
+South Burnie Hawks Football Club|AU
+South Cairns Cutters|AU
+South Clare Demons|AU
+South Colac Kangaroos|AU
+South Croydon Bulldogs|AU
+South Football Club|AU
+South Gambier Demons|AU
+South Gawler Lions|AU
+South Hedland Swans|AU
+South Mandurah Falcons|AU
+South Melbourne Districts Bloods|AU
+South Mildura Bulldogs|AU
+South Morang Lions|AU
+South Mornington Tigers|AU
+South Rovers Lions|AU
+South Toowoomba Bombers|AU
+South Warrnambool Roosters|AU
+South West Sydney Blues|AU
+South Whyalla Demons|AU
+South Yarra Lions|AU
+Southern Cats|AU
+Southern Cross Bombers|AU
+Southern Dingoes|AU
+Southern Districts Crocs|AU
+Southern Eagles|AU
+Southern Flinders Tigers|AU
+Southerners Football Club|AU
+Souths Kangaroos|AU
+Sporties Spitfires|AU
+Spotswood Woodsmen|AU
+Spreyton Eagles Football Club|AU
+Springbank Tigers|AU
+Springvale Districts Demons|AU
+Springwood Pumas|AU
+St Albans Saints|AU
+St Albans Supersaints|AU
+St Bedes Mentone Tigers|AU
+St Bernards Old Collegians|AU
+St Johns Old Collegians|AU
+St Joseph's Joeys|AU
+St Kevins Old Boys|AU
+St Kilda City Saints|AU
+St Mary's Burra|AU
+St Mary's Saints|AU
+St Marys Saints|AU
+St Marys Salesian Saints|AU
+St Norberts Saints|AU
+St Pauls Bulldogs|AU
+St Virgils Old Scholars Football Club|AU
+St. Arnaud Saints|AU
+Stanhope Lions|AU
+Stawell Warriors|AU
+Stirling Saints|AU
+Stony Creek Lions|AU
+Stratford Swans|AU
+Strathalbyn Roosters|AU
+Strathfieldsaye Storm|AU
+Strathmerton Bulldogs|AU
+Strathmore Mores|AU
+Sturt Double Blues|AU
+Sunbury Lions|AU
+Sunshine Heights Dragons|AU
+Sunshine Kangaroos|AU
+Surfers Paradise Demons|AU
+Surrey Park Panthers|AU
+Swan Athletic|AU
+Swan Hill Swans|AU
+Swan Reach Swans|AU
+Swan View Football Club|AU
+Swansea Swans Football Club|AU
+Swifts Baggies|AU
+Swifts Creek Demons|AU
+Swinburne University Razorbacks|AU
+Tailem Bend Eagles|AU
+Talbot Hawks|AU
+Tallangatta Valley Hoppers|AU
+Tallygaroopna Redlegs|AU
+Tamar Cats Football Club|AU
+Tamworth Kangaroos|AU
+Tamworth Swans|AU
+Tantanoola Tigers|AU
+Tanunda Magpies|AU
+Tapalinga Superstars|AU
+Tarneit Titans|AU
+Tarrawingee Bulldogs|AU
+Tarwin Sharks|AU
+Tasman Peninsula Crows Football Club|AU
+Tasman Roosters|AU
+Tathra Sea Eagles|AU
+Tatura Bulldogs|AU
+Tatyoon Hawks|AU
+Taylors Lakes Lions|AU
+Temora Kangaroos|AU
+Templestowe Dockers|AU
+Terang Mortlake Bloods|AU
+The Basin Bears|AU
+The Entrance Bateau Bay Blues|AU
+The Rock Yerong Creek Magpies|AU
+The Waves AFL Club|AU
+Therry Penola Old Boys Lions|AU
+Thevenard Magpies|AU
+Thomastown Bears|AU
+Thomson Tigers|AU
+Thornlie Lions|AU
+Thornton Eildon Shinboners|AU
+Thorpdale Blues|AU
+Three Springs Bombers|AU
+Thurgoona Bulldogs|AU
+Thuringowa Bulldogs|AU
+Ti Tree Roosters|AU
+Timboon Demons|AU
+Tindal Magpies|AU
+Titjikala Hawks|AU
+Tocumwal Bloods|AU
+Tom Price Panthers|AU
+Tom Price Tigers|AU
+Tongala Blues|AU
+Toodyay Lions|AU
+Tooleybuc Manangatang Saints|AU
+Toora & District Magpies|AU
+Toowoomba Tigers|AU
+Torquay Tigers|AU
+Torrens Valley Mountain Lions|AU
+Towns Bulldogs|AU
+Towns Falcons Football Club|AU
+Townsite Eagles|AU
+Tracy Village Razorbacks|AU
+Trafalgar Bloods|AU
+Traralgon Maroons|AU
+Traralgon Tyers United Bombers|AU
+Trentham Saints|AU
+Triabunna Kangaroos Football Club|AU
+Trinity Aquinas Kangaroos|AU
+Trinity Old Scholars Lions|AU
+Tullamarine Demons|AU
+Tullibigeal Grasshoppers|AU
+Tumbarumba Kangaroos|AU
+Tumby Bay Blues|AU
+Tungamah Bears|AU
+Turners Beach Seagulls Football Club|AU
+Turvey Park Bulldogs|AU
+Tuyu Buffaloes|AU
+Two Wells Roosters|AU
+Tyabb Yabbies|AU
+Tyrendarra Darras|AU
+Ulladulla Dockers|AU
+Ultima Roos|AU
+Ulverstone Robins Football Club|AU
+Undera Lions|AU
+Ungarie Magpies|AU
+United Tigers|AU
+United Yeelanna Eagles|AU
+University Blues|AU
+University Dingoes|AU
+University High School Victoria University Vultures|AU
+University Rainbows Football Club|AU
+University Rats|AU
+University-Mowbray Eagles Football Club|AU
+Unley Jets|AU
+UNSW-ES Bulldogs|AU
+Upper Ferntree Gully Kings|AU
+Upwey Tecoma Tigers|AU
+Uraidla Districts Demons|AU
+USQ Cougars|AU
+UTS Bats|AU
+Vermont Eagles|AU
+Victor Harbor Kangaroos|AU
+Victoria Point Sharks|AU
+Violet Town Towners|AU
+Virginia Rams|AU
+Waaia Bombers|AU
+Wagin Bulldogs|AU
+Wahgunyah Lions|AU
+Waikerie Magpies|AU
+Wakool Hawks|AU
+Walama Bulldogs|AU
+Walkerville Cats|AU
+Walla Walla Hoppers|AU
+Wallan Magpies|AU
+Wallaroo Bulldogs|AU
+Wandella Bombers|AU
+Wanderers Eagles|AU
+Wandin Bulldogs|AU
+Wangaratta Magpies|AU
+Wangkatjungka Crows|AU
+Wanneroo Roos|AU
+Waratah Warriors|AU
+Warburton Millgrove Burras|AU
+Waringarri Crows|AU
+Warmun Eagles|AU
+Warnbro Swans|AU
+Warners Bay Bulldogs|AU
+Waroona Demons|AU
+Warrack Eagles|AU
+Warragul Gulls|AU
+Warragul Industrials|AU
+Warrandyte Bloods|AU
+Warrnambool Blues|AU
+Warwick Redbacks|AU
+Watsonia Saints|AU
+Waubra Kangaroos|AU
+Waverley Blues|AU
+Wayback Demons|AU
+Wedderburn Redbacks|AU
+Weeroona Bay Tigers|AU
+Wembley Magpies|AU
+Wentworth Kangaroos|AU
+Werribee Centrals Centurions|AU
+Werribee Districts Tigers|AU
+Werrimull Magpies|AU
+Wesley Curtin Tigers|AU
+Wesley Vale Roos Football Club|AU
+West Adelaide Bloods|AU
+West Augusta Hawks|AU
+West Brunswick Magpies|AU
+West Coast Cowan Tigers|AU
+West Coast Hawks|AU
+West Coburg Burgers|AU
+West Croydon Hawks|AU
+West Football Club|AU
+West Footscray Roosters|AU
+West Gambier Roos|AU
+West Preston Lakeside Roosters|AU
+West Ulverstone Lions Football Club|AU
+West Whyalla Dragons|AU
+West Wyalong Girral Bulldogs|AU
+Westbourne Grammarians Warriors|AU
+Western Bulldogs Football Club (AFLW)|AU
+Western Districts Saints|AU
+Western Districts Tigers|AU
+Western Eagles|AU
+Western United Tigers|AU
+Westerns Roos|AU
+Westmeadows Tigers|AU
+Westminster Old Scholars Dragons|AU
+Wests Bulldogs|AU
+White Hills Demons|AU
+Whitefriars Old Collegians|AU
+Whitehorse Pioneers|AU
+Whitford Warriors|AU
+Whitsunday Sea Eagles|AU
+Whittlesea Eagles|AU
+Whorouly Lions|AU
+Whycheproof Narraport Demons|AU
+Wickepin Warriors|AU
+Wickham Wolves|AU
+Wickliffe Lake Bolac Magpies|AU
+Willaston Donnybrooks|AU
+Willetton Blues|AU
+Williams Cats|AU
+Williamstown CYMS|AU
+Willunga Demons|AU
+Wilston Grange Gorillas|AU
+Winchelsea Blues|AU
+Winnacott Eagles|AU
+Wintjalangu Saints|AU
+Wirrimanu Tigers|AU
+Wirrulla Bombers|AU
+Wisanger Panthers|AU
+Woden Blues AFNC|AU
+Wodonga Bulldogs|AU
+Wodonga Raiders|AU
+Wollondilly Knights|AU
+Wollongong Bulldogs|AU
+Wollongong Lions|AU
+Wongan Ballidu Boomers|AU
+Wonthaggi Power|AU
+Woodend Hesket Hawks|AU
+Woodsdale Lions Football Club|AU
+Woodside and District Wildcats|AU
+Woori Yallock Tigers|AU
+Woorinen Tigers|AU
+Woorndoo Mortlake Tigers|AU
+Wudinna United Magpies|AU
+Wundowie Warriors|AU
+Wunkar Bulldogs|AU
+Wy Yung Tigers|AU
+Wyndham Suns|AU
+Wyndhamvale Falcons|AU
+Wynnum Vikings|AU
+Wynyard Cats Football Club|AU
+Wyong Lakes Magpies|AU
+Yackandandah Kangaroos|AU
+Yakanarra Dockers|AU
+Yallourn Yallourn North Bombers|AU
+Yanchep Redhawks|AU
+Yankalilla Tigers|AU
+Yarra Glen Thunder|AU
+Yarra Junction Eagles|AU
+Yarra Valley Old Boys Bushrangers|AU
+Yarragon Panthers|AU
+Yarram Demons|AU
+Yarraville Seddon Eagles|AU
+Yarrawonga Pigeons|AU
+Yarroweyah Hoppers|AU
+Yass Roos|AU
+YDU Demons|AU
+Yea Tigers|AU
+Yeoman Robins Football Club|AU
+Yeppoon Swans|AU
+Yeronga South Brisbane Devils|AU
+Yinnar Magpies|AU
+Yiyili Tigers|AU
+Yolla Demons Football Club|AU
+York Roos|AU
+Young Saints|AU
+Yuendumu Magpies|AU

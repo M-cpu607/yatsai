@@ -1,0 +1,4810 @@
+Hanshin Tigers|JP
+Hambourg SV|DE||HSV
+Yankees de New York|US||NYY
+Red Sox de Boston|US
+CA Vélez Sarsfield|AR
+Dodgers de Los Angeles|US||LAD
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+Chunichi Dragons|JP
+Cubs de Chicago|US
+Braves d'Atlanta|US
+Orioles de Baltimore|US
+Mets de New York|US||NYM
+White Sox de Chicago|US||CHW
+Blue Jays de Toronto|CA||TBJ
+Giants de San Francisco|US||SFG
+Angels de Los Angeles|US||LAA
+Mariners de Seattle|US
+Marlins de Miami|US
+Padres de San Diego|US||SDP
+Rangers du Texas|US
+Tigers de Détroit|US
+Athletics|US
+Cardinals de Saint-Louis|US
+Phillies de Philadelphie|US
+Pirates de Pittsburgh|US
+Rays de Tampa Bay|US||TBR
+Nationals de Washington|US
+Reds de Cincinnati|US
+Astros de Houston|US
+Diamondbacks de l'Arizona|US
+Royals de Kansas City|US||KCR
+Guardians de Cleveland|US
+Rockies du Colorado|US
+Twins du Minnesota|US
+Brewers de Milwaukee|US
+Nippon Professional Baseball|JP||NPB
+Ferro Carril Oeste|AR
+Confédération internationale de baseball et softball||f|WBSC
+Yomiuri Giants|JP
+Baseball de ligue mineure|CA
+Tokyo Yakult Swallows|JP
+Fukuoka SoftBank Hawks|JP
+Orix Buffaloes|JP
+Saitama Seibu Lions|JP
+Tohoku Rakuten Golden Eagles|JP
+Chiba Lotte Marines|JP
+Confédération européenne de baseball||f|CEB
+Doosan Bears|KR
+Hiroshima Toyo Carp|JP
+Hokkaido Nippon Ham Fighters|JP
+Hanwha Eagles|KR
+Lotte Giants|KR
+Samsung Lions|KR
+Bisons de Buffalo|US
+Kia Tigers|KR
+Longhorns du Texas|US
+Yokohama DeNA BayStars|JP
+Golden Gophers du Minnesota|US
+Kansas City Athletics|US
+Red Wings de Rochester|US
+SSG Landers|KR
+Tar Heels de la Caroline du Nord|US
+Tides de Norfolk|US
+Wolverines du Michigan|US
+Bruins d'UCLA|US
+Bulls de Durham|US
+Club Comunicaciones|AR
+Cubs de l'Iowa|US
+Kiwoom Heroes|KR
+Leones del Caracas|VE
+LG Twins|KR
+Little League Baseball|US
+Razorbacks de l'Arkansas|US
+River Cats de Sacramento|US
+Wildcats du Kentucky|US
+Association africaine de baseball et softball||f|ABSA
+Bats de Louisville|US
+Bees de Salt Lake|US
+BSV 92 Berlin|DE
+Buckeyes d'Ohio State|US
+Clippers de Columbus|US
+Confédération d'Océanie de baseball||f|BCO
+Confédération panaméricaine de baseball
+Cornhuskers du Nebraska|US
+Crimson d'Harvard|US
+Crimson Tide de l'Alabama|US
+Dodgers d'Oklahoma City|US
+Hoosiers de l'Indiana|US
+Isotopes d'Albuquerque|US
+Jayhawks du Kansas|US
+Knights de Charlotte|US
+KT Wiz|KR
+Mud Hens de Toledo|US
+NC Dinos|KR
+Stade français|FR
+Stripers de Gwinnett|US
+Trojans de l'USC|US
+Wildcats de l'Arizona|US
+Aviators de Las Vegas|US
+Bears de Baylor|US
+Boilermakers de Purdue|US
+Bulldogs de la Géorgie|US
+Cardinals de Louisville|US
+Cavaliers de la Virginie|US||UVA
+Fighting Irish de Notre Dame|US
+Fubon Guardians|TW
+Golden Bears de Californie|US
+Huskies de Washington|US
+Huskies du Connecticut|US
+Indians d'Indianapolis|US
+National Association of Intercollegiate Athletics|US|f|NAIA
+Organisation coréenne de baseball|KR||KBO
+Redbirds de Memphis|US
+San Marino Baseball Club|SM
+Tigers de Clemson|US
+Tigers de LSU|US
+Wildcats de Northwestern|US
+Wolfpack de North Carolina State|US
+Aces de Reno|US
+Aggies du Texas|US
+Beavers de l'État de l'Oregon|US
+Blue Devils de Duke|US
+Brothers de CTBC|TW
+Bulldogs de Gonzaga|US
+Bulldogs de Yale|US
+Cardinal de Stanford|US
+Cougars de Houston|US||UH
+Cowboys et Cowgirls d'Oklahoma State|US||OSU
+Eagles de Boston College|US
+Express de Round Rock|US
+Fédération d'Asie de baseball||f|BFA
+Gators de la Floride|US
+Horned Frogs de TCU|US
+Hurricanes de Miami|US
+Indians de Kinston|US
+IronPigs de Lehigh Valley|US
+Leones de Industriales|CU
+Mets de Syracuse|US
+Minutemen d'UMass|US
+Navegantes del Magallanes|VE
+Owls de Rice|US
+RailRiders de Scranton/Wilkes-Barre|US
+Red Sox de Pawtucket|US
+SeaWolves d'Érié|US
+Seminoles de Florida State|US
+Sooners de l'Oklahoma|US
+Sounds de Nashville|US
+Sultanes de Monterrey|MX
+Sun Devils de l'État de l'Arizona|US
+Terrapins du Maryland|US
+Tigers de Memphis|US
+Tigres de Quintana Roo|MX
+Volunteers du Tennessee|US
+Wildcats de Kansas State|US
+Acereros de Monclova|MX
+Águilas Cibaeñas|DO
+Bearcats de Cincinnati|US
+Bulldogs de Fresno State|US
+Bulldogs de Mississippi State|US
+Bulls de Buffalo|US
+Commodores de Vanderbilt|US
+Cyclones de Brooklyn|US
+Demon Deacons de Wake Forest|US
+Diablos Rojos del México|MX
+Green Wave de Tulane|US
+Hokies de Virginia Tech|US
+Indios de Mayagüez|US
+Jumbo Shrimp de Jacksonville|US
+Knights de l'UCF|US
+Leones de Yucatán|MX
+Lions de Columbia|US
+Monkeys de Rakuten|TW
+Mountaineers de la Virginie-Occidentale|US
+Nettuno Baseball|IT
+Panthers de Pittsburgh|US
+Parma Baseball|IT
+Pericos de Puebla|MX
+Rainiers de Tacoma|US
+Rebels d'Ole Miss|US
+Red Raiders de Texas Tech|US
+Red Stockings de Cincinnati|US
+Reds de Boston|US
+Savannah Bananas|US
+Seals de San Francisco|US
+Spartans de San Jose State|US
+Tigers du Missouri|US
+Tigres de Aragua|VE
+Titans de Cal State Fullerton|US
+Wei Chuan Dragons|TW
+Yellow Jackets de Georgia Tech|US
+Adelaide Bite|AU
+Águilas del Zulia|VE
+Arrows Ostrava|CZ
+Atlantics de Brooklyn|US
+Barons de Birmingham|US
+Beijing Tigers|CN
+Brisbane Bandits|AU
+Broncos de Reynosa|MX
+Bulls de South Florida|US
+Canberra Cavalry|AU
+Cangrejeros de Santurce|US
+Dodgers de Brooklyn|US
+Estrellas Orientales|DO
+Fortitudo Baseball|IT
+Gamecocks de la Caroline du Sud|US
+Grosseto Baseball|IT
+Haymakers de Troy|US
+Huskies de Northeastern|US
+Huskies de Rouen|FR
+IMG Academy|US|a
+Lancaster Barnstormers|US
+Leones del Escogido|DO
+Lions de Uni-President 7-Eleven|TW
+Lobos du Nouveau-Mexique|US
+Mellieħa Sports Club|MT
+Metropolitans de New York|US
+Mets de Sainte-Lucie|US
+Midshipmen de la Navy|US
+Mountaineers d'Appalachian State|US
+Mutuals de New York|US
+Perth Heat|AU
+Rimini Baseball Club|IT
+Rojos del Águila de Veracruz|MX
+Rumble Ponies de Binghamton|US
+Saints de Saint Paul|US
+Saraperos de Saltillo|MX
+Shockers de Wichita State|US
+Solingen Alligators|DE
+South Alabama Jaguars|US
+Storm Chasers d'Omaha|US
+Tecolotes de Nuevo Laredo|MX
+Tigres del Licey|DO
+Trojans de Troy|US
+Vaqueros Laguna|MX
+Warhawks de Louisiana-Monroe|US
+Yankees de Staten Island|US
+Yaquis de Obregón|MX
+Alacranes del Almendares|CU
+Algodoneros de Guasave|MX
+Antelopes de Grand Canyon|US
+AquaSox d'Everett|US
+Arkansas Travelers|US
+Avispas de Santiago de Cuba|CU
+Bison de North Dakota State|US
+Bisons de Buffalo (1890)|US
+Blue Stockings de Toledo|US
+Bobcats de l'Ohio|US
+Bobcats de Quinnipiac|US
+Bonn Capitals|DE
+Braves de Richmond|US
+Bravos de Margarita|VE
+Canadiens de Vancouver|CA
+Cardenales de Lara|VE
+Caribes de Anzoátegui|VE
+Cedar Rapids Kernels|US
+Chanticleers de Coastal Carolina|US
+Club de baseball de Viladecans|ES
+Cougars de BYU|US
+Criollos de Caguas|US
+Crusaders de Holy Cross|US
+Draci Brno|CZ
+Eckford de Brooklyn|US
+El Paso Chihuahuas|US
+Fédération d'Espagne de baseball|ES|f
+Forest Citys de Cleveland|US
+Futbol Club Barcelona|ES
+Georgia Southern Eagles|US
+Gigantes del Cibao|DO
+Golden Flashes de Kent State|US
+Grizzlies de Fresno|US
+Guerreros de Oaxaca|MX
+Kansas City Cowboys|US
+Lenadores de Las Tunas|CU
+Leones de Ponce|US
+Leones del Habana|CU
+Lookouts de Chattanooga|US
+Louisville Grays|US
+Mainz Athletics|DE
+Mannheim Tornados|DE
+Marlins Puerto de la Cruz|ES
+Melbourne Aces|AU
+Millers de Minneapolis|US
+Milwaukee Brewers|US
+Missions de San Antonio|US
+Naranjeros de Hermosillo|MX
+Oaks d'Oakland|US
+Olmecas de Tabasco|MX
+Owls de Florida Atlantic|US
+Owlz d'Orem|US
+Paderborn Untouchables|DE
+Petroleros de Minatitlán|MX
+Philadelphia Athletics|US
+Pilots de Portland|US
+Piratas de Campeche|MX
+Pirates d'East Carolina|US
+Privateers de La Nouvelle-Orléans|US
+Ragin' Cajuns de Louisiana-Lafayette|US
+Rancho Cucamonga Quakes|US
+Red Wolves d'Arkansas State|US
+Regensburg Legionäre|DE
+Sabuesos de Holguín|CU
+Scorpions de Scottsdale|US
+Sea Dogs de Portland|US
+Seawolves de Stony Brook|US
+Shochiku Robins|JP
+Sidewinders de Tucson|US
+South African Baseball Union|ZA|f
+St. Louis Maroons / Indianapolis Hoosiers|US
+Sydney Blue Sox|AU
+Templiers de Sénart|FR
+Tianjin Lions|CN
+Tiburones de La Guaira|VE
+Tinajones de Camagüey|CU
+Tomateros de Culiacán|MX
+Toros del Este|DO
+Trojans de Little Rock|US
+TSG Hawks|TW
+VCU Rams|US
+Ward's Wonders de Brooklyn|US
+Washington Senators|US
+Waves de Pepperdine|US
+Wildcats d'Abilene Christian|US
+Worcester Red Sox|US
+2006 World Baseball Classic Team Chinese Taipei|TW
+Aggies de North Carolina A&T|US
+Águilas de Mexicali|MX
+Alazanes de Granma|CU
+Anteaters d'UC Irvine|US
+Armenian Baseball Federation|AM|f
+Asahi|CA
+Asheville Tourists|US
+Athletics de Philadelphie|US
+Baysox de Bowie|US
+Bearkats de Sam Houston State|US
+Bethune–Cookman Wildcats|US
+Biscuits de Montgomery|US
+Blue Sox de Bet Shemesh|IL
+Bobcats de Texas State|US
+Boulders de New York|US
+Bravos de León|MX
+Broncos de Santa Clara|US
+Caimanes de Barranquilla|CO
+Canaries de Sioux Falls|US
+Cañeros de Los Mochis|MX
+Capitales de Québec|CA
+Capitals d'Edmonton|CA
+Captains de Lake County|US
+CB Barcelona|ES
+Chiayi-Tainan Luka|TW
+Chicago Whales|US
+Chinese Baseball Association|CN|f
+Chinese Taipei Baseball Association|TW|f
+Cocodrilos de Matanzas|CU
+Cologne Cardinals|DE
+Columbia Fireflies|US
+Columbus Buckeyes|US
+Confederação Brasileira de Beisebol e Softbol|BR|f
+Cuban Giants|US
+Curve d'Altoona|US
+Dash de Winston-Salem|US
+Ehime Mandarin Pirates|JP
+Elefantes de Cienfuegos|CU
+Elmira Pioneers|US
+FC Bayern Munich baseball team|DE
+Fédération allemande de base-ball et balle-molle|DE|f
+Fédération australienne de baseball|AU|f
+Fédération française de baseball et softball|FR|f
+Fédération italienne de baseball et de softball|IT|f
+Fédération japonaise de baseball|JP|f
+Flying Squirrels de Richmond|US
+Gallos de Sancti Spíritus|CU
+Gauchos de l'UC Santa Barbara|US
+Geelong-Korea|AU
+Gigantes de Carolina|US
+Girls Professional Baseball League|JP
+Godo Knights|IT
+Golden Knights de Clarkson|US
+Grays de Milwaukee|US
+Guangdong Leopards|CN
+Hartford Hawks|US
+Heidenheim Heideköpfe|DE
+Hoosiers d'Indianapolis|US
+Hornets d'Alabama State|US
+Indios de Guantánamo|CU
+Indios del Bóer|NI
+Infants de Cleveland|US
+Jackals du New Jersey|US
+Jiangsu Hopestars|CN
+Jupiter Hammerheads|US
+Kekiongas de Fort Wayne|US
+Knights de Fairleigh Dickinson|US
+Korea Baseball Association|KR|f
+Lansing Lugnuts|US
+Lions de Loyola Marymount|US
+Lobos de Arecibo|US
+Lynx d'Ottawa|CA
+Mariachis de Guadalajara|MX
+Mayos de Navojoa|MX
+Mets de Kingsport|US
+Miracle de Fort Myers|US
+Miracle de Modiin|IL
+Monarchs d'Old Dominion|US
+Monarchs de Kansas City|US
+Mudcats de la Caroline|US
+Nagasaki Saints|JP
+Naranjas de Villa Clara|CU
+National Junior College Athletic Association|US|f
+Nishitetsu Baseball Club|JP
+Olympics de Washington|US
+Otters d'Evansville|US
+Padres de Tucson|US
+Panthers de Georgia State|US
+Paris Université Club|FR
+Peoria Chiefs|US
+Philadelphia Centennials|US
+Philadelphia White Stockings|US
+Pineros de la Isla de la Juventud|CU
+Pittsburgh Rebels|US
+Ports de Stockton|US
+Rams de Rhode Island|US
+Red Storm de Saint John|US
+Retrievers d'UMBC|US
+Rieleros de Aguascalientes|MX
+Roadrunners de Cal State Bakersfield|US
+RockHounds de Midland|US
+Royaux de Montréal|CA
+Salem Red Sox|US
+Scrappers de Mahoning Valley|US
+Senators de Harrisburg|US
+Shanghai Golden Eagles|CN
+Sichuan Dragons|CN
+Skeeters de Jersey City|US
+Smokies du Tennessee|US
+Solar Sox de Mesa|US
+Spiders de Richmond|US
+St. Thomas Tommies|US
+Stars de Huntsville|US
+Sugar Kings de La Havane|CU
+Sugar Land Skeeters|US
+Thunder de Trenton|US
+Tigres de Cartagena|CO
+Tigres de Ciego de Ávila|CU
+Titans d'Ottawa|CA
+Tokushima Indigo Socks|JP
+Toros de Tijuana|MX
+Tulsa Drillers|US
+USA Baseball|US|f
+Vegueros de Pinar del Río|CU
+Venados de Mazatlán|MX
+Washington Nationals|US
+Worcester Tornadoes|US
+Y'alls de Florence|US
+1. Baseball club Slávia UPJŠ Košice|SK
+2023 World Baseball Classic Team Czech Republic|CZ
+2023 ワールド・ベースボール・クラシック・イタリア代表
+2023 ワールド・ベースボール・クラシック中国代表|CN
+2023 ワールド・ベースボール・クラシック韓国代表|KR
+2026 World Baseball Classic Team Australia|AU
+2026 World Baseball Classic Team Chinese Taipei|TW
+2026 World Baseball Classic Team Japan|JP
+2026 World Baseball Classic Team South Korea|KR
+2026 World Baseball Classic Team USA|US
+66ers de l'Inland Empire|US
+Aeros d'Akron|US
+Aeros de Wichita|US
+Aigles de Trois-Rivières|CA
+All Nations|US
+Altoona Mountain City|US
+Atenienses de Manatí|US
+Auburn Doubledays|US
+Austin Senators|US
+Australia at the 2013 World Baseball Classic|AU
+Australia at the 2023 World Baseball Classic|AU
+Barracudas de Montpellier|FR
+Baseball Canada|CA|f
+Bears de Newark|US
+Beavers de Portland|US
+Bellingham Bells|US
+Biloxi Shuckers|US
+Bloomington Bloomers|US
+Blue Rocks de Wilmington|US
+Blue Sox de South Bend|US
+Boston Reds|US
+Braves du Mississippi|US
+Brewers d'Helena|US
+Brooklyn Tip-Tops|US
+Buffalo Blues|US
+Cal Poly Pomona Broncos|US
+Cal State San Bernardino Coyotes|US
+Cardinals Bern Baseball und Softball Club|CH
+Cardinals de Lamar|US
+Cardinals de Springfield|US
+Championnat de Serbie de baseball|RS|f
+Charleston RiverDogs|US
+Charros de Jalisco|MX
+Chicago Browns/Pittsburgh Stogies|US
+Chico Outlaws|US
+Chinese Taipei at the 2024 WBSC Premier 12|TW
+Chukars d'Idaho Falls|US
+Club de Béisbol Astros|ES
+Club de béisbol y softbol Sant Boi|ES
+Columbus Red Birds|US
+Columbus Solons|US
+Corpus Christi Hooks|US
+Crawfords de Pittsburgh|US
+Croydon Pirates Baseball Club|GB
+Dallas Rangers|US
+Dayton Dragons|US
+Delfines del Carmen|MX
+Delmarva Shorebirds|US
+Derby County Baseball Club|GB
+Dorados de Chihuahua|MX
+Ducks de Long Island|US
+Dukes d'Albuquerque|US
+Eagles Praha|CZ
+El Llano BC|ES
+Elizabeth Resolutes|US
+Estonian Baseball and Softball Federation|EE|f
+Evansville Triplets|US
+Expos de Jamestown|US
+Fayetteville Woodpeckers|US
+Fédération de baseball de la République tchèque|CZ|f
+Fédération de Suède de baseball|SE|f
+Fédération panaméenne de baseball|PA|f
+Fédération suisse de baseball et softball|CH|f
+Fédération tunisienne de baseball et softball|TN|f
+Federazione di baseball della Russia|RU|f
+Ferroviário de Maputo|MZ
+Fisher Cats du New Hampshire|US
+Florida A&M Rattlers and Lady Rattlers|US
+Fullerton Flyers|US
+Gauting Indians|DE
+Generales de Durango|MX
+Generals de Jackson|US
+Gigantes de Rivas|NI
+Goldeyes de Winnipeg|CA
+Goyang Wonders|KR
+Grasshoppers de Greensboro|US
+Great Lakes Loons|US
+Greenville Drive|US
+Grizzlies de Gateway|US
+Hamburg Stealers|DE
+Hankyu Braves|JP
+Hartford Yard Goats|US
+Hickory Crawdads|US
+Hudson Valley Renegades|US
+Huracanes de Mayabeque|CU
+Indians de Spokane|US
+Ishikawa Million Stars|JP
+Japan at the 2023 World Baseball Classic|JP
+Jersey City Giants|US
+Joliet Slammers|US
+Kane County Cougars|US
+Kannapolis Cannon Ballers|US
+Kano baseball team
+Kansas City Packers|US
+Keokuk Westerns|US
+Keydets de VMI|US
+Keys de Frederick|US
+KOBE CHIBEN|JP
+Kōchi Fighting Dogs|JP
+Korean Police Baseball Team|KR
+Kotlářka Praha|CZ
+Lake Elsinore Storm|US
+Lake Monsters du Vermont|US
+Leones de León|NI
+Lexington Counter Clocks|US
+Lithuanian Baseball Association|LT|f
+Little Rock Travelers|US
+Llaneros de Portuguesa|VE
+Lynchburg Hillcats|US
+Mallards de Madison|US
+Marineros de Ensenada|MX
+McNeese Cowboys and Cowgirls|US
+México en el Clásico Mundial de Béisbol 2023
+Middletown Mansfields|US
+Milano Baseball|IT
+Mission Reds|US
+Mustangs de Billings|US
+Na Koa Ikaika Maui|US
+Nagoya Kinko|JP
+National Christian College Athletic Association|US|f
+New South Wales Patriots|AU
+New York Giants|US
+Newark Eagles|US
+Newark Peppers|US
+Northern Territory Buffaloes|AU
+Northwest Arkansas Naturals|US
+Norwegian Softball and Baseball Federation|NO|f
+Novara Baseball|IT
+Oakland Golden Grizzlies|US
+Oisix Niigata Albirex Baseball Club|JP
+Ontario Tower Buzzers|US
+Osprey de Missoula|US
+Øvrevoll Hosle IL|NO
+Pakistan Federation Baseball|PK|f
+Panathinaikos Baseball|GR
+Pastora de los Llanos|VE
+Peaches de Rockford|US
+Peoria Javelinas|US
+Philadelphia Keystones|US
+Philippine Amateur Baseball Association|PH
+Phillies de Reading|US
+Phoenix d'Elon|US
+Piratas de Madrid|ES
+Pirates de Chicago|US
+Polish Baseball and Softball Federation|PL|f
+PONY Baseball and Softball|US
+Portuguese Baseball and Softball Federation|PT|f
+Power de Virginie-Occidentale|US
+Rangers Redipuglia Baseball Club|IT
+Real Madrid Baseball|ES
+Revolutionaries de George Washington|US
+Richmond Virginians|US
+River Bandits des Quad Cities|US
+Rockies de Grand Junction|US
+RoughRiders de Frisco|US
+Salt River Rafters|US
+Saltdogs de Lincoln|US
+San Inazio Beisbol Elkartea|ES
+Senadores de San Juan|US
+Shreveport Sports|US
+Snappers de Beloit|US
+St. Louis Terriers|US
+Stars d'Hollywood|US
+State College Spikes|US
+Staten Island FerryHawks|US
+Stompers de Sonoma|US
+Surpass|JP
+SV Braunsbedra|DE
+Sydney Uni Sport and Fitness|AU|f
+Terrapins de Baltimore|US
+Texans de Tarleton State|US
+Threshers de Clearwater|US
+ThunderBolts de Windy City|US
+Tigers de Tampere|FI
+Tigres de Chinandega|NI
+Tigres del Marianao|CU
+Timber Rattlers du Wisconsin|US
+Toledo Maumees|US
+TSV 1865 Dachau|DE
+TSV Landsberg|DE
+Tucson Toros|US
+UNC Greensboro Spartans|US
+UT Arlington Mavericks|US
+ValleyCats de Tri-City|US
+Vancouver Mounties|CA
+Vipers de Calgary|CA
+Visalia Rawhide|US
+Washington Wild Things|US
+Wayne State Warriors|US
+Winthrop Eagles|US
+Xpress de Nashville|US
+Yamato Baseball Club|JP
+Yankees de la Côte du Golfe|US
+Yankees de Tampa|US
+York Revolution|US
+中日ドラゴンズ|JP
+北海道日本ハムファイターズ|JP
+埼玉西武ライオンズ|JP
+広島東洋カープ|JP
+東京ヤクルトスワローズ|JP
+東北楽天ゴールデンイーグルス|JP
+読売ジャイアンツ|JP
+2009 World Baseball Classic Team Chinese Taipei|TW
+2023 World Baseball Classic Team Chinese Taipei|TW
+2023 ワールド・ベースボール・クラシック・オランダ代表
+2023 ワールド・ベースボール・クラシック・キューバ代表|CU
+2023 ワールド・ベースボール・クラシック・コロンビア代表
+2023 ワールド・ベースボール・クラシック・プエルトリコ代表
+2023 ワールド・ベースボール・クラシック・ベネズエラ代表
+2026 World Baseball Classic Team Czech Republic|CZ
+2026 ワールド・ベースボール・クラシック カナダ代表|CA
+2026 ワールド・ベースボール・クラシック キューバ代表|CU
+Aberdeen IronBirds|US
+Abilene Eagles|US
+Admirals de Vallejo|US
+Águilas Del Maracaibo|VE
+AirHogs de Grand Prairie|US
+Akron Yankees|US
+Alabang Tigers|PH
+Albany Senators|US
+Algodoneros de San Luis|MX
+Alijadores de Tampico|MX
+Allentown Red Sox|US
+Alpine Cowboys|US
+Amarillo Sod Poodles|US
+Amateur Baseball Association of Thailand|TH|f
+Amateur Baseball Federation of India|IN|f
+Americans de Nashville|US
+Anderson Joes|US
+Arabia Wolves|AE
+Arizona League Cubs|US
+Arizona League Dodgers|US
+Arizona League Giants|US
+Arizona League Padres|US
+Arizona Wildcats baseball|US
+Athletics de la Ligue de l'Arizona|US
+Atlanta Crackers|US
+Augusta GreenJackets|US
+Augusta Tigers|US
+Australia at the 2017 World Baseball Classic|AU
+Australia Provincial|AU
+Avigliana Baseball|IT
+Azules de Veracruz|MX
+Azusa Pacific Cougars baseball|US
+Bakersfield Blaze|US
+Bangor Blue Ox|US
+Barrie Baycats|CA
+Baseball and Softball Federation of Luxembourg|LU|f
+Baseball Federation of Cuba|CU
+Baseball Federation of the Islamic Republic of Iran|IR|f
+Baseball klub Nada|HR
+Baseball New Zealand|NZ|f
+Baseball Ontario||f
+Baseball Québec|CA|f
+Batangas Bulls|PH
+Battle Creek Belles|US
+Béisbol Navarra|ES
+Bellingham Mariners|US
+Bennigsen Beavers|DE
+Berlin Sluggers|DE
+Bluefield Blue Jays|US
+Bowling Green Hot Rods|US
+Bradenton Marauders|US
+Brantford Red Sox|CA
+Brasschaat Braves|BE
+Braunschweig 89ers|DE
+Braves de Québec|CA
+Bridgeport Bluefish|US
+Brockton Rox|US
+Buckeyes de Cleveland|US
+Burlington Bees|US
+Caciques de Distrito|VE
+Cafeteros de Córdoba|MX
+Calgary Dinos|CA
+Camden Riversharks|US
+Canada at the 2013 World Baseball Classic|CA
+Canada at the 2017 World Baseball Classic|CA
+Canada at the 2023 World Baseball Classic|CA
+Carta Vieja Yankees|PA
+Catania Warriors Paternò|IT
+Cazadores de Artemisa|CU
+CB Chiriqui
+CB Panamá Metro|PA
+Cebu Dolphins|PH
+Central Washington Wildcats|US
+Challengers Baseball Club Zürich|CH
+Champaign-Urbana Bandits|US
+Championnat de Croatie de baseball|HR|f
+Charleston White Sox|US
+Charlies de Charleston|US
+Chatham Anglers|US
+Chiba Sky Sailors|JP
+Chicago Colleens|US
+Chicago Maroons|US
+Chico Heat|US
+China Baseball Association|CN|f
+China Stars
+Cincinnati Stars|US
+Cleveland Green Sox|US
+Clinton LumberKings|US
+Club Beisbol i Softbol Gavà|ES
+Club Daom|AR
+Club de Beisbol i Softbol Hèrcules de l'Hospitalet|ES
+Cologne Dodgers|DE
+Colombian Baseball Federation|CO|f
+Colts de Portland|US
+Columbus Jets|US
+Columbus Mudcats|US
+Cotuit Kettleers|US
+Crescent Athletic Club|US
+Cubs de South Bend|US
+CUS Bologna|IT
+CUS Messina Baseball|IT
+Dallas Black Giants|US
+Danville Braves|US
+Daytona Tortugas|US
+Delaware State Hornets|US
+Diamonds de Pittsburg|US
+Dominican Summer League Athletics|DO
+Dominican Summer League Cubs|DO
+Dominican Summer League Phillies|DO
+Dornbirn Indians|AT
+Dortmund Wanderers|DE
+Dover Phillies|US
+Dragones de Ciudad Trujillo
+Duisburg Dockers|DE
+Dumaguete Uni-bikers|PH
+Dust Devils de Tri-City|US
+Eagles Baseball Softball Club|CH
+East Bay Lumberjacks|US
+Edinburg Roadrunners|US
+El Dorado Oilers|US
+Elizabethton Twins|US
+Elmwood Giants|CA
+Embrach Mustangs
+Emeralds d'Eugene|US
+Espoo Expos|FI
+Explorers de Sioux City|US
+Expos de Calgary|CA
+Expos de West Palm Beach|US
+Express de Ra'anana|IL
+Fayetteville Swampdogs|US
+Feather River Golden Eagles|US
+Federación Deportiva Peruana de Béisbol|PE|f
+Federales de Chiriquí|PA
+Federalsburg A's|US
+Fédération d'Autriche de baseball et de softball|AT|f
+Fédération ivoirienne de baseball et softball|CI|f
+Fédération vénézuélienne de baseball|VE|f
+Federazione di baseball della Bielorussia|BY|f
+Federazione di baseball della Slovacchia|SK|f
+Fieras del San Fernando|NI
+Finnish Baseball and Softball Federation|FI|f
+Fiorentina Baseball|IT
+Florida Complex League Cardinals|US
+Florida Complex League Marlins|US
+Florida Complex League Phillies|US
+Florida Fire Frogs|US
+Flyers Baseball und Softball Team|CH
+Flying Tigers de Lakeland|US
+Fort Wayne TinCaps|US
+Forward Taguig Patriots|PH
+Fredericksburg Nationals|US
+Fresno Cardinals|US
+Frogs Baseball und Softball Club Sissach|CH
+Fukui Nexus Elephants|JP
+Fukuoka Red Warblers|JP
+Gambia Baseball & Softball Association|GM|f
+Gators de Floride|US
+Glendale Desert Dogs|US
+Globe-Miami Browns|US
+Gonzaga Bulldogs baseball|US
+Grand Rapids Chicks|US
+Grays de Homestead|US
+Guelph Royals|CA
+Guides du Maine|US
+Gunma Diamond Pegasus|JP
+Haar Disciples|DE
+Halcones de Vigo B. C.|ES
+Hannover Regents|DE
+Harrisburg Senators|US
+Hartford Chiefs|US
+Harwich Mariners|US
+Hawks de Boise|US
+Hayate Ventures Shizuoka|JP
+Helena Seaporters|US
+High Point Rockers|US
+Hilldale Club|US
+Hørsholm Hurricanes|DK
+Hosei University Baseball Club|JP
+HSG Universität Greifswald|DE
+Ibaraki Astro Planets|JP
+Independence Producers|US
+Indianapolis Hoosiers|US
+Indians de la Ligue de l'Arizona|US
+Indians Lausanne Baseball Club|CH
+Indios de Anáhuac|MX
+Indios de Cartagena|CO
+Indios de Ciudad Juárez|MX
+Indios de Oriente|VE
+Industriales de Monterrey|MX
+Industriales de Valencia|VE
+Islanders d'Hawaï|US
+Jacksonville Braves|US
+Jammers de Jamestown|US
+Japan Amateur Baseball Association|JP|f
+Jersey Shore BlueClaws|US
+Johnson City Cardinals|US
+Joplin Miners|US
+JR East Baseball Team|JP
+Kagawa Olive Guyners|JP
+Kalamazoo Lassies|US
+Kanagawa Future Dreams|JP
+Keio University Baseball Club|JP
+Kenosha Comets|US
+Kenosha Twins|US
+Keokuk Indians|US
+Kitchener Panthers|CA
+Klamath Falls Gems|US
+Kochi Tobu Baseball Stadium|JP
+Kyoto Flora|JP
+Lake Country DockHounds|US
+Lake Erie Crushers|US
+Lancaster Red Roses|US
+Latino Legends Team
+Leavenworth Soldiers|US
+Leland Giants|US
+Leones de Barranquilla|CO
+Licoreros de Pampero|VE
+Líderes de Miranda|VE
+Lightning de Tel Aviv|IL
+Lions Baseball und Softball Club|CH
+Lions de Savigny-sur-Orge|FR
+Llaneros de Acarigua|VE
+London Mets|GB
+London Tecumsehs|CA
+Long Beach Armada|US
+Louisiana Christian Wildcats and Lady Wildcats|US
+LSU Tigers baseball|US
+Major League Baseball Australia Academy Program|CA
+Malone Border Hounds|US
+Manila Sharks|PH
+Mankato MoonDogs|US
+Maple Leafs de Toronto|CA
+Marineros de Carabobo|VE
+Mat-Su Miners|US
+Mayas de Chetumal|MX
+Meiji University Baseball Club|JP
+Memphis Red Sox|US
+Metropolitanos Guerreros|CU
+Mets de Columbia|US
+Mets de la Côte du Golfe|US
+Mets de Little Falls|US
+Mexican Baseball Federation|MX|f
+Miami Beach Flamingos|US
+Mid East Falcons|AE
+Milwaukee Bears|US
+Milwaukee Chicks|US
+Milwaukee Creams|US
+Milwaukee Milkmen|US
+Minneapolis Millerettes|US
+Mississippi College Choctaws|US
+Modena Baseball Club|IT
+Monarchs de Monroe|US
+Moultrie Packers|US
+Muckdogs de Batavia|US
+Muskegon Belles|US
+Muskegon Lassies|US
+Myrtle Beach Pelicans|US
+Namur Angels|BE
+Nashua Dodgers|US
+Nashville Blues|US
+Nashville Centennials|US
+Nashville Seraphs|US
+Nashville Tigers|US
+Nationals de Stratford|CA
+Nettuno 2 Baseball Club|IT
+Neuenburg Atomics|DE
+Neunkirchen Nightmares|DE
+New Caledonia Baseball Association||f
+New Haven Profs|US
+New York Black Yankees|US
+Newark Indians|US
+Niagara Falls Rapids|US
+Nice université club|FR
+Nightcliff Baseball Club|AU
+Nippon Blue Jays|BR
+Nippon Express Baseball Team|JP
+Nishitetsu Lions|JP
+Norfolk Tars|US
+Norfolk Yankees|US
+North Carolina Tar Heels baseball|US
+North Country Thunderbirds|US
+Norwich Sea Unicorns|US
+Novara United|US
+Oakland Ballers|US
+Ole Miss Rebels baseball|US
+Omaha Packers|US
+Oregon Ducks baseball|US
+Orioles de Montréal|CA
+Orlando Rays|US
+Oslo Pretenders|NO
+Ostioneros de Guaymas|MX
+Pacifics de San Rafael|US
+Padova Baseball Club|IT
+Page Fence Giants|US
+Pakistan Softball Federation|PK|f
+Palm Beach Cardinals|US
+Pasos Pardubice|CZ
+Pastora|VE
+Pastora de Occidente|VE
+Patriotas de Venezuela|VE
+Pelicans de La Nouvelle-Orléans|US
+Pensacola Blue Wahoos|US
+Pensacola Fliers|US
+Peoria Redwings|US
+Petroleros de Cabimas|VE
+Petroleros de Cienfuegos|CU
+Philadelphia Stars|US
+Pioneers de Petah Tikva|IL
+Piratas de Sabinas|MX
+Pitt Greensburg Bobcats|US
+Pittsburgh Keystones|US
+Pittsfield Colonials|US
+Pittsfield Mets|US
+Portland Greengages|US
+Portland Pickles|US
+Potros de Tijuana|MX
+Prairie View A&M Panthers and Lady Panthers|US
+Providence Grays|US
+Prune Packers|US
+Pulaski Yankees|US
+Pulheim Gophers|DE
+Purdue Fort Wayne Mastodons|US
+Puumat|FI
+Queensland Rams|AU
+RailCats de Gary SouthShore|US
+Rapidz d'Ottawa|CA
+Rapiños de Occidente|VE
+Raptors d'Ogden|US
+Razorbacks de l'Arkansas en baseball|US
+Red Sappers Baseball Team|LU
+RedHawks de Fargo-Moorhead|US
+Reggio Baseball|IT
+Richmond Baseball and Softball Club|GB
+Rikkyo University Baseball Club|JP
+Rio Grande Valley WhiteWings|US
+Rockford Aviators|US
+Rockford Expos|US
+Rojos de Candelaria|ES
+Romanian Baseball and Softball Federation|RO|f
+Rome Braves|US
+Royal Greys BSC|BE
+Saarlouis Hornets|DE
+Sabios de Vargas|VE
+Sacramento Solons|US
+Saint Michael's Purple Knights|US
+Saints de St. Petersburg|US
+Sakai Shrikes|JP
+Salve Regina Seahawks|US
+San Angelo Colts|US
+San Antonio Bears|US
+San Diego Surf Dawgs|US
+San Francisco Italian Athletic Club|US
+San Jose Giants|US
+Sand Gnats de Savannah|US
+Sangmu Baseball Team|KR
+Santa Barbara Dodgers|US
+Santa Marta|VE
+Saranac Lake Surge|US
+Sarasota Reds|US
+Savannah Indians|US
+Savannah State Tigers and Lady Tigers|US
+Schaumburg Boomers|US
+Sega Sammy Baseball Team|JP
+Senadores de Caracas|VE
+Shanghai Orcas|CN
+Sheffield Bladerunners|GB
+Shelby Reds|US
+Shinano Grandserows|JP
+Shreveport Pirates|US
+Shreveport-Bossier Captains|US
+Skokani Olomouc|CZ
+Sölvesborg Firehawks|SE
+Somerset Patriots|US
+South Australia|AU
+Southampton Mustangs Baseball Club
+Southern Maryland Blue Crabs|US
+Sox d'Amarillo|US
+Spartakos Glyfadas|GR
+Spire City Ghost Hounds|US
+St. Louis Browns|US
+St. Lucie Legends|US
+St. Paul Colored Gophers|US
+Stars de Hawaii|US
+Stephen F. Austin Lumberjacks|US
+Surprise Saguaros|US
+Syracuse Stars|US
+Taitung Red Leaves
+Taiwan Cooperative Bank baseball team|TW
+Taiwan Power Company baseball team|TW
+Tampa Tarpons|US
+Technika Brno|CZ
+Tempo Titans Praha|CZ
+Texas A&M Aggies baseball|US
+Texas Longhorns baseball|US
+The Citadel Bulldogs|US
+The University of Tokyo Baseball Club|JP
+Thunder Bay Border Cats|CA
+Tiburones de Aguadilla|US
+Tigers de Netanya|IL
+TJ Tempo Praha|CZ
+Topeka Golden Giants|US
+Tornado Balachikha|RU
+Toros de Sincelejo|CO
+Trappers d'Edmonton|US
+Traverse City Beach Bums|US
+Třebíč Nuclears|CZ
+Tsubasa Baseball Club|JP
+Tucson Baseball Club|US
+Tulsa Oilers|US
+Tuneros de San Luis Potosí|MX
+Tupper Lake Riverpigs|US
+UC San Diego Tritons baseball|US
+Union Kufstein Vikings|AT
+Union of Morrisania|US
+United States Collegiate Athletic Association|US|f
+Utica Blue Sox|US
+Vancouver Beavers|CA
+Vanderbilt Commodores baseball|US
+Vaqueros de Bayamón|PR
+Vaqueros de Montería|CO
+Vermont Reds|US
+Vernon Tigers|US
+VfL Stade|DE
+Victoria Aces|AU
+Victoria Seals|CA
+Vietnam Baseball Softball Federation|VN|f
+Virginia Cavaliers baseball|US
+Virginians de Richmond|US
+Volcanoes de Salem-Keizer|US
+Vols de Nashville|US
+Voyagers de Great Falls|US
+Waikiki BeachBoys|US
+Wake Forest Demon Deacons baseball|US
+Waseda University Baseball Club|JP
+Washington Huskies baseball|US
+Washington State Cougars baseball|US
+Waxahachie Athletics|US
+WBV Homerunners|AT
+Welland Jackfish|CA
+Welsh Baseball Union|GB|f
+West Chester Golden Rams|US
+West Michigan Whitecaps|US
+West Palm Beach Tropics|US
+West Virginia Black Bears|US
+Western Carolina Catamounts|US
+Wichita Braves|US
+Wingnuts de Wichita|US
+Women's Baseball Association Korea|KR|f
+Women's Baseball Federation of Japan|JP|f
+Xports baseball team|TW
+Ylivieskan Kuula|FI
+Youngstown Ohio Works|US
+Биотехком-КНТУ|UA
+Брестские Зубры|BY
+千葉ロッテマリーンズ|JP
+愛知ディオーネ|JP
+神戸9クルーズ|JP
+福岡ソフトバンクホークス|JP
+紀州レンジャーズ|JP
+2020年東京オリンピックの野球競技・ドミニカ共和国代表|DO
+2024 WBSC Premier12 Team Australia|AU
+74 Regimiento de Puebla|MX
+A.S.D. Rajo Rho Baseball|IT
+Abbeville Sluggers|US
+Aberdeen Black Cats|US
+Aberdeen Pippins|US
+Abilene Aces|US
+Abilene Christian Wildcats baseball|US
+Abilene Reds|US
+Aces d'Alexandria|US
+Acid Iron Earths|US
+Acme Giants|US
+Active Club of Philadelphia|US
+Ada Herefords|US
+Adams State Grizzlies baseball|US
+Addison White Sox|US
+Adelaide Baseball Club|AU
+Adelphi Panthers baseball|US
+Adrian Bulldogs baseball|US
+Adrian Reformers|US
+Adrian Yeggs|US
+Agekke Baseball Team|JP
+Agraria de México|MX
+Agrario de México|MX
+Agricultores de Morelos|MX
+Agricultura de México|MX
+Aguada Explorers|US
+Águila de Cartagena|CO
+Águilas de Bogotá|CO
+Aguiluchos de Mexicali|MX
+Aguiluchos de Veracruz|MX
+Aichi Gakuin University Baseball Club|JP
+Aichi Institute of Technology Baseball Club|JP
+Aiken Foxhounds|US
+Air Force Falcons baseball|US
+Akron Black Tyrites|US
+Akron Champs|US
+Akron Tyrites|US
+Akron Zips baseball|US
+Alabama A&M Bulldogs baseball|US
+Alabama Crimson Tide baseball|US
+Alabama State Hornets baseball|US
+Alacranes de Durango|MX
+Alacranes de Durango (béisbol)|MX
+Alameda baseball team|US
+Alaska Goldpanners of Fairbanks|US
+Albany Babies|US
+Albany Bachelors|US
+Albany Cardinals|US
+Albany Giants|US
+Albany Great Danes baseball|US
+Albany Polecats|US
+Albany Rollers|US
+Albany-Colonie Diamond Dogs|US
+Albany-Decatur Twins|US
+Albemarle Rockets|US
+Albion Britons baseball|US
+Albright Lions baseball|US
+Albuquerque Cardinals|US
+Alby Baseball Club|SE
+Alcorn State Braves baseball|US
+Alexander City Millers|US
+Alexandria Dukes|US
+Alexandria Mariners|US
+Alexandria White Sox|US
+Algodoneros de Delicias|MX
+Algona Brownies|US
+All Ashikaga Club|JP
+All Cubans I|US
+All Fuchu Baseball Club|JP
+All-American Black Tourists|US
+Allentown Brooks|US
+Allentown Cardinals|US
+Allentown Chiefs|US
+Allentown Peanuts|US
+Alliance-Sebring Twins|US
+Alma Scots baseball|US
+Altamonte Springs Boom|US
+Alton Blues|US
+Alton River Dragons|US
+Altoona Engineers|US
+Altoona Rams|US
+Amarillo Dillas|US
+Amarillo Gassers|US
+Amarillo Gold Sox|US
+American Eagles baseball|US
+American International Yellow Jackets baseball|US
+Americus Cardinals|US
+Amherst Mammoths baseball|US
+Amsterdam Mohawks|US
+Amsterdam Rugmakers|US
+Amsterdam-Gloversville-Johnstown Jags|US
+Anaconda Serpents|US
+Anaheim Aces|US
+Anchor Giants|US
+Anchorage Bucs|US
+Anchorage Glacier Pilots|US
+Andalusia Rams|US
+Anderson Braves|US
+Anderson Rangers|US
+Anderson Ravens and Lady Ravens|US
+Anderson Ravens baseball|US
+Anderson Rebels|US
+Anderson Servants|US
+Anderson Tigers|US
+Anderson Trojans|US
+Angeles Negros de Puebla|MX
+Angelo State Rams baseball|US
+Angier-Fuquay Springs Bulls|US
+Angola Baseball & Softball Association|AO|f
+Anniston Nobles|US
+Anniston Rams|US
+Ansonia Blues|US
+Ansonia Cuban Giants|US
+Anzio Baseball Club|IT
+Aoyama Gakuin University Baseball Team|JP
+Appalachian State Mountaineers baseball|US
+Appleton Papermakers|US
+Ardmore Cardinals|US
+Argenta Shamrocks|US
+Århus Baseball Softball Klub|DK
+Aris Baseball Club|GR
+Arizona Heat|US
+Arizona League Angels|US
+Arizona League Brewers|US
+Arizona League Cardinals|US
+Arizona League Diamondbacks|US
+Arizona League Mexico|US
+Arizona League Rangers|US
+Arizona League Reds|US
+Arizona League Rockies|US
+Arizona League Royals|US
+Arizona League White Sox|US
+Arizona RoadRunners|US
+Arizona State Sun Devils baseball|US
+Arizona Western Matadors baseball|US
+Arkansas City Osages|US
+Arkansas State Red Wolves baseball|US
+Arkansas Tech Wonder Boys baseball|US
+Arkansas-Texas League|US
+Arkansas–Fort Smith Lions baseball|US
+Arkansas–Monticello Boll Weevils baseball|US
+Arkansas–Pine Bluff Golden Lions baseball|US
+Armco de Barranquilla|CO
+Army Black Knights baseball|US
+Arroceros de Tierra Blanca|MX
+Artemisa
+Artesia Dodgers|US
+Artillería de México|MX
+Arvernes de Clermont-Ferrand|FR
+Asahikawa Be Stars|JP
+Asbury Park Sea Urchins|US
+Ashbourne Baseball Club|IE
+Asheboro ZooKeepers|US
+Ashland Colonels|US
+Ashland Eagles baseball|US
+Ashland-Catlettsburg Twins|US
+Aspen Miners|US
+Association Hongkongaise de Baseball|CN|f
+Associés de Laval|CA
+Assumption Greyhounds baseball|US
+Atchison Huskers|US
+Athens Pirates|GR
+Atlanta Black Crackers|US
+Atlantic|US
+Atlantic Baseball Confederation|US|f
+Atlantic City|US
+Atlantic City Surf|US
+Atléticos de Acuña|MX
+Atléticos de Medellín|MX
+Attnang-Puchheim Athletics|AT
+Auburn Astros|US
+Auburn Athletics|US
+Auburn Cayugas|US
+Auburn Montgomery Warhawks baseball|US
+Auburn Red Stars|US
+Auburn Sunsets|US
+Auburn Tigers|US
+Augsburg Auggies baseball|US
+Augusta Kennebecs|US
+Augusta Tygers|US
+Aurora Blues|US
+Austin Black Senators|US
+Austin Braves|US
+Austin Kangaroos baseball|US
+Austin Peay Governors baseball|US
+Austin Pioneers|US
+Australia at the 2009 World Baseball Classic|AU
+Ayden Aces|US
+Azcapotzalco|MX
+Azul|CU
+Azules de Coatzacoalcos|MX
+Azules de México|MX
+Azules del Valle de Mexicali|MX
+Bacharach Giants|US
+Bad Homburg Hornets|DE
+Baden-Württembergischer Baseball- und Softballverband|DE|f
+Badlands Big Sticks|US
+Baker City Gold Diggers|US
+Bakersfield Drillers|US
+Bakersfield Roadrunners baseball|US
+Baldham Boars|DE
+Baldwin City Blues|US
+Baldwin Wallace Yellow Jackets|US
+Baldwin Wallace Yellow Jackets baseball|US
+Ball State Cardinals baseball|US
+Ballard Pippins|US
+Ballinger Bearcats|US
+Ballinger Westerners|US
+Baltimore Black Sox|US
+Baltimore Elite Giants|US
+Baltimore Grays|US
+Baltimore Lord Baltimores|US
+Baltimore Orioles|US
+Baltimore Presstman Cardinals|US
+Ban Baseball Club|JP
+Bangor Bangors|US
+Bangor Millionaires|US
+Barcelona Dirac's Deltas|ES
+Barre-Montpelier Intercities|US
+Bartlesville Bearcats
+Bartlesville Boosters|US
+Bartlesville Pirates|US
+Bartlesville Reds
+Bartlett Bearcats|US
+Bartow Polkers|US
+Baseball ACT||f
+Baseball Alberta||f
+Baseball B.C.||f
+Baseball Club Pesaro|IT
+Baseball Federation of Kenya|KE|f
+Baseball Ireland||f
+Baseball klub Kaptol Lions|HR
+Baseball klub Velika Gorica|HR
+Baseball klub Vindija|HR
+Baseball klub Zagreb|HR
+Baseball Livorno|IT
+Baseball Manitoba|CA|f
+Baseball New Brunswick|CA|f
+Baseball NL||f
+Baseball Nova Scotia|CA|f
+Baseball NT|AU|f
+Baseball One Blitz|JP
+Baseball PEI|CA|f
+Baseball Queensland|AU|f
+Baseball Riccione|IT
+Baseball softball club de Cergy-Pontoise|FR
+Baseball Softball Club Legnano|IT
+Baseball Team Ponte di Piave|IT
+Baseball Team Verona|IT
+Baseball- und Softballverband Berlin/Brandenburg|DE|f
+Bassett Furnituremakers|US
+Bates Bobcats baseball|US
+Batesville White Sox|US
+Bath Bathers|US
+Baton Rouge Red Sticks|US
+Battle Creek Battle Jacks|US
+Battle Creek Custers|US
+Bay Area Toros|US
+Bay City Beavers|US
+Bayerischer Baseball- und Softball-Verband|DE|f
+Baylor Bears baseball|US
+Bbc Grosseto|IT
+Beardstown Infants|US
+Bears d'Eau Claire|US
+Bears de Mobile|US
+Beatrice Blues|US
+Beaumont Exporters|US
+Beaumont Millionaires|US
+Beaver Falls Bees|US
+Beckley Bengals|US
+Beeville Orange Growers|US
+Belfast Northstars|GB
+Belfast Pastimes|US
+Belhaven Blazers baseball|US
+Bellarmine Knights baseball|US
+Belleview Bulldogs|US
+Belleville Stags|US
+Bellingham Chinooks|US
+Bellingham Dodgers|US
+Bellingham Giants|US
+Bellingham Gillnetters|US
+Bellows Falls Sulphites|US
+Belmont Bruins baseball|US
+Belmont Chiefs|US
+Beloit
+Beloit Buccaneers baseball|US
+Beloit Sky Carp|US
+Belton Braves|US
+Bend Bucks|US
+Bend Elks|US
+Bend Phillies|US
+Bend Rainbows|US
+Bend Rockies|US
+Bend Timber Hawks|US
+Bentonville Mustangs|US
+Bergen Cliff Hawks|US
+Berkeley Clarions|US
+Berkeley Eagles|AU
+Berkshire Brewers|US
+Berlin Busy Bees|CA
+Berlin Challengers|DE
+Berlin Flamingos|DE
+Berlin Skylarks|DE
+Berrien Springs Grays|US
+Bessemer Pipemakers|US
+Bessemer Stars|US
+Bethany Bison baseball|US
+Bethesda Big Train|US
+Bethune–Cookman Wildcats baseball|US
+Betsukai Pilot Spirits|JP
+Bi-State League|US
+Bibai Black Diamonds|JP
+Biddeford Orphans|US
+Big Spring Bombers|US
+Big Stone Gap Rebels|US
+Big Wings Inzai|JP
+Binghamton Bearcats baseball|US
+Birmingham A's|US
+Birmingham Baseball Club|GB
+Birmingham Black Barons|US
+Birmingham Giants|US
+Birmingham–Southern Panthers baseball|US
+Bisbee Bees|US
+Bisbee Blue|US
+Bisbee Miners|US
+Bisbee-Douglas Copper Kings|US
+Bismarck Churchills|US
+Bismarck Larks|US
+Bismarck-Mandan Pards|US
+Biwako Seikei Sport College Baseball Club|JP
+Blackwell Broncos|US
+Bloomingdale Troopers|US
+Bloomsburg Blue Jays|US
+Bloomsburg Huskies baseball|US
+Blue Jays de la Côte du Golfe|US
+Blue Mountain Bears|US
+Blue Rapids|US
+Bluffton Babes|US
+Blythe Heat|US
+Blytheville Giants|US
+Boise A's|US
+Boise Braves|US
+Boise Buckskins|US
+Boise Pilots|US
+Boise State Broncos baseball|US
+Bollate Baseball Club|IT
+Bolton Robots of Doom|GB
+Bonham Boosters|US
+Boone Bigfoots|US
+Boone Coal Miners|US
+Borger Gassers|US
+Boston Blues|US
+Boston Braves|US
+Boston College Eagles baseball|US
+Boston Resolutes|US
+Boston Royal Giants|US
+Boston University Terriers baseball|US
+Bourne Braves|US
+Bowdoin Polar Bears baseball|US
+Bowling Green Barons|US
+Bowling Green Falcons baseball|US
+Boyne City Boosters|US
+Bozeman Irrigators|US
+Braddock Infants|US
+Bradenton Explorers|US
+Bradenton Growers|US
+Bradenton Juice|US
+Bradford Drillers|US
+Bradley Braves baseball|US
+Brainerd Lakes Area Lunkers|US
+Brainerd-Little Falls Muskies|US
+Brandeis Judges baseball|US
+Brattleboro Islanders|US
+Brauweiler Raging Abbots|DE
+Bravo Izquierdo de Puebla|MX
+Bravos de Agujita|MX
+Bravos de Cajeme|MX
+Bravos de Magdalena|MX
+Bravos de Múzquiz|MX
+Bravos de Santa Ana|MX
+Brazos Valley Bombers|US
+Bremen Dockers|DE
+Brenham Brewers|US
+Brewster Whitecaps|US
+Brewton Millers|US
+Bridgeport Purple Knights baseball|US
+Bridgeton|US
+Bridgewater Eagles baseball|US
+Brigham City|US
+Bristol Blues|US
+Bristol Pirates|US
+Bristol State Liners|US
+Bristow Producers|US
+British Virgin Islands Baseball Federation||f
+Brockport Golden Eagles baseball|US
+Brockville Blues|CA
+Broncos de Cosamaloapan|MX
+Broncos de Tecuala|MX
+Brookfield Hustlers|US
+Brookhaven Truckers|US
+Brooklyn Bay Parkways|US
+Brooklyn Brown Dodgers|US
+Brooklyn Bushwicks|US
+Brooklyn Enterprise|US
+Brooks Bombers|CA
+Brown Bears baseball|US
+Brownsville Charros|US
+Brownsville Toros|US
+Brujos de Los Tuxtlas|MX
+Brunswick Pilots|US
+Brunswick Pirates|US
+Bryan Bombers|US
+Bryan Sports|US
+Bryant Bulldogs baseball|US
+Bucknell Bison baseball|US
+Bucyrus Bucks|US
+Buffalo Bisons|US
+Bulldogs de Géorgie en baseball|US
+Burlington Pathfinders|US
+Burlington Rangers|US
+Burlington Sock Puppets|US
+Butler BlueSox|US
+Butler Bucks|US
+Butler Bulldogs baseball|US
+Butler Yankees|US
+Butte Miners|US
+Buxton Wonders|US
+BYU Cougars baseball|US
+Cachorros de Acaponeta|MX
+Cadillac Chiefs|US
+Cafetaleros del Táchira|VE
+Cafeteros de Coatepec|MX
+Caimanes de Madrid Béisbol Club|ES
+Caimanes del Sur
+Cairo Dodgers|US
+Cairo Egyptians|US
+Cajeteros de Celaya|MX
+Cal Lutheran Kingsmen baseball|US
+Cal Poly Mustangs baseball|US
+Cal Poly Pomona Broncos baseball|US
+Cal State Fullerton Titans baseball|US
+Cal State Los Angeles Golden Eagles baseball|US
+Cal State Northridge Matadors baseball|US
+Calexico Outlaws|US
+Calgary Outlaws|CA
+California Baptist Lancers baseball|US
+California Community College Athletic Association|US|f
+California Golden Bears baseball|US
+California Seals|US
+California Sunbirds|US
+California Vulcans baseball|US
+Calumet Aristocrats|US
+Cambridge Cantabs|US
+Cambridge Dodgers|US
+Cambridge Orphans|US
+Camden|US
+Camden Ouachitas|US
+Cameron Aggies baseball|US
+Cameroon Baseball & Softball Federation|CM|f
+Campbell Fighting Camels baseball|US
+Campbellville Intermediate Baseball Team|CA
+Campesinos de Paso de Ovejas|MX
+Canada A's|US
+Cañeros del Cocuite|MX
+Canisius Golden Griffins baseball|US
+Cannibals Šumperk|CZ
+Cañon City Swastikas|US
+Canton Chinks|US
+Canton Citizens|US
+Canton Giants|US
+Canton Terriers|US
+Canton-Akron Indians|US
+Cape Catfish|US
+Cape Fear Crocs|US
+Carbondale Pioneers|US
+Carboneros de Nava|MX
+Cardenales de México|MX
+Cardenales de Montería|CO
+Cardenales de Puebla|MX
+Cardenales de Puerto México|MX
+Cardenales de Sabinas|MX
+Cardinals de Labette|US
+Cardinals de LaSalle|CA
+Cardinals Feldkirch|AT
+Carlisle Colts|US
+Carlsbad Potashers|US
+Carmelita|CU
+Carmona de México|MX
+Carrollton Hornets|US
+Carson City|US
+Carthage Firebirds baseball|US
+Carthage Pirates|US
+Caruthersville Pilots|US
+Cassville Tigers|US
+Castenaso Baseball|IT
+Castors d'Acton Vale|CA
+Catania Baseball Project|IT
+Catskill Cougars|US
+CB Darién
+Cedartown Sea Cows|US
+Centauros de La Guaira|VE
+Centauros de Maracaibo|VE
+Centenary Gentlemen baseball|US
+Centinelas de Mexicali|MX
+Central Arizona Vaqueros baseball|US
+Central Arkansas Bears baseball|US
+Central City Reds|US
+Central Connecticut Blue Devils baseball|US
+Central Mass Collegians|US
+Central Michigan Chippewas baseball|US
+Central Missouri Mules and Jennies|US
+Central Missouri Mules baseball|US
+Central Oklahoma Bronchos baseball|US
+Central Pennsylvania League|US
+Centralia Cubs|US
+Centralia Railroaders|US
+Centralia Sterlings|US
+Centralia Trailblazers baseball|US
+Centre Colonels|US
+Centre Colonels baseball|US
+Centreville Red Sox|US
+Cerritos Falcons baseball|US
+Cervecería Caracas|VE
+Cerveceros de Nogales|MX
+Cerveceros de Tecate|MX
+Cerveza Águila de Barranquilla|CO
+Chambersburg Maroons|US
+Champaign Velvets|US
+Champion City Kings|US
+Champions d'Ottawa|CA
+Chanute Athletics|US
+Chanute Browns|US
+Charleroi Cherios|US
+Charleroi Tigers|US
+Charleston Broom Corn Cutters|US
+Charleston Golden Eagles baseball|US
+Charleston Indians|US
+Charleston Pirates|US
+Charleston Rebels|US
+Charleston Senators|US
+Charleston Southern Buccaneers baseball|US
+Charlotte 49ers baseball|US
+Charlotte County Redfish|US
+Charlotte Giants|US
+Charlotte Hornets|US
+Charlottesville Tom Sox|US
+Charlottesville Tuckahoes|US
+Chatham Coloured All-Stars|CA
+Chatham-Kent Barnstormers|CA
+Chattanooga Black Lookouts|US
+Chattanooga Choo-Choos|US
+Chattanooga Mocs baseball|US
+Chehalis Gophers|US
+Cherryvale Boosters|US
+Chester Blue Stockings|US
+Chester Collegians|US
+Cheyenne Indians|US
+Chicago Brown Bombers|US
+Chicago Columbia Giants|US
+Chicago Dogs|US
+Chicago Giants|US
+Chicago Green Sox|US
+Chicago Maroons baseball|US
+Chicago Union Giants|US
+Chicago Unions|US
+Chicataneros de Huatusco|MX
+Chickasha Chicks|US
+Chickasha Chiefs|US
+Chiclets Adams de México|MX
+Chikumagawa Baseball Club|JP
+Chileros de Xalapa|MX
+Chillicothe Babes|US
+Chillicothe Paints|US
+Chipping Norton Baseball Club|AU
+Choegang Monsters|KR
+Chugiak-Eagle River Chinooks|US
+Chukyo University Baseball Club|JP
+Chuo University Baseball Team|JP
+Cidosa de Río Blanco|MX
+Cincinnati Bearcats baseball|US
+Cincinnati Browns|US
+Cincinnati Buckeyes|US
+Cincinnati Crescents|US
+Cincinnati Pippins|US
+Cincinnati Steam|US
+Cincinnati Tigers|US
+Cisco Scouts|US
+City Light Okayama Baseball Team|JP
+Clarinda Antelopes|US
+Clarksburg Bees|US
+Clarksdale Planters|US
+Clarksville Colts|US
+Clarksville Grays|US
+Clarksville Volunteers|US
+Clay Center Cubs|US
+Clear Lake Fish Eaters|US
+Cleburne Generals|US
+Cleburne Railroaders|US
+Clemson Tigers baseball|US
+Cleveland Bearcats|US
+Cleveland Clippers|US
+Cleveland Counts|US
+Cleveland Elites|US
+Cleveland Forest City|US
+Cleveland Giants|US
+Cleveland Hornets|US
+Cleveland Manufacturers|US
+Cleveland Red Sox|US
+Cleveland Stars|US
+Cleveland State Vikings baseball|US
+Cleveland Tigers|US
+Clifton Forge Railroaders|US
+Clinton Cubs|US
+Clinton Owls|US
+Clinton Sampson Blues|US
+Clovis Buzzers|US
+Clovis Pioneers|US
+Club de Beisbol Bonanova|ES
+Club de Béisbol y Sófbol de Rivas Vaciamadrid|ES
+Club Deportivo Unión Baloncesto Viñas Logroño|ES
+Club Fé|CU
+Club Guanajuato|MX
+Club México|MX
+Club San Rafael de México|MX
+Club Sport Emelec (béisbol)|US
+Coalinga Tigers|US
+Coastal Carolina Chanticleers baseball|US
+Coatesville|US
+Cobleskill Giants|US
+Cocoa Astros|US
+Cocoa Beach Fliers|US
+Cocoa Colts|US
+Cocoa Expos|US
+Cocoa Mets|US
+Cocoa Tigers|US
+Codogno Baseball '67|IT
+Coffeyville Glassblowers|US
+Coffeyville Refiners|US
+Colby Mules|US
+Colby Mules baseball|US
+Coleman Bobcats|US
+Colgate Raiders baseball|US
+Collecchio Baseball Club|IT
+College Baseball All-America Team|US
+College of Charleston Cougars baseball|US
+Colorado Altitude|US
+Colorado Buffaloes baseball|US
+Colorado Christian Cougars|US
+Colorado Christian Cougars baseball|US
+Colorado Mesa Mavericks baseball|US
+Colorado Mines Orediggers baseball|US
+Colorado Silver Bullets|US
+Colorado Springs Millionaires|US
+Colorado Springs Snow Sox|US
+Colorado State Rams baseball|US
+Columbia Blowfish|US
+Columbia Comers|US
+Columbia Cougars|US
+Columbia Lions baseball|US
+Columbia Mules|US
+Columbia Reds|US
+Columbia Tennessee–Alabama League team|US
+Columbus Babies/River Snipes|US
+Columbus Blue Birds|US
+Columbus Catfish|US
+Columbus Clingstones|US
+Columbus Discoverers|US
+Columbus Foxes|US
+Columbus Pawnees|US
+Columbus RedStixx|US
+Columbus Senators|US
+Columbus Stars|US
+Columbus State Cougars baseball|US
+Columbus Turf Club|US
+Comanches de Toulon|FR
+Compiègnois BaseBall Club|FR
+Comunicaciones de México|MX
+Concord Marines|US
+Concord Weavers|US
+Concordia Golden Eagles|US
+Concordia Travelers|US
+Cóndor de Mérida BBC|VE
+Confederate Yankees de Columbus|US
+Connecticut Brakettes|US
+Connellsville Cokers|US
+Connors State Cowboys baseball|US
+Cooleemee Cards|US
+Coomera Cubs Baseball Club|AU
+Coos Bay-North Bend A's|US
+Copper Country Soo League|US
+Coppin State Eagles baseball|US
+Coqueros de Tuxpan|MX
+Coquitlam Reds|CA
+Cordele Reds|US
+Corinth Corinthians|US
+Cornell Big Red baseball|US
+Corning Independents|US
+Cornwall Bisons|CA
+Corpus Christi Clippers|US
+Corpus Christi Seagulls|US
+Corsicana Oilers|US
+Cortland Red Dragons baseball|US
+Cortland Wagonmakers|US
+Corvallis Knights|US
+Covington Astros|US
+Covington Blue Sox|US
+Covington Lumberjacks|US
+Covington Papermakers|US
+Covington Red Sox|US
+Cowlitz Black Bears|US
+Crawfordsville Hoosiers|US
+Creighton Bluejays baseball|US
+Creston Cyclones|US
+Crestview Braves|US
+Criollitos de Tinaquillo|VE
+Crisfield Crabbers|US
+Crookston Pirates|US
+Crowley Millers|US
+Crowley Rice Birds|US
+Cuban House of David|US
+Cuban Stars|US
+Cumberland Colts|US
+Curaçao Baseball Federation|CW
+Cushing Refiners|US
+Cynthiana Cobblers|US
+Dakota State Trojans|US
+Dakota State Trojans baseball|US
+Dallas Baptist Patriots baseball|US
+Dallas Green Monarchs|US
+Dallas SLPB|US
+Dallas Submarines|US
+Danbury Hatters|US
+Danbury Westerners|US
+Danish Baseball Federation|DK|f
+Danville Dans|US
+Danville Dodgers|US
+Danville Leafs|US
+Darlington Fiddlers|US
+Darmstadt Colt 45|DE
+Darmstadt Rockets|DE
+Darmstadt Whippets|DE
+Dartmouth Big Green baseball|US
+Davenport Blue Sox|US
+Davidson Wildcats baseball|US
+Davis & Elkins Senators baseball|US
+Dawson Buccaneers|US
+Dawson Springs Resorters|US
+Dawson Stags|US
+Dayton Aviators|US
+Dayton Ducks|US
+Dayton Flyers baseball|US
+Dayton Marcos|US
+Daytona Beach Explorers|US
+Deadwood Metropolitans|US
+Dęby Osielsko|PL
+Decatur Commodores|US
+Del Rio Cowboys|US
+DeLand Red Hats|US
+DeLand Sun Caps|US
+DeLand Suns|US
+Delaware Fightin' Blue Hens baseball|US
+Delaware State Hornets baseball|US
+Delfines de La Guaira|VE
+Delfines de La Paz|MX
+Delfines de Puerto Vallarta|MX
+Delfines Mineros de Zimapán|MX
+Delta de México|MX
+Denison Big Red baseball|US
+Denison Blue Sox|US
+Denison Railroaders|US
+Denton Outlaws|US
+Denver Bears|US
+Denver Pioneers baseball|US
+Denver White Elephants|US
+DePaul Blue Demons baseball|US
+DePauw Tigers baseball|US
+Des Moines Boosters|US
+Des Moines Bruins|US
+Des Moines Demons|US
+Detroit Stars (1937)|US
+Detroit Wolverines|US
+Detroit Wolves|US
+Detroit–New Orleans Stars|US
+Devils de Bron Saint-Priest|FR
+Diablos de Hermosillo|MX
+Diamond State Base Ball Club|US
+Dijon Université Club|FR
+Dirtbags de Long Beach State|US
+Dirty Sox Graz|AT
+DJK Schwarz-Weiß Wiesbaden|DE
+Dodge City Conquistadors|US
+Dohren Wild Farmers|DE
+Dolly Vardens|US
+Dominican Summer League Angels|DO
+Dominican Summer League Astros|DO
+Dominican Summer League Blue Jays|DO
+Dominican Summer League Braves|US
+Dominican Summer League Brewers|DO
+Dominican Summer League Cardinals|DO
+Dominican Summer League Diamondbacks|US
+Dominican Summer League Dodgers|DO
+Dominican Summer League Giants|DO
+Dominican Summer League Indians|DO
+Dominican Summer League Mariners|DO
+Dominican Summer League Marlins|DO
+Dominican Summer League Mets|DO
+Dominican Summer League Nationals|DO
+Dominican Summer League Orioles|DO
+Dominican Summer League Padres|DO
+Dominican Summer League Pirates 2|DO
+Dominican Summer League Rangers|US
+Dominican Summer League Rays|US
+Dominican Summer League Red Sox|DO
+Dominican Summer League Reds|US
+Dominican Summer League Rockies|DO
+Dominican Summer League Rojos|US
+Dominican Summer League Royals|US
+Dominican Summer League Tigers|DO
+Dominican Summer League Twins|US
+Dominican Summer League White Sox|DO
+Dominican Summer League Yankees 1|DO
+Dominican Summer League Yankees 2|DO
+Donaldsonville Grays|US
+Donalsonville Seminoles|US
+Donna Cardinals|US
+Dornbirn Sharx|AT
+Doshisha University Baseball Club|JP
+Dothan Phillies|US
+Douglas Diablos|US
+Douglas Miners|US
+Douglas Trojans|US
+Down East Wood Ducks|US
+Dragones Rojos de Coatzacoalcos|MX
+Dragons Castelfranco|IT
+Drake Bulldogs baseball|US
+Dreieich Vultures|DE
+Drexel Dragons baseball|US
+Drummondville|CA
+Drury Panthers baseball|US
+Dublin Irish|US
+Dubois County Bombers|US
+DuBois Miners|US
+Dubuque Climbers|US
+Ducs de Longueuil|CA
+Duffyducks de Saint-Just|FR
+Duke Blue Devils|US
+Dulliken Ravens|CH
+Duluth Dukes|US
+Duluth Freezers
+Duluth Huskies|US
+Duluth White Sox|US
+Duluth-Superior Dukes|US
+Duncan Oilers|US
+Dune Coast QuillBacks|US
+Dunn-Erwin Twins|US
+DuPage Drones|US
+DuPage Pistol Shrimp|US
+Duquesne Dukes baseball|US
+Durant Choctaws|US
+Durant Educators|US
+Dyersburg Deers|US
+East Belmont Saints|AU
+East Carolina Pirates baseball|US
+East Central Tigers baseball|US
+East Grand Forks Colts|US
+East Liverpool Potters|US
+East Tennessee State Buccaneers baseball|US
+Eastern Connecticut State Warriors baseball|US
+Eastern Florida Titans|US
+Eastern Illinois Panthers baseball|US
+Eastern Kentucky Colonels baseball|US
+Eastern Michigan Eagles baseball|US
+Eastland Judges|US
+Eastman Dodgers|US
+Easton Yankees|US
+Eau Claire Commissioners|US
+Edenton Colonials|US
+Edenton Steamers|US
+Edinburg Bobcats|US
+Edinburgh Diamond Devils|GB
+Edmonton Cubs|CA
+Edmonton Dodgers|CA
+Edmonton Drakes|CA
+Edmonton Eskimos|CA
+Edmonton Grays|CA
+Edmonton Legislatures|CA
+Edmonton Navy Cardinals|CA
+Edmonton Prospects|CA
+El Dorado Crushers|US
+El Paso Mackmen|US
+El Reno Railroaders|US
+Electricistas del Necaxa|MX
+Eléctricos de Barranquilla|CO
+Electrics de Pittsfield|US
+Elgin Watch Makers|US
+Elizabethton Betsy Cubs|US
+Elizabethton River Riders|US
+Elkhart Blue Sox|US
+Elkhart County Miracle|US
+Elkin Blanketeers|US
+Ellsworth Worthies|US
+Elon Phoenix baseball|US
+Embry–Riddle Eagles baseball|US
+Eminencia|US
+Emmanuel Lions|US
+Emmetsburg|US
+Emporia Nationals|US
+Emporia State Hornets baseball|US
+Emporia Traders|US
+Enagic Baseball Club|JP
+ENEOS Baseball Club|JP
+English Baseball Association|GB|f
+Enid Harvesters|US
+Ennis Tigers|US
+Enterprise Boll Weevils|US
+Erie Kats|US
+Erskine Flying Fleet baseball|US
+Erwin Cubs|US
+Essendon Baseball Club|AU
+Essex Arrows Baseball Club
+Estherville|US
+Eufaula Millers|US
+Eugene Blues|US
+Eugene Larks|US
+Evansville Blackbirds|US
+Evansville Brewers|US
+Evansville Evas|US
+Evansville Purple Aces baseball|US
+Evansville River Rats|US
+Evansville White Sox|US
+Everett Giants|US
+Everett Smokestackers|US
+Evergreen Greenies|US
+Express d'Eau Claire|US
+Fairbury Jeffersons|US
+Fairfield Stags baseball|US
+Fairleigh Dickinson Knights baseball|US
+Fairmont Black Diamonds|US
+Fall River Indians|US
+Falls City Colts|US
+Falmouth Commodores|US
+Fargo-Moorhead Twins|US
+Farnham Pirates|CA
+Fat Cats d'Ottawa|CA
+Fatty|EC
+Fayetteville Angels|US
+Fayetteville Generals|US
+Fayetteville Highlanders|US
+Fcom BC|JP
+Feather River Mudcats|US
+Federación Argentina de Béisbol|AR|f
+Federación Boliviana de Béisbol y Softbol|BO|f
+Federación Catalana de Beisbol y Softbol|ES|f
+Federación Nicaragüense de Béisbol|NI|f
+Federated States of Micronesia Baseball Federation|FM|f
+Fédération luxembourgeoise de baseball||f
+Fédération marocaine de baseball|MA|f
+Federazione di baseball del Guatemala|GT|f
+Federazione di baseball dell'Afghanistan|AF|f
+Federazione di baseball dell'Ecuador|EC|f
+Federazione di baseball dell'Honduras|HN|f
+Federazione di baseball dell'India|IN|f
+Federazione di baseball dell'Irlanda|IE|f
+Federazione di baseball dell'Uzbekistan|UZ|f
+Federazione di baseball della Bulgaria|BG|f
+Federazione di baseball della Costa Rica|CR|f
+Federazione di baseball della Giamaica|JM|f
+Federazione di baseball della Grecia|GR|f
+Federazione di baseball della Guyana|GY|f
+Federazione di baseball della Lettonia|LV|f
+Federazione di baseball della Malaysia|MY|f
+Federazione di baseball della Mongolia|MN|f
+Federazione di baseball della Namibia|NA|f
+Federazione di baseball della Papua Nuova Guinea|PG|f
+Federazione di baseball della Repubblica Dominicana|DO|f
+Federazione di baseball della Serbia|RS|f
+Federazione di baseball delle Bahamas|BS|f
+Federazione di baseball delle Isole Marianne Settentrionali||f
+Federazione di baseball delle Isole Marshall|MH|f
+Federazione di baseball delle Samoa Americane||f
+Federazione di baseball di Aruba||f
+Federazione di baseball di Cipro|CY|f
+Federazione di baseball di Curaçao||f
+Federazione di baseball di El Salvador|SV|f
+Federazione di baseball di Guam||f
+Federazione di baseball di Hong Kong||f
+Federazione di baseball di Palau|PW|f
+Federazione di baseball di Porto Rico||f
+Federazione di baseball di Samoa|WS|f
+Federazione di baseball e softball del Belgio|BE|f
+Federazione di baseball e softball del Brunei|BN|f
+Federazione di baseball e softball del Burkina Faso|BF|f
+Federazione di baseball e softball del Ciad|TD|f
+Federazione di baseball e softball del Cile|CL|f
+Federazione di baseball e softball del Kazakistan|KZ|f
+Federazione di baseball e softball del Mali|ML|f
+Federazione di baseball e softball del Nepal|NP|f
+Federazione di baseball e softball del Niger|NE|f
+Federazione di baseball e softball del Senegal|SN|f
+Federazione di baseball e softball del Togo|TG|f
+Federazione di baseball e softball dell'Indonesia|ID|f
+Federazione di baseball e softball dell'Iraq|IQ|f
+Federazione di baseball e softball dell'Ucraina|UA|f
+Federazione di baseball e softball dell'Ungheria|HU|f
+Federazione di baseball e softball della Corea del Nord|KP|f
+Federazione di baseball e softball della Liberia|LR|f
+Federazione di baseball e softball della Moldavia|MD|f
+Federazione di baseball e softball della Nigeria|NG|f
+Federazione di baseball e softball della Sierra Leone|SL|f
+Federazione di baseball e softball della Slovenia|SI|f
+Federazione di baseball e softball della Turchia|TR|f
+Federazione di baseball e softball delle Figi|FJ|f
+Federazione di baseball e softball delle Isole Cook||f
+Federazione di baseball e softball dello Sri Lanka|LK|f
+Federazione di baseball e softball dello Zambia|ZM|f
+Federazione di baseball e softball dello Zimbabwe|ZW|f
+Federazione di baseball e softball di Haiti|HT|f
+Federazione di baseball e softball di Malta|MT|f
+Federazione di baseball e softball di Trinidad e Tobago|TT|f
+Federazione Sammarinese Baseball-Softball|SM|f
+FedEx Baseball Team|JP
+Fieldale Towlers|US
+Filtta de Barranquilla|CO
+Findlay Browns|US
+Firebells de San Francisco|US
+Fitchburg Burghers|US
+Fitzgerald Pioneers|US
+Fitzroy Baseball Club|AU
+FIU Panthers baseball|US
+Flint Arrows|US
+Flint Flyers|US
+Flint Gems|US
+Flint Indians|US
+Flint Vehicles|US
+Florence Blue Jays|US
+Florence Red Wolves|US
+Florence Steelers|US
+Florida A&M Rattlers baseball|US
+Florida Atlantic Owls baseball|US
+Florida Complex League Astros|US
+Florida Complex League Braves|US
+Florida Complex League Nationals|US
+Florida Complex League Orioles|US
+Florida Complex League Pirates|US
+Florida Complex League Red Sox|US
+Florida Complex League Tigers|US
+Florida Complex League Twins|US
+Florida Gulf Coast Eagles baseball|US
+Florida Southern Moccasins baseball|US
+Florida State Seminoles baseball|US
+Fond du Lac Dock Spiders|US
+Fond du Lac Mudhens|US
+Fond du Lac Panthers|US
+Fontanetti's Athletics|US
+Fordham Rams baseball|US
+Forest City Owls|US
+Fort Dodge Dodgers|US
+Fort Hays State Tigers baseball|US
+Fort Lauderdale Braves|US
+Fort Lauderdale Tarpons|US
+Fort Lauderdale Yankees|US
+Fort McMurray Giants|CA
+Fort Myers Palms
+Fort Myers Royals|US
+Fort Pierce Bombers|US
+Fort Smith Razorbacks|US
+Fort Walton Beach Jets|US
+Fort Wayne Generals|US
+Fort Wayne Hoosiers|US
+Fostoria Red Birds|US
+Frankfort Statesmen|US
+Franklin|US
+Franklin & Marshall Diplomats baseball|US
+Freeport Pretzels|US
+Freising Grizzlies|DE
+Fremont Pathfinders|US
+Fremont Reds|US
+French Lick Plutos|US
+Freseros de San Quintín|MX
+Fresno Cardinals
+Fresno Raisin Eaters|US
+Fresno State Bulldogs baseball|US
+Fresno Tigers|US
+Friedberg Braves Baseballclub 1987|DE
+Front Royal Cardinals|US
+Frontier Greys|US
+Frontier League Mississippi
+Fuji University Baseball Team|JP
+Fukushima RedHopes|JP
+Fulton Railroaders|US
+Furano Blueridge|JP
+Furman Paladins baseball|US
+Fürth Pirates|DE
+Fushiki Kairiku Unso Baseball Team|JP
+Fuzhou Sea Knights|CN
+Gadsden Eagles|US
+Gadsden Pilots|US
+Gadsden Steel Makers|US
+Gainesville Blue Ribbons|US
+Gainesville G-Men|US
+Gainesville Owls|US
+Gaithersburg Giants|US
+Galax Leafs|US
+Galesburg Pavers|US
+Gallos de Santa Rosa|MX
+Galveston Buccaneers|US
+Galveston Pirates|US
+Galveston Sand Crabs|US
+Galveston White Caps|US
+Gardner–Webb Runnin' Bulldogs baseball|US
+Gary Sand Fleas|US
+Gastonia Cardinals|US
+Gastonia Grizzlies|US
+Gastonia Pirates|US
+Gastonia Rangers|US
+Gastonia Rockets|US
+Gavilanes de Minatitlán|MX
+Gefle Baseboll Club|SE
+Gendarmería de México|MX
+Geneva Cubs|US
+Geneva Golden Tornadoes|US
+Geneva Hound Dogs|CH
+Geneva Red Birds|US
+George Mason Patriots baseball|US
+George Washington Revolutionaries baseball|US
+Georgetown Collegians|US
+Georgetown Hoyas baseball|US
+Georgetown Tigers baseball|US
+Georgia Southern Eagles baseball|US
+Georgia State Panthers baseball|US
+Georgia Tech Yellow Jackets baseball|US
+Ghana Baseball and Softball Federation|GH|f
+Gigantes de Barranquilla|CO
+Gigantes de Montería|CO
+Gilkerson's Union Giants|US
+Giltner|US
+Girard Sailors|US
+Glacier Range Riders|US
+Gladewater Bears|US
+Glens Falls Redbirds|US
+Glens Falls Tigers|US
+Glens Falls White Sox|US
+Gloversville-Johnstown Glovers|US
+Gold Coast Suns|US
+Golden Rebirth|JP
+Goldfield|US
+Goldsboro Giants|US
+Goldsboro Goldbugs|US
+Goodwood Baseball Club|AU
+Goodyear Centennials|US
+Gorman Buddies|US
+Göteborg BF|SE
+Graceville Oilers|US
+Grafton Wanderers|US
+Grambling State Tigers baseball|US
+Grand Canyon Antelopes baseball|US
+Grand Forks Chiefs|US
+Grand Island Athletics|US
+Grand Rapids|US
+Grand Rapids Jets|US
+Grand Valley State Lakers baseball|US
+Granite Falls Graniteers|US
+Grays Harbor Loggers|US
+Great Bend Millers|US
+Great Falls Electrics|US
+Green Bay Bullfrogs|US
+Greeneville Astros|US
+Greeneville Burley Cubs|US
+Greeneville Flyboys|US
+Greeneville Reds|US
+Greensburg Red Sox|US
+Greensburg Red Wings|US
+Greenville Bluesmen|US
+Greenville Braves|US
+Greenville Bucks|US
+Greenville Greenies|US
+Greenville Hunters|US
+Greenville Lions|US
+Greenville Majors|US
+Greenville Mets|US
+Greenville Red Sox|US
+Greenville Spinners|US
+Greenville Staplers|US
+Greenville Togs|US
+Greenville Yard Gnomes|US
+Greenwood Braves|US
+Greenwood Dodgers|US
+Greenwood Pirates|US
+Gresham GreyWolves|US
+Griffin Pimientos|US
+Grünwald Jesters|DE
+Guacamayas de Palenque|MX
+Guerreros de Lara|VE
+Guerreros de Sucre|VE
+Gulf Coast League Athletics|US
+Gulf Coast League Cubs|US
+Gulf Coast League Padres|US
+Gulf Coast League Rangers|US
+Gulf Coast League Rays|US
+Gulf Coast League Red Birds|US
+Gulf Coast League Royals|US
+Gulf Coast League Tourists|US
+Gulf Coast League White Sox|US
+Gulfport Tarpons|US
+Gustavus Adolphus Golden Gusties baseball|US
+Guthrie Senators|US
+Hachinohe Gakuin University Baseball Team|JP
+Hafna- og Mjúkboltaband Íslands|IS|f
+Hagerstown Flying Boxcars|US
+Hagerstown Hubs|US
+Hagerstown Owls|US
+Hamburg Knights|DE
+Hamburger Baseball und Softball Verband|DE|f
+Hamilton Cardinals|US
+Hamilton Joes|US
+Hamilton Mechanics|US
+Hamilton Red Wings|CA
+Hamilton Redbirds|CA
+Hammond Berries|US
+Hampden–Sydney Tigers baseball|US
+Hancock Infants|US
+Hanford Braves|US
+Hannibal Cannibals|US
+Hannibal Cavemen|US
+Hanover Panthers baseball|US
+Hanover Raiders|US
+Hanover Tigers|US
+Hard Ball Club 金沢|JP
+Hard Bulls|AT
+Hardin–Simmons Cowboys baseball|US
+Harding Bisons baseball|US
+Harlan Smokies|US
+Harlingen Capitals|US
+Harriman Boosters|US
+Harrisburg Giants|US
+Harrisburg Miners|US
+Harrisonburg Turks|US
+Hartford Hawks baseball|US
+Hartford Senators|US
+Hartwick Hawks baseball|US
+Harvard Crimson baseball|US
+Hastings Giants|US
+Hattiesburg Pinetoppers|US
+Havana Perfectos|US
+Haverhill Hustlers|US
+Hawaii Rainbow Warriors baseball|US
+Hawaii–Hilo Vulcans|US
+Haymarket Senators|US
+Hays Larks|US
+Hazard Bombers|US
+Hazlehurst-Baxley Tigers|US
+Headland Dixie Runners|US
+Heights de New York|US
+Helena Senators|US
+Henderson Central League team|US
+Henderson Gamecocks|US
+Henderson Hens|US
+Henderson Oilers|US
+Henderson RoadRunners|US
+Henderson State Reddies baseball|US
+Hendersonville Skylarks|US
+Hendrix Warriors|US
+Herrenberg Wanderers|DE
+Herts Baseball Club
+Hessischer Baseball und Softball Verband|DE|f
+Hiawatha Athletics|US
+Hickory Rebels|US
+High Desert Yardbirds|US
+High Point Panthers baseball|US
+High Point-Thomasville Hi-Toms|US
+Hilden Wains|DE
+Hillsdale Chargers baseball|US
+Hilo Stars|US
+Hinokuni Salamanders|JP
+Hit de Barranquilla|CO
+Hitachi Baseball Team|JP
+Hitotsubashi University Baseball Club|JP
+Hluboká baseball & softball club|CZ
+Hobbs Pirates|US
+Hoboken Pioneers|BE
+Hofstra Pride baseball|US
+Hoisington|US
+Hokkaido Gas Baseball Team|JP
+Holdenville Hitters|US
+Holdrege White Sox|US
+Holland Wooden Shoes|US
+Holly Springs Salamanders|US
+Hollywood Chiefs|US
+Hollywood Stars|US
+Holm Westend 69ers|DE
+Holy Cross Crusaders baseball|US
+Holyoke Blue Sox|US
+Holyoke Millers|US
+Holyoke Paperweights|US
+Holzwickede Joboxers|DE
+Homestead Steel Workers|US
+Honda Baseball Team|JP
+Honda Kumamoto Baseball Team|JP
+Honda Suzuka Baseball Team|JP
+Honolulu Sharks|US
+Hope Flying Dutchmen|US
+Hope Flying Dutchmen baseball|US
+Hopewell Blue Sox|US
+Hopkinsville Hoppers|US
+Hops de Hillsboro|US
+Hoquiam Loggers|US
+Hornell Dodgers|US
+Horton|US
+Hot Springs|US
+Hot Springs Bathers|US
+Houghton Giants|US
+Houma Hawks|US
+Houma Indians|US
+Houston Apollos|US
+Houston Christian Huskies baseball|US
+Houston Cougars baseball|US
+Howard Bison baseball|US
+Hroši Brno|CZ
+Hudson Marines|US
+Hugo Scouts|US
+Humboldt Crabs|US
+Humboldt Infants|US
+Hunters de Boston|US
+Huntington Blue Sox|US
+Huntington Boosters|US
+Huntington Cubs|US
+Huntington Johnnies|US
+Huntington Rail Kings|US
+Huntsville Red Birds|US
+Huntsville Springers|US
+Huron Phillies|US
+Hutchinson Elks|US
+Hutchinson Wheat Shockers|US
+Hyannis Harbor Hawks|US
+Hyogo Bravers|JP
+Ibaraki Toyopet Baseball Team|JP
+Idaho Falls Spuds|US
+Idaho Vandals baseball|US
+Ilion Typewriters|US
+Illinois Fighting Illini baseball|US
+Illinois Giants|US
+Illinois State Redbirds baseball|US
+Illinois Valley Pistol Shrimp|US
+Illinois–Iowa League|US
+Incarnate Word Cardinals baseball|US
+Independence Champs|US
+Independence Coyotes|US
+Independence Jewelers|US
+Independence Yankees|US
+Indiana Hoosiers baseball|US
+Indiana State Sycamores baseball|US
+Indianapolis ABCs|US
+Indianapolis Athletics|US
+Indianapolis Clowns|US
+Indianapolis Greyhounds baseball|US
+Indígenas de Caracas|VE
+Indios de Tecat|MX
+Indios Limoneros de Cuitláhuac|MX
+Industriales de Coatzacoalcos|MX
+Industriales de Monclova|MX
+Ingolstadt Schanzer|DE
+Inside the Park Homerun|CZ
+Internacionales de Nogales|MX
+International Baseball Board||f
+International Budo University Baseball Club|JP
+Iola Champs|US
+Iola Cubs|US
+Iola Gasbags|US
+Iona Gaels baseball|US
+Ionia Mayors|US
+Iowa Hawkeyes baseball|US
+Iowa State Cyclones baseball|US
+Ipswich Musketeers|AU
+Ironton Nailers|US
+Ishikari Red Phoenix|JP
+Ishpeming-Negaunee Unions|US
+Israel Association of Baseball|IL|f
+J-Project Baseball Team|JP
+J2000|JP
+Jackson Blue Jays|US
+Jackson Convicts|US
+Jackson DiamondKats|US
+Jackson Generals|US
+Jackson Merchants|US
+Jackson Railroaders|US
+Jackson Rockabillys|US
+Jackson Senators|US
+Jackson State Tigers baseball|US
+Jacksonville Beach Sea Birds|US
+Jacksonville Dolphins baseball|US
+Jacksonville Indians|US
+Jacksonville Jacks|US
+Jacksonville Jax|US
+Jacksonville Red Caps|US
+Jacksonville State Gamecocks baseball|US
+Jacksonville Tarpons|US
+Jacksonville Tomato Pickers|US
+James Madison Dukes baseball|US
+Jamestown Giants|US
+Jamestown Jimmies|US
+Jamestown Red Sox|US
+Janesville Cubs|US
+Japan High School Girls Baseball Federation|JP
+JASDF Chitose Baseball Team|JP
+JASDF Hofu Baseball Club|JP
+Jeanerette Blues|US
+Jeannette Jays|US
+Jefferson City Convicts|US
+Jenkins Cavaliers|US
+Jersey City A's|US
+Jersey City Indians|US
+Jersey City Jerseys|US
+Jesup Bees|US
+JFE East Baseball Team|JP
+JFE West Baseball Club|JP
+Jicameros de Oluta|MX
+Jimmer's de Saint-Lô|FR
+Jobu University Baseball Club|JP
+Johns Hopkins Blue Jays baseball|US
+Johnson City Doughboys|US
+Johnstown Mill Rats|US
+Johnstown Red Sox|US
+Joliet Convicts|US
+Jonesboro White Sox|US
+Joplin Blasters|US
+Joplin SLPB Team|US
+Josai University Baseball Team|JP
+JP Asset Securities Baseball Team|JP
+JR Central Baseball Team|JP
+JR Chiba Baseball Team|JP
+JR East Thoku Baseball Team|JP
+JR Hokkaido Baseball Club|JP
+JR Kyushu Baseball Team|JP
+JR Shikoku Baseball Team|JP
+JR West Baseball Team|JP
+JT硬式野球部|JP
+Junction City Soldiers|US
+Junior Parma Baseball Club|IT
+Juve 98 Baseball Club|IT
+Kagoshima Dream Wave|JP
+Kalamazoo Growlers|US
+Kalamazoo Hornets baseball|US
+Kalamazoo Kings|US
+Kamikawa Shibetu Samuai Blades|JP
+Kamloops NorthPaws|CA
+Kanaflex Baseball Club|JP
+Kanagawa University Baseball Club|JP
+Kane Mountaineers|US
+Kaneohe Bay Dawgs|US
+Kankakee Kanks|US
+Kannapolis Towelers|US
+Kansai University Baseball Team|JP
+Kansas City Blue Stockings|US
+Kansas City Blues|US
+Kansas City Giants|US
+Kansas City Royal Giants|US
+Kansas Jayhawks baseball|US
+Kansas State Wildcats baseball|US
+Karlskoga Bats|SE
+Karlsruhe Cougars|DE
+Katajanokan Haukat|FI
+Kaufman Kings|US
+Kearney Kapitalists|US
+Kearney Yankees|US
+Keene Swamp Bats|US
+Keila Pitbulls|EE
+Keila Sox|EE
+Kelowna Falcons|CA
+Kennesaw State Owls baseball|US
+Kenosha Kingfish|US
+Kenosha Kroakers|US
+Kent Kings|US
+Kent State Golden Flashes baseball|US
+Kentucky State Thorobreds baseball|US
+Kentucky Wesleyan Panthers baseball|US
+Kentucky Wildcats baseball|US
+Kentucky-Indiana League|US
+Kenyon Owls baseball|US
+Kewanee A's|US
+Kewanee Boilermakers|US
+Key West Cubs|US
+Kiili Pantrid|EE
+Kilgore Boomers|US
+Kilgore Braves|US
+Kilgore Drillers|US
+Kilgore Gushers|US
+Kilgore Rangers|US
+Kindai University Baseball Club|JP
+Kindai University Hiroshima Baseball Team|JP
+Kingston Colonials|US
+Kinston Eagles|US
+Kinston Expos|US
+Kirksville Osteopaths|US
+Kissimmee Cobras|US
+Kitakyushu Shimonoseki Phoenix|JP
+Kitsap BlueJackets|US
+Klasik Frýdek-Místek|CZ
+KMG Holdings Baseball Team|JP
+Knoxville Giants|US
+Knoxville Indians|US
+Knoxville Reds|US
+Kokomo Dodgers|US
+Kokomo Jackrabbits|US
+Kokomo Wild Cats|US
+Kokushikan University Baseball Club|JP
+Komazawa University Baseball Club|JP
+Kona Man O'Wars|US
+Kosciuszko Reds|US
+Kwansei Gakuin University Baseball Team|JP
+Kyoto Sangyo University Baseball Team|JP
+Kyoto University Baseball Club|JP
+Kyushu Kyoritsu University Baseball Club|JP
+Kyushu Sangyo University Baseball Team|JP
+La Crosse Outcasts|US
+La Feria Nighthawks|US
+La Grande Babes|US
+La Junta Railroaders|US
+La Salle Explorers baseball|US
+Laconia Muskrats|US
+Lafayette Aviators|US
+Lafayette Drillers|US
+Lafayette Leopards baseball|US
+Lafayette Red Sox|US
+Lafayette White Sox|US
+Lagoon Farmers|US
+Lake Charles Lakers|US
+Lake County Fielders|US
+Lake Erie Storm baseball|US
+Lake Linden Lakers|US
+Lakeland Highlanders|US
+Lakeland Pilots|US
+Lakeshore Chinooks|US
+Lamar Cardinals baseball|US
+Lamesa Dodgers|US
+Lampasas Resorters|US
+Lancaster Bible Chargers|US
+Lancaster Lanks|US
+Landis Spinners|US
+Langley Blaze|CA
+Langosteros de Cancún|MX
+Langosteros de Rosarito|MX
+Lansdale Dukes|US
+Laredo Apaches|US
+Laredo Broncos|US
+Larned Wheat Kings|US
+Las Cruces Farmers|US
+Las Cruces Vaqueros|US
+Las Vegas Train Robbers|US
+Las Vegas Wranglers|US
+LaSalle Blue Sox|US
+Laurel Black Cats|US
+Laurel Blue Hens|US
+Laurel Cardinals|US
+Lawrence Barristers|US
+Lawrence Jayhawks|US
+Lawrenceburg Distillers|US
+Lawrenceville Cardinals|US
+Lawton Braves|US
+Le Mars Blackbirds|US
+Le Moyne Dolphins baseball|US
+Lead City Grays|US
+Leadville Blues|US
+Leaksville-Draper-Spray Triplets|US
+Leavenworth Braves|US
+Lebanon Cedars|US
+Lebanon Chix|US
+Lebanon Pretzel Eaters|US
+Lee Flames|US
+Leesburg Dodgers|US
+Leesburg Lightning|US
+Lehigh Mountain Hawks baseball|US
+Lemoore Cubs|US
+Lenoir Red Sox|US
+Leones de Obras Públicas|MX
+Leones de Tecuala|MX
+Leopardos de Santa Clara|CU
+Les Boucaniers de La Rochelle|FR
+Les Ours de Toulouse, Softball et Baseball Club|FR
+Lethbridge Black Diamonds|CA
+Lethbridge Bulls|CA
+Lethbridge Expos|CA
+Lewis Flyers|US
+Lewis Flyers baseball|US
+Lewiston Broncs|US
+Lewiston Indians|US
+Lewiston Twins|US
+Lexington Bees|US
+Lexington Colts|US
+Lexington Indians|US
+Lexington Red Sox|US
+Lexington Reds|US
+Liberty Flames baseball|US
+Lima Buckeyes|US
+Lima Cigarmakers|US
+Lima Lees|US
+Lima Pandas|US
+Lima Phillies|US
+Limburg white sox|BE
+Limestone Saints baseball|US
+Lincoln Abes|US
+Lincoln Links|US
+Lincoln Stars|US
+Lincolnton Cardinals|US
+Lindale Pepperells|US
+Lindenwood Lions baseball|US
+Linfield Wildcats baseball|US
+Lipscomb Bisons baseball|US
+Little Rock Trojans baseball|US
+Littlestown Brown Stockings|US
+LIU Brooklyn Blackbirds baseball|US
+LIU Post Pioneers baseball|US
+LIU Sharks baseball|US
+Lloydminster Meridians|CA
+Lock Haven Maroons|US
+Lockport Locks|US
+Lodi Crushers|US
+Lodi Padres|US
+Logan Collegians|US
+Logan Indians|US
+Logansport Whitecaps|US
+Lomas de México|MX
+London Majors|CA
+London Monarchs|CA
+London Pirates|CA
+London Rippers|CA
+London Tigers|CA
+London Werewolves|CA
+Long Beach Barracuda|US
+Long Beach Beachcombers|US
+Long Beach Breakers|US
+Long Beach City Vikings baseball|US
+Long Beach Coast|US
+Long Branch Cubans|US
+Longview Cannibals|US
+Longview Cherokees|US
+Longview Texans|US
+Longwood Lancers baseball|US
+Lorain County Ironmen|US
+Los Angeles|US
+Los Angeles Angels|US
+Los Angeles Maiers|US
+Los Angeles McCormicks|US
+Los Angeles White Sox|US
+Loudoun Hounds|US
+Louisiana Ragin' Cajuns baseball|US
+Louisiana Tech Bulldogs baseball|US
+Louisiana–Monroe Warhawks baseball|US
+Louisville Black Caps|US
+Louisville Cardinals baseball|US
+Louisville Coal Miners|US
+Louisville Colonels|US
+Louisville White Sox|US
+Lowell Spinners|US
+Loyola Greyhounds baseball|US
+Loyola Marymount Lions baseball|US
+Loyola Ramblers baseball|US
+Lubbock Christian Chaparrals baseball|US
+Lubbock Crickets|US
+Lubbock Hubbers|US
+Ludington Mariners|US
+Lufkin Foresters|US
+Lufkin Lumbermen|US
+Lumberjacks d'Adirondack|US
+Lumberton Cubs|US
+Luray Wranglers|US
+Lycoming Warriors baseball|US
+Lynchburg Hornets baseball|US
+Lyngby Jokers|DK
+Lynn Fighting Knights baseball|US
+Lynn Red Sox|US
+Lynn Sailors|US
+Lynn Tigers|US
+Macerata Angels Baseball Club|IT
+Macomb Potters|US
+Macon Athletics|US
+Macon Bacon|US
+Macon Music|US
+Macon Redbirds|US
+Madison Black Wolf|US
+Madison Blues|US
+Madison Greys|US
+Madison Muskies|US
+Madison Senators|US
+Madisonville Miners|US
+Magic Valley Cowboys|US
+Mahanoy City Brewers|US
+Maine Black Bears baseball|US
+Malmö Pilots|SE
+Malta Baseball and Softball Association||f
+Manchester Baseball Club|GB
+Manchester Silkworms|US
+Manchester Yankees|US
+Manhattan Jaspers baseball|US
+Manhattan Maroons|US
+Manistee Champs|US
+Mankato Mets|US
+Mannington Drillers|US
+Mansfield Pioneers|US
+Manzaneros de Cuauhtémoc|MX
+Marianna Brickeys|US
+Marineros de Mazatlán|MX
+Mariners de la Ligue de l'Arizona|US
+Marinette Badgers|US
+Marion Cardinals|US
+Marion Cubs|US
+Marion Diggers|US
+Marion Drummers|US
+Marion Indians|US
+Marion Marauders|US
+Marion Mets|US
+Marion Moguls|US
+Marion Oilworkers|US
+Marion Red Sox|US
+Marion Senators|US
+Marist Red Foxes baseball|US
+Marlin Marlins|US
+Marlines de Boca del Río|MX
+Maroons de Winnipeg|CA
+Marquette Undertakers|US
+Marshall Browns|US
+Marshall Comets|US
+Marshall Indians|US
+Marshall Thundering Herd baseball|US
+Marshall Tigers|US
+Marshalltown Ansons|US
+Martha's Vineyard Sharks|US
+Martinez Clippers|US
+Martinsburg Blue Sox|US
+Martinsville Astros|US
+Martinsville Manufacturers|US
+Martinsville Mustangs|US
+Martinsville Phillies|US
+Maruhan North Japan Baseball Team|JP
+Maryland Eastern Shore Hawks baseball|US
+Maryland Terrapins baseball|US
+Marysville|US
+Marysville Gold Sox|US
+Marysville Peaches|US
+Maryville Comets|US
+Maryville-Alcoa Twins|US
+Mason City Claydiggers|US
+Massillon Farmers|US
+Matanzas|CU
+Matsugen Minoshima Baseball Club|JP
+Matsuyama Phoenix|JP
+Mattoon Giants|US
+Mattoon Phillies|US
+Maui Stingrays|US
+Mayfield Clothiers|US
+Mayodan Millers|US
+Maysville Rivermen|US
+McAlester Miners|US
+McAlester Rockets|US
+McAllen Packers|US
+McAllen Thunder|US
+McCook Braves|US
+McCook Generals|US
+McDaniel Green Terror baseball|US
+McKeesport Tubers|US
+McLeansboro Merchants|US
+McNeese Cowboys baseball|US
+McPherson Merry Macks|US
+Medford Dodgers|US
+Medford Giants|US
+Medford Rogues|US
+Medicine Hat A's|CA
+Medicine Hat Blue Jays|CA
+Medicine Hat Mavericks|CA
+Meiji Yasuda Baseball Team|JP
+Meisei University Baseball Team|JP
+Melbourne Baseball Club|AU
+Melbourne Reds|US
+Melbourne Twins|US
+Membrilleros de Magdalena|MX
+Memphis Blues|US
+Memphis Browns|US
+Memphis Eclipses|US
+Memphis Eurekas|US
+Memphis Fever Germs|US
+Memphis Giants|US
+Memphis Grays|US
+Memphis Reds|US
+Memphis Tigers baseball|US
+Merced Bears|US
+Mercer Bears baseball|US
+Mercy Mavericks|US
+Mercyhurst Lakers baseball|US
+Meriden Silverites|US
+Meridian Eagles baseball|US
+Meridian Mets|US
+Merrimack Warriors baseball|US
+Mesa Jewels|US
+Mesa Miners|US
+Mets de Jackson|US
+Mexia Gassers|US
+Miami Amigos|US
+Miami Dade Sharks|US
+Miami Dade Sharks baseball|US
+Miami Eagles|US
+Miami Hurricanes baseball|US
+Miami Indians|US
+Miami Miners|US
+Miami RedHawks baseball|US
+Miami Sun Sox|US
+Michigan City White Caps|US
+Michigan State Spartans baseball|US
+Michigan Wolverines baseball|US
+Mid-Missouri Mavericks|US
+MidAmerica Nazarene Pioneers|US
+Middle Georgia Warriors baseball|US
+Middle Tennessee Blue Raiders baseball|US
+Middlebury Panthers baseball|US
+Middlesboro Athletics|US
+Middletown Middies|US
+Middletown Rockets|US
+Midland Colts|US
+Midland Indians|US
+Midwest Athletics|US
+Mie Three Arrows|JP
+Miki House Baseball Club|JP
+Milan-Trenton Twins|US
+Mildenhall Bulldogs|GB
+Milford Red Sox|US
+Miller Climbers|US
+Millikin Big Blue baseball|US
+Milwaukee Cream Citys|US
+Milwaukee Panthers baseball|US
+Minden|US
+Mineola Black Spiders|US
+Mineral Wells Resorters|US
+Mineros de Cananea|MX
+Mineros de Nueva Rosita|MX
+Minneapolis Browns|US
+Minneapolis Keystones|US
+Minneapolis Minnies|US
+Minnesota Golden Gophers baseball|US
+Minnesota Mud Puppies|US
+Minnesota State Mavericks baseball|US
+Minot Hot Tots|US
+Minot Mallards|US
+Minot Why Nots|US
+Mission Grapefruiters|US
+Mission Viejo Vigilantes|US
+Missionaries de San Antonio|US
+Mississauga Twins|CA
+Mississippi State Bulldogs baseball|US
+Mississippi Valley State Delta Devils baseball|US
+Missoula Timberjacks|US
+Missouri Southern Lions baseball|US
+Missouri State Bears baseball|US
+Missouri Tigers baseball|US
+MIT Engineers baseball|US
+Mitchell Kernels|US
+Mitsubishi FUSO Kawasaki baseball team|JP
+Mitsubishi Heavy Industries East Baseball Team|JP
+Mitsubishi Heavy Industries Nagasaki Baseball Club|JP
+Mitsubishi Heavy Industries West Baseball Team|JP
+Mitsubishi Motors Kurashiki Oceans|JP
+Mitsubishi Motors Kyoto Dia Phoenix|JP
+Mitsubishi Motors Okazaki Baseball Team|JP
+Mitteldeutscher Baseball- und Softballverband|DE|f
+Miyazaki Sunshines|JP
+Mizusawa Komagata Baseball Club|JP
+MJG島根硬式野球クラブ|JP
+Mjøndalen IF|NO
+Mobile Black Bears|US
+Mobile Tigers|US
+Mohawk Valley Landsharks|US
+Moline Plowboys|US
+Monahans Trojans|US
+Moncton Mets|CA
+Monessen Indians|US
+Monett Red Birds|US
+Monmouth Browns|US
+Monmouth Hawks baseball|US
+Monroe Drillers|US
+Monroe Pirates|US
+Monroe Twins|US
+Mont-Saint-Guibert Phoenix|BE
+Montana Grizzlies baseball|US
+Montana State Bobcats baseball|US
+Monte de Piedad de México|MX
+Monterey Amberjacks|US
+Montesano Farmers|US
+Montevallo Falcons baseball|US
+Montgomery Grey Sox|US
+Montgomery Miners|US
+Montgomery Wings|US
+Montreal Royales|CA
+Mooresville Moors|US
+Moose Jaw Miller Express|US
+Morehead City Marlins|US
+Morehead State Eagles baseball|US
+Morganton Aggies|US
+Morrilton Cotton Pickers|US
+Morristown Cubs|US
+Morristown Red Sox|US
+Morristown Reds|US
+Morristown Roosters|US
+Mortsel Stars|BE
+Mount Airy Graniteers|US
+Mount Carmel Reliance|US
+Mount Clemens Bathers|US
+Mount Pleasant Cats|US
+Mount St. Mary's Mountaineers baseball|US
+Mount Union Purple Raiders baseball|US
+Mount Vernon Clippers|US
+Mount Vernon Kings|US
+MSH医療専門学校硬式野球部|JP
+MSU Denver Roadrunners|US
+Mt. Sterling Essex|US
+München Caribes|DE
+Muncie Fruit Jars|US
+Muncie Reds|US
+Munich Brewers|DE
+Murray Infants|US
+Murray State Racers baseball|US
+Muscatine Muskies|US
+Muskegon Reds|US
+Muskogee Athletics|US
+Muskogee Giants|US
+Muskogee Indians|US
+Muskogee Navigators|US
+Muskogee Oilers|US
+Muskogee Reds|US
+Muskogee Redskins|US
+Myanmar Baseball Federation|MM|f
+Myrtle Beach Blue Jays|US
+Mystic Schooners|US
+Nacional de México|MX
+Nacogdoches Cogs|US
+Nanaimo NightOwls|CA
+Nantes Atlantique Baseball|FR
+Napa Silverados|US
+Nara Gakuen University Baseball Club|JP
+Nashua Angels|US
+Nashua Pirates|US
+Nashua Pride|US
+Nashville Cubs|US
+Nashville Outlaws|US
+Nashville Stars|US
+Nashville White Sox|US
+Natchez Giants|US
+National Amateur Baseball Federation|US|f
+Navegantes de la Bahía Guaymas-Empalme|MX
+Navy Midshipmen baseball|US
+Nazareth Barons|US
+NC State Wolfpack baseball|US
+Nebraska City Forresters|US
+Nebraska Cornhuskers baseball|US
+Nebraska–Kearney Lopers baseball|US
+Neosho Yankees|US
+Nettuno Baseball City|IT
+Nevada Lunatics|US
+Nevada Wolf Pack baseball|US
+New Bedford Bay Sox|US
+New Bedford Whalers|US
+New Bern Bears|US
+New Black Panthers Ronchi dei Legionari|IT
+New Britain Bees|US
+New Castle Indians|US
+New Castle Nocks|US
+New Castle Outlaws|US
+New Castle Quakers|US
+New England Riptide|US
+New Hampshire Wild|US
+New Hampshire Wildcats baseball|US
+New Haven Chargers baseball|US
+New Haven County Cutters|US
+New Iberia Indians|US
+New Jersey Cardinals|US
+New London Planters|US
+New London Raiders|US
+New London Whalers|US
+New Mexico Lobos baseball|US
+New Mexico State Aggies baseball|US
+New Orleans Ads|US
+New Orleans Black Pelicans|US
+New Orleans Creoles|US
+New Orleans Crescent Stars|US
+New Orleans Stars|US
+New Philadelphia Red Birds|CA
+New Rimini Baseball Softball|IT
+New River Rebels|US
+New Rockford-Carrington Twins|US
+New Westminster Frasers|CA
+New York Cuban Stars|US
+New York Cubans|US
+New York Female Giants|US
+New York Gorhams|US
+New York Knickerbockers|US
+New York/New Jersey Juggernaut|US
+Newark Adriatics|US
+Newark Barge Bandits|US
+Newark Bears|US
+Newark Browns|US
+Newark Co-Pilots|US
+Newark Colts|US
+Newark Eurekas|US
+Newark Little Giants|US
+Newark Newks|US
+Newark Orioles|US
+Newark Stars|US
+Newark Yankees|US
+Newberry Wolves baseball|US
+Newburgh Hummingbirds|US
+Newburgh Night Hawks|US
+Newburgh Taylor-mades|US
+Newnan Brownies|US
+Newport Canners|US
+Newport Colts|US
+Newport Dodgers|US
+Newport Gulls|US
+Newport News Dodgers|US
+Newport News Pilots|US
+Newton Railroaders|US
+Newton–Conover Twins|US
+Niagara Falls Citizens|US
+Niagara Purple Eagles baseball|US
+Niagara Stars|CA
+Nichidai Baseball Team|JP
+Nicholls Colonels baseball|US
+Nihon University Baseball Club|JP
+Niles Blues|US
+Nippon Life Baseball Team|JP
+Nippon Paper Ishinomaki Baseball Team|JP
+Nippon Shinyaku Baseball Team|JP
+Nippon Sport Science University Baseball Club|JP
+Nippon Steel Kashima Baseball Team|JP
+Nippon Steel Kazusa Magic|JP
+Nippon Steel Muroran Sharks|JP
+Nippon Steel Setouchi Baseball Team|JP
+Nippon Steel Tokai Rex|JP
+Nippon Steel Yamaguchi Baseball Team|JP
+Nishitama|JP
+Nissan Baseball Team|JP
+Nissan Motor Kyushu Baseball Team|JP
+NJIT Highlanders baseball|US
+NKK硬式野球部|JP
+Nogaleros de Allende|MX
+NOMOベースボールクラブ|JP
+Norfolk Braves|US
+Norfolk Elk Horns|US
+Norfolk Elks|US
+Norfolk State Spartans baseball|US
+Normal CornBelters|US
+North Adams SteepleCats|US
+North Alabama Lions baseball|US
+North Balwyn Baseball Club|AU
+North Carolina A&T Aggies baseball|US
+North Dakota Fighting Hawks baseball|US
+North Dakota State Bison baseball|US
+North Delta Blue Jays|CA
+North Florida Ospreys baseball|US
+North Fork Ospreys|US
+North Greenville Trailblazers|US
+North Platte 80s|US
+North Platte Indians|US
+North Pole Nicks|US
+North Shore Honu|US
+North Shore Navigators|US
+North Shore Spirit|US
+North Texas Mean Green baseball|US
+North Wilkesboro Flashers|US
+Northampton Meadowlarks|US
+Northampton Red Sox|US
+Northeast League Aces|US
+Northeastern Huskies baseball|US
+Northeastern State RiverHawks baseball|US
+Northern Arizona Lumberjacks baseball|US
+Northern Colorado Bears baseball|US
+Northern Colorado Owlz|US
+Northern Illinois Huskies baseball|US
+Northern Iowa Panthers baseball|US
+Northern Kentucky Norse baseball|US
+Northwest Missouri State Bearcats baseball|US
+Northwestern State Demons baseball|US
+Northwestern Wildcats baseball|US
+Norton Braves|US
+Norton Jayhawks|US
+Norwich Cadets baseball|US
+Notre Dame Fighting Irish|US
+Nova Southeastern Sharks baseball|US
+NTT East Baseball Team|JP
+NTT Kanto Baseball Team|JP
+NTT West Baseball Team|JP
+NTT北海道硬式野球部|JP
+NTT西日本中国野球クラブ|JP
+NTT西日本名古屋野球クラブ|JP
+NY/NJ Comets|US
+Nyack Rocklands|US
+NYU Violets baseball|US
+O'Fallon Hoots|US
+Oak Ridge Bombers|US
+Oak Ridge Pioneers|US
+Oakdale Lumberjacks|US
+Oakland (California League) Baseball Team|US
+Oakland County Cruisers|US
+Oakland Golden Grizzlies baseball|US
+Oakland Larks|US
+OBC Takashima|JP
+Ocala Yearlings|US
+Ocampo de Jalapa|MX
+Occidental Tigers baseball|US
+Ocean State Waves|US
+Odessa Dodgers|US
+Ogden A's|US
+Ogden Dodgers|US
+Ogden Gunners|US
+Ogden Reds|US
+Ogdensburg Maples|US
+Ohio Bobcats baseball|US
+Ohio Dominican Panthers baseball|US
+Ohio State Buckeyes baseball|US
+Ohio Wesleyan Battling Bishops baseball|US
+Oil City Cubs|US
+Oil City Oilers|US
+Oita B-rings|JP
+Oji Baseball Club|JP
+Okinawa Electric Power Baseball Team|JP
+Oklahoma Baptist Bison baseball|US
+Oklahoma City Indians|US
+Oklahoma City Stars baseball|US
+Oklahoma Monarchs|US
+Oklahoma Sooners baseball|US
+Oklahoma State Cowboys baseball|US
+Okmulgee Drillers|US
+Old Dominion Monarchs baseball|US
+Old Orchard Beach Raging Tide|US
+Old Rags Lodi|IT
+Olean Oilers|US
+Olean Refiners|US
+Olivet Comets baseball|US
+Olympia Senators|US
+Omaha Cardinals|US
+Omaha Dodgers|US
+Omaha Flame|US
+Omaha Mavericks baseball|US
+Omaha Rockets|US
+Oneonta Outlaws|US
+Oneonta Red Sox|US
+Oneonta Tigers|US
+Ontario Orioles|US
+Opelika Owls|US
+Opelousas Indians|US
+Opelousas Orphans|US
+Oral Roberts Golden Eagles baseball|US
+Orange Hoo–Hoos|US
+Orangeburg Dodgers|US
+Örebro Eagles Softbollklubb|SE
+Oregon State Beavers baseball|US
+Orientals|CU
+Orlando Juice|US
+Orlando Mavericks|US
+Orlando Nationals|US
+Orleans Firebirds|US
+Oroville Red Sox|US
+Osaka 06 Bulls|JP
+Osaka Gakuin University Baseball Club|JP
+Osaka Gas Baseball Team|JP
+Osaka University of Health and Sport Sciences Baseball Club|JP
+Osceola Indians|US
+Oshawa Dodgers|CA
+Oshkosh Giants|US
+Oskaloosa Quakers|US
+Oslo Rangers|NO
+Osos Negros de Toluca|MX
+Oswego Netherlands|US
+Oswego Starchboxes|US
+Oswego Starchmakers|US
+Otsego Independents|US
+Ottawa Athletics|CA
+Ottawa Giants|CA
+Ottawa Indians|US
+Ottumwa Cardinals|US
+Ottumwa Packers|US
+Ouachita Baptist Tigers baseball|US
+Owensboro Oilers|US
+Owosso Colts|US
+Ozark Eagles|US
+Ozark Patriots|US
+Ozarks Eagles baseball|US
+Pachuca de Hidalgo|MX
+Pacific Lutheran Lutes baseball|US
+Pacific Tigers baseball|US
+Paducah Little Colonels|US
+Paintsville Yankees|US
+Palatka Azaleas|US
+Palatka Redlegs|US
+Palestine Athletics|US
+Palestine Pals|US
+Palm Desert Coyotes|US
+Palm Springs Chill|US
+Palmyra Mormans|US
+Pampa Oilers|US
+Pamplona Toros|ES
+Pana Coal Miners|US
+Panama City Fliers|US
+Panasonic Baseball Team|JP
+Panthères de Pessac|FR
+Panthers Patras|GR
+Papanes de Papantla|MX
+Paragould Browns|US
+Paris Bearcats|US
+Paris Boosters|US
+Paris Bourbonites|US
+Paris Grays|US
+Paris Indians|US
+Paris Lakers|US
+Paris North Stars|US
+Paris Orioles|US
+Paris Panthers|US
+Paris Parisians|US
+Paris Red Peppers|US
+Paris Rockets|US
+Paris Snappers|US
+Park City Miners|US
+Parkersburg Parkers|US
+Parksley Spuds|US
+Parsons Preachers|US
+Pasadena Silk Sox|US
+Paternò Red Sox|IT
+Paterson Invaders|US
+Paterson Silk Weavers|US
+Patriots de Paris|FR
+Patriots Liberec|CZ
+Pauls Valley Raiders|US
+Pawhuska Huskers|US
+Pawhuska Osages|US
+Pawtucket Indians|US
+Pawtucket Slaters|US
+Peekskill Highlanders|US
+Pekin Celestials|US
+Pelikans Bučovice|CZ
+Pen Argyl|US
+Pendleton Buckaroos|US
+Peninsula Oilers|US
+Peninsula Pilots|US
+Penn Quakers baseball|US
+Penn State Nittany Lions baseball|US
+Pennington Gap Miners|US
+Pennsylvania Red Caps of New York|US
+Pennsylvania Road Warriors|US
+Pensacola Pelicans|US
+Pensacola Senators|US
+Pensacola Snappers|US
+Peoria Distillers|US
+Peoria Explorers|US
+Pepperdine Waves baseball|US
+Perth Amboy Pacers|US
+Peru|US
+Petaluma Baseball Team|US
+Petersburg Generals|US
+Petersburg Goobers|US
+Petroleros de Barinas|VE
+Petroleros de México|MX
+Petroleros de Poza Rica|MX
+Petroleros de Salamanca|MX
+Pfeiffer Falcons baseball|US
+Phénix de Perpignan|FR
+Philadelphia Pythians|US
+Philadelphia Tigers|US
+Philipsburg Burgers|US
+Phillips Haymakers baseball|US
+Phoenix Firebirds|US
+Phoenix Prospectors|US
+Phoenix Senators|US
+Piacenza Baseball|IT
+Pikeville Cubs|US
+Pima Aztecs baseball|US
+Pine Bluff Judges|US
+Pine Hills Lightning|AU
+Piñeros de Isla|MX
+Pioneer Base Ball Club|US
+Piqua Picks|US
+Piratas de Escárcega|MX
+Pittsburg Browns|US
+Pittsburg Coal Diggers|US
+Pittsburg Diamonds|US
+Pittsburg Pirates|US
+Pittsburg State Gorillas baseball|US
+Pittsburgh Allegheny|US
+Pittsburgh Filipinos|US
+Pittsburgh Panthers|US
+Pittsfield Colts|US
+Pittsfield Cubs|US
+Pittsfield Hillies|US
+Pittsfield Red Sox|US
+Pittsfield Senators|US
+Pittsfield Suns|US
+Plainfield Crescent Cities|US
+Plainview Athletics|US
+Plataneros de Tabasco|MX
+Plattsburgh Brewers|US
+Plymouth Pilgrims|US
+Pocatello Chiefs|US
+Pocomoke City Chicks|US
+Point Loma Nazarene Sea Lions baseball|US
+Policía del DF|MX
+Polisportiva Padule Baseball|IT
+Pompano Beach Cubs|US
+Pompano Beach Mets|US
+Ponca City Dodgers|US
+Pontiac Indians|US
+Poplar Bluff Tigers|US
+Port Angeles Lefties|US
+Port Arthur Sea Hawks|US
+Port Chester Clippers|US
+Port City Roosters|US
+Port Huron Saints|US
+Porterville Comets|US
+Portland Blue Sox|US
+Portland Pilots baseball|US
+Portland Rockies|US
+Portland State Vikings baseball|US
+Portland Webfeet|US
+Portland Webfoots|US
+Portsmouth A's|US
+Portsmouth Cobblers|US
+Portsmouth Cubs|US
+Portsmouth Red Birds|US
+Portsmouth Truckers|US
+Poslední Homerun|CZ
+Potros de Medellín|CO
+Pottstown Legionaires|US
+Pottsville Colts|US
+Poughkeepsie Colts|US
+Poviglio Baseball Club|IT
+Power de Niagara|US
+Prairie View A&M Panthers baseball|US
+Presbyterian Blue Hose baseball|US
+Prescott Montezuma Federals|US
+Princeton Infants|US
+Princeton Rays|US
+Princeton Tigers baseball|US
+Princeton WhistlePigs|US
+Progreso|CU
+Providence Chiefs|US
+Providence Friars baseball|US
+Providence Rubes|US
+PTSV Hof|DE
+Pueblo Bighorns|US
+Pueblo Braves|US
+Pueblo Dodgers|US
+Pueblo Indians|US
+Puerto Rico Islanders|US
+Pulaski River Turtles|US
+Pulaski Tennessee–Alabama League team|US
+Punzo|US
+Purdue Boilermakers baseball|US
+Purdue Fort Wayne Mastodons baseball|US
+Purépechas de Maravatío|MX
+Pureros de Compostela|MX
+Queens de Los Angeles|US
+Queens Kings|US
+Queens Knights baseball|US
+Queens Royals baseball|US
+Queseros de La Mixtequilla|MX
+Quincy Cubs|US
+Quincy Gems|US
+Quincy Hawks baseball|US
+Quincy Indians|US
+Quincy Jets|US
+Quincy Ravens|US
+Quincy Shipbuilders|US
+Quinnipiac Bobcats baseball|US
+Racine Belles|US
+Radford Highlanders baseball|US
+Radford Rockets|US
+Raleigh Capitals|US
+Raleigh-Durham Triangles|US
+Rams Baseball Club Viterbo|IT
+Rancheros de Sincelejo|CO
+Ranger Nitros|US
+Rapperswil-Jona Bandits
+Ratingen Goose Necks|DE
+Raton Osos|US
+Rättvik BSK|SE
+Raymond Cougars|US
+Rayne Rice Birds|US
+Reading|US
+Reading Red Sox|US
+Rebels de Montgomery|US
+Red Cloud|US
+Red Oak Blue Indians|US
+Red Springs Red Robins|US
+Red Springs Twins|US
+Red Wing Manufacturers|US
+Redcliffe Padres|AU
+Redding Browns|US
+Redfield Reds|US
+Redondo Beach Wharf Rats|US
+Redwood Pioneers|US
+Regina Red Sox|CA
+Regis Rangers baseball|US
+Rehoboth Beach Pirates|US
+Reia|JP
+Reidsville Luckies|US
+Reno Silver Sox|US
+Rhibo Softball La Loggia|IT
+Rhode Island Rams baseball|US
+Rhode Island Tiger Sharks|US
+Rice Owls baseball|US
+Richmond Bluebirds|US
+Richmond Colts|US
+Richmond Flying Mummies|US
+Richmond Giants|US
+Richmond Merchants|US
+Richmond Pioneers|US
+Richmond Quakers|US
+Richmond Rebels|US
+Richmond RiverRats|US
+Richmond Roosters|US
+Richmond Spiders baseball|US
+Richmond Tigers|US
+Rider Broncs baseball|US
+Rieleros de Empalme|MX
+Rieleros GIMSA de Frontera|MX
+Rio Grande Valley Giants|US
+Ripon Red Hawks baseball|US
+Rissho University Baseball Club|JP
+RIT Tigers baseball|US
+Ritsumeikan University Baseball Club|JP
+River City Rumblers|US
+Riverhawks d’Edmonton|CA
+Riverpoint Royals|US
+Riverside Pilots|US
+Riverside Red Wave|US
+Riverside Rubes|US
+Rivier Raiders|US
+Roanoke Maroons baseball|US
+Roanoke Rapids Jays|US
+Roanoke Red Sox|US
+Robert E. Lee's|US
+Robstown Rebels|US
+Rochester A's|US
+Rochester Bears|US
+Rochester Bronchos|US
+Rochester Bugs|US
+Rochester Honkers|US
+Rochester Maroons|US
+Rochester Roosters|US
+Rock Hill Chiefs|US
+Rock Island Islanders|US
+Rock Rapids Browns|US
+Rockford Foresters|US
+Rockford Rivets|US
+Rockford Rox|US
+Rockingham Eagles|US
+Rockland|US
+Rockville Express|US
+Rocky Mount Phillies|US
+Rocky Mount Pines|US
+Rocky Mount Railroaders|US
+Rocky Mountain Vibes|US
+Rogers Lions|US
+Rogers Reds|US
+Rojos de Caborca|MX
+Rojos de Jiménez|MX
+Rojos de Lara|VE
+Rojos de Veracruz|MX
+Rojos del Águila de Champotón|MX
+Roki Techno Toyama|JP
+Rollins Tars baseball|US
+Roma Baseball|IT
+Rome Colonels|US
+Rosebuds de Portland|US
+Roseburg Shamrocks|US
+Roseville Diamonds|US
+Rossville Rattlers|US
+Roswell Rockets|US
+Rox de Brockton|US
+Royal Belgian Baseball and Softball Federation|BE|f
+Royal Giants de Brooklyn|US
+Royse City Griffins|US
+Ruidoso Osos|US
+Rusk Governors|US
+Ruskon Pallo -67|FI
+Russellville Miners|US
+Rutgers Scarlet Knights baseball|US
+Rutherford County Owls|US
+Rutland Sheiks|US
+Ryukoku University Baseball Club|JP
+Ryukyu Blue Oceans|JP
+SaB Orli Choceň|CZ
+SaBaT Praha|CZ
+Sacramento State Hornets baseball|US
+Sacramento Stealth|US
+Sacred Heart Pioneers baseball|US
+Saga Asia Dreams|JP
+Saga Sprits|JP
+Saginaw Bears|US
+Saginaw Ducks|US
+Saginomiya Seisakusho Baseball Team|JP
+Saibu Gas Baseball Team|JP
+Saint Joseph's Hawks baseball|US
+Saint Leo Lions|US
+Saint Louis Billikens baseball|US
+Saint Mary's Gaels baseball|US
+Saint Paul Apostles|US
+Saint Peter's Peacocks baseball|US
+Saint-Jean Canadiens|CA
+Saints de Trois-Rivières|CA
+Saitama Astraia|JP
+Saitama Musashi Heat Bears|JP
+Saito Bunka University Baseball Club|JP
+Sala Baganza Baseball Club|IT
+Salem Senators|US
+Salem Witches|US
+Salem-Independence|US
+Salina Blue Jays|US
+Salina Coyotes|US
+Salina Stockade|US
+Salinas Peppers|US
+Salinas Spurs|US
+Salisbury Braves|US
+Salisbury Indians|US
+Salisbury Reds|US
+Salisbury Sea Gulls baseball|US
+Salt Lake City Bees|US
+Salt Lake City Trappers|US
+Sam Houston Bearkats baseball|US
+Samanes de Aragua|VE
+Samford Bulldogs baseball|US
+San Angelo Bronchos|US
+San Angelo Red Snappers|US
+San Angelo Sheep Herders|US
+San Angelo/Roswell Pirates|US
+San Antonio Armadillos|US
+San Antonio Black Aces|US
+San Antonio Black Bronchos|US
+San Antonio Bronchos|US
+San Antonio Indians|US
+San Antonio Tejanos|US
+San Benito Saints|US
+San Bernardino Pioneers|US
+San Bernardino Pride|US
+San Diego State Aztecs baseball|US
+San Diego Tigers|US
+San Diego Toreros baseball|US
+San Francisco|CU
+San Francisco baseball team|US
+San Francisco Dons baseball|US
+San Francisco Giants/Erfolge|US
+San Francisco Park|CU
+San Francisco Pirates|US
+San Francisco Sea Lions|US
+San Francisco Seals|US
+San Francisco State Gators baseball|US
+San Jose Missions|US
+San Jose Prune Pickers|US
+San Jose Red Sox|US
+San Jose State Spartans baseball|US
+San Leandro Cherry Pickers|US
+San Luis Atleticos|US
+Sandersville Giants|US
+Sandusky Sailors|US
+Sanford Greyhounds|US
+Sanford Mainers|US
+Sanford River Rats|US
+Sanford Spinners|US
+Santa Ana Walnut Growers|US
+Santa Clara Broncos baseball|US
+Santa Clara Padres|US
+Santa Cruz Sand Crabs|US
+Santa María|MX
+Santa Monica Corsairs baseball|US
+Santa Rosa Pirates|US
+Santos de Santa Ana|MX
+Sapporo Hornets|JP
+Sapulpa Sappers|US
+Sarasota Gulls|US
+Sarasota Sun Sox|US
+Saratoga Brigade|US
+Saskatchewan Baseball|CA|f
+Saskatchewan Silver Sox|CA
+Saskatoon Berries|CA
+Saskatoon Legends|CA
+Saskatoon Riot|CA
+Saskatoon Smokin' Guns|CA
+Saskatoon Stallions|CA
+Saskatoon Yellow Jackets|CA
+Saudi Baseball and Softball Federation|SA|f
+Sault Ste. Marie Soos|US
+Savannah Braves|US
+Savannah Colts|US
+Savannah Electrics|US
+Savannah Firefighters|US
+Savannah State Tigers baseball|US
+SB Rýchory|CZ
+Schaumburg Flyers|US
+Schenectady Blue Jays|US
+Schenectady Mohawk Giants|US
+Schleswig-Holsteinischer Baseball und Softball Verband|DE|f
+Scottdale Giants|US
+Scottdale Scotties|US
+Scranton Miners|US
+Seacoast Mavericks|US
+Seaford Eagles|US
+Seattle Chinooks|US
+Seattle Hustlers|US
+Seattle Redhawks baseball|US
+Seattle Steelheads|US
+Seattle Turks|US
+Seattle Yannigans/Rainmakers|US
+Secret Nine Baseball|US
+Sedalia Goldbugs|US
+Seguin Toros|US
+Seino Transportation Baseball Team|JP
+Selma Cloverleafs|US
+Seminole Oilers|US
+Senago Baseball Club|IT
+Senators Baseball Club|JP
+Seneca|US
+Senshu University Baseball Club|JP
+Seton Hall Pirates baseball|US
+Seville Baseball and Softball Club|ES
+Sewanee Tigers baseball|US
+Seward Statesmen|US
+Shamokin Maroons|US
+Shamokin Shammies|US
+Shanghai Dragons|CN
+Sharon Giants|US
+Shawnee Blues|US
+Shawnee Hawks|US
+Shawnee Indians|US
+Sheboygan Indians|US
+Sheffield-Tuscumbia Twins|US
+Shelby Colonels|US
+Shelbyville Grays|US
+Shelbyville Queen Citys|US
+Sheldon-Primghar Hyphens|US
+Shenandoah Huns|US
+Shenandoah Pin Rollers|US
+Shenzhen Bluesox|CN
+Sherbrooke Canadians|CA
+Sherbrooke Indians|CA
+Sherbrooke Pirates|CA
+Sherman Lions|US
+Sherman Twins|US
+Sherman-Denison Twins|US
+Shiga Go Blacks|JP
+Shiga Hijumps|JP
+Shikoku Bank Baseball Team|JP
+Shikoku Gakuin University Baseball Club|JP
+Shinba|JP
+Shinetsu Baseball Club|JP
+Shizuoka Baseball Club|JP
+Shoalhaven Mariners|AU
+Shorter Hawks baseball|US
+Shouwa Corporation Baseball Club|JP
+Shreveport Braves|US
+Shreveport Captains|US
+Shreveport Gassers|US
+Shreveport Giants|US
+Shreveport Grays|US
+Shreveport Tigers|US
+Siena Saints baseball|US
+Siloam Springs Cardinals|US
+Silver Knights de Nashua|US
+Silver Spring–Takoma Thunderbolts|US
+Sindicato de México|MX
+Singapore Baseball & Softball Association|SG|f
+Sioux City Cowboys|US
+Sioux City Indians|US
+Sioux City Packers|US
+Sioux Falls Canaries|US
+Sioux Falls Cougars|US
+SIU Edwardsville Cougars baseball|US
+Skellefteå Basebollklubb|SE
+Skövde Saints BSK|SE
+Slippery Rock Sliders|US
+Smithfield|US
+Smithfield-Selma Leafs|US
+Smiths Falls Beavers|CA
+SMU Mustangs baseball|US
+Smyrna|US
+Snow Hill Billies|US
+Soka University Baseball Club|JP
+Solano Steelheads|US
+Solano Thunderbirds|US
+Solomon Islands Baseball Federation|SB|f
+Somerton Stingers|US
+Somerville West Ends|US
+Sonoma County Crushers|US
+Sonoma County Grapes|US
+Sonora Pilots|US
+South Alabama Jaguars baseball|US
+South Bend Benders|US
+South Bend River Rats|US
+South Boston Wrappers|US
+South Carolina Gamecocks baseball|US
+South Carolina State Bulldogs baseball|US
+South Dakota Coyotes baseball|US
+South Dakota State Jackrabbits baseball|US
+South Florida Bulls baseball|US
+South Georgia Peanuts|US
+South Georgia Waves|US
+South Louisiana Pipeliners|US
+South McAlester Miners|US
+Southeast Missouri State Redhawks baseball|US
+Southeastern Louisiana Lions baseball|US
+Southeastern Oklahoma State Savage Storm baseball|US
+Southern Arkansas Muleriders baseball|US
+Southern Illinois Miners|US
+Southern Illinois Salukis baseball|US
+Southern Indiana Screaming Eagles baseball|US
+Southern Jaguars baseball|US
+Southern Miss Golden Eagles baseball|US
+Southern New Hampshire League|US
+Southern Ohio Copperheads|US
+Southern Oregon Timberjacks|US
+Southwest Minnesota State Mustangs baseball|US
+Southwestern Oklahoma State Bulldogs baseball|US
+Sparta Saints|US
+Spartanburg Spinners|US
+Spartanburgers|US
+Spokane Bunchgrassers|US
+Spring Hill Badgers baseball|US
+Springfield Blanket Makers|US
+Springfield Browns|US
+Springfield Cardinals|US
+Springfield Cubs|US
+Springfield Giants|US
+Springfield Lucky Horseshoes|US
+Springfield Midgets|US
+Springfield Ponies|US
+Springfield Pride baseball|US
+Springfield Rifles|US
+Springfield Sallies|US
+Springfield Senators|US
+Springfield-Charlestown Hyphens|US
+Springfield/Ozark Mountain Ducks|US
+St Kilda Baseball Club|AU
+St. Augustine Saints|US
+St. Bonaventure Bonnies baseball|US
+St. Catharines Blue Jays|CA
+St. Clair Saints|US
+St. Cloud Rox|US
+St. Cloud State Huskies baseball|US
+St. Croix Downeasters|US
+St. Edward's Hilltoppers baseball|US
+St. George Pioneerzz|US
+St. Joe Blacksnakes|US
+St. John's Red Storm baseball|US
+St. Joseph Autos|US
+St. Joseph Saints|US
+St. Lawrence Saints baseball|US
+St. Louis Giants|US
+St. Louis Stars (1937)|US
+St. Louis Whites|US
+St. Mary's Rattlers baseball|US
+St. Marys Saints|US
+St. Paul Saints|US
+St. Petersburg Pelicans|US
+St. Thomas Elgins|CA
+St. Thomas Tommies baseball|US
+Stal BiS Kutno|PL
+Stamford Colonels|US
+Stamford Pioneers|US
+Stanford Cardinal baseball|US
+Stars de Saint-Louis|US
+Statesboro Pilots|US
+Statesville Owls|US
+Statesville/Monroe Indians|US
+Staunton Braves|US
+Staunton Presidents|US
+Staunton Speakers|US
+Stephen F. Austin Lumberjacks baseball|US
+Sterling Infants|US
+Stetson Hatters baseball|US
+Steubenville Stubs|US
+Stockholms BSK|SE
+Stockton Mariners|US
+Stockton Millers|US
+Stonehill Skyhawks baseball|US
+Stony Brook Seawolves baseball|US
+Strasburg Express|US
+Stratford Osceolas|US
+Streator Boosters|US
+Stroudsburg Poconos|US
+Stuttgart Reds|DE
+Subaru Baseball Team|JP
+Südwestdeutscher Baseball- und Softballverband|DE|f
+Suffolk Goobers|US
+Suffolk Nuts|US
+Sullivan Mountain Lions|US
+Sulphur Springs Lions|US
+Sulphur Springs Saints|US
+Sulphur Springs Spartans|US
+Sumter Braves|US
+Sumter Chicks|US
+Sumter Indians|US
+Sun City Rays|US
+Sunbury Indians|US
+Sundbyberg Heat|SE
+Sundsvall Mosquitoes|SE
+Sunville Tigers|BE
+Superior Blues|US
+Superior Drillers|US
+Superior Red Sox|US
+Superior Senators|US
+Surfers Paradise Baseball Club|AU
+Surinaamse Baseball Bond|SR|f
+Surprise Fightin' Falcons|US
+Sussex County Miners|US
+Sussex Skyhawks|US
+Sweetwater Sports|US
+Sweetwater Swatters|US
+Swift Current Indians|CA
+Sydney Uni Baseball Club|AU
+Syracuse Orange baseball|US
+Syracuse Salt Cats|US
+Tabaqueros de Santiago|MX
+Tacoma Daisies|US
+Talabarteros de Compostela|MX
+Talladega Indians|US
+Tallahassee Capitals|US
+Tallahassee Rebels|US
+Tallassee Indians|US
+Tampa Rockets|US
+Tampa Smokers|US
+Tampa Spartans baseball|US
+Taos Blizzard|US
+Tarboro Tars|US
+Tarleton State Texans baseball|US
+Taunton Herrings|US
+Taylorville Tailors|US
+TCU Horned Frogs baseball|US
+TDK Baseball Team|JP
+Team Canada|US
+Team Mexico|US
+Tecos de Nuevo Laredo|MX
+Tecumseh Indians|US
+Teikyo Heisei University Baseball Club|JP
+Teikyo University Baseball Club|JP
+Temple Boll Weevils|US
+Temple Eagles|US
+Temple Owls baseball|US
+Temple Surgeons|US
+Tennessee Rats|US
+Tennessee State Tigers baseball|US
+Tennessee Tech Golden Eagles baseball|US
+Terre Haute Hottentots|US
+Terre Haute Phillies|US
+Terre Haute Rex|US
+Terre Haute Tots|US
+Terrell Red Stockings|US
+Terrell Terrors|US
+Texarkana Bears|US
+Texarkana Shine-Oners|US
+Texarkana Tigers|US
+Texarkana Twins|US
+Texas A&M–Corpus Christi Islanders baseball|US
+Texas AirHogs|US
+Texas City Texans|US
+Texas Southern Tigers baseball|US
+Texas State Bobcats baseball|US
+Texas Tailgaters|US
+Texas Tech Red Raiders baseball|US
+Texas–Rio Grande Valley Vaqueros baseball|US
+The 77 Bank Baseball Team|JP
+The Citadel Bulldogs baseball|US
+The Grays|US
+The University of Tokyo Junko Baseball Club|JP
+Thetford Mines Pirates|CA
+Thibodaux Giants|US
+Thibodaux Senators|US
+THINKフィットネス・GOLD'S GYMベースボールクラブ|JP
+Thomas More Saints baseball|US
+Thomasville Dodgers|US
+Thomasville Hi-Toms|US
+Thomson Orioles|US
+Thun Hunters|CH
+Thunder Bay Whiskey Jacks|CA
+Tiburones de Barranquilla|CO
+Tiburones de Puerto Peñasco|MX
+Tiburones Rojos de Oluta|MX
+Tifton Phillies|US
+Tigres de Comintra|MX
+Tigres de Tuxpan|MX
+Tigres de Uriangato|MX
+Tijuana Cimarrones|MX
+TJ Lokomotiva Louny, oddíl baseballu|CZ
+TJ Olympia Blansko|CZ
+Tobis de Acayucan|MX
+Tochigi Golden Braves|JP
+Toho Gas Baseball Team|JP
+Tohoku Fukushi University Baseball Club|JP
+Tohoku Gakuin University Baseball Club|JP
+Tohoku Marks|JP
+Toin University of Yokohama Baseball Club|JP
+Tokai Nexus|JP
+Tokai Rika Baseball Team|JP
+Tokushima Baseball Club|JP
+Tokyo Gas Baseball Team|JP
+Tokyo Institute of Technology baseball team|JP
+Tokyo Metropolitan University Baseball Team|JP
+Tokyo University of Agriculture Hokkaido Okhotsk Baseball Club|JP
+Toledo Rockets baseball|US
+Toledo Sox|US
+Toledo Tigers|US
+Tonopah|US
+Topeka Owls|US
+Topeka Senators|US
+Torices de Cartagena|CO
+Toritos de Tecate|MX
+Toritos de Tijuana|MX
+Toros de Moroleón|MX
+Toros de Soledad|MX
+Torre Pedrera Falcons Baseball Club|IT
+Torrington Braves|US
+Torrington Titans|US
+Torrington Tornadoes|US
+Toshiba Baseball Team|JP
+Towson Tigers baseball|US
+Toyama Thunderbirds|JP
+Toyo University Baseball Club|JP
+Toyota Motor East Japan Baseball Club|JP
+Toyota Red Cruisers|JP
+Tráfico de México|MX
+Tranås BF|SE
+Tránsito de México|MX
+Transylvania Pioneers baseball|US
+Transys|JP
+Tremonton|US
+Trenton Packers|US
+Trenton Reds|US
+Trenton Tigers|US
+Trenton Trentonians|US
+Tri-Cities Triplets|US
+Tri-City Atoms|US
+Tri-City Chili Peppers|US
+Tri-City Posse|US
+Tri-State Tomahawks|US
+Trier Cardinals|DE
+Trinity Bantams baseball|US
+Trinity Tigers baseball|US
+Troy Browns|US
+Troy Tigers|US
+Troy Trojans baseball|US
+Truchas de Toluca|MX
+Truck Star Dulliken|CH
+Truenos de Tijuana|MX
+Trujillanos BBC|VE
+Truman Bulldogs baseball|US
+Truman State Bulldogs|US
+Tsukuba club|JP
+Tübingen Hawks|DE
+Tucanes de Chiapas|MX
+Tucson Saguaros|US
+Tufts Jumbos baseball|US
+Tulane Green Wave baseball|US
+Tulare Merchants|US
+Tulsa Golden Hurricane baseball|US
+Tupelo Wolves|US
+Turku Black Sox|FI
+Tuskegee Golden Tigers baseball|US
+Tuzos de Guanajuato|MX
+Tuzos de Palaú|MX
+TV 1861 Ingolstadt|DE
+TV 1877 Lauf|DE
+TV Altdorf|DE
+Twin Falls Bruins|US
+Twin Falls Cowboys|US
+Tworocks de Cruzilles-lès-Mépillat|FR
+Tyler East Texans|US
+Tyler Elbertas|US
+Tyler Governors|US
+Tyler Tigers|US
+Tyler Trojans|US
+Tyler Wildcatters|US
+UAB Blazers baseball|US
+UC Davis Aggies baseball|US
+UC Irvine Anteaters baseball|US
+UC Riverside Highlanders baseball|US
+UC Santa Barbara Gauchos baseball|US
+UCF Knights baseball|US
+UCLA Bruins baseball|US
+UConn Huskies baseball|US
+Uganda Baseball and Softball Federation|UG|f
+UIC Flames baseball|US
+Ulm Falcons|DE
+UMass Lowell River Hawks baseball|US
+UMass Minutemen baseball|US
+UMBC Retrievers baseball|US
+UNC Asheville Bulldogs baseball|US
+UNC Greensboro Spartans baseball|US
+UNC Pembroke Braves baseball|US
+UNC Wilmington Seahawks baseball|US
+Union City Greyhounds|US
+Union Garnet Chargers baseball|US
+Union Springs Redbirds|US
+Uniontown Coal Barons|US
+United States Navy Baseball|US
+University of East Asia baseball Club|JP
+UNLV Rebels|US
+Upper Valley Nighthawks|US
+Upsala Vikings baseball|US
+USC Aiken Pacers baseball|US
+USC Trojans baseball|US
+USC Upstate Spartans baseball|US
+USV Potsdam|DE
+UT Arlington Mavericks baseball|US
+UT Martin Skyhawks baseball|US
+UT Southern FireHawks|US
+Utah Tech Trailblazers baseball|US
+Utah Utes baseball|US
+Utah Valley Wolverines baseball|US
+UTEP Miners baseball|US
+Utica Brewmasters
+Utica Pent-Ups|US
+UTSA Roadrunners baseball|US
+Valdosta Millionaires|US
+Valdosta Tigers|US
+Vallejo Chiefs|US
+Valley Rebels|US
+Valparaiso Beacons baseball|US
+Van Wert Buckeyes|US
+Vandergrift Pioneers|US
+Vanytor de Barranquilla|CO
+Vaqueros de Agua Prieta|MX
+Vaqueros de Calkiní|MX
+Vaqueros de Cosamaloapan|MX
+VCU Rams baseball|US
+Vélez Béisbol|AR
+Venenciadores de Jerez Béisbol Club|ES
+Ventura County Gulls|US
+Ventura Oilers|US
+Vermont Catamounts baseball|US
+Vermont Mariners|US
+Vermont Mountaineers|US
+Vernon Dusters|US
+Vero Beach Devil Rays|US
+Vicksburg Hill Billies|US
+Victoria Athletics|CA
+Victoria Capitals|CA
+Victoria HarbourCats|CA
+Victoria Mussels|CA
+Victoria Rosebuds|US
+Victoria Tyees|CA
+Vidalia Indians|US
+Vidingsjö MoIF|SE
+Vienna Wanderers|AT
+Villanova Wildcats baseball|US
+Vincennes Velvets|US
+Vinita Cherokees|US
+Vintage Base Ball Federation|US|f
+Vipères de Valenciennes|FR
+Virgin Islands Baseball Federation||f
+Virginia Beach Neptunes|US
+Virginia League|US
+Virginia Ore Diggers|US
+Virginia Tech Hokies baseball|US
+Vital-Net Baseball Team|JP
+VMI Keydets baseball|US
+VSK Technika Brno|CZ
+Wabash Rockeries|US
+Wachusett Dirt Dawgs|US
+Waco BlueCats|US
+Waco Cubs|US
+Waco Navigators|US
+Waco Pirates|US
+Waco Tigers|US
+Wagner Seahawks baseball|US
+Wahpeton–Breckenridge Methodists|US
+Wahpeton–Breckenridge Twins|US
+Walden Hummingbirds|US
+Walla Walla Bears|US
+Walla Walla Islanders|US
+Walla Walla Padres|US
+Walla Walla Phillies|US
+Walla Walla Sweets|US
+Wareham Gatemen|US
+Warren Bingoes|US
+Warren Redskins|US
+Warren Wanderers|US
+Warsaw Red Sox|US
+Wartburg Knights baseball|US
+Washburn Ichabods baseball|US
+Washington & Jefferson Presidents baseball|US
+Washington and Lee Generals baseball|US
+Washington Black Senators|US
+Washington Browns|US
+Washington Capital Cities|US
+Washington Giants|US
+Washington Patriots|US
+Washington Pilots|US
+Washington Potomacs|US
+Washington Red Birds|US
+Washington University Bears baseball|US
+Waterloo Bucks|US
+Waterloo Diamonds|US
+Waterloo Hawks|US
+Waterloo Indians|US
+Watertown Athletics|US
+Watertown Bucks|US
+Watertown Cubs|US
+Watertown Expos|US
+Watertown Pirates|US
+Watertown Townies|US
+Waterville|US
+Watsonville Pippins|US
+Wausau Lumberjacks|US
+Wausau Timbers|US
+Waycross Braves|US
+Waycross Moguls|US
+Wayne State Warriors baseball|US
+Wayne State Wildcats|US
+Waynesboro Generals|US
+Waynesboro Red Birds|US
+WBSC Европа
+WBSC Океания
+Webb City Goldbugs|US
+WEEDしらおい|JP
+Welch Miners|US
+Wellington Dukes|US
+Wellsville Rainmakers|US
+Wellsville Red Sox|US
+Wenatchee AppleSox|US
+Wenatchee Chiefs|US
+Wesleyan Cardinals baseball|US
+Wesseling Vermins|DE
+Wessington Springs Saints|US
+West Alabama Tigers baseball|US
+West Baden Sprudels|US
+West Chester Golden Rams baseball|US
+West Coast Negro Baseball League|US
+West Florida Argonauts baseball|US
+West Frankfort Cardinals|US
+West Georgia Wolves baseball|US
+West Haven Yankees|US
+West Oahu CaneFires|US
+West Palm Beach Indians|US
+West Palm Beach Sheriffs|US
+West Texas A&M Buffaloes baseball|US
+West Virginia Miners|US
+West Virginia Mountaineers baseball|US
+West Virginia State Yellow Jackets baseball|US
+West Virginia Wesleyan Bobcats baseball|US
+Western Canada Miners|US
+Western Carolina Catamounts baseball|US
+Western Illinois Leathernecks baseball|US
+Western Kentucky Hilltoppers baseball|US
+Western Michigan Broncos baseball|US
+Western Warriors|US
+Westfield Athletics|US
+Westminster Titans|US
+Wheeling Stogies|US
+White Rock Tritons|CA
+White Sands PupFish|US
+Whiteville Tobs|US
+Whittier Poets baseball|US
+Wichita Aviators|US
+Wichita Falls Spudders|US
+Wichita Indians|US
+Wichita State Shockers baseball|US
+Wichita Witches|US
+Wichita Wranglers|US
+Widener Pride baseball|US
+WIEN BASEBALL CLUB|JP
+WIEN'94|JP
+Wil Devils|CH
+Wild Health Genomes|US
+Wilkes-Barre Barons|US
+Willard de Barranquilla|CO
+William & Mary Tribe baseball|US
+William Penn Statesmen baseball|US
+Williams Ephs baseball|US
+Williamson Red Birds|US
+Williamsport Crosscutters|US
+Williamsport Demorest Bicycle Boys|US
+Williamsport Grays|US
+Williamsport Millionaires|US
+Williamsport Red Sox|US
+Williamsport Tomahawks|US
+Williamston Martins|US
+Willmar Stingers|US
+Willows Cardinals|US
+Wilmington Blue Rocks|US
+Wilmington Pirates|US
+Wilmington Quakers baseball|US
+Wilmington Sailors|US
+Wilmington Sharks|US
+Wilmington Waves|US
+Wilmington Wildcats baseball|US
+Wilson Tobs|US
+Winchester Dodgers|US
+Winchester Hustlers|US
+Winchester Royals|US
+Windsor Royals|AU
+Wink Spudders|US
+Winona Pirates|US
+Winsted Welcomes|US
+Winter Haven Red Sox|US
+Winter Haven Super Sox|US
+Winter Park Diamond Dawgs|US
+Winthrop Eagles baseball|US
+Wisconsin Badgers baseball|US
+Wisconsin Rapids Rafters|US
+Wisconsin Rapids Twins|US
+Wisconsin Rapids White Sox|US
+Wisconsin Woodchucks|US
+Wisconsin–Whitewater Warhawks|US
+Wisconsin–Whitewater Warhawks baseball|US
+Wofford Terriers baseball|US
+Wolfsburg Yahoos|DE
+Woodlands Strykers|US
+Woodstock River Bandits|US
+Woonsocket Speeders|US
+Wooster Trailers|US
+Worcester Bravehearts|US
+Worcester Busters|US
+Worcester Farmers|US
+Worcester Panthers|US
+Worcester Worcesters all-time roster|US
+Worthington Cardinals|US
+Wright State Raiders baseball|US
+Wuppertal Stingrays|DE
+Wyandotte Alkalis|US
+Wyoming Cowboys baseball|US
+Wytheville Cubs|US
+Wytheville Statesmen|US
+Xavier Musketeers baseball|US
+Xiamen Dolphins|CN
+Yabaton Boo Stars|JP
+Yaizu Marines|JP
+Yakima Bears|US
+Yakima Valley Braves|US
+Yakima Valley Pippins|US
+Yale Bulldogs baseball|US
+Yamagishi Logisters|JP
+Yamaha Baseball Club|JP
+Yamanashi Kyuyu Club|JP
+Yankees de Nuevo Laredo|MX
+Yaoundé Tigers Baseball Club
+Yarmouth–Dennis Red Sox|US
+Yavapai Roughriders baseball|US
+Yazoo City Zoos|US
+YBCフェニーズ|JP
+YBSホールディングス硬式野球部|JP
+YKS White Kings|JP
+Yolo High Wheelers|US
+Yonkers Hoot Owis|US
+York Beach|US
+York Colored Monarchs|US
+York Dukes|US
+York White Roses|US
+Yorkton Cardinals|CA
+Youngstown Browns|US
+Youngstown Buckeyes|US
+Youngstown Champs|US
+Youngstown Indians|US
+Youngstown Puddlers|US
+Youngstown State Penguins baseball|US
+Youse's Maryland Orioles|US
+Yuba City Bears|US
+Yuma Panthers|US
+Yuma Scorpions|US
+Zanesville Dodgers|US
+Zanesville Indians|US
+Zanesville Moguls|US
+Zanesville Potters|US
+Zapadores de México|MX
+Zottegem Bebops|BE
+Zürich Eighters Baseball Club
+КФУ-Тигры|RU
+Федерация бейсбола и софтбола России|RU|f
+Фотон|UA
+בלאשיחה
+מוסקביץ'|RU
+נבחרת ישראל בבייסבול באולימפיאדת טוקיו|IL
+ספרטק מוסקבה|RU
+רוס סטאר
+고양 원더스|KR
+アークバリアドリームクラブ|JP
+あけぼの通商硬式野球部|JP
+ヴィガしらおい|JP
+エイジェック女子硬式野球部|JP
+エスプライド鉄腕硬式野球部|JP
+オール苫小牧|JP
+オール飯豊|JP
+ガッツ全栃木野球クラブ|JP
+きらやか銀行硬式野球部|JP
+クラウンライターライオンズ|JP
+クラレ岡山硬式野球部|JP
+クリード安仁屋ベースボールクラブ|JP
+サウザンリーフ市原|JP
+サンワード貿易硬式野球部|JP
+スポーツ総合学園SEED|JP
+たくぎん野球部|JP
+ツネイシブルーパイレーツ|JP
+デュプロ硬式野球部|JP
+トータル阪神|JP
+ヒタチエクスプレス硬式野球部|JP
+ビッグ開発ベースボールクラブ|JP
+ホーネッツ・レディース|JP
+マッシモンテベースボールクラブ|JP
+マツダオート名古屋硬式野球部|JP
+マルユウベースボールクラブ湘南|JP
+ミキハウスREDS|JP
+ヤオハンジャパン硬式野球部|JP
+ヤマハ発動機野球部|JP
+ユーランドクラブ|JP
+ヨークベニマル硬式野球部|JP
+リッカー硬式野球部|JP
+リトルシニア|JP
+レジェンズ (社会人野球)|JP
+ローソン硬式野球部|JP
+ワイテック硬式野球部|JP
+一光硬式野球部|JP
+一城クラブ|JP
+三協精機硬式野球部|JP
+三菱製紙八戸クラブ|JP
+三菱重工三原硬式野球部|JP
+三菱重工名古屋硬式野球部|JP
+三菱重工広島硬式野球部|JP
+三重交通硬式野球部|JP
+三重高虎ベースボールクラブ|JP
+上智大学硬式野球部|JP
+中信兄弟二軍|TW
+中山製鋼野球クラブ|JP
+中華民國大專院校體育總會|TW|f
+丸井硬式野球部|JP
+丸善石油硬式野球部|JP
+九州国際大学硬式野球部|JP
+九州産交硬式野球部|JP
+亜細亜大学硬式野球部|JP
+京都城陽ファイアーバーズ|JP
+伊勢崎硬建クラブ|JP
+伯和ビクトリーズ|JP
+住友金属野球団|JP
+佐久コスモスターズ硬式野球クラブ|JP
+佐藤企画|JP
+佛教大学硬式野球部|JP
+倉敷ピーチジャックス|JP
+全大津野球団|JP
+全浦和野球団|JP
+八代レッドスター硬式野球クラブ|JP
+八尾ベースボールクラブ|JP
+函館太洋倶楽部|JP
+別府星野組|JP
+千葉熱血MAKING|JP
+協和発酵硬式野球部|JP
+南海土建野球部|JP
+台中市台湾人寿成棒隊|TW
+台東縣紅珊瑚成棒隊|TW
+名城大学硬式野球部|JP
+和歌山ファイティングバーズ|JP
+嘉麻市バーニングヒーローズ|JP
+四国電力硬式野球部|JP
+國學院大學硬式野球部|JP
+城南ブルーパンダス|KR
+埼玉西武ライオンズ・レディース|JP
+大倉工業硬式野球部|JP
+大分ソーリンズ野球倶楽部|JP
+大和侍レッズ|JP
+大和高田クラブ|JP
+大家友和ベースボールクラブ|JP
+大昭和製紙硬式野球部|JP
+大正大学硬式野球部|JP
+大阪ウイング硬式野球クラブ|JP
+大阪ペーシェンスクラブ|JP
+大阪ホークスドリーム|JP
+大阪商業大学硬式野球部|JP
+大阪経済大学硬式野球部|JP
+太平洋クラブライオンズ|JP
+姫路GoToWORLD|JP
+学習院大学硬式野球部|JP
+宝塚運動協会|JP
+宮崎ゴールデンゴールズ|JP
+宮崎梅田学園硬式野球部|JP
+富山ベースボールクラブ|JP
+富邦二軍|TW
+小樽野球協会|JP
+小西酒造硬式野球部|JP
+山口防府ベースボールクラブ|JP
+岩国五橋クラブ|JP
+川崎製鉄水島硬式野球部|JP
+川崎製鉄神戸硬式野球部|JP
+常磐大学硬式野球部|JP
+広島医療体育学院専門学校野球部|JP
+弘前アレッズ|JP
+愛知ベースボール倶楽部|JP
+成蹊大学硬式野球部|JP
+所沢グリーンベースボールクラブ|JP
+拓殖大学野球部|JP
+新北市野球部|TW
+新日本製鐵八幡硬式野球部|JP
+新日本製鐵堺硬式野球部|JP
+新日本製鐵釜石硬式野球部|JP
+新潟コンマーシャル倶楽部|JP
+新潟交通硬式野球部|JP
+日拓ホームフライヤーズ|JP
+日本アイ・ビー・エム野洲硬式野球部|JP
+日本コロムビア硬式野球部|JP
+日本プロスポーツ専門学校硬式野球部|JP
+日本文理大学硬式野球部|JP
+日本製紙旭川硬式野球部|JP
+日本製鉄九州硬式野球部|JP
+日本通運名古屋硬式野球部|JP
+日本鉱業佐賀関硬式野球部|JP
+日本鉱業日立硬式野球部|JP
+日本鋼管野球部|JP
+日炭高松硬式野球部|JP
+日鉄北松硬式野球部|JP
+明治学院大学硬式野球部|JP
+明石レッドソルジャーズ|JP
+朝日生命硬式野球部|JP
+札幌ブルーインズ|JP
+東京倶楽部 (野球)|JP
+東京好球倶楽部|JP
+東京弥生クラブ|JP
+東京経済大学硬式野球部|JP
+東京農業大学硬式野球部|JP
+東映フライヤーズ|JP
+東洋紡富田硬式野球部|JP
+東海大学硬式野球部|JP
+東芝府中野球部|JP
+東金球友倶楽部|JP
+松戸ベースボールクラブ・ティール|JP
+桃園航空城棒球隊|TW
+桜美林大学硬式野球部|JP
+樂天二軍|TW
+横浜ベイブルース|JP
+横浜中央クラブ|JP
+横浜商科大学硬式野球部|JP
+横浜金港クラブ|JP
+武州おおぞら野球団|JP
+武蔵大学硬式野球部|JP
+永和商事ウイング硬式野球部|JP
+沖データコンピュータ教育学院硬式野球部|JP
+河合楽器硬式野球部|JP
+浜松ケイ・スポーツベースボールクラブ|JP
+滋賀・高島ベースボールクラブ|JP
+熊本ゴールデンラークス|JP
+獨協大学硬式野球部|JP
+玉川大学硬式野球部|JP
+王子製紙米子硬式野球部|JP
+王子製紙苫小牧硬式野球部|JP
+甲賀健康医療専門学校硬式野球部|JP
+神戸サンズ|JP
+神戸学院大学硬式野球部|JP
+神戸製鋼硬式野球部|JP
+福井ミリオンドリームズ|JP
+福岡オーシャンズ9|JP
+福岡大学野球部|JP
+福建海鯊|CN
+筑波大学硬式野球部|JP
+統一二軍|TW
+至学館大学硬式野球部|JP
+芝浦工業大学硬式野球部|JP
+苅田ビクトリーズベースボールクラブ|JP
+茨城ゴールデンゴールズ|JP
+薩摩|JP
+西武ライオンズ|JP
+読売ジャイアンツ女子チーム|JP
+足利大学硬式野球部|JP
+近江八幡野球クラブ|JP
+金木BLIZZARD|JP
+鉄門野球部|JP
+鐘淵化学硬式野球部|JP
+関メディベースボール学院|JP
+阪神タイガース Women|JP
+阿部企業硬式野球部|JP
+順天堂大学硬式野球部|JP
+鳥取Pear Kings|JP
+Akron Grays|US
+Alabama–Huntsville Chargers baseball|US
+Albany State Golden Rams baseball|US
+Alderson Broaddus Battlers baseball|US
+Alerta Baseball Team|CU
+Algodoneros Unión Laguna|MX
+Allegheny Gators baseball|US
+Almendares|CU
+Almendares Cubans|CU
+Almendares Park I|CU
+Alouettes de Charlesbourg|CA
+Aomori Chuo Gakuin University Baseball Club|JP
+Aomori University Baseball Club|JP
+Aquinas Saints baseball|US
+Astronautas de Los Santos|PA
+Atlanta Giants|US
+Auriga Caserta|IT
+Bacone Warriors baseball|US
+Baker Wildcats baseball|US
+Barberton Magic Cities|US
+Barry Buccaneers baseball|US
+Baseball klub Baza|HR
+BC Attaching|DE
+Benedictine Ravens baseball|US
+Bethany Swedes baseball|US
+Bethel Wildcats baseball|US
+Big Bill de Coaticook|CA
+Biola Eagles baseball|US
+Bisons de Saint-Eustache|CA
+Blackburn Beavers baseball|US
+Blinn Buccaneers|US
+Blue Jays de Longueuil|CA
+Blues du Collège Dawson|CA
+Bravos de Reynosa|MX
+Breakers Hotel|US
+Bridgewater State Bears baseball|US
+Brock de Drummondville|CA
+Brooklyn All Stars|US
+Brooklyn Bulldogs baseball|US
+Buffalo State Bengals baseball|US
+Cactus de Victoriaville|CA
+Cal Poly Humboldt Lumberjacks baseball|US
+Cal State San Bernardino Coyotes baseball|US
+Calhoun Warhawks baseball|US
+Cardinaux des Laurentides|CA
+Cascades de Shawinigan|CA
+Catholic University Cardinals baseball|US
+Chandler–Gilbert Coyotes baseball|US
+Chicago Black Sox|US
+Chicago Leland Giants|US
+Chuo Gakuin University Baseball Club|JP
+Clarion Golden Eagles baseball|US
+Club Béisbol y Sófbol Miralbueno|ES
+Cobras du Roussillon|CA
+Cochise Apaches|US
+Colored All Stars|US
+Concordia Bulldogs baseball|US
+Condors du CÉGEP Beauce-Appalaches|CA
+CSU–Pueblo ThunderWolves baseball|US
+Cuba|CU
+Cumberlands Patriots baseball|US
+Dalton Collegians|US
+Del Rio Aviators|US
+Detroit Mercy Titans baseball|US
+Dewey's Raiders|US
+Diablos Rojos Universitarios de Tepic|MX
+Diamants de Québec|CA
+Dressen's All Stars|US
+El Camino Warriors baseball|US
+El Paso Suns|US
+Expos de Sherbrooke|CA
+Farmingdale State Rams baseball|US
+Faulkner Eagles baseball|US
+Fe|CU
+Fédération d'Israël de baseball|IL|f
+Federazione di baseball e softball del Lesotho|LS|f
+Florida SouthWestern Buccaneers|US
+Franklin Grizzlies baseball|US
+FSCJ Manta Rays|US
+Gannon Golden Knights baseball|US
+Geneva Dragons|CH
+Golden West Rustlers baseball|US
+Greenville Panthers baseball|US
+Guerriers de Granby|CA
+Guerriers de Richelieu-Yamaska|CA
+Gulf Coast State Commodores baseball|US
+Hakodate University Baseball Club|JP
+Hakuoh University Baseball Club|JP
+Havana Park|CU
+Havana Stars|CU
+Heisei International University Baseball Club|JP
+Hendrix Warriors baseball|US
+Henley & Grange Baseball Club|AU
+Hilldale Daisies|US
+Hillsborough Hawks baseball|US
+Hokkai Gakuen University Baseball Club|JP
+Idaho State Bengals baseball|US
+Indian Hills Falcons baseball|US
+Indian River State Pioneers baseball|US
+Iowa Western Reivers baseball|US
+Islanders du Collège John Abbott|CA
+Iwate University Baseball Team|JP
+Jefferson Davis Warhawks baseball|US
+Jets de Montréal|CA
+Jewell's ABCs of Indianapolis|US
+John Brown Golden Eagles baseball|US
+Josai International University Baseball Club|JP
+Junction City Brigade|US
+Kansas City All Nations Club|US
+Kansas City Roos baseball|US
+Knox Baseball Club|AU
+Kyoei University Baseball Club|JP
+Le Boomerang du CÉGEP André-Laurendeau|CA
+Lock Haven Bald Eagles baseball|US
+Loyola Wolf Pack baseball|US
+Lynx du CÉGEP Édouard-Montpetit|CA
+Marquette Golden Eagles baseball|US
+Mary Hardin–Baylor Crusaders baseball|US
+McPherson Bulldogs baseball|US
+Mercy Mavericks baseball|US
+Mesa Thunderbirds baseball|US
+Mobile Rams baseball|US
+Morgan State Bears baseball|US
+Morris Brown Wolverines baseball|US
+Moskvich|RU|a
+Muntinlupa Mariners|PH
+Nagold Mohawks|DE
+Negro All Stars|US
+Negro National League All Stars|US
+Newark Dodgers|US
+North Philadelphia Honey Drippers|US
+Northeastern Oklahoma A&M Golden Norsemen baseball|US
+Northwestern Oklahoma State Rangers baseball|US
+Ohio Northern Polar Bears baseball|US
+Onondaga Lazers baseball|US
+Palm Beach State Panthers baseball|US
+Paterson City Baseball Club|US
+Paterson Smart Set|US
+Patriotes des Laurentides|CA
+Philadelphia Bacharach Giants|US
+Philadelphia Quaker Giants|US
+Philander Smith Panthers baseball|US
+Phoenix Bears baseball|US
+Pirates de Laval|CA
+Pirates de Saint-Jean-sur-Richelieu|CA
+Plymouth State Panthers baseball|US
+Pollock's Cuban Stars|CU
+Real Eyes Sport|IT
+Red Sox|CU
+Redlands Bulldogs baseball|US
+Remchingen Raccoons
+Rocket de Coaticook|CA
+Rojo|CU
+Roswell Invaders|US
+Royal de Repentigny|CA
+Royal Poinciana Hotel|US
+Ryutsu Keizai University Baseball Team|JP
+Saginaw Valley State Cardinals baseball|US
+Santa Clara|CU
+Santa Fe Fuego|US
+Sapporo Gakuin University Baseball Club|JP
+Scottsdale Fighting Artichokes baseball|US
+Seigneurs Élites de Repentigny|CA
+Seisa Dohto University Baseball Club|JP
+Seminole State Trojans baseball|US
+Sendai University Baseball Club|JP
+Sokol Hluboká|CZ
+Southern Idaho Golden Eagles baseball|US
+Southern Maine Huskies baseball|US
+Springfield Redbirds|US
+Springfield Sliders|US
+SpVgg Steinkirchen|DE
+St. Ambrose Fighting Bees baseball|US
+St. Louis-New Orleans-Harrisburg Stars|US
+St. Xavier Bombers baseball|US|a
+Stars of Cuba I|CU
+Stillman Tigers baseball|US
+Swarthmore Garnet baseball|US
+Takachiho University Baseball Club|JP
+Texas A&M–Kingsville Javelinas baseball|US
+Texas All Stars|US
+Titans du CÉGEP de Limoilou|CA
+Tokai University Sapporo Campus Baseball Team|JP
+Tokyo International University Baseball Club|JP
+Tokyo University of Information Sciences Baseball Club|JP
+Toros de Herrera|PA
+Trinidad Triggers|US
+TSV Allershausen|DE
+TSV Indersdorf|DE
+TuS 1860 Pfarrkirchen|DE
+Tyrans de Gatineau|CA
+UNICANVAS de Thetford Mines|CA
+Utah State Aggies baseball|US
+Ventura Pirates baseball|US
+Voltigeurs du CÉGEP de Drummondville|CA
+Voyageurs de Jonquière|CA
+Wallace State Lions baseball|US
+Warren Wilson Owls baseball|US
+Wayland Baptist Pioneers baseball|US
+Wayne State Wildcats baseball|US
+Waynesburg Yellow Jackets baseball|US
+West Torrens Baseball Club|AU
+West Valley Vikings baseball|US
+Westminster Blue Jays baseball|US
+Wheaton Thunder baseball|US
+Wilmington Giants|US
+Wisconsin–Superior Yellowjackets baseball|US
+Yamanashi Gakuin University Baseball Club|JP

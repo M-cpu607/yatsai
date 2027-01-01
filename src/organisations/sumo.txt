@@ -1,0 +1,6 @@
+Fédération internationale de sumo||f|IFS ISF FIS
+Japan Sumo Federation|JP|f
+Australian Sumo Federation|AU|f
+Estonian Sumo Association|EE|f
+Taiwan SUMO|TW
+US Sumo Federation|US|f

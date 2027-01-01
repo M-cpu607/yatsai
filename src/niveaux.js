@@ -11,9 +11,9 @@
 // `profiles_level_check`).
 export const NIVEAUX = [
   { id: 'loisir', label: 'Loisir', desc: 'Je joue pour le plaisir' },
-  { id: 'departemental', label: 'Départemental', desc: 'Championnat de mon département' },
-  { id: 'regional', label: 'Régional', desc: 'Championnat de ma région' },
-  { id: 'national', label: 'National', desc: 'Championnat de France' },
+  { id: 'departemental', label: 'Départemental', desc: 'Championnat de mon département ou district' },
+  { id: 'regional', label: 'Régional', desc: 'Championnat de ma région ou province' },
+  { id: 'national', label: 'National', desc: 'Championnat national de mon pays' },
   { id: 'pro', label: 'Pro', desc: "J'ai un contrat professionnel" },
 ]
 

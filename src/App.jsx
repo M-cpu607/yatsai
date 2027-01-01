@@ -22,6 +22,8 @@ import { C } from './theme';
 import { Halo, Logo } from './Halo';
 import { Avatar } from './Avatar';
 import { SPORTS, posteLisible } from './sports';
+import { OptionsSport } from './ChoixSport';
+import { ChampOrganisation } from './ChampOrganisation';
 import { ChampVille } from './ChampVille';
 import { chargerVilles, enChamps, enColonnes, reconnaitreVille } from './villes';
 import { RecruteursAutour } from './RecruteursAutour';
@@ -2292,7 +2294,7 @@ function PublishView({ userProfile, setTab }) {
             <label className="block">
               <LibelleChamp>Sport</LibelleChamp>
               <select value={sport} onChange={(e) => setSport(e.target.value)} className={classeChamp} style={champ}>
-                {SPORTS.map(x => <option key={x.id} value={x.id}>{x.label}</option>)}
+                <OptionsSport />
               </select>
             </label>
 
@@ -2469,7 +2471,7 @@ const EXEMPLES_RECHERCHE = [
 const FILTRES_VIDES = { sport: null, positionId: null, niveauMin: null, sansClub: false, centreFormation: false, ageMin: 14, ageMax: 35, city: '', country: '', gender: null };
 const TAILLE_PAGE_PROFILS = 20;
 
-function SearchView({ currentUserId, onSelectProfile, athletesOnly, onOpenAutour,
+function SearchView({ currentUserId, monSport, onSelectProfile, athletesOnly, onOpenAutour,
                       dbShortlist, onAddToShortlist, onRemoveFromShortlist }) {
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState(FILTRES_VIDES);
@@ -2558,6 +2560,8 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly, onOpenAutour
   // n'apparaissent pas deux fois.
   const pastilles = [];
   const sp = SPORTS.find(x => x.id === filters.sport);
+  // Le sport du compte d'abord, puis les plus demandés ; le reste est dans la liste.
+  const sportsEnTete = [...new Set([monSport, ...SPORTS.slice(0, 6).map(x => x.id)])].map(id => SPORTS.find(x => x.id === id)).filter(Boolean);
   if (sp && !lu.filtres.sport) pastilles.push({ cle: 'sport', texte: sp.label, retirer: () => maj({ sport: null, positionId: null }) });
   const poste = postesDuSport.find(o => o.id === posteFiltre);
   if (poste && !lu.filtres.positionIds) pastilles.push({ cle: 'poste', texte: poste.label, retirer: () => maj({ positionId: null }) });
@@ -2720,7 +2724,7 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly, onOpenAutour
               <div>
                 <LibelleChamp>Sport</LibelleChamp>
                 <div className="flex gap-2 overflow-x-auto scrollbar-none -mx-5 px-5">
-                  {SPORTS.map(x => {
+                  {sportsEnTete.map(x => {
                     const active = filters.sport === x.id;
                     return (
                       <button key={x.id} aria-pressed={active}
@@ -2732,6 +2736,12 @@ function SearchView({ currentUserId, onSelectProfile, athletesOnly, onOpenAutour
                     );
                   })}
                 </div>
+                <select value={sportsEnTete.some(x => x.id === filters.sport) ? '' : filters.sport ?? ''} aria-label="Tous les sports"
+                  onChange={(e) => maj({ sport: e.target.value || null, positionId: null })}
+                  className="w-full h-12 px-4 mt-3 rounded-xl text-base outline-none" style={{ backgroundColor: C.surface2, color: C.text }}>
+                  <option value="">Tous les sports ({SPORTS.length})</option>
+                  <OptionsSport />
+                </select>
               </div>
 
               {filters.sport && postesDuSport.length > 0 && (
@@ -5883,10 +5893,8 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
 
               <div>
                 <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>Organisation</label>
-                <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
-                  placeholder={infosStructure(maStructure)?.exemple || 'Ex : Paris Saint-Germain'} maxLength={80}
-                  className="w-full px-4 py-3 rounded-xl text-base outline-none"
-                  style={{ backgroundColor: C.surface, color: C.text }} />
+                <ChampOrganisation valeur={organization} onChange={setOrganization} sport={userProfile?.sport} structure={maStructure || 'club'}
+                  pays={ville.country} placeholder={infosStructure(maStructure)?.exemple || 'Ex : Paris Saint-Germain'} libelle="Organisation" />
                 {userProfile?.verified && (organization.trim() !== (userProfile.organization || '') || maStructure !== userProfile.structure) && (
                   <p role="status" className="text-[13px] mt-2 leading-relaxed" style={{ color: C.red }}>
                     Ton badge vérifié vaut pour {userProfile.organization}. En changeant d'organisation, tu le perds et les codes de ton club s'arrêtent.
@@ -6005,10 +6013,7 @@ function ProfileEditor({ userProfile, isRecruiter, onClose, onSave, ouvrirSur })
                   <label className="text-[13px] font-semibold mb-2 block" style={{ color: C.textDim }}>
                     Nom du club
                   </label>
-                  <input type="text" value={club} onChange={(e) => setClub(e.target.value)}
-                    placeholder="Ex : Stade Rennais" maxLength={80}
-                    className="w-full px-4 py-3 rounded-xl text-base outline-none"
-                    style={{ backgroundColor: C.surface, color: C.text }} />
+                  <ChampOrganisation valeur={club} onChange={setClub} sport={userProfile?.sport} pays={ville.country} placeholder="Écris son nom" />
                 </div>
               )}
 
@@ -8385,7 +8390,7 @@ export default function App() {
     if (mode === 'recruiter') {
       switch (tab) {
         case 'feed':      return <FeedView {...feedProps} />;
-        case 'discover':  return <DiscoveryView currentUserId={userProfile?.id}
+        case 'discover':  return <DiscoveryView currentUserId={userProfile?.id} monSport={userProfile?.sport}
                                   onSelectProfile={openProfile}
                                   dbShortlist={dbShortlist}
                                   onAddToShortlist={addToDbShortlist}
@@ -8418,7 +8423,7 @@ export default function App() {
     if (mode === 'observer') {
       switch (tab) {
         case 'feed':     return <FeedView {...feedProps} />;
-        case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
+        case 'search':   return <SearchView currentUserId={userProfile?.id} monSport={userProfile?.sport} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
         case 'messages': return <MessagesView {...messagesProps} />;
         case 'profile':  return <ObserverProfileView userProfile={userProfile}
                                   onEdit={() => setProfileEditorOpen(true)}
@@ -8434,7 +8439,7 @@ export default function App() {
     }
     switch (tab) {
       case 'feed':     return <FeedView {...feedProps} />;
-      case 'search':   return <SearchView currentUserId={userProfile?.id} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
+      case 'search':   return <SearchView currentUserId={userProfile?.id} monSport={userProfile?.sport} onSelectProfile={openProfile} onOpenAutour={isAthleteRole(userProfile) ? () => setAutourOuvert(true) : undefined} onPlayVideo={(v) => setSearchPlayingVideo(v)} />;
       case 'publish':   return <PublishView userProfile={userProfile} setTab={setTab} />;
       case 'messages': return <MessagesView {...messagesProps} />;
       case 'profile':   return <ProfileView dossier={monDossier} onMonDossier={() => setMonDossierOuvert(true)} userProfile={userProfile} userEmail={session?.user?.email}

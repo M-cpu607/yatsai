@@ -1,0 +1,549 @@
+Hambourg SV|DE||HSV
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+Confédération internationale de baseball et softball||f|WBSC
+Longhorns du Texas|US
+Golden Gophers du Minnesota|US
+Wolverines du Michigan|US
+Wildcats du Kentucky|US
+Buckeyes d'Ohio State|US
+Cornhuskers du Nebraska|US
+Crimson Tide de l'Alabama|US
+Hoosiers de l'Indiana|US
+SCC Berlin|DE||SCC
+Golden Bears de Californie|US
+Huskies de Washington|US
+Huskies du Connecticut|US
+Orange de Syracuse|US
+Tigers d'Auburn|US
+Wildcats de Northwestern|US
+Blue Devils de Duke|US
+Cougars de Houston|US||UH
+Gators de la Floride|US
+Terrapins du Maryland|US
+Volunteers du Tennessee|US
+Bulldogs de Mississippi State|US
+Fédération européenne de softball||f
+Tigers du Missouri|US
+Eimsbütteler TV|DE
+IMG Academy|US|a
+Mean Green de North Texas|US
+Mellieħa Sports Club|MT
+South Alabama Jaguars|US
+Bison de North Dakota State|US
+Bobcats de l'Ohio|US
+Cougars de BYU|US
+Fédération d'Espagne de baseball|ES|f
+Liniers de Bahía Blanca|AR
+Mannheim Tornados|DE
+Racing de Olavarría|AR
+Ragin' Cajuns de Louisiana-Lafayette|US
+Aggies de North Carolina A&T|US
+Armenian Baseball Federation|AM|f
+Bearkats de Sam Houston State|US
+Broncos de Santa Clara|US
+Bulldogs de South Carolina State|US
+Club Atlético San Sebastián|ES
+Confederação Brasileira de Beisebol e Softbol|BR|f
+Fédération allemande de base-ball et balle-molle|DE|f
+Fédération française de baseball et softball|FR|f
+Hitachi Sundiva|JP
+Honda Reverta|JP
+Iyo Bank Vertz|JP
+Korea Baseball Association|KR|f
+Les Red Leafs|CA
+Lions de Loyola Marymount|US
+National Junior College Athletic Association|US|f
+Ogaki Minamo|JP
+Panthers de Georgia State|US
+Ramblers de Loyola|US
+Retrievers d'UMBC|US
+St. Thomas Tommies|US
+Taiyo Yuden Solfille|JP
+Thunderbirds de Southern Utah|US
+Toda Medics|JP
+USA Softball|US|f
+Utah Valley Wolverines|US
+Bowie State Bulldogs|US
+Cal Poly Humboldt Lumberjacks|US
+Cal State San Bernardino Coyotes|US
+Charros de Jalisco (sóftbol)|MX
+Chinese Softball Association|CN|f
+Club de béisbol y softbol Sant Boi|ES
+Diablos Rojos del México|MX
+Eagles Praha|CZ
+El Águila de Veracruz|MX
+Estonian Baseball and Softball Federation|EE|f
+Estudiantes de Paraná|AR
+Fédération de Suède de baseball|SE|f
+Fédération suisse de baseball et softball|CH|f
+Fédération tunisienne de baseball et softball|TN|f
+Gauting Indians|DE
+Ionikos Nikaias|GR
+Kansas City Roos|US
+McNeese Cowboys and Cowgirls|US
+National Christian College Athletic Association|US|f
+Norwegian Softball and Baseball Federation|NO|f
+Polish Baseball and Softball Federation|PL|f
+Portuguese Baseball and Softball Federation|PT|f
+Sultanes de Monterrey (sóftbol)|MX
+Tigers de Texas Southern|US
+UNC Greensboro Spartans|US
+Wayne State Warriors|US
+Arizona State Sun Devils softball|US
+Baseball and Softball Federation of Luxembourg|LU|f
+Baseball Federation of the Islamic Republic of Iran|IR|f
+Blue Girls Pianoro|IT
+Brasschaat Braves|BE
+Bravas de León|MX
+Calgary Dinos|CA
+Central Washington Wildcats|US
+Chicago Bandits|US
+Club Beisbol i Softbol Gavà|ES
+Club de Beisbol i Softbol Hèrcules de l'Hospitalet|ES
+Eagles Baseball Softball Club|CH
+Fayetteville State Broncos|US
+Feather River Golden Eagles|US
+Fédération d'Autriche de baseball et de softball|AT|f
+Fédération ivoirienne de baseball et softball|CI|f
+Federazione di softball della Croazia|HR|f
+Federazione di softball della Repubblica Ceca|CZ|f
+Federazione di softball della Russia|RU|f
+Federazione di softball della Serbia|RS|f
+Federazione di softball della Slovacchia|SK|f
+Finnish Baseball and Softball Federation|FI|f
+Gambia Baseball & Softball Association|GM|f
+Hørsholm Hurricanes|DK
+Iowa Colored Cowboys|US
+Jacks Softball Torino|IT
+Karusel Bosco-sport|RU
+Namur Angels|BE
+New Caledonia Baseball Association||f
+New York Clippers|US
+Oceania Softball Confederation
+Oklahoma City Spark|US
+Olmecas de Tabasco|MX
+Oregon Ducks softball|US
+Oslo Pretenders|NO
+Pasos Pardubice|CZ
+Pitt Greensburg Bobcats|US
+Purdue Fort Wayne Mastodons|US
+Romanian Baseball and Softball Federation|RO|f
+Royal Greys BSC|BE
+Saint Michael's Purple Knights|US
+Salve Regina Seahawks|US
+Savannah State Tigers and Lady Tigers|US
+SIU Edwardsville Cougars|US
+Softball Confederation of Asia
+Softball South Africa|ZA|f
+Technika Brno|CZ
+Texas Volts|US
+TJ Tempo Praha|CZ
+United States Collegiate Athletic Association|US|f
+Utah Talons|US
+Vietnam Baseball Softball Federation|VN|f
+Washington Huskies softball|US
+Western Carolina Catamounts|US
+Брестские Зубры|BY
+A.B. Caronno Softball|IT
+Abilene Christian Wildcats softball|US
+Adamson Lady Falcons softball|PH
+Alabama Crimson Tide softball|US
+Amager Vikings Softball Club|DK
+Amateur Softball Association of the Philippines|PH
+Anderson Ravens and Lady Ravens|US
+Angola Baseball & Softball Association|AO|f
+Appalachian State Mountaineers softball|US
+Aquinas Saints softball|US
+Arezzo Baseball Softball Club|IT
+Arizona Wildcats softball|US
+Arkansas Lady Razorbacks softball|US
+Army Black Knights softball|US
+Auburn Tigers softball|US
+Augsburg Dirty Slugs|DE
+Aussie Peppers|US
+Baden-Württembergischer Baseball- und Softballverband|DE|f
+Baldwin Wallace Yellow Jackets|US
+Ball State Cardinals softball|US
+Baltimore Monuments|US
+Barry Buccaneers softball|US
+Baseball & Softball Club Rovigo|IT
+Baseball- und Softballverband Berlin/Brandenburg|DE|f
+Bayerischer Baseball- und Softball-Verband|DE|f
+Baylor Bears softball|US
+Beijing Shougang Eagles|US
+Berlin Skylarks|DE
+Bethune–Cookman Wildcats softball|US
+Bielefeld Peanuts|DE
+Biola Eagles softball|US
+Boston College Eagles softball|US
+Boston University Terriers softball|US
+Bowling Green Falcons softball|US
+Bremen Dockers|DE
+Brown Bears softball|US
+Bucknell Bison softball|US
+Buffalo Bulls softball|US
+Butler Bulldogs softball|US
+BYU Cougars softball|US
+Cal Poly Mustangs softball|US
+Cal State Fullerton Titans softball|US
+Cal State Northridge Matadors softball|US
+California Commotion|US
+California Community College Athletic Association|US|f
+California Golden Bears softball|US
+California Vulcans softball|US
+Cameroon Baseball & Softball Federation|CM|f
+Canadian Wild|US
+Canisius Golden Griffins softball|US
+Cardinals de Labette|US
+Carolina Diamonds|US
+Caserta Softball|IT
+Central Arizona Vaqueras softball|US
+Central Arkansas Sugar Bears softball|US
+Central Michigan Chippewas softball|US
+Centre Colonels|US
+Charlotte 49ers softball|US
+Chattanooga Mocs softball|US
+Clan Softball Club|GB
+Clemson Tigers softball|US
+Cleveland Comets|US
+Coastal Carolina Chanticleers softball|US
+Colby Mules|US
+Colgate Raiders softball|US
+Colorado Christian Cougars|US
+Colorado State Rams softball|US
+Columbia Cougars|US
+Concordia Golden Eagles|US
+Cornell Big Red softball|US
+Creighton Bluejays softball|US
+Dakota State Trojans|US
+Dawson Buccaneers|US
+Dayton Flyers softball|US
+DePaul Blue Demons softball|US
+Dodge City Conquistadors|US
+Drake Bulldogs softball|US
+Duke Blue Devils softball|US
+Dulliken Ravens|CH
+East Texas A&M Lions softball|US
+Eastern Florida Titans|US
+Eastern Kentucky Colonels softball|US
+Emmanuel Lions|US
+Erie Kats|US
+Fairfield Stags softball|US
+Federação Paulista de Beisebol e Softbol|BR|f
+Federación Boliviana de Béisbol y Softbol|BO|f
+Federación Catalana de Beisbol y Softbol|ES|f
+Federación Israelí de Sóftbol|IL|f
+Federazione di baseball e softball del Belgio|BE|f
+Federazione di baseball e softball del Brunei|BN|f
+Federazione di baseball e softball del Burkina Faso|BF|f
+Federazione di baseball e softball del Ciad|TD|f
+Federazione di baseball e softball del Cile|CL|f
+Federazione di baseball e softball del Kazakistan|KZ|f
+Federazione di baseball e softball del Mali|ML|f
+Federazione di baseball e softball del Nepal|NP|f
+Federazione di baseball e softball del Niger|NE|f
+Federazione di baseball e softball del Senegal|SN|f
+Federazione di baseball e softball del Togo|TG|f
+Federazione di baseball e softball dell'Indonesia|ID|f
+Federazione di baseball e softball dell'Iraq|IQ|f
+Federazione di baseball e softball dell'Ucraina|UA|f
+Federazione di baseball e softball dell'Ungheria|HU|f
+Federazione di baseball e softball della Corea del Nord|KP|f
+Federazione di baseball e softball della Liberia|LR|f
+Federazione di baseball e softball della Moldavia|MD|f
+Federazione di baseball e softball della Nigeria|NG|f
+Federazione di baseball e softball della Sierra Leone|SL|f
+Federazione di baseball e softball della Slovenia|SI|f
+Federazione di baseball e softball della Turchia|TR|f
+Federazione di baseball e softball delle Figi|FJ|f
+Federazione di baseball e softball delle Isole Cook||f
+Federazione di baseball e softball dello Sri Lanka|LK|f
+Federazione di baseball e softball dello Zambia|ZM|f
+Federazione di baseball e softball dello Zimbabwe|ZW|f
+Federazione di baseball e softball di Haiti|HT|f
+Federazione di baseball e softball di Malta|MT|f
+Federazione di baseball e softball di Trinidad e Tobago|TT|f
+Federazione di softball del Botswana|BW|f
+Federazione di softball del Kenya|KE|f
+Federazione di softball dell'Irlanda||f
+Federazione di softball della Bulgaria|BG|f
+Federazione di softball della Corea del Sud|KR|f
+Federazione di softball della Danimarca|DK|f
+Federazione di softball della Grecia|GR|f
+Federazione di softball delle Filippine|PH|f
+Federazione di softball di Guernsey|GB|f
+Federazione di softball di Jersey|GB|f
+FIU Panthers softball|US
+Florida A&M Lady Rattlers softball|US
+Florida Atlantic Owls softball|US
+Florida State Seminoles softball|US
+Fordham Rams softball|US
+Freising Grizzlies|DE
+Fresno State Bulldogs softball|US
+George Mason Patriots softball|US
+George Washington Revolutionaries softball|US
+Georgetown Hoyas softball|US
+Georgia Southern Eagles softball|US
+Georgia State Panthers softball|US
+Georgia Tech Yellow Jackets softball|US
+Ghana Baseball and Softball Federation|GH|f
+Glenora Softball Club|NZ
+Graceland Yellowjackets|US
+Grand Canyon Antelopes softball|US
+Grand Forks Spitfires|US
+Grand Valley State Lakers softball|US
+Hafna- og Mjúkboltaband Íslands|IS|f
+Hamburger Baseball und Softball Verband|DE|f
+Hampton Lady Pirates softball|US
+Harvard Crimson softball|US
+Hawaii Rainbow Wahine softball|US
+Hawaii–Hilo Vulcans|US
+Hendrix Warriors|US
+Hessischer Baseball und Softball Verband|DE|f
+Hoboken Pioneers|BE
+Hofstra Pride softball|US
+Holy Cross Crusaders softball|US
+Hong Kong Softball Association||f
+Houston Christian Huskies softball|US
+Houston Cougars softball|US
+Illinois Fighting Illini softball|US
+Illinois State Redbirds softball|US
+Incarnate Word Cardinals softball|US
+Indiana Hoosiers softball|US
+Ingolstadt Schanzer|DE
+Iona Gaels softball|US
+Iowa Hawkeyes softball|US
+Iowa State Cyclones softball|US
+Jacksonville State Gamecocks softball|US
+James Madison Dukes softball|US
+Japan Softball Association|JP|f
+Kansas Jayhawks softball|US
+Kent State Golden Flashes softball|US
+Kentucky Wildcats softball|US
+Kokolishi
+La Crosse Steam|US
+La Salle Explorers softball|US
+Lafayette Leopards softball|US
+Lamar Lady Cardinals softball|US
+Lancaster Bible Chargers|US
+Las Diablillas|MX
+Lazio Baseball|IT
+Lee Flames|US
+Lees–McRae Bobcats|US
+Lehigh Mountain Hawks softball|US
+Leonas de Yucatán|MX
+Les Ours de Toulouse, Softball et Baseball Club|FR
+Lewis Flyers|US
+Lexington Stallions|US
+Liberty Lady Flames softball|US
+Lietuvos softbolo federacija|LT|f
+Long Beach State Beach softball|US
+Longwood Lancers softball|US
+Louisiana Ragin' Cajuns softball|US
+Louisiana Tech Lady Techsters softball|US
+Louisiana–Monroe Warhawks softball|US
+Louisville Cardinals softball|US
+Loyola Ramblers softball|US
+LSU Lady Tigers softball|US
+Lyngby Jokers|DK
+Madison Night Mares|US
+Manhattan Jaspers softball|US
+Marist Red Foxes softball|US
+Marshall Thundering Herd softball|US
+Maryland Terrapins softball|US
+McNeese Cowgirls softball|US
+Merrimack Warriors softball|US
+Miami Dade Sharks|US
+Michigan Ice|US
+Michigan State Spartans softball|US
+Michigan Wolverines softball|US
+MidAmerica Nazarene Pioneers|US
+Minnesota Golden Gophers softball|US
+Mississippi State Bulldogs softball|US
+Missouri State Lady Bears softball|US
+Missouri Tigers softball|US
+Mitteldeutscher Baseball- und Softballverband|DE|f
+Monmouth Hawks softball
+Morgan State Lady Bears softball|US
+Mount St. Mary's Mountaineers softball|US
+MSU Denver Roadrunners|US
+National Softball Association|US|f
+NC State Wolfpack softball|US
+Nebraska Cornhuskers softball|US
+Nevada Wolf Pack softball|US
+New Jersey Statesmen|US
+New Mexico Lobos softball|US
+New Paltz Hawks softball|US
+New South Wales Softball Association||f
+NHHI|NO
+Niagara Purple Eagles softball|US
+Nicholls Colonels softball|US
+North Alabama Lions softball|US
+North Carolina Tar Heels softball|US
+North Dakota Fighting Hawks softball|US
+North Dakota State Bison softball|US
+Northern Illinois Huskies softball|US
+Northern Territory Softball Association|AU|f
+Northwestern State Lady Demons softball|US
+Northwestern Wildcats softball|US
+Notre Dame Fighting Irish softball|US
+Nova Southeastern Sharks softball|US
+Oakland Golden Grizzlies softball|US
+Odense Giants Softball Klub|DK
+Ohio Bobcats softball|US
+Ohio State Buckeyes softball|US
+Oklahoma Sooners softball|US
+Oklahoma State Cowgirls softball|US
+Ole Miss Rebels softball|US
+Omaha Mavericks softball|US
+Oregon State Beavers softball|US
+Orioko Bate Bizkorrak Sofbol Kirol Elkartea|ES
+Pacific Lutheran Lutes softball|US
+Pan American Softball Confederation||f
+Pekin Lettes|US
+Penn State Nittany Lions softball|US
+Philadelphia Athletics|US
+Philadelphia Force|US
+Pittsburgh Champions|US
+Pittsburgh Hardhats|US
+Pittsburgh Panthers softball|US
+Princeton Tigers softball|US
+Projecte Softball Gavanenc|ES
+Providence Friars softball|US
+Purdue Boilermakers softball|US
+Queensland Softball Association||f
+Quinnipiac Bobcats softball|US
+Ratingen Goose Necks|DE
+Rhode Island Rams softball|US
+Rider Broncs softball|US
+RIT Tigers softball|US
+Rivier Raiders|US
+Rutgers Scarlet Knights softball|US
+Sacramento State Hornets softball|US
+Saint Francis Red Wolves softball|US
+Saint Joseph's Hawks softball|US
+Saint Leo Lions|US
+Saint Louis Billikens softball|US
+Saint Mary's Gaels softball|US
+Saint Peter's Peacocks softball|US
+Salvadoran Softball Federation|SV|f
+Sam Houston Bearkats softball|US
+San Diego State Aztecs softball|US
+San Jose State Spartans softball|US
+Santa Clara Broncos softball|US
+Saronno Softball|IT
+Saudi Baseball and Softball Federation|SA|f
+Schleswig-Holsteinischer Baseball und Softball Verband|DE|f
+Scrap Yard Fast Pitch|US
+Seton Hall Pirates softball|US
+Singapore Baseball & Softball Association|SG|f
+Sioux Falls Cougars|US
+SIU Edwardsville Cougars softball|US
+Snow Badgers|US
+Softball Association of India|IN|f
+Softball Australia|AU|f
+Softball klub Kaptol Lions|HR
+Softball klub Novi Zagreb|HR
+Softball klub Princ Jarun|HR
+Softball klub Princ Zagreb|HR
+Softball klub Zagreb Giants|HR
+Softball New Zealand|NZ|f
+South Alabama Jaguars softball|US
+South Australia Softball Association||f
+South Carolina Gamecocks softball|US
+South Florida Bulls softball|US
+Southeastern Louisiana Lady Lions softball|US
+Southern Arkansas Muleriders softball|US
+Southern Miss Golden Eagles softball|US
+St. Bonaventure Bonnies softball|US
+St. John's Red Storm softball|US
+St. Mary's Rattlers softball|US
+St. Norbert Green Knights softball|US
+Stanford Cardinal softball|US
+Stephen F. Austin Ladyjacks softball|US
+Südwestdeutscher Baseball- und Softballverband|DE|f
+Sunville Tigers|BE
+Sweet Briar Vixens softball|US
+Syracuse Salts|US
+Tasmanian Softball Council|AU|f
+Temple Owls softball|US
+Tennessee Lady Volunteers softball|US
+Texas A&M Aggies softball|US
+Texas A&M–Corpus Christi Islanders softball|US
+Texas Longhorns softball|US
+Texas Southern Tigers softball|US
+Texas State Bobcats softball|US
+Texas Tech Red Raiders softball|US
+Texas–Arlington Mavericks softball|US
+TJ Olympia Blansko|CZ
+Towcestrians Sports Club|GB
+Troy Trojans softball|US
+Tulsa Golden Hurricane softball|US
+UAB Blazers softball|US
+UC Davis Aggies softball|US
+UC Santa Barbara Gauchos softball|US
+UCF Knights softball|US
+UCLA Bruins softball|US
+UConn Huskies softball|US
+Uganda Baseball and Softball Federation|UG|f
+UMass Minutewomen softball|US
+UNC Greensboro Spartans softball|US
+Union St. Pölten|AT
+UNLV Rebels softball|US
+USSSA Pride|US
+UT Southern FireHawks|US
+Utah Utes softball|US
+Utah Valley Wolverines softball|US
+UTSA Roadrunners softball|US
+Valdosta State Blazers softball|US
+Victorian Softball Association||f
+Virginia Cavaliers softball|US
+Virginia Tech Hokies softball|US
+VSK Technika Brno|CZ
+Wausau Ignite|US
+Wayne State Wildcats|US
+WBSC Европа
+WBSC Океания
+Western Australia Softball Association||f
+Western Illinois Leathernecks softball|US
+Western Kentucky Lady Toppers softball|US
+Westminster Titans|US
+Wichita State Shockers softball|US
+Wisconsin Badgers softball|US
+Wisconsin–River Falls Falcons softball|US
+Zottegem Bebops|BE
+Ελληνική Φίλαθλη Ομοσπονδία Σόφτμπολ|GR
+Московские Чайники|RU
+Федерация бейсбола и софтбола России|RU|f
+Alma Scots softball|US
+Blinn Buccaneers|US
+Bridgewater Eagles softball|US
+Chicago Maroons softball|US
+Club Béisbol y Sófbol Miralbueno|ES
+CSU–Pueblo ThunderWolves softball|US
+Davis & Elkins Senators softball|US
+El Camino Warriors softball|US
+Federazione di baseball e softball del Lesotho|LS|f
+Flint Yellow Dogs|US
+Florida SouthWestern Buccaneers|US
+FSCJ Manta Rays|US
+Gannon Golden Knights softball|US
+Georgetown Tigers softball|US
+Graceland Yellowjackets softball|US
+Greensboro Pride Softball|US
+Guilford Quakers Softball|US
+Indian River State Pioneers softball|US
+Kotlářka Praha|CZ
+Marymount Saints softball|US
+Methodist Monarchs softball|US
+Moskvich|RU|a
+Nagold Mohawks|DE
+Palm Beach State Panthers softball|US
+Portland Cascade|US
+Randolph–Macon Yellow Jackets softball|US
+Southern Districts Softball Association|AU
+Southern Utah Thunderbirds softball|US
+Spectrum Praha|CZ
+Squirrels Koninklijke Borgerhoutse Base Softballclub vzw|BE
+St. Cloud State Huskies softball|US
+West Valley Vikings softball|US

@@ -1,0 +1,4501 @@
+Eintracht Francfort|DE||SGE
+Clube de Regatas do Flamengo|BR
+Club Atlético River Plate|AR||CARP
+SE Palmeiras|BR||SEP
+Al Nasr Riyad|SA
+Fluminense FC|BR
+Gimnasia La Plata|AR||GELP
+Botafogo FR|BR
+CA Independiente|AR||CAI
+CA San Lorenzo|AR||CASLA
+Fédération internationale de volley-ball|CH|f|FIVB
+Racing Club de Avellaneda|AR
+CR Vasco da Gama|BR||VDG CRVG
+Estudiantes de La Plata|AR
+CA Vélez Sarsfield|AR
+Argentinos Juniors|AR||AAAJ
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+MKE Ankaragücü|TR
+CA Lanús|AR
+CA Rosario Central|AR||CARC
+Gençlerbirliği SK|TR
+FK Dinamo Tirana|AL
+KS Teuta Durrës|AL
+CA Huracán|AR
+FC Erzgebirge Aue|DE||FCE
+KS Vllaznia Shkodër|AL
+CD Godoy Cruz|AR
+Club Sporting Cristal|PE
+Göztepe SK|TR
+Club Alianza Lima|PE
+Club Atlético Colón|AR
+CD Aves|PT
+Confédération européenne de volley-ball|LU|f|CEV
+Al-Arabi SC|QA
+Gazélec FC Ajaccio|FR||GFCOA
+Al Muharraq Club|BH
+CA Belgrano|AR
+Kardemir Karabükspor|TR
+SSC Farul Constanța|RO
+Fenerbahçe Spor Kulübü|TR||FBSK
+Qadsia Sporting Club|KW
+Trentino Volley|IT
+Associazione Sportiva Volley Lube|IT
+Chaumont Volley-Ball 52|FR||CVB52
+Ferro Carril Oeste|AR
+Instituto Córdoba|AR
+Confédération africaine de volley-ball||f|CAVB
+Güneş Vakıfbank Istanbul|TR
+Modène Volley|IT
+Zenit Kazan|RU
+Club Olimpo|AR
+Confédération asiatique de volley-ball||f|AVC
+Dresdner SC|DE||DSC
+Atlético de Rafaela|AR
+Confédération sud-américaine de volley-ball||f|CSV
+Eczacıbaşı Istanbul|TR
+HK Kópavogur|IS||HK
+SV Babelsberg 03|DE
+CSKA Moscou|RU
+Dinamo Moscou|RU
+IKSU|SE
+Olympiacos SFP|GR
+Patronato de Paraná|AR
+Skra Bełchatów|PL
+ZAKSA Kędzierzyn-Koźle|PL
+Al-Ahli Club|BH
+Fenerbahçe|TR
+Sir Safety Pérouse|IT
+Smouha SC|EG
+Club Deportivo Universidad César Vallejo|PE
+Club Deportivo Universidad San Martín de Porres|PE
+Difaâ d'El Jadida|MA||DHJ
+Imoco Volley Conegliano|IT
+Maccabi Tel Aviv Association|IL
+USK Prague|CZ
+Wadi Degla Sporting Club|EG
+Al Shorta Damas|SY
+Club Atlético Temperley|AR
+Lokomotiv Belgorod|RU
+Noliko Maaseik|BE
+AGIL Volley|IT
+CA San Martín|AR
+Olympiakos|GR
+Sisley Volley|IT
+AEK Athènes|GR||AEK
+Club Atlético Los Andes|AR
+Dynamo Kazan|RU
+Jastrzębski Węgiel|PL
+Piemonte Volley|IT
+TUSEM Essen|DE
+UYBA Volley|IT
+Associação Social e Esportiva Sada|BR
+Aydın Büyükşehir Belediyespor|TR
+Berlin Recycling Volleys|DE
+Club Athlético Paulistano|BR
+Club Atlético Central Córdoba|AR
+Dinamo Moscou|SU
+Étoile rouge de Belgrade|RS
+Ouralotchka Iekaterinbourg|RU
+Pallavolo Piacenza|IT
+Paykan Tehran Volleyball Club|IR
+Rabita Bakou|AZ
+Resovia Rzeszów|PL
+SSV Ulm 1846|DE
+Volleyball Casalmaggiore|IT
+Galatasaray|TR
+Hisamitsu Springs|JP
+Iraklis|GR
+Longhorns du Texas|US
+Pallavolo Scandicci Savino Del Bene|IT
+Paris Volley|FR
+Sporting Clube de Portugal|PT
+Unione Sportiva Pro Victoria Pallavolo Monza|IT
+Volley Bergame|IT
+Ziraat Bankası Ankara|TR
+Azerrail Bakou|AZ
+CA Racing Córdoba|AR
+CS Dinamo București|RO
+CSM Volei Alba-Blaj|RO
+Estudiantil Porteño|AR
+Gabeca Pallavolo Spa|IT
+Golden Gophers du Minnesota|US
+Halkbank Ankara|TR
+Knack Randstad Roeselare|BE
+Lokomotiv Novossibirsk|RU
+Lokomotiv VK|AZ
+Mladost Zagreb|HR
+Oural Oufa|RU
+Power Volley Milano|IT
+Racing Club de Cannes|FR
+Tours Volley-Ball|FR||TVB
+Ungmennafélagið Afturelding|IS
+VK Lokomotiv|RU
+Wolverines du Michigan|US
+Zarechie Odintsovo|RU
+Association sportive de Cannes Volley-Ball|FR
+Association sportive de Tanda|CI
+Azəryol VK|AZ
+Club Comunicaciones|AR
+Dukla Liberec|CZ
+JT Marvelous|JP
+Kolbotn IL|NO
+KS Developres Rzeszów|PL
+M. Roma Volley|IT
+NEC Red Rockets|JP
+Osasco Voleibol Clube|BR
+Pallavolo Padoue|IT
+Panathinaikos Athènes|GR
+PSPS Chemik Police|PL
+Rio de Janeiro Volêi Clube|BR
+Unicaja Almería|ES
+Verona Volley|IT
+VK Modřanská Prostějov|CZ
+Vojvodina Novi Sad|RS
+Volero Zurich|CH
+Wildcats du Kentucky|US
+Zénith Saint-Pétersbourg|RU
+ACH Volley|SI
+Arkas Spor|TR
+Asterix Avo Volley|BE
+Azerbaijan Volleyball Federation|AZ|f|AVF
+Beşiktaş|TR
+Beyoğluspor|TR
+BSV 92 Berlin|DE
+Buckeyes d'Ohio State|US
+Budowlani Łódź|PL
+Ceske Budejovice|CZ
+Club Atlético Mitre|AR||CAM
+Club de Gimnasia y Tiro|AR
+Cornhuskers du Nebraska|US
+Crimson d'Harvard|US
+CSKA Sofia|BG
+Dynamo Krasnodar|RU
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+Incheon Heungkuk Life Insurance Pink Spiders WVC|KR
+İqtisadçı VK|AZ
+Iskra Odintsovo|RU
+Kalleh Mazandaran Volley Club|IR
+Kenya Commercial Bank|KE||KCB
+Latina Volley|IT
+Männerturnverein Stuttgart 1843|DE
+Műegyetemi AFC|HU||MAFC
+OK Partizan Vizura|RS
+OK Tent|RS
+Racing Club de France|FR||RCF
+SCC Berlin|DE||SCC
+Schweriner SC|DE
+Seoul GS Caltex Kixx WVT|KR
+Stade français|FR
+Suwon Hyundai Engineering & Construction Hillstate|KR
+THY Spor Kulübü|TR
+Trojans de l'USC|US
+Ungmennafélagið Stjarnan|IS
+Universidade Sport Club|BR
+Volley Mulhouse Alsace|FR||VMA
+VSG Altglienicke|DD
+Al Ahly|EG
+Aris Volleyball Club|GR
+Asociación Deportiva Atenas de Córdoba|AR
+AZS Częstochowa|PL
+AZS Olsztyn|PL
+AZS Politechnika Warszawska|PL
+Azzurra Volley Florence|IT
+Cardinals de Louisville|US
+Cheonan Hyundai Capital Skywalkers VC|KR
+Chieri '76 Volleyball|IT
+Club Ciudad de Bolívar|AR
+Club Voleibol Pòrtol|ES
+Club Voleibol Teruel|ES
+Daejeon Jung Kwan Jang Red Sparks WVC|KR
+Denso Airybees|JP
+Dinamo București|RO
+Esporte Clube Pinheiros|BR
+Gazprom-Iourga Sourgout|RU
+Golden Bears de Californie|US
+Grupo Desportivo de Sesimbra|PT
+Guangdong Evergrande Women's Volleyball Club|CN
+Hitachi Sawa Rivale|JP
+Huskies de Washington|US
+İller Bankası Ankara|TR
+Joy Volley Vicence|IT
+Leningradka|RU
+Levallois Paris Saint-Cloud|FR
+Levski Sofia|BG
+ŁKS Łódź|PL
+Minas Belo Horizonte|BR
+Minas Tênis Clube|BR
+National Association of Intercollegiate Athletics|US|f|NAIA
+Nilüfer Belediye|TR
+Nittany Lions de Penn State|US
+OK Budvanska Rivijera|ME
+Olymp Prague|CZ
+Pallavolo Femminile Matera|IT
+Panasonic Panthers|JP
+Praia Clube|BR
+SK UP Olomouc|CZ
+Tigers d'Auburn|US
+Tigers de Clemson|US
+TSV Unterhaching|DE
+Turkish Volleyball Federation|TR|f|TVF
+Umbria Volley|IT
+Virtus Le Cannet|FR
+Warta Zawiercie|PL
+Yeşilyurt|TR
+You Energy Volley Piacenza|IT
+Ageo Medics|JP
+Aggies du Texas|US
+Arago de Sète|FR
+Aris Salonique|GR
+ASD Pallavolo Turin|IT
+Associação Desportiva RJX|BR
+Associação Vôlei Bauru|BR
+AZS Wrocław|PL
+Beavers de l'État de l'Oregon|US
+BKS Stal Bielsko-Biała|PL
+Black Angels Pérouse Volley|IT
+Blue Devils de Duke|US
+Buducnost Podgorica|ME
+Bulldogs de Gonzaga|US
+Bursa Büyükşehir Belediyespor|TR
+Busan OK Savings Bank OKman VC|KR
+Callipo Sport|IT
+Central Norte|AR
+Confédération brésilienne de volley-ball|BR|f|CBV
+CSM Bucureşti|RO
+Cuneo Granda Volley|IT
+Cuprum Lubin|PL
+CVM Tomis Constanța|RO
+Daejeon Samsung Fire and Marine Insurance Bluefangs VC|KR
+Deutscher Volleyball-Verband|DE|f|DVV
+Ethnikos Athènes|GR
+Fakel Novy Ourengoï|RU
+Falkenbergs VBK|SE
+FC Barcelona Voleibol|ES
+Gators de la Floride|US
+Gimcheon Korea Expressway Corporation Hi-pass WVC|KR
+Hwaseong IBK Altos|KR
+Hypo Tirol Innsbrück|AT
+Japan Volleyball Association|JP|f|JAV
+Megavolley|IT
+OK Radnički Kragujevac|RS
+Okayama Seagulls|JP
+Pałac Bydgoszcz|PL
+Postar 064 Belgrade
+Prisma Volley Tarente|IT
+Proton Balakovo|RU
+Pyeongtaek KB Insurance Stars VC|KR
+Redhawks de Miami|US
+Rote Raben Vilsbiburg|DE
+Samotlor Nijnievartovsk|RU
+Smaesch Pfeffingen|CH
+Suntory Sunbirds|JP
+Teodora Pallavolo Ravenne|IT
+Terrapins du Maryland|US
+Tianjin Bridgestone|CN
+Toray Arrows|JP
+Toyota Auto Body Queenseis|JP
+UPCN Vóley Club|AR
+VK Khimik|UA
+VK Kouzbass Kemerovo|RU
+VK Maritsa|BG
+Volley Gonzaga Milan|IT
+Volley Milan|IT
+Zeren SK|TR
+ŽOK Železničar|RS
+Al Rayyan Volleyball Team|QA
+Associação Coreana de Voleibol|KR|f
+Bayi Shenzhen|CN
+Bearcats de Cincinnati|US
+BSE Budapest|HU
+Bulldogs de Mississippi State|US
+Club Al Shams|EG
+Club Atlético Douglas Haig|AR
+Club Atlético Palermo|AR
+Club de volleyball d'Istanbul|TR
+Club Italia|IT
+Club Universitario de Buenos Aires|AR
+Club Voleibol Ciutadella|ES
+Club Voleibol Haro|ES
+Club Voleibol Torrelavega|ES
+CSM Bucarest|RO
+CSM Târgoviște|RO
+CV 2004 Tomis Constanţa|RO
+CVB Barça|ES
+Czarni Radom|PL
+Effector Kielce|PL
+Fédération algérienne de volley-ball|DZ|f
+Fédération finlandaise de basket-ball|FI|f
+Fédération royale marocaine de volley-ball|MA|f
+Fédération tunisienne de volley-ball|TN|f
+General Paz Juniors|AR
+Giannino Pieralisi Volley|IT
+GS Iraklis Thessalonique|GR
+Gwangju Pepper Savings Bank AI Peppers WVC|KR
+Hylte/Halmstad VBK|SE
+Incheon Korean Air Jumbos VC|KR
+Kométa Kaposvár|HU
+Köpenicker SC|DE
+KS Piecobiogaz Murowana Goślina|PL
+Kuzeyboru GSK|TR
+Ladies in Black Aachen|DE
+LP Viesti Salo|FI
+Mirador Volleyball|DO
+Montpellier Université Club|FR
+Neptunes de Nantes Volley-ball|FR
+Nova KBM Branik|SI
+OK Kamnik|SI
+OSC Bremerhaven|DE
+Pallavolo Pinerolo|IT
+Panionios|GR
+PAOK Salonique|GR
+Partizan Belgrade|RS
+Pioneer Red Wings|JP
+Porto Ravenne Volley|IT
+Prefaxis Menen|BE
+Quimsa|AR
+Reinickendorfer Füchse|DE
+Rome Volley|IT
+São Caetano Esporte Clube|BR
+Sarıyer Belediyesi|TR
+Sesi-SP|BR
+Shahrdari Urmia|IR
+Shanghai Bright Ubest|CN
+Shanghai Volleyball Club|CN
+Suwon Korea Electric Power Corporation Vixtorm VC|KR
+Tigers du Missouri|US
+Trefl Gdańsk|PL
+U Sports|CA|f
+USA Volleyball|US|f
+USC Münster|DE
+Utes de l'Utah|US
+Vammalan Lentopallo|FI
+Vasas SC Volleyball|HU
+VC Kuanysh|KZ
+VDK Gent Dames|BE
+VfB 91 Suhl|DE
+VfB Leipzig|DE
+VK Altaï|KZ
+VK Lokomotiv Kharkiv|SU
+VK Minsk|BY
+VK Severodontchanka|UA
+Vôlei Natal|BR
+Volley Lindemans Asse-Lennik|BE
+Wolfdogs Nagoya|JP
+ŽOK Jedinstvo|RS
+ŽOK Rijeka|HR
+A.E.K. Athens V.C.|GR
+AC Near East|GR
+Aggies d'Utah State|US
+Al Arabi Qatar|QA
+Aon hotVolleys Vienne|AT
+Aranmare Akita Shonai|JP
+Australian Volleyball Federation|AU|f
+Avtodor-Metar|RU
+AZS PWSZ Nysa|PL
+Béziers Volley|FR
+Brasil Vôlei Clube|BR
+Castelo da Maia GC|PT
+Chemik Bydgoszcz|PL
+Chinese Volleyball Association|CN|f
+Cimed Florianópolis|BR
+Club Natació Terrassa|ES
+Club San Martín de Corrientes|AR
+Club sportif sfaxien|TN
+Club Voleibol Aguere|ES
+Club Voleibol J.A.V. Olímpico|ES
+Criollas de Caguas|PR
+Croatian Volleyball Federation|HR|f
+CS Ştiinţa Bacău|RO
+CSU Metal Galați|RO
+CVM Remat Zalău|RO
+Dinamo Krasnodar|RU
+Egyptian Volleyball Federation|EG|f
+Eimsbütteler TV|DE
+Étoile sportive du Sahel|TN
+Falcons de Bowling Green|US
+Federación del Voleibol Argentino|AR|f
+Fédération Portugaise de Volleyball|PT|f
+Federazione Italiana Pallavolo|IT|f
+Førde VBK|NO
+Golden Panthers de Florida International|US
+Grêmio Recreativo Barueri|BR
+Halkbank Spor Kulübü|TR
+Hermes Volley Oostende|BE
+Iaroslavitch Iaroslavl|RU
+Ienisseï|RU
+IMG Academy|US|a
+Impel Wrocław|PL
+Istanbul BB|TR
+Jedinstvo Užice|RS
+Jiangsu ECE Volleyball|CN
+Jinestra Odessa|UA
+JT Thunders|JP
+JTEKT Stings Aichi|JP
+Kurobe AquaFairies|JP
+Les Sorcières de l'Orient|JP
+Liaoning Brilliance Auto|CN
+Libyan Volleyball Federation|LY|f
+Loma Negra de Olavarría|AR
+London Polonia|GB
+LTS Legionovia Legionowo|PL
+Maliye Milli Piyango|TR
+Mean Green de North Texas|US
+Midshipmen de la Navy|US
+MTV Ingolstadt|DE
+Narbonne Volley|FR
+Nea Salamis Famagusta VC|CY
+New Mater Volley Castellana Grotte|IT
+NTNUI|NO
+NUC Volleyball|CH
+Numancia CMA Soria|ES
+Omitchka Omsk|RU
+Perungan Pojat|FI
+PFU BlueCats|JP
+Porto Robur Costa Ravenne|IT
+PTPS Piła|PL
+PTT Spor Kulübü|TR
+Rams de Colorado State|US
+Randaberg IL|NO
+Rome Volley Club|IT
+Russian Volleyball Federation|RU|f
+Sarmayeh Bank|IR
+SC Potsdam|DE
+Seoul Woori Card Woori Won PVC|KR
+Slavia Bratislava|SK
+Sohar SC|OM
+South Alabama Jaguars|US
+Spacer's Toulouse Volley|FR
+Spartak Saint-Pétersbourg|RU
+Sporting Club d'Alexandrie|EG
+Sporting Clube de Espinho|PT
+SVG Lüneburg|DE
+SVS Post Schwechat|AT
+SWD Powervolleys Düren|DE
+Tampereen Isku-Volley|FI
+TED Ankara Kolejliler|TR
+Tourcoing Lille Métropole Volley-Ball|FR
+TSV Bayer Dormagen|DE
+Türk Telekom Ankara|TR
+TuS Erndtebrück|DE
+TV Amriswil|CH
+UAI Urquiza|AR
+VC Kanti Schaffhouse|CH
+VfB Friedrichshafen|DE
+Virtus Reggio de Calabre|IT
+VK Karlovarsko|CZ
+Volejbal Brno|CZ
+Volley Millenium Brescia|IT
+Volleyball Federation of Armenia|AM|f
+Zhejiang New Century Tourism Volleyball|CN
+Zhetysu|KZ
+ŽOK Ub|RS
+1. VC Wiesbaden|DE
+Albanian Federation of Volleyball|AL|f
+Albi Volley-Ball - USSPA|FR
+Alterna Stade poitevin Volley-Ball|FR
+Amatori Volley Bari|IT
+Aquacare Halen|BE
+ASC Göttingen von 1846|DE
+Asker SK|NO
+ASKÖ Linz-Steg|AT
+Asnières Volley 92|FR
+Athletes Unlimited Volleyball|US
+ATSC Sparkasse Wildcats Klagenfurt|AT
+BBTS Siatkarz Original Bielsko-Biała|PL
+Beauvais Oise UC|FR
+Beijing BAW|CN
+Beijing Volleyball|CN
+Beşiktaş JK|TR
+Bigbank Tartu|EE
+Bison de North Dakota State|US
+Bobcats de l'Ohio|US
+Bratislavský VK|SK
+Bulgarian Volleyball Federation|BG|f
+Çanakkale Belediyespor|TR
+Centro Ester Pallavolo Naples|IT
+Charleroi Volley|BE
+Chemnitzer PSV|DE
+Chinese Taipei Volleyball Association|TW|f
+Club Atlético Olimpia|UY
+Club Atlético Sarmiento (La Banda)|AR
+Club Banco Nación|AR
+Club Deportivo Arquitectura|ES
+Club Deportivo Iruña|ES
+Club San Fernando|AR
+Club Voleibol Cuesta Piedra|ES
+Club Voleibol Diego Porcelos|ES
+Club Voleibol Guaguas|ES
+Club Voleibol Playas de Benidorm|ES
+Club Voleibol Sant Cugat|ES
+Cougars de BYU|US
+CSM Corona Brașov|RO
+Datovoc Tongeren|BE
+Dynamo-Yantar Kaliningrad|RU
+Eczacıbaşı SK|TR
+Engelholms VS|SE
+Entente Sportive Le Cannet-Rocheville|FR
+Ereğli Belediye|TR
+Espérance sportive de Tunis|TN
+Estudiantes de Bahía Blanca|AR
+Ethnikós Alexandroúpolis|GR
+F.C. Tokyo|JP
+Federación Paraguaya de Voleibol|PY|f
+Fédération des Émirats arabes unis de volley-ball|AE|f
+Fédération du Kazakhstan de volley-ball|KZ|f
+Fédération française de volley-ball|FR|f
+Foinikas Syros V.C.|GR
+Foolad Sirjan VC|IR
+Futbol Club Barcelona|ES
+G.C. Lamia|GR
+Gazi Üniversitesi|TR
+Gentofte Volley|DK
+GKS Katowice|PL
+GKS Płomień Milowice|PL
+Golden Eagles de Marquette|US
+Goubernia Nijni Novgorod|RU
+Jadar Radom|PL
+Jockey Club Rosario|AR
+Karayolları Spor Kulübü|TR
+Karşıyaka|TR
+Koll Volleyball|NO
+KPSK Stal Mielec|PL
+Kruh Czerkasy|UA
+Lausanne UC|CH
+Leites Nestlé|BR
+Leonas de Ponce|US
+Liniers de Bahía Blanca|AR
+Lokomotiv Balajary|AZ
+Lokomotiv-Izoumroud Iekaterinbourg|RU
+LOVB Nebraska|US
+Luk Lublin|PL
+Markopoulo A.O.|GR
+Mechâal Baladiat Béjaïa|DZ
+Moerser SC|DE
+Neruda Volley|IT
+Nippon Steel Sakai Blazers|JP
+Norges Volleyballforbund|NO|f
+NRK Nyíregyháza|HU
+Oita Miyoshi Weisse Adler|JP
+Örkelljunga VK|SE
+P.A.E.E.K.|CY
+Pakistan Volleyball Federation|PK|f
+PAOK Thessalonique|GR
+Pielaveden Sampo|FI
+Pilots de Portland|US
+Pinkin de Corozal|US
+Polish Volleyball Federation|PL|f
+Polisportiva Adolfo Consolini|IT
+Polisportiva Filottrano Pallavolo|IT
+Pribuzhie|BY
+Qatar Volleyball Association|QA|f
+Racing de Olavarría|AR
+Radomka Radom|PL
+Rainbow Warriors d'Hawaï|US
+Raision Loimu|FI
+Rapid Bucarest|RO
+Rapid București|RO
+Real Federación Española de Voleibol|ES|f
+Richa Michelbeke|BE
+Roadrunners d'UTSA|US
+Robur Ravenne|IT
+RTV 1879 Basel|CH
+Saint-Nazaire Volley-Ball Atlantique|FR
+Saint-Raphaël Var Volley-Ball|FR
+SK Aich-Dob|AT
+Ślepsk Suwałki|PL
+Slovenská volejbalová federácia|SK|f
+Spes Volley Conegliano|IT
+Sportivo Las Parejas|AR
+SSK Calisia Kalisz|PL
+Surabaya Samator|ID
+SV Lohhof|DE
+Svenska Volleybollförbundet|SE|f
+Swiss Volley|CH|f
+Takefuji Bamboo|JP
+TMU Bold|CA
+Tokyo Great Bears|JP
+Topvolley Precura Antwerpen|BE
+Trojans de Little Rock|US
+TSC Berlin|DE
+Tungsram SC|HU
+Turun Toverit|FI
+Unión de Sunchales|AR
+Valencianas de Juncos|US
+Vandœuvre Nancy Volley-Ball|FR
+VC Epicentr-Podolyany|UA
+VC Marek Union-Ivkoni|BG
+VC Oudegem|BE
+VC Shakhtar Donetsk|UA
+VfR Garching|DE
+Victorina Himeji|JP
+VK Chakhtior Salihorsk|BY
+VK Kladno|CZ
+VK Královo Pole|CZ
+Volley Köniz|CH
+Volley Talmassons|IT
+Volleyball Federation of India|IN|f
+Volleyball Federation of Vietnam|VN|f
+VTV Bình Điền Long An|VN
+Waves de Pepperdine|US
+Wesser Graz|AT
+Wildcats de Weber State|US
+World ParaVolley||f
+Zamalek Sporting Club|EG
+ZAON Kifissia|GR
+Zinella Volley Bologne|IT
+ŽOK Dinamo|RS
+ŽOK Jedinstvo Brčko|BA
+A.O. Thiras|GR
+Aalborg HIK|DK
+AE Nikaia|GR
+Afyon Belediye Yüntaş|TR
+Aggies de North Carolina A&T|US
+Agrupación Deportiva A Pinguela|ES
+Al Ahly Women's Volleyball|EG
+Alaska Nanooks|US
+Allgäu Team Sonthofen|DE
+Altotevere Volley|IT
+Anorthosis Famagusta Volley|CY
+Anteaters d'UC Irvine|US
+APOEL Nicosia|CY
+Aras Kargo|TR
+Argos Volley|IT
+Aris Thessaloniki Women's Volleyball|GR
+Arona Las Playas Americas Tenerife|ES
+Associação de Jovens da Fonte do Bastardo|PT
+Associação Desportiva Brusque|BR
+Associação Desportiva e Cultural Metodista|BR
+Association de volley-ball arabe
+Association municipale des sports et loisirs de Fréjus volley-ball|FR
+ASV Landau|DE
+Athletic Club Orestiada|GR
+Athletic Union of Larissa 1964|GR
+AZS Politechnika Warszawa|PL
+AZS Poznań|PL
+Bahrain Volleyball Association|BH|f
+Balkan Volleyball Association
+Bangladesh Volleyball Federation|BD|f
+Barij Essence|IR
+Békéscsabai RSE
+Belarus Volleyball Federation|BY|f
+Belgrano San Nicolás|AR
+Benfica Lisbonne|PT
+Bergen Studentidrettslag|NO
+Black Volley Beskydy|CZ
+Bulldogs d'Alabama A&M|US
+Bulldogs de South Carolina State|US
+Burevisnyk-ShVSM Chernihiv|UA
+Campinas Voleibol Clube|BR
+Charilaos Trikoupis Messolonghi B.C.|GR
+Circolo Canottieri Aniene|IT
+Club africain|TN
+Club Alianza Lima Vóley|PE
+Club Ciudad de Buenos Aires|AR
+Club Deportivo San Andrés Basquet|AR
+Club féminin de Carthage|TN
+Club Náutico Hacoaj|AR
+Club olympique de Kélibia|TN
+Club Sportivo Alsina|AR
+Club Voleibol 7 Islas|ES
+Club Voleibol Albacete|ES
+Club Voleibol Alcobendas|ES
+Club Voleibol Vall d'Hebron|ES
+Club Voleibol Zaragoza|ES
+Crusaders de Valparaiso|US
+CS Arcada Galați|RO
+CSA Steaua București|RO
+CSD La Emilia|AR
+Cultural Géminis|PE
+CV Universidad de San Martín de Porres|PE
+Dachau|DE
+Danish Volleyball Federation|DK|f
+Dínamo-LO|RU
+EA Patras|GR
+Eagles de Florida Gulf Coast|US
+Emlak TOKİ|TR
+Emma Villas Volley|IT
+Esmoriz Ginásio Clube|PT
+Esporte Clube União Suzano|BR
+Étoile olympique La Goulette Kram|TN
+Évreux Volley-ball|FR
+FC Porto|PT
+Federação Real Belga de Voleibol|BE|f
+Federació Andorrana de Voleibol|AD|f
+Federación Boliviana de Voleibol|BO|f
+Federación Colombiana de Voleibol|CO|f
+Federación de Voleibol de Chile|CL|f
+Federación Serbia de Voleibol|RS|f
+Fédération chypriote de volley-ball|CY|f
+Fédération estonienne de volley-ball|EE|f
+Federazione Sammarinese Pallavolo|SM|f
+Federbrau Volleyball|TH
+Fortuna Odense Volley|DK
+Freiburger Turnerschaft von 1844|DE
+Fujian Xi Meng Bao|CN
+Gamecocks de Jacksonville State|US
+Gea Happel Amigos Zoersel|BE
+GFCO Ajaccio Volley-Ball|FR
+Gigantes del Sur|AR
+Gjerpen IF|NO
+Grêmio Recreativo e Esportivo Reunidas|BR
+Gunma Green Wings|JP
+Gwardia Wrocław|PL
+Halychanka-WUNU|UA
+Hebar Pazardzhik|BG
+Helvia Recina Volley Macerata|IT
+Hurrikaani Loimaa|FI
+İdmanocağı|TR
+IFK Helsingborg|SE
+IHF Volley Frosinone|IT
+Indesit|RU
+İnegöl Belediye|TR
+Iraqi Volleyball Federation|IQ|f
+Islamic Republic of Iran Volleyball Federation|IR|f
+Istres Ouest Provence Volley-Ball|FR
+Jakarta Bhayangkara Presisi|ID
+Jakarta BNI 46|ID
+Kokkolan Tiikerit|FI
+Lebanese Volleyball Federation|LB|f
+Levallois Sporting Club|FR
+Lidingö SK|SE
+Liedon Parma|FI
+Lindesberg VBK|SE
+Lomas Vóley|AR
+LOVB Atlanta|US
+LOVB Austin|US
+LOVB Houston|US
+Lyngby Volley|DK
+Macedonian Volleyball Federation|MK|f
+Mets de Guaynabo|US
+MEVZA
+MGTU Moscou|RU
+Miskolci VSC|HU
+MKS Banimex Będzin|PL
+Mouloudia Sport de Bousalem|TN
+Nakhonratchasima Volleyball Club|TH
+National Junior College Athletic Association|US|f
+Nepal Volleyball Association|NP|f
+Netzhoppers Königs Wusterhausen|DE
+Nice Volley-Ball|FR
+Nilüfer Belediyespor|TR
+Nurmon Jymy|FI
+OK Kakanj|BA
+OK Marina Kaštela|HR
+Oral Roberts Golden Eagles|US
+Orbita-ZTMK-ZNU|UA
+Oriveden Ponnistus|FI
+Oslo Volley|NO
+Oufimotchka|RU
+Pallavolo Catania|IT
+Pallavolo Città di Castello|IT
+Pallavolo Falconara|IT
+Pallavolo Molfetta|IT
+Pallavolo Virtus Sassuolo|IT
+Panionios V.C.|GR
+Piraikos Syndesmos|GR
+Płomień SA Sosnowiec|PL
+Prikame Perm|RU
+Promoball Volleyball Flero|IT
+PV Lugano|CH
+Quimper Volley 29|FR
+Ramblers de Loyola|US
+Red Storm de Saint John|US
+Redhawks de Seattle|US
+Rennes Volley 35|FR
+Retrievers d'UMBC|US
+Roter Stern Leipzig|DE
+Ruini Florence|IT
+Rwandese Volleyball Federation|RW|f
+Saipa Alborz VC|IR
+Sakhaline|RU
+Samorodok Khabarovsk|RU
+San Francisco Signal|US
+SC Neubrandenburg|DE
+SCD Muñiz|AR
+Schwarz-Weiß Erfurt Volley-Team|DE
+Serviço Social da Indústria|BR
+Severstal|RU
+Shinshu Matsumoto Tridents|JP
+Sichuan University Women's Volleyball Club|CN
+SigortaShop VK|TR
+Sökespor Kulübü|TR
+Son Amar Palma|ES
+Sparkling Volley Milan|IT
+Sport Lisboa e Benfica|PT
+St. Thomas Tommies|US
+Stella Étoile sportive Calais|FR
+Stocznia Szczecin|PL
+Stod Volley|NO
+Strømsgodset IF|NO
+Supervolley Ens|AT
+Supreme Chonburi VC|TH
+SVS Sokol V|AT
+Székesfehérvári MÁV Előre SC|HU
+Terville Florange Olympique Club|FR
+Thunderbirds de Southern Utah|US
+Tioumen|RU
+TSC Eintracht Dortmund 48/95|DE
+TSG Weinheim|DE
+TSV Düdingen|CH
+TSV Giesen|DE
+Turun Urheiluliitto|FI
+TV Schönenwerd|CH
+Unisul São José|BR
+Utah Valley Wolverines|US
+Vaqueras de Bayamón|US
+Värnamo FK|SE
+VBC Biel-Bienne|CH
+VBC Galina
+VBC Waremme|BE
+VC Argex Duvel Puurs|BE
+VC Barkom-Kazhany|UA
+VC Dynamo Luhansk|UA
+VC Haasrode Leuven|BE
+VC Radiotechnik|LV
+VC Universitet-Tekhnolog Belgorod|RU
+Vegyész RC Kazincbarcika|HU
+Vikersund IF|NO
+VK Bakı|AZ
+VK Grozny|RU
+VK Korabelka
+VK Minyor Pernik
+VK Ostrava|CZ
+VK Slavia Sofia
+VK Tioumen|RU
+VolAlto Caserta|IT
+Voleibolni Klub Yenisey Krasnoyarsk|RU
+Vóley Murcia|ES
+Volley Ball Club Riom Auvergne|FR
+Volley Forlì|IT
+Volley Näfels|CH
+Volley Soverato|IT
+Volley-Ball Club Chamalières|FR
+Volleyball England|GB|f
+Volleyball Federation of Kosovo|XK|f
+Volleyball South Africa|ZA|f
+Voreas Hokkaido|JP
+VT Toyota Wouters Averbode|BE
+VV Essen|DE
+ŽOK Split 1700|HR
+A.S. Apollon Patras|GR
+AA Supergas Brás|BR
+Academia do Vôlei Uberlândia|BR
+AD La Curtidora|ES
+ADK Alma-Ata|KZ
+AE Karava|CY
+Aero Odolena Voda|CZ
+Ahmedabad Defenders|IN
+Akaa-Volley|FI
+Alanya Belediyespor|TR
+Alingsås VBK|SE
+Anagennisi Arta|GR
+APOEL V.C.|CY
+Apollon Kalamarias|GR
+Arbor Reggio Emilia|IT
+Armée patriotique rwandaise Volleyball Club|RW
+ASD 4 Torri Ferrare Volley|IT
+ASD Cagliari Volley|IT
+Associação Amigos do Vôlei|BR
+Associação Atlética Neurologia Ativa|BR
+Associação de Paula e Montecristo Voleibol|BR
+Associação de Voleibol da Irlanda do Norte|GB|f
+Associação Desportiva Classista Bradesco|BR
+Associação Gambiana de Voleibol|GM|f
+Associação Nacional de Voleibol do Lesoto|LS|f
+Associação Omanense de Voleibol|OM|f
+Associação Rio do Sul Vôlei|BR
+Associação Social Esportiva Índios Guarus|BR
+Asswehly|LY
+ASUL Lyon Volley-Ball|FR
+ASW Béjaïa|DZ
+Atlant VC|BY
+Avenir sportif de La Marsa|TN
+Avia Pervia Modena|IT
+Avignon Volley-Ball|FR
+Avtomobilchi|UZ
+Azerrail|AZ
+AZS AWF Poznań|PL
+AZS Białystok|PL
+AZS KSZO Ostrowiec Świętokrzyski|PL
+AZS Warszawa|PL
+AZS-AWF Warszawa|PL
+Bahçelievler Belediye Spor Kulübü|TR
+Bandung BJB Tandamata|ID
+Beylikdüzü Women's Volleyball Team|TR
+BK Tromsø|NO
+Bộ Tư lệnh Thông tin|VN
+Boca Juniors volleyball|AR
+Bordeaux-Mérignac Volley|FR
+Borisov-BGUFK|BY
+Bosöns IK|SE
+Bowie State Bulldogs|US
+Brasília Vôlei|BR
+Brøndby VK|DK
+Buenos Aires Unidos|AR
+BYU Cougars men's volleyball|US
+BZBK|AZ
+C.V. Ca'n Ventura Palma|ES
+Cal Poly Humboldt Lumberjacks|US
+Cal Poly Pomona Broncos|US
+Cal State San Bernardino Coyotes|US
+Calisia Kalisz|PL
+Cambrai Volley|FR
+Çan Gençlik Kale SK|TR
+Chênois Genève|CH
+Cisy Nałęczów|PL
+Citycenter Amstetten|AT
+Clamart Volley-Ball|FR
+Club Atlético Vélez Sarsfield|AR
+Club d'athlétisme Villa Dora|AR
+Club de Golf del Uruguay|UY
+Club Deportivo Boston College|CL
+Club Italiano|AR
+Club Obras Sanitarias|AR
+Club Sportivo General San Martín|AR
+Club Volei Miranda|ES
+Club Voleibol Haris|ES
+Club Voleibol Melilla|ES
+Club Voleibol Nuestra Señora de la Luz|ES
+Clube Desportivo Macaé Sports|BR
+Crema Volley|IT
+Crimsoda Krasnoperekopsk|UA
+CS Universitatea Cluj-Napoca|RO
+CSKA Kiev|UA
+CSO Voluntari 2005|RO
+CSU Târgu Mureș|RO
+Cuatto Giaveno Volley|IT
+CUS Parma Pallavolo Femminile|IT
+Czech Volleyball Federation|CZ|f
+Diamond Food Volleyball Club|TH
+Dicle University women's volleyball team|TR
+Distrito Nacional Women|DO
+Energia Gomel|BY
+Esporte Clube Banespa|BR
+Esporte Clube Futuro|BR
+Estudiantes de Paraná|AR
+Ethnikos Piraeus V.C.|GR
+Falcons de St. Augustine's|US
+Federação Angolana de Voleibol|AO|f
+Federação Beninense de Voleibol|BJ|f
+Federação de Voleibol da Bósnia e Herzegovina|BA|f
+Federação de Voleibol da Guiana|GY|f
+Federação de Voleibol de Suriname|SR|f
+Federação Galesa de Voleibol|GB|f
+Federação Georgiana de Voleibol|GE|f
+Federação Lituana de Voleibol|LT|f
+Federação Palestina de Voleibol|PS|f
+Federação Queniana de Voleibol|KE|f
+Federação Ucraniana de Voleibol|UA|f
+Federação Uruguaia de Voleibol|UY|f
+Federação Uzbeque de Voleibol|UZ|f
+Federação Venezuelana de Voleibol|VE|f
+Federación Ecuatoriana de Voleibol|EC|f
+Federación Luxemburguesa de Voleibol|LU|f
+Federación Nacional de Voleibol de Guatemala|GT|f
+Federación Nacional de Voleibol de Honduras|HN|f
+Fédération de volley-ball du Congo||f
+Fédération guinéenne de volley-ball|GN|f
+Fédération ivoirienne de volley-ball|CI|f
+Fédération malienne de volley-ball|ML|f
+Finnish Volleyball Association|FI|f
+Floby VK|SE
+Florens Volley Castellana Grotte|IT
+Florida A&M Rattlers and Lady Rattlers|US
+FO Vrilissia
+Foyer laïque Saint-Quentin Volley-Ball|FR
+Fundação de Apoio ao Desenvolvimento Educacional de Montes Claros|BR
+GAS Archelaos Katerinis|GR
+Görlitzer Turnverein 1847|DE
+Gråå BK|SE
+Gruppo Sportivo Fini Modena|IT
+GS Apollon Smyrni|GR
+Habo Wolley|SE
+Hainaut Volley|FR
+Henan Shuanghui|CN
+Hitachi Belle Fille|JP
+HOK Domaljevac|BA
+Holte IF|DK
+Hungarian Volleyball Federation|HU|f
+IL Gneist|NO
+IL Jardar|NO
+Institut fédéral de volley-ball|FR
+Ionikos Nikaias|GR
+Iskra Luhansk|UA
+Israeli Volleyball Association|IL|f
+İstanbul Gençlik Spor Kulübü|TR
+Jakarta Electric PLN|ID
+Joker Świecie|PL
+Kansas City Roos|US
+Kaposvári Női RC
+Kashiwa Angel Cross|JP
+Kenya Pipeline|KE
+KFUM Jönköping|SE
+KFUM Örebro|SE
+Khatam Ardakan VC|IR
+Kifissia V.C.|GR
+Kolbäcks VK|SE
+Kommunalnik-Mogilev|BY
+Korea Volleyball Association|KR|f
+KS Anilana Łódź|PL
+KS Norwid Częstochowa|PL
+Kungälvs VBK|SE
+Kuusamon Pallo-Karhut|FI
+KV Drita
+KV Tirana|AL
+KWK Gabrowo|BG
+L.E. Leipzig|DE
+La Rochette Volley|FR
+LiigaPloki|FI
+Lokomotyv Kyiv|SU
+London Malory|GB
+LOVB Madison|US
+LOVB Miami|US
+LOVB Minnesota|US
+LOVB Salt Lake|US
+LP Bank Ninh Bình|VN
+LP Kangasala|FI
+Maccabi Tel Awiw|IL
+Mackenzie Esporte Clube|BR
+Manisa Büyükşehir Belediyespor|TR
+Maryenlist Odense|DK
+Matin Varamin|IR
+McNeese Cowboys and Cowgirls|US
+Miaukatuz Kirol Kluba|ES
+Middelfart VK|DK
+Minelli Modena|IT
+Minerva Volley Pavie|IT
+Mizan Khorasan VC|IR
+MKS Dąbrowa Górnicza|PL
+Mouloudia Club d'Alger|DZ
+MSV Pampow|DE
+MTV Stuttgart|DE
+Nagliyatchi VC|AZ
+Nakhonnon VC|TH
+Namibia Volleyball Federation|NA|f
+Nantes Rezé Métropole Volley|FR
+National Christian College Athletic Association|US|f
+NawaRo Straubing|DE
+NEC Blue Rockets|JP
+Neftochimic 2010|BG
+North European Volleyball Zonal Association||f
+NOVA Novokouïbychevsk|RU
+Nyborg VBK|NO
+Ohio State Buckeyes men's volleyball|US
+Ohno Oil Hiroshima Oilers|JP
+OK Maribor
+OK Napredak Odžak
+OK Ribnica Kraljevo|RS
+Omichka VK|RU
+Omonoia AC Volleyball|CY
+Orange Attackers|JP
+Österreichischer Volleyballverband|AT
+Oststeinbeker SV|DE
+Palembang Bank Sumsel Babel|ID
+Palerme Volley|IT
+Pallavolo Loreto|IT
+Pallavolo Mondovì|IT
+Pallavolo Ornavasso|IT
+Pallavolo Pineto|IT
+Pallavolo Sumirago|IT
+Pamvohaikos V.C.|GR
+Panachaiki Volleyball Club|GR
+Pannaxiakos AON|GR
+Paraná Vôlei Clube|BR
+Paris Jean-Bouin|FR
+Parme Volley Girls|IT
+Pärnu VK|EE
+Penn State Nittany Lions men's volleyball|US
+Penn State Nittany Lions women's volleyball|US
+Petrokimia Gresik Pupuk Indonesia|ID
+Philippine Volleyball Federation|PH|f
+Plataneros de Corozal|PR
+Plessis-Robinson Volley-ball|FR
+Polisportiva Antares|IT
+Pro Sport Berlin 24|DE
+Progona VBK|SE
+PTSV Aachen|DE
+Radnički Beograd|RS
+Reds du Nouveau-Brunswick|CA
+Robur Pallavolo Scandicci|IT
+Romanian Volleyball Federation|RO|f
+Röplabda Club Kecskeméti|HU
+Rosario Sonder|AR
+RSR Walfer
+Sadia Esporte Clube|BR
+Şahdağ-Şirvan Voleybol Klubu|AZ
+Salihli Belediyespor|TR
+San Isidro de San Francisco|AR
+San Jose State Spartans women's volleyball|US
+Sassuolo Volley|IT
+Saudi Arabia Volleyball Association|SA|f
+Savo Volley|FI
+SCM Craiova|RO
+SCM U Craiova|RO
+Scottish Volleyball Association|GB|f
+Selver x TalTech|EE
+Seramiksan|TR
+SESC-RJ|BR
+SK Slavia Prague|CZ
+SK Tirana|AL
+Skjetten Sportsklubb|NO
+Slavia Prague|CZ
+Solhanspor|TR
+Sotkamon Jymy|FI
+Spor Toto SK|TR
+Stanford Cardinal women's volleyball|US
+Stokke IL|NO
+SV Braunsbedra|DE
+SV Empor Berlin|DE
+SV Sinsheim|DE
+Taipei Jinghua Women's Volleyball Team|TW
+Telekom Bakı Voleybol Klubu|AZ
+Texans de Tarleton State|US
+Thunderbirds de la UCB|CA
+TI-Volley|AT
+TIF Viking|NO
+TJ Bohemians Praha|CZ
+TJ Sokol Šternberk|CZ
+Tokat Belediye Plevnespor|TR
+Töölön Vesa|FI
+Torvastad IL|NO
+TPS Rumia|PL
+Trentino Rosa|IT
+Trinity Western Spartans|CA
+TSV Herrsching|DE
+TSV Landsberg|DE
+TSV Milbertshofen|DE
+Turan VK|AZ
+TV Bühl|DE
+TVF Spor Lisesi
+UCLA Bruins women's volleyball|US
+UNC Greensboro Spartans|US
+UNI Opole|PL
+Unione Sportiva Esperia|IT
+United VC|PH
+Universal Volley Femminile Modène|IT
+Universidade Federal de Juiz de Fora|BR
+UNTreF Vóley|AR
+Ushuaïa Ibiza Voley|ES
+UVB Arbesbach|AT
+Varsity Blues de Toronto|CA
+VBC Cheseaux|CH
+VC Neuwied 77|DE
+VC Wiesbaden|DE
+VC Yurydychna Akademiya Kharkiv|UA
+Verona Volley Femminile|IT
+Vigo Volleyball Club|ES
+Vingåkers VK|SE
+Virtus Pallavolo Bologna|IT
+VK Chemes Humenné|SK
+VK Lvi Praha|CZ
+VK Selver Tallinn|EE
+VK Sparta|RU
+VK Tulitsa Tula|RU
+Volejbol'nyj Klub Dinamo-Jantar'|RU
+Volejbol'nyj Klub Spartak Moskva|RU
+Volejbolen klub CSKA|BG
+Volley 80 Pétange
+Volley Club 1999 Busnago|IT
+Volley Club de Marcq-en-Barœul|FR
+Volley De Haan|BE
+Volley Toggenburg|CH
+Volleyball Franches-Montagnes|CH
+Volleyball New Zealand|NZ|f
+Volleyball Santa Croce|IT
+VT Hambourg|DE
+Washington Huskies women's volleyball|US
+Wayne State Warriors|US
+Win Streak|TW
+Wisła Cracovie|PL
+X.A.N. Thessaloniki|GR
+Ystads IF|SE
+Zapadny Bug VC|BY
+Zhemchuzhina Polessia|BY
+Zhytychi Zhytomyr|UA
+ŽOK Gacko|BA
+ŽOK Luka Bar|ME
+ŽOK Spartak|RS
+Амкодор|BY
+Одбојкашки савез Републике Српске|BA
+1. VC Hannover|DE
+A.E.P. Olympias Patras|GR
+A.O. Giouchtas Archanon|GR
+A.P.A.V.|BR
+A.P.S. Aias Evosmou|GR
+A.S. Olympiakos Volou|GR
+A.S. Poseidon Neas Michanionas|GR
+Aarhus Volleyball|DK
+Accademia dello Sport|IT
+Adana Toros BYZ|TR
+AEL Limassol|CY
+AEL Limassol VC|CY
+Afghanistan Volleyball Association|AF|f
+Afyon Belediye Yüntaş Spor Kulübü|TR
+Air Force|TH
+Air Force Women's Volleyball Club|TH
+Akademia Sant'Anna|IT
+Akkuş Belediyespor|TR
+Al Sadd Volleyball|QA
+Al-Wasl SC|AE
+Alabama Crimson Tide women's volleyball|US
+Alajärven Ankkurit|FI
+Alanta-DNU|UA
+Altekma SK|TR
+Aluminium Al-Mahdi Hormozgan VC|IR
+Amager VK|DK
+Amchit Club|LB
+American Samoa Volleyball Federation|US|f
+Anápolis Vôlei|BR
+AONS Milon|GR
+Aprilia Volley|IT
+Arçelik|TR
+Arizona State Sun Devils women's volleyball|US
+Arizona Wildcats women's volleyball|US
+Arkansas Razorbacks women's volleyball|US
+AS Rota Volley|IT
+ASK Nizhny Novgorod|RU
+Asociación Cultural y Deportiva Bomberos|ES
+Associação Afegã de Voleibol|AF|f
+Associação Atlética Ponte Preta Country Club|BR
+Associação Brusquense de Esporte e Lazer|BR
+Associação Caramuru Vôlei|BR
+Associação de Voleibol Amador da Malásia|MY|f
+Associação de Voleibol Amador das Marianas Setentrionais||f
+Associação de Voleibol Amador de Anguilla|GB|f
+Associação de Voleibol Amador de Antígua e Barbuda|AG|f
+Associação de Voleibol Amador de Brunei|BN|f
+Associação de Voleibol Amador de São Cristóvão e Nevis|KN|f
+Associação de Voleibol da Jamaica|JM|f
+Associação de Voleibol da Mongólia|MN|f
+Associação de Voleibol da República Democrática Popular da Coreia|KP|f
+Associação de Voleibol da Zâmbia|ZM|f
+Associação de Voleibol das Bermudas||f
+Associação de Voleibol das Ilhas Cook||f
+Associação de Voleibol das Ilhas Virgens Britânicas|GB|f
+Associação de Voleibol das Maldivas|MV|f
+Associação de Voleibol de Barbados|BB|f
+Associação de Voleibol de Belize|BZ|f
+Associação de Voleibol de Dominica|DM|f
+Associação de Voleibol de Gibraltar|GB|f
+Associação de Voleibol de Granada|GD|f
+Associação de Voleibol de Hong Kong|CN|f
+Associação de Voleibol de Macau|CN|f
+Associação de Voleibol de Malta|MT|f
+Associação de Voleibol de Montserrat|GB|f
+Associação de Voleibol de São Vicente e Granadinas|VC|f
+Associação de Voleibol de Singapura|SG|f
+Associação de Voleibol de Tonga|TO|f
+Associação de Voleibol do Malawi|MW|f
+Associação de Voleibol do Sudão|SD|f
+Associação de Voleibol do Taiti|FR|f
+Associação de Voleibol dos Estados Federados da Micronésia|FM|f
+Associação Desportiva Classista Bradesco Atlântica|BR
+Associação Iemenita de Voleibol|YE|f
+Associação Irlandesa de Voleibol|IE|f
+Associação Kuaitiana de Voleibol|KW|f
+Associação Maringaense de Voleibol|BR
+Associação Mauriciana de Voleibol|MU|f
+Associação Nacional de Voleibol da Suazilândia|SZ|f
+Associação Nauruana de Voleibol|NR|f
+Associação Professor Artur Novaes|BR
+Associação Tanzaniana de Voleibol|TZ|f
+Associação Zimbabuana de Voleibol|ZW|f
+Association sportive féminine de Tunis|TN
+Association sportive illacaise|FR
+Ateneo Mariano Moreno Vóley|AR
+Athlītikos Politistikos Fysiolatrikos Syllogos Īraklīs Chalkidas|GR
+Atlético Madrid Voleibol|ES
+ATSV Erlangen|DE
+Auburn Tigers women's volleyball|US
+Audax Modena|IT
+Axis Shanks Guibertin|BE
+Aydın Büyükşehir Belediye SK|TR
+Ayutthaya A.T.C.C.|TH
+Azot Cherkasy|UA
+AZS AGH Kraków|PL
+Baden Volleys SSC Karlsruhe|DE
+Balıkesir Büyükşehir Belediyespor|TR
+Ball State Cardinals men's volleyball|US
+Bank Keshavarzi Tehran VC|IR
+Barbãr Girls|BE
+Bassano Volley|IT
+Bayi Volleyball|CN
+Baylor Bears women's volleyball|US
+Bazargani Javaheri Gonbad VC|IR
+Bento Vôlei|BR
+Bhutan Volleyball Federation|BT|f
+Bigadiç Belediyesi Spor Kulübü|TR
+Binder Blaubären TSV Flacht|DE
+Blaksamband Íslands|IS|f
+Blindheim IL|NO
+Blumenau Voleibol Clube|BR
+Bogor LavAni|ID
+Bolu Belediyespor Volleyball Club|TR
+Borregos Salvajes|MX
+Bramfelder SV|DE
+Brandeis Judges|US
+Brunelli Volley|IT
+Budivelnyk-Dynamo-Bukovyna|UA
+Budowlani Toruń|PL
+Burevestnik Almaty|KZ
+BYU Cougars women's volleyball|US
+C.V. Tarragona Sant Pere i Sant Pau|ES
+CA Boca Juniors|AR
+Cabo de Cruz Boiro Voleibol|ES
+Cal Poly Mustangs women's volleyball|US
+Calgary Dinos|CA
+California Golden Bears women's volleyball|US
+Çanakkale BSK|TR
+Çankaya Belediyesi|TR
+Carabins de l'Université de Montréal|CA
+Caribeñas VC|DO
+Caruur Volley Gent|BE
+CD San José|ES
+CDU Granada|ES
+CEF 5|AR
+Central State Marauders and Lady Marauders|US
+Central Washington Wildcats|US
+Centre national de volley-ball|FR
+Changas de Naranjito|US
+Changos de Naranjito|US
+Chemie Volley Mitteldeutschland|DE
+Cherno More|BG
+Chonburi VC|TH
+Cienfuegos|DO
+Cincinnati Bearcats women's volleyball|US
+Circolo Sportivo Rizzoli|IT
+Cisterna Volley|IT
+Cizre Belediyespor|TR
+Club Agrupación Voleibol Esquimo Dos Hermanas|ES
+Club Alès en Cévennes Volley-Ball|FR
+Club Atlético y Progreso|AR
+Club Daom|AR
+Club de Regatas Rosario|AR
+Club Deportivo Berazategui|AR
+Club Deportivo Heidelberg|ES
+Club Deportivo Lufkin|BR
+Club Esportiu Hispano Francès|ES
+Club Handbol Bordils|ES
+Club Harrods Gath & Chaves|AR
+Club Joventut les Corts|ES
+Club Olympic|BO
+Club Tucumán de Gimnasia|AR
+Club Universitario de Córdoba|AR
+Club Universitario de La Plata|AR
+Club Voleibol Calvo Sotelo|ES
+Club Voleibol Caravaca|ES
+Club Voleibol Cordoba|ES
+Club Voleibol Emevé|ES
+Club Voleibol Esplugues|ES
+Club Voleibol Oviedo|ES
+Club Voleibol Sanse|ES
+Club Voleibol Viladecans|ES
+Clube Académico da Trofa|PT
+Clube Atlético Pirelli|BR
+Colorado Buffaloes women's volleyball|US
+Colorado State Rams women's volleyball|US
+CS Universitatea Cluj|RO
+Çukurova Belediyespor Voleyball Club|TR
+Curitiba Vôlei|BR
+CUS Bologna|IT
+CUS Vérone|IT
+Cutrofiano Volley|IT
+CV Deportivo Géminis|PE
+CV Xàtiva|ES
+Dale IL|NO
+Dalin Myślenice|PL
+Damash Gilan VC|IR
+Degerfors Volley Orion|SE
+Deja sport Burgas|BG
+Deutscher Turn- und Sportverein|NA
+Develi Belediyespor|TR
+DHV Odense|DK
+Dionysos VC|CY
+Dresdner SSV|DE
+Duke Blue Devils women's volleyball|US
+Dunaferr SE|HU
+Dürener Turnverein 1847|DE
+EA Larissa|GR
+El Jaish SC|QA
+Enkaspor|TR
+Eser Sports Club|TR
+Espaillat Women|DO
+Esteghlal Ladies Volleyball Club
+ESV Lokomotive Pirna|DE
+Families of Fallen Patriots Foundation|TR
+Faworyt Łubnie|UA
+Fayetteville State Broncos|US
+FC Schüttorf 09|DE
+Feather River Golden Eagles|US
+Federação Árabe Síria de Voleibol|SY|f
+Federação Bangladeshiana de Voleibol|BD|f
+Federação Burquinense de Voleibol|BF|f
+Federação Cabo-Verdiana de Voleibol|CV|f
+Federação Camaronesa de Voleibol|CM|f
+Federação Cambojana de Voleibol|KH|f
+Federação Centro-Africana de Voleibol|CF|f
+Federação Chadiana de Voleibol|TD|f
+Federação Comorense de Voleibol|KM|f
+Federação Congolesa de Voleibol|CG|f
+Federação Costarriquenha de Voleibol|CR|f
+Federação Cubana de Voleibol|CU|f
+Federação de Voleibol da Guiné-Bissau|GW|f
+Federação de Voleibol da Moldávia|MD|f
+Federação de Voleibol da Papua Nova Guiné|PG|f
+Federação de Voleibol da República Islâmica da Mauritânia|MR|f
+Federação de Voleibol da Serra Leoa|SL|f
+Federação de Voleibol das Bahamas||f
+Federação de Voleibol das Ilhas Cayman||f
+Federação de Voleibol das Ilhas Feroe||f
+Federação de Voleibol das Ilhas Marshall|MH|f
+Federação de Voleibol das Ilhas Salomão|SB|f
+Federação de Voleibol das Seychelles|SC|f
+Federação de Voleibol de Botsuana|BW|f
+Federação de Voleibol de Myanmar|MM|f
+Federação de Voleibol de Samoa|WS|f
+Federação de Voleibol de Timor-Leste|TL|f
+Federação de Voleibol de Trinidad e Tobago|TT|f
+Federação de Voleibol de Tuvalu|TV|f
+Federação de Voleibol de Vanuatu|VU|f
+Federação de Voleibol do Burundi|BI|f
+Federação de Voleibol do Sudão do Sul|SS|f
+Federação de Voleibol do Tajiquistão|TJ|f
+Federação de Voleibol do Turquemenistão|TM|f
+Federação Djibutiana de Voleibol|DJ|f
+Federação Etíope de Voleibol|ET|f
+Federação Fijiana de Voleibol|FJ|f
+Federação Gabonesa de Voleibol|GA|f
+Federação Ganesa de Voleibol|GH|f
+Federação Groenlandesa de Voleibol|DK|f
+Federação Guinéu-Equatoriana de Voleibol|GQ|f
+Federação Haitiana de Voleibol|HT|f
+Federação Jordaniana de Voleibol|JO|f
+Federação Laosiana de Voleibol|LA|f
+Federação Liberiana de Voleibol|LR|f
+Federação Malgaxe de Voleibol|MG|f
+Federação Mexicana de Voleibol|MX|f
+Federação Moçambicana de Voleibol|MZ|f
+Federação Monegasca de Voleibol|MC|f
+Federação Nacional de Voleibol da Eritreia|ER|f
+Federação Nigerina de Voleibol|NE|f
+Federação Palauana de Voleibol|PW|f
+Federação Panamenha de Voleibol|PA|f
+Federação Quirguiz de Voleibol|KG|f
+Federação Salvadorenha de Voleibol|SV|f
+Federação Santomense de Voleibol|ST|f
+Federação Senegalesa de Voleibol|SN|f
+Federação Somali de Voleibol|SO|f
+Federação Togolesa de Voleibol|TG|f
+Fédération nigériane de volley-ball|NG|f
+Federazione pallavolistica del Nicaragua|NI|f
+Fenice Volley Isernia|IT
+Ferrocarril Oeste
+Florida Gators women's volleyball|US
+Fluminense Football Club|BR
+Forest Leaves Kumamoto|JP
+Fragolad Kagoshima|JP
+FTSV Straubing|DE
+FUS de Rabat|MA
+Futura Volley Giovani|IT
+G.N.O. Aris Nikaias|GR
+G.S. Iraklis Thessalonikis|GR
+G.S. Kerateas
+G.S. Niki Volou|GR
+Ganja volleyball club|AZ
+Garda VC|IE
+Gaziantep Gençlik ve Spor İl Müdürlüğü Gençlik ve Spor Kulübü|TR
+Geas Volley|IT
+Gebze Belediyesi Spor Kulübü|TR
+Gedania Gdańsk|PL
+Gençlerbirliği Women's Volleyball Team|TR
+Genève Volley|CH
+Georgia Bulldogs women's volleyball|US
+Gioia del Volley|IT
+Gislaveds VBK|SE
+Giti Pasand Isfahan VC|IR
+GKS Stoczniowiec Gdańsk|PL
+Golden Bears et Pandas de l'Alberta|CA
+Golem Volley|IT
+Górnik Katowice|PL
+Grand Nancy Volley-Ball|FR
+Grêmio Náutico União|BR
+Gruppo Sportivo Vigili del Fuoco Natale Casadio|IT
+Gruppo Sportivo Volley Cadelbosco|IT
+GSS Sunbeams|JP
+GSVE Delitzsch|DE
+Guam Volleyball Federation|US|f
+Guerreras|DO
+Gümüşhane Torul Gençlik|TR
+Haliliye Belediyespor|TR
+Hämeenlinnan Pallokerho|FI
+Hapoel Mate-Asher Ako|IL
+Harvard Crimson women's volleyball|US
+Hatay Büyükşehir Belediye Gençlik ve Spor Kulübü (pallavolo)|TR
+Havash Gonbad VC|IR
+Hawaii Rainbow Wahine volleyball|US
+Hawaii Rainbow Warriors volleyball|US
+Hekimoğlu Global Connect Travel Bursa Voleybol İhtisas Spor Kulübü|TR
+Hindú Club Resistencia|AR
+Hokkaido Yellow Stars|JP
+Houston Cougars women's volleyball|US
+Howard Bison|US
+HSG Universität Greifswald|DE
+Huracanes de Bolívar|VE
+Huskies de Sainte-Marie|CA
+Hutnik Kraków|PL
+Hvidovre Volleyball Club|DK
+Idea Khonkaen|TH
+IF Kraft|FI
+Igo Gênes Volley|IT
+IK Ymer|SE
+IL Kvernbit|NO
+IL ROS|NO
+Illinois Fighting Illini women's volleyball|US
+Illinois State Redbirds women's volleyball|US
+Indiana Hoosiers women's volleyball|US
+Indomita Modena|IT
+Innstranda IL|NO
+Iowa State Cyclones women's volleyball|US
+Itajaí Vôlei|BR
+JA Gifu Rioreina|JP
+Jakarta Pertamina Enduro|ID
+Jakarta Popsivo Polwan|ID
+Jedynka Aleksandrów Łódzki|PL
+Jedynka Łomża|PL
+Jogging Volley Altamura|IT
+Joinville Vôlei|BR
+Jomala IK|FI
+Jordan Volleyball Federation|JO|f
+Kansas Jayhawks women's volleyball|US
+Kansas State Wildcats women's volleyball|US
+Karayolları|TR
+Kathmandu Spikers|NP
+Kazanlak Volley|BG
+KDYUSSH Champion Kyiv|UA|a
+Kenshokai RedHearts|JP
+Kentucky Wildcats women's volleyball|US
+Kenya Prisons|KE
+Kerkinitida|UA
+Keski-Savon Pateri|FI
+KFUM Göteborg|SE
+KFUM Volda|NO
+King-Bangkok|TH
+Kinh Bắc Bắc Ninh
+Kiribati National Volleyball Federation|KI|f
+KKS Mickiewicz Kluczbork|PL
+Kohila VK
+Kommunalnik Grodno|BY
+Kommunalnik-GrGU|BY
+Konak Belediye|TR
+Koninklijke Volleybalclub Racing Genk|BE
+Korson Veto|FI
+Krispol Września|PL
+Krungkao VC|TH
+Kryazh-Meduniversytet|UA
+KS Camper Wyszków|PL
+Kudus Sukun Badak|ID
+Kula Belediyespor|TR
+Kurashiki Ablaze|JP
+La Romana Men|DO
+La Romana Women|DO
+La Unión de Formosa|AR
+Lapuan Virkiä|FI
+Larong Volleyball sa Pilipinas|PH|f
+Latvian Volleyball Federation|LV|f
+Lechia Tomaszów Mazowiecki|PL
+Lega Nazionale Trieste|IT
+Legia Warsaw|PL
+Legion Obuhovo|BY
+Levallois Sporting Club Volley-ball|FR
+Levski Volley|BG
+Libertad Burgi Vóley|AR
+Liechtensteiner Volleyball-Verband|LI|f
+Liga da Guiana Francesa de Voleibol|FR|f
+Ligare Sendai|JP
+Lilliput Pallavolo|IT
+Linköpings VC|SE
+Ljungby VBK|SE
+Loko-Angara|RU
+Long Beach State Beach men's volleyball|US
+Long Beach State Beach women's volleyball|US
+Louisiana Christian Wildcats and Lady Wildcats|US
+Louisiana–Monroe Warhawks women's volleyball|US
+Louisville Cardinals women's volleyball|US
+LOVB Los Angeles
+Loyola Ramblers men's volleyball|US
+LP Vampula|FI
+LSU Tigers women's volleyball|US
+Lunds VK|SE
+Lupi Pallavolo Santa Croce|IT
+M.O. Apollon Arnaias|GR
+M.Siks Blaasveld VC|BE
+M&G Scuola Pallavolo|IT
+Maccabi Hod-Hasharon|IL
+Marconi M.M. Volley Spolète|IT
+Marko-VSTU VC|BY
+Markochim Mariupol|UA
+Martigues Volley-Ball|FR
+Maryland Terrapins women's volleyball|US
+Memleket Men's Volleyball Team|TR
+Mens Sana in Corpore Sano 1871|IT
+Messiniakos|GR
+Mesto Tampere|FI
+Michigan State Spartans women's volleyball|US
+Michigan Wolverines women's volleyball|US
+Mietałłurg Żłobin|BY
+Minnesota Golden Gophers women's volleyball|US
+Missouri Tigers women's volleyball|US
+MOK Mursa Osijek|HR
+Monteros Vóley Club|AR
+Morze Bałtyk Szczecin|PL
+Mungyeong Sangmu VC|KR
+Muratpaşa Belediyespor|TR
+Murov Az Terminal|AZ
+MVK Odesa|UA
+Nadezhda VC|BY
+Nakhon Ratchasima Men's Volleyball Club|TH
+Nasr athletic Hussein Dey|DZ
+Nebraska Cornhuskers women's volleyball|US
+Neftyanik Orenburg|RU
+Nesbyen IL|NO
+Netaş|TR
+Niue Island Volleyball Federation||f
+Nordre Sande IL|NO
+Notre Dame Fighting Irish women's volleyball|US
+O.F.I.|GR
+Obiettivo Risarcimento Volley|IT
+Ohio State Buckeyes women's volleyball|US
+OK Borac
+OK Budva|ME
+OK Dinamo Zagreb|HR
+OK Hit Nova Gorica
+OK Karađorđe|RS
+OK Kaštela|HR
+OK Mladi Radnik Požarevac|RS
+OK Mladost Brčko
+OK Poreč|HR
+OK Spartak Subotica|RS
+OK Spodnja Savinjska
+OK Takovo|RS
+OK Železničar Beograd|RS
+Oklahoma Sooners women's volleyball|US
+Ole Miss Rebels women's volleyball|US
+Olimpia Sulęcin|PL
+Olimpiada Neapolis|CY
+Olympias Frenarou|CY
+Opart 369 Volleyball Club|TH
+Oppdal Idrettslag|NO
+Örebro VBS|SE
+Oregon Ducks women's volleyball|US
+P.O. Moudanion|GR
+Pafiakos VC|CY
+Paghiakos GS|GR
+Pallavolo Belluno|IT
+Pallavolo Cecina|IT
+Pallavolo Cesena|IT
+Pallavolo Cisterna 88|IT
+Pallavolo Gallico|IT
+Pallavolo Hermaea|IT
+Pallavolo Mantoue|IT
+Pallavolo Marsala|IT
+Pallavolo Milano Vittorio Veneto|IT
+Pallavolo Reima Crema|IT
+Pallavolo Vallecamonica Sebino|IT
+Pallavolo Volta|IT
+Panachaiki GE|GR
+Panionios G.S.S.|GR
+Papagou|GR
+Peerless Volleyball Club
+Pepperdine Waves men's volleyball|US
+Pepperdine Waves women's volleyball|US
+Peräseinäjoen Toive|FI
+Persepolis VC|IR
+Petrarca Pallavolo|IT
+Petro Gazz Angels|PH
+Philippine National Volleyball Federation|PH|f
+Pibulsongkram Phitsanulok|TH
+Pico Football Club|AR
+Pieksämäen Namika|FI
+Pieksämäki Volley|FI
+Pitt Greensburg Bobcats|US
+Pittsburgh Panthers women's volleyball|US
+PLKS Pszczyna|PL
+PNV Waasland|BE
+Polisportiva Amazzoni Agrigento|IT
+Polisportiva Gialeto|IT
+Porfyras Freattidos Sports Club|GR
+Potsdamer Sport-Union|DE
+Primorotchka|RU
+Princeton Tigers men's volleyball|US
+Proflex Women's Volleyball Club|TH
+Pronar Parkiet Hajnówka|PL
+PSNKK Club
+PSvBG Salzburg|AT
+Puerto General San Martín Vóley|AR
+Puijo Wolley|FI
+PuMa-Volley|FI
+Purdue Boilermakers women's volleyball|US
+Purdue Fort Wayne Mastodons|US
+Rangsit University Volleyball Club|TH
+Real Grupo de Cultura Covadonga|ES
+Regatas Lima|PE
+Rembert Torhout|BE
+Renasce Vôlei Sorocaba|BR
+RIG Falköping|SE
+Roma Pallavolo|IT
+Royal Belgian Korfball Federation|BE|f
+S.F. Pierikos Katerinis|GR
+SA Mérignac|FR
+Saaremaa VK|EE
+SAB Volley|IT
+Saint Michael's Purple Knights|US
+Saint-Dié-des-Vosges Volley-ball|FR
+Salento d'Amare Taviano|IT
+Salve Regina Seahawks|US
+Salwa Alsabah SC
+Samsun BŞB. Anakent Spor Kulübü|TR
+San Cristóbal|DO
+San Diego State Aztecs women's volleyball|US
+San Juan de la Maguana|DO
+San Pedro de Macorís|DO
+Sanam Tehran VC|IR
+Santa Catarina Voleybol Clube|BR
+Santeramo Sport|IT
+Sanyo Redthor|JP
+Savannah State Tigers and Lady Tigers|US
+Saydia de Sidi Bou Saïd|TN
+Saydia Sports|TN
+Schwarz-Weiß Erfurt|DE
+SCVA Paul Mitchell|US
+SDI Spid|BA
+Sendai Belle Fille|JP
+Sens Volley 89|FR
+Sertse Podillia|UA
+SGK Voleybol İhtisas Kulübü|TR
+Shahdab Yazd Volleyball Club|IR
+Shahrdari Tabriz VC|IR
+Shandong Laishang Bank|CN
+Shandong Volleyball|CN
+Shikoku Eighty 8 Queen|JP
+Siatkarz Wieluń|PL
+Sichuan Volleyball|CN
+Sisaket VC|TH
+SK Volejbal Ústí nad Labem|CZ
+ŠKP Bratislava|SK
+Skra Varsovie|PL
+Skreia IL|NO
+Skurios Volleys Borken|DE
+Śląsk Wrocław|PL
+SMS PZPS Sosnowiec|PL
+SMU Mustangs women's volleyball|US
+Sollentuna VK|SE
+Sorgun Belediyespor|TR
+South Carolina Gamecocks women's volleyball|US
+South China AA volleyball team|CN
+South Florida Bulls women's volleyball|US
+SPD Radnički|RS
+Sportvg Feuerbach|DE
+SSC Karlsruhe|DE
+St. Lucia Amateur Volleyball Association|LC
+Stade Français, Chile|CL
+Stanford Cardinal men's volleyball|US
+Studenti Volley|AL
+Suzano Vôlei|BR
+SV Bayer Wuppertal|DE
+SV Hafen Rostock|DE
+SV Halle|DE
+SV Karlsruhe-Beiertheim|DE
+SV Liebertwolkwitz|DE
+SV Tanne Thalheim|DE
+Svedala VBK|SE
+Taichung Apollo
+Tallinna Kalev (võrkpalliklubi)
+Tapatías Voleibol|MX
+Tennessee Lady Volunteers volleyball|US
+Terre Verdiane Volley|IT
+Texas A&M Aggies women's volleyball|US
+Texas Longhorns women's volleyball|US
+TG Rüsselsheim|DE
+Thai-Denmark Nongrua|TH
+Time Volley Matera|IT
+TJ Ostrava|CZ
+Tofaş Men's Volleyball Team|TR
+ToppVolley Norge|NO
+Trefl Proxima Cracovie|PL
+Tricolorul LMV Ploiești|RO
+Trinity Western Spartans men's volleyball|CA
+TSB Flensburg|DE
+TSG SkyHawks|TW
+TSGL Schöneiche|DE
+TSV Hartberg|AT
+TSV Mimmenhausen|DE
+TSV Raiffeisen Hartberg|AT
+TSV Sanok|PL
+TSV Schmiden|DE
+TSV Solln|DE
+TSV Tauberbischofsheim|DE
+Turn- und Sportverein Jona|CH
+Turngemeinde Bornheim|DE
+Turnverein Gladbeck|DE
+Turnverein Konstanz 1862|DE
+TuS Griesheim|DE
+TV Hardheim 1895|DE
+TV Rheinbach|DE
+TV Rottenburg|DE
+UC Davis Aggies women's volleyball|US
+UC Irvine Anteaters men's volleyball|US
+UCF Knights women's volleyball|US
+UCLA Bruins men's volleyball|US
+Uganda Volleyball Federation|UG|f
+União Pioneira de Integração Social|BR
+Union sportive dacquoise omnisports|FR
+Union sportive de Carthage|TN
+Union sportive des transports de Sfax|TN
+Universitario Volleyball Club|PE
+Université Club de l'Ariana|TN
+UNLV Rebels women's volleyball|US
+USC Braunschweig|DE
+USC Trojans men's volleyball|US
+USC Trojans women's volleyball|US
+USM Blida|DZ
+UT Arlington Mavericks women's volleyball|US
+UVT Agroland Timișoara|RO
+Vaasan Kiisto|FI
+Vaasan Vasama|FI
+Vampulan Urheilijat|FI
+Vannes Volley-Ball|FR
+VAO|GR
+VBC Lutry-Lavaux|CH
+VBK Smash Oud-Turnhout|BE
+VC Baku
+VC Bitterfeld-Wolfen|DE
+VC Bottrop 90|DE
+VC Eltmann|DE
+VC Gotha|DE
+VC La Chaîne Orp|BE
+VC Mamer|LU
+VC Schelde-Natie Kapellen|BE
+VC Tirol|AT
+VC Unic Piatra Neamţ|RO
+VC Zellik|BE
+VCO Berlin|DE
+VfB Zwenkau 02|DE
+VfL Oythe|DE
+VfL Pirna-Copitz|DE
+VfL Stade|DE
+Vietinbank VC|VN
+Villa d'Oro Pallavolo Modène|IT
+Virgin Islands Volleyball Federation|US|f
+Vis Volley Castelfidardo|IT
+Visakha Volleyball Club
+Vitória S.C.|PT
+VK Dukla Liberec|CZ
+VK Obninsk|RU
+VK Olimp|RU
+VK Prometei Dnipro|UA
+VK Rivaal Rakvere|EE
+VK Spartak UJS Komárno|SK
+VK Voronej|RU
+Vôlei Brasil Centro de Excelência|BR
+Vôlei Ribeirão|BR
+Volejbal Přerov|CZ
+Voley Guada|ES
+Volley 2000 Spezzano|IT
+Volley Academy Sassuolo|IT
+Volley Club Milano|IT
+Volley Club Padova|IT
+Volley Fratte|IT
+Volley Haasrode Leuven|BE
+Volley Loreto Femminile|IT
+Volley Lugano|CH
+Volley Melendugno|IT
+Volley Pesaro|IT
+Volley Project Pontecagnano|IT
+Volley project UKF Nitra|SK
+Volley San Vito|IT
+Volley Team Agrigento|IT
+Volley Towers|IT
+Volley Tricolore Reggio Emilia|IT
+Volley Vlaanderen|BE|f
+Volleyball Canada|CA|f
+Volleyball Club Fentange|LU
+Volleyball Club Strassen|LU
+Volleyball Federation of Slovenia|SI|f
+Volta Redonda Futebol Clube|BR
+VSC Fatra Zlín|CZ
+VSK Univerzita Brno|CZ
+VTC Pezinok|SK
+VVC Vught|FR
+Washington State Cougars women's volleyball|US
+Western Carolina Catamounts|US
+Wisconsin Badgers women's volleyball|US
+Wisła Kraków|PL
+WK Reszetyliwka|UA
+WVC Bukovynka|UA
+WWK Volleys Herrsching|DE
+Xilasedici|AZ
+Yeni Kızıltepe SK|TR
+Ylivieskan Kuula|FI
+Zitouna Sports|TN
+Zob Ahan Cultural and Sport Club|IR
+ŽOK Dubrovnik|HR
+ŽOK Enna Vukovar|HR
+ŽOK Lovćen Cetinje
+ŽOK Vojvodina
+Алтай|KZ
+Астана|KZ
+Дворец школьников|KZ
+Забайкалка|RU
+Полтавчанка|UA
+Русава
+1. FC Spich|DE
+1. VC Hamburg|DE
+1. VC Norderstedt|DE
+1. VC Parchim|DE
+1. VC Stralsund|DE
+1. VSV Jena 90|DE
+2023 Tercüman Koleji Women's Volleyball|TR
+A.D. Machico|PT
+A.E. Karlovasou|GR
+A.E. Psychikou|GR
+A.E. Pylaias|GR
+A.O. Dafni Agiou Dimitriou|GR
+A.O. Egaleo|GR
+A.S. Ionikos Ionias|GR
+A.S. Zefyros '02 Anatolikis Aktis|GR
+A.S.D. Modugno Volley|IT
+Aachener TG|DE
+AASI Volley|DK
+AC Omonia Nicosia|CY
+AC Oulu Volley|FI
+Academica Coimbra – volleyball|PT
+Academy United|US
+Accademia Volley Benevento|IT
+Achema-KKSC|LT
+AD Medina de Gijón|ES
+AD Xiria|ES
+Adam Volleyball Club|TR
+Adamson Lady Falcons volleyball
+Adecor|ES
+ADMU Lady Blue Spikers|PH
+AdriaVolley Trieste|IT
+AE Agia Paraskevi|GR
+AEK Larnaca VC|CY
+Aeltere Casseler Turngemeinde|DE
+AEP Cabstars|PH
+AES Sonel|CM
+AFP Cav Spikers|PH
+Afyon Belediyespor|TR
+Agde Marseillan Volley-Ball|FR
+Ags Volley San Donà|IT
+Aigle sportif d'El Haouaria|TN
+AirAsia Flying Spikers|PH
+Aisin Tealmare|JP
+Aitolahden Riento|FI
+Aix Université Club|FR
+Akademia Talentów Jastrzębskiego Węgla|PL
+Akari Chargers|PH
+Akhisargücü|TR
+Aksaray 1989 Volleyball Club|TR
+Aktobe VC|KZ
+Alatornion Pirkat|FI
+Alianza Jesús María, Social, Aérea y Deportiva|AR
+All Japan University Volleyball Federation|JP|f
+Altay VC|KZ
+Altino Volley|IT
+Altınyurt Women's Volleyball|TR
+Alto Adige Volley Südtirol|IT
+Alva Inox 2 Emme Service Porto Viro|IT
+Amazonas de Trujillo Alto|PR
+AMC Cotabato Spikers|PH
+American Eagles women's volleyball|US
+Amicale laïque Canteleu-Maromme Volley-Ball|FR
+Amiens Longueau Métropole Volley-Ball|FR
+Amiens Métropole Volley-Ball|FR
+Amy's Kitchen-Perpetual|PH
+Anadolu University women's volleyball team|TR
+Anadolu Voleybol İhtisas Women's Volleyball|TR
+Anagenissi Neo Rysio Sports Club|GR
+Anagennisi Deryneia VC|CY
+Anagennisi Karditsa|GR
+Anderson Ravens and Lady Ravens|US
+Angelo State Rambelles volleyball|US
+Ankara Demirspor|TR
+Anorthosis Petosfaira|CY
+Antwerp Ladies VT|BE
+AON Argiroupolis|GR
+APD Roma Volley|IT
+Apollon Limassol|CY
+Aquila Azzurra Trani|IT
+Aragua Voleibol Club|VE
+Arcelik Istanbul
+Arctic Volley|FI
+Ardens Comiso
+Arellano Chiefs volleyball|PH
+Argeş Volei Piteşti|RO
+Arhavi Voleybol Spor Kulübü|TR
+Aris Limassol VC|CY
+Aris Polemiou VC|CY
+Armat Kozienice|PL
+Armatura Kraków|PL
+Artemis Hokkaido|JP
+Artjärven Ahjo|FI
+Arzano Volley|IT
+AS Pinuccio Capurso Volley Gioia|IT
+ASC Düsseldorf|DE
+ASEC Mimosas
+Asociación Atlético Boxing Club|AR
+Asociación Deportiva Cáceres Licenciados Reunidos Voleibol|ES
+Aspiring Volleyball Team
+ASPTT Montpellier|FR
+ASPTT Strasbourg volley-ball|FR
+Assitec Volley|IT
+Associação Académica de Espinho|PT
+Associação Atlética São Paulo|BR
+Associação Brasileira de Cidadania e Desenvolvimento|BR
+Associação Desportiva Classista Sul Brasileiro|BR
+Associação Desportiva e Cultural São Bernardo|BR
+Associação Desportiva Pomerana|BR
+Associação Erechinense de Voleibol|BR
+Associação Mantenedora do Projeto Mão de Pilão|BR
+Association of Central American Federations of Volleyball|GT|f
+Association sportive de Béja|TN
+Association sportive de Hammam Chott|TN
+Association sportive de Mnihla|TN
+Association sportive de Monaco|MC
+Association sportive des Beaux-Arts de Montpellier|FR
+Association sportive des PTT Sfax|TN
+Association sportive Orange Nassau|FR
+ASV Sangerhausen|DE
+ASV Senden|DE
+Atakum Belediyespor Women's Volleyball|TR
+Ateneo Blue Eagles volleyball
+Atenienses de Manatí|US
+Athlītikos Omilos Floisvos Palaiou Falīrou|GR
+Athlītikos Omilos Kalamata 1980|GR
+Athlītikos Omilos Lamias 2013|GR
+Athlītikos Omilos Neanidōn Neōn Neas Erythraias Amazones|GR
+Athlītikos Omilos Neas Smyrnīs Milōn|GR
+Athlītikos Syllogos Athlos Orestiadas|GR
+Athlītikos Syllogos Petosfairisīs Thetis Voulas|GR
+Atlant Postavy|BY
+Atlantide Pallavolo Brescia|IT
+Atlético Barbato|UY
+Atom-Kursk|RU
+ATSE Graz|AT
+ATSV Sebaldsbrück|DE
+Attack Line|TW
+ATUS Amstetten|AT
+Atyrau|KZ
+AVC Famalicão|PT
+Avia Świdnik|PL
+Azerneft Baku|AZ
+Azəryol Baku|AZ
+AZS AWF|PL
+AZS KU Politechniki Opolskiej|PL
+AZS Politechnika Opolska|PL
+AZS Politechnika Śląska Gliwice|PL
+AZS Uniwersytet Ekonomiczny Kraków|PL
+Azul Voley Club|AR
+Bacoor City Strikers
+Bafia Evolution|CM
+Bağlumspor|TR
+Bahoruco
+BaliPure Purest Water Defenders|PH
+Barahona Men
+Barleti Volley|AL
+Bartın Polisgücü Women's Volleyball|TR
+Barton Bulldogs men's volleyball|US
+Basilan Steel Spikers|PH
+Batıkentspor Women's Volleyball|TR
+Bayerischer Volleyball-Verband|DE|f
+Bedsted KFUM
+Befcoビービースターズ|JP
+Belmont Abbey Crusaders men's volleyball|US
+Bengaluru Torpedoes|IN
+Benilde Blazers|PH
+Benilde Blazers volleyball|PH
+Bergen Teknikersamfund Idrettslag|NO
+Bergische Volleys|DE
+Berlin Brandenburger Sportclub|DE
+Berliner VV|DE
+Beroe 2016|BG
+Bevo Roeselare|BE
+Beykozspor|TR
+Bielawianka Bielawa|PL
+Bjølsen Idrettslag|NO
+Błękitni Ropczyce|PL
+Blindheim
+BMV Beveren Melsele Volleybal|BE
+Bor Trieste|IT
+Bornova Anadolu Lisesi Spor Kulübü|TR
+Boumhel Bassatine Sport|TN
+Bozkurt Belediyesi Men's Volleyball Team|TR
+Brabo Antwerpen|BE
+Breath Hamamatsu|JP
+Britannia VC|GB
+Brown Bears women's volleyball|US
+Bryn Mawr Owls|US
+BSI Volleyball
+BSV Ostbevern|DE
+BSV Roxel|DE
+BTV Luzern|CH
+Buffalo Bulls women's volleyball|US
+Bugesera women sitting volleyball|RW
+Bureau of Customs Transformers|PH
+Bursa DSİ Nilüferspor|TR
+Bursa Ormanspor Women's Volleyball|TR
+Bursaspor Women's Volleyball Team|TR
+Burza Wrocław|PL
+Busan OK Savings Bank OKman VC R|KR
+Büyükçekmece Voleybol Akademisi SK|TR
+Büyükdere SK|TR
+Bzura Ozorków|PL
+C.D. Primeiro de Agosto|AO
+C.S. Marítimo|PT
+CA Amaraçan Santo André|BR
+Cafe Lupe Sunrisers|PH
+Cafeteros de Yauco|PR
+Cagayan Valley Lady Rising Suns|PH
+Cagayan Valley Rising Suns|PH
+Cal State Northridge Matadors men's volleyball|US
+Calicut Heroes|IN
+California Community College Athletic Association|US|f
+California Precision Sports|PH
+Canberra Heat VC|AU
+Cangrejeras de Santurce|US
+Çankaya Belediyesi Women's Volleyball|TR
+Capital1 Solar Spikers|PH
+Capitalinas de San Juan|PR
+Capitanes de Arecibo|PR
+Cardiff Celts Volleyball Club|GB
+Cardinals de Labette|US
+Caribes de San Sebastián|PR
+Cariduros de Fajardo|US
+CAS BNCI Alger|FR
+Cascade Volley Club|SC
+Castres Volley-Ball|FR
+CD Cisneros Alter|ES
+CD Voleibol Río Duero Soria|ES
+CDV Textil Santanderina|ES
+Central Norte Voley|AR
+Centre Colonels|US
+Centro Sportivo Prata di Pordenone|IT
+Cezar Białystok|PL
+Charleston Cougars women's volleyball|US
+Charleston Golden Eagles men's volleyball|US
+Chef's Classics Lady Red Spikers|PH
+Chełmiec Wałbrzych|PL
+Chemnitzer VV|DE
+Chennai Blitz|IN
+Chennai Spartans|IN
+Chennai Spikers|IN
+Cheonan Hyundai Capital Skywalkers VC R|KR
+Cherrylume Iron Lady Warriors|PH
+Chery Tiggo Crossovers|PH
+CHEV Diekirch|LU
+Chiba Dot|JP
+Chicago Icemen|US
+Chicago Lights Out VBC|US
+Chicago Untouchables|US
+Chichi DHTSI Titans|PH
+Chitwan Shakti
+ChKS Chełm|PL
+Choco Mucho Flying Titans|PH
+Chooks-to-Go Tacloban Fighting Warays|PH
+CHTPS Chodzież|PL
+Cignal HD Spikers|PH
+Circolo Culturale Sportivo Cogne Aosta|IT
+Circolo Sportivo Italiano|PE
+Clai Imola Volley|IT
+Clearskiiin UV Smashers|PH
+Clemson Tigers women's volleyball|US
+Cleveland State Vikings women's volleyball|US
+Club athlétique Brive Corrèze Volley|FR
+Club athlétique de Saint-Étienne volley-ball|FR
+Club athlétique des sports généraux Paris|FR
+Club Atlético Atenea|PE
+Club Atlético Bohemios (voleibol)|UY
+Club Atlético Libertad de San Jerónimo Norte|AR
+Club de Amigos|AR
+Club de Gimnasia y Esgrima La Plata|AR
+Club de Regatas San Nicolás|AR
+Club de Regatas Santa Fe|AR
+Club de Voleibol Sant Joan d'Alacant|ES
+Club Deportivo Colón|PY
+Club Deportivo Divino Maestro|PE
+Club Deportivo Linares|CL
+Club Deportivo Murano|CL
+Club Deportivo San Martín|BO
+Club Deportivo Social Bancoper|PE
+Club Deportivo Voleibol Murcia|ES
+Club insulaire des Kerkennah|TN
+Club Liga Nacional del Peru|PE
+Club Medina de Madrid|ES
+Club Medina de Vigo|ES
+Club Nacional de Football (voleibol)|UY
+Club olympique de Billancourt|FR
+Club omnisports de Meknès
+Club Polideportivo Conqueridor|ES
+Club Social Monteros|AR
+Club Social y Deportivo Juan Ferreira|UY
+Club Social y Deportivo San José|AR
+Club Sport Venezuela|PY
+Club Sportif Constantinois
+Club sportif de Hammam Lif|TN
+Club sportif El Hadika|TN
+Club sportif Gorjani|TN
+Club sportif municipal de Clamart|FR
+Club Sportivo Alba|IT
+Club Universitario San Simón|BO
+Club Vamos Peerless|PE
+Club Voleibol Alicante 2000|ES
+Club Voleibol Almoradí|ES
+Club Voleibol Andorra|AD
+Club Voleibol AVAP|ES
+Club Voleibol Benidorm|ES
+Club Voleibol Chamberí|ES
+Club Voleibol Cide|ES
+Club Voleibol Elche|ES
+Club Voleibol Industriales de Valencia|VE
+Club Voleibol L'Illa Grau|ES
+Club Voleibol Leganés|ES
+Club Voleibol Manacor|ES
+Club Voleibol Noreña|ES
+Club Voleibol Puerto Real|ES
+Club Voleibol Rochelambert|ES
+Club Voleibol Valencia|ES
+Club Voleibol Zalaeta|ES
+Clube de Empregados da Petrobrás|BR
+Clube Kairós|PT
+Clube Náutico Araraquara|BR
+Colby Mules|US
+Colgate Raiders women's volleyball|US
+Colli Aniene|IT
+Colorado Christian Cougars|US
+Columbia Cougars|US
+Concordia Golden Eagles|US
+Concordia Golden Eagles men's volleyball|US
+Conero Planet Volley Team 1973|IT
+Corigliano Volley|IT
+Cornell Big Red women's volleyball|US
+Coronelas de Durango|MX
+COSD Volley-ball|FR
+Creamline Cool Smashers|PH
+Crefelder SC|DE
+Creighton Bluejays women's volleyball|US
+Criss Cross King Crunchers
+Cristo Rey VC|DO
+CS Madeira|PT
+CS Rapid Bucureşti|RO
+CSM Corona Brașov men's volleyball|RO
+CSM Lugoj|RO
+CSM Satu Mare
+CSM Sibiu|RO
+Çukurova Üniversitesi Women's Volleyball|TR
+Cuneo Volley|IT
+Cuprum Stilon Gorzów|PL
+CUS Catania|IT
+CUS Firenze Volley|IT
+CUS Padova Pallavolo|IT
+CUS Pisa Volley|IT
+CUS Siena Volley|IT
+CUS Torino Volley|IT
+CUS Trento|IT
+CV Kiele|ES
+CV Toledo|ES
+CV Universidad César Vallejo|PE
+CVJM Siegen|DE
+Czarni Rząśnia|PL
+Czarni Słupsk|PL
+Częstochowianka Częstochowa|PL
+D'Navigators Iloilo
+Daejeon Jung Kwan Jang Red Sparks WVC R|KR
+Daejeon Samsung Fire Insurance Bluefangs VC R|KR
+Daido Steel Red Star|JP
+Dakota State Trojans|US
+Danderyds SK|SE
+Dawson Buccaneers|US
+Dayton Flyers women's volleyball|US
+DC Flight|US
+De La Salle Green Spikers volleyball|PH
+De La Salle VC|JO
+Delaware Fightin' Blue Hens women's volleyball|US
+Denizli Büyükşehir Belediyespor (kadın voleybol takımı)|TR
+Deportivo Estudiantil Rebaza Acosta|PE
+DH Volley|AZ
+Di.Po. Vimercate|IT
+Dikefalos Geri|CY
+Diltaş Eğitim Kurumları Volleyball Team|TR
+Dionysos|CY
+Dionysos Empas|CY
+Distrito Nacional Men
+DJK Augsburg-Hochzoll|DE
+DJK Delbrück
+DJK Karbach|DE
+DJK Schwäbisch Gmünd|DE
+DJK Schwarz-Weiß Wiesbaden|DE
+DLSU Lady Spikers|PH
+Dobrudzha 07|BG
+Dodge City Conquistadors|US
+Doğan Güneşspor|TR
+Donau Volleys Regensburg|DE
+Dorica Pallavolo Ancona|IT
+Dragons Volleyball Offanengo|IT
+DSHS SnowTrex Köln|DE
+DSO-ZUNU|UA
+DTJ Wien|AT
+Ducato Volley|IT
+Dumlupınar Üniversitesi Women's Volleyball|TR
+Dunkerque Grand Littoral Volley-Ball|FR
+DV Hasselt|BE
+DVC Bravo|IE
+Dynaco Lede|BE
+Dynamo|RU
+Dynamo Berlin|DD
+E.G.S. Zafeirakis Naousas|GR
+E.O. Stavroupolis|GR
+EAC Generals|PH
+East Texas A&M Lions women's volleyball|US
+Eastern Florida Titans|US
+Edremit BASK|TR
+Eintracht Spontent|DE
+EKS Skra Bełchatów|PL
+Ekstrim Gorlice|PL
+El Wak Wings|GH
+Elite Volley Aarhus|DK
+Emlak TOKİ SK|TR
+Emlakbank Women's Volleyball|TR
+Emmanuel Lions|US
+Emmanuel Lions men's volleyball|US
+Enagure|MN
+Enka|TR
+Enosis Neon Paralimni|CY
+Enosis Neon Paralimni VC|CY
+Erdemir|TR
+Erie Kats|US
+Erskine Flying Fleet men's volleyball|US
+Erteashat Sanati Tehran VC|IR
+Esbo Idrottsförening|FI
+Esil SK|KZ
+Eskişehir DSİ Bentspor Women's Volleyball|TR
+Espaillat Men
+Esperos Bizantioi|GR
+Est Cola Volleyball Club|TH
+Estudiantil Rebaza Acosta|PE
+ESV Dresden|DE
+ESV Lok Erfurt|DE
+ESV Turbine Greifswald|DE
+Ethnikos Latsion|CY
+Ethnikos Latsion VC|CY
+Ethnikos Pylaia F.C.|GR
+Étoile olympique La Goulette Kram
+Étoile sportive de Ghardimaou|TN
+Euran Raiku|FI
+Falköpings VK|SE
+Fari Brescia|IT
+Farka Volley|AL
+Farm Fresh Foxies|PH
+Fatah Hammam El Ghezaz|TN
+FC Junkersdorf|DE
+FC Luzern Volleyball|CH
+Federación Metropolitana de Voleibol|AR|f
+Fédération Congolaise de Volley-ball|CG|f
+Fédération de Volleyball de Wallonie-Bruxelles|BE
+Fédération mondiale de volley-ball et de beach-volley||f
+Fédération togolaise de volley-ball|TG|f
+FEU Lady Tamaraws volleyball|PH
+FEU Tamaraws volleyball|PH
+Finstad sportsklubb|NO
+Fixit Volley Kalmthout
+Fjellhug/Vereide IL|NO
+Flamingo Volley-SM Tauras|LT
+Flogbóltsfelagið Fleyr|DK
+Florida State Seminoles women's volleyball|US
+FMV Işık Volleyball Club|TR
+FMV Işıkspor Women's Volleyball|TR
+Foinikas Pylas|CY
+Folgore Massa|IT
+Forssan Alku|FI
+Fort Valley State Wildcats men's volleyball|US
+Foton Tornadoes|PH
+Fourbees Cavite Patriots Total Attackers|PH
+Fræna Volleyballklubb|NO
+Frederiksberg Volley
+Freseras Voleibol|MX
+Fresno State Bulldogs women's volleyball|US
+Friends Volleyball Club|IN
+Froland IL|NO
+FT Adler Kiel|DE
+FT09 Starnberg|DE
+Fujian Nanzi Paiqiu Dui|CN
+Fujitsu Kawasaki Red Spirits|JP
+Fukuoka Winning Spirits|JP
+Fulgor Basket Fidenza|IT
+G.S. Almyros|GR
+G.S. Ermis Agias|GR
+Galeries Tower Highrisers|PH
+Galileo Giovolley|IT
+Galway VC|IE
+Gamboa Coffee Spikers|PH
+Gandaki Thunders
+Gaudia|PL
+Gazi University Volleyball Club|TR
+Generika Lifesavers|PH
+Gentaşspor|TR
+George Mason Patriots men's volleyball|US
+Georgetown Tigers women's volleyball|US
+Georgia Southern Eagles women's volleyball|US
+Georgia Tech Yellow Jackets women's volleyball|US
+Gerad Tehran Club|IR
+Ghazir Volleyball|LB
+Gigantes de Adjuntas|PR
+Gigantes de Aguascalientes|MX
+Gigantes de Carolina|US
+Giligan's Sisig Kings|PH
+Gimcheon Korea Expressway Corporation Hi-pass WVC R|KR
+Gimnasia y Esgrima de Ituzaingó|AR
+Ginásio Clube Vilacondense|PT
+GIS Pallavolo Ottaviano|IT
+Gjerstad IL|NO
+Glommersträsk/Lappträsk IF|SE
+Godesberger TV|DE
+Gödöllői RC|HU
+Górnik Radlin|PL
+Górnik Siemianowice Śląskie|PL
+Granda Volley|IT
+Grenoble Volley Université Club|FR
+Grong IL|NO
+Groupement Sportif des Pétroliers|DZ
+Gruppo Sportivo Vigili del Fuoco Francesco Ravalico|IT
+GS Diagoras Rhodes|GR
+GSO Villa Cortese|IT
+GTPS Gorzów Wielkopolski|PL
+GTRV Neuwied|DE
+GTS Wilga Garwolin|PL
+Guangdong Nanzi Paiqiu Dui|CN
+Guangdong Nuzi Paiqiu Dui|CN
+Guards Athletic Association|CA
+Guerreras de Puebla|MX
+Güneş Sigorta|TR
+Güneş Sigorta SK|TR
+Gwardia Zielona Góra|PL
+Halense Volleybalclub|BE
+Hapoel Jerusalem|IL
+Hapoel Kfar Saba|IL
+Harbour Raiders VC|NZ
+Harnes Volley-Ball|FR
+Harvard Crimson men's volleyball|US
+Haugesund Volleyball|NO
+Haukiputaan Heitto|FI
+Hauptstadt Beacher|DE
+Hausbruch-Neugrabener Turnerschaft|DE
+Havran Belediyespor (kadın voleybol takımı)|TR
+Hawaii–Hilo Vulcans|US
+Hawaii–Hilo Vulcans women's volleyball|US
+Hebei|CN
+Hejnał Kęty|PL
+Help Nepal Sports Club
+Helsingør VK|DK
+Henan Volleyball|CN
+Hendrix Warriors|US
+Hetman Włoszczowa|PL
+Hibernians Paola|MT
+High Point Panthers women's volleyball|US
+Ho Chi Minh City women's volleyball team|VN
+Hóa Chất Đức Giang|VN
+Hohnstädter SV|DE
+Hrvatski akademski odbojkaški klub Rijeka|HR
+HSG Uni Rostock|DE
+Hülser Sportverein|DE
+Hwaseong IBK Industrial Bank of Korea Altos WVC R|KR
+Hyderabad Black Hawks|IN
+Hyogo Delfino|JP
+İBB Volleyball Club|TR
+Ibis Kortrijk|BE
+Idea Volley Sassuolo|IT
+Idrettslaget Dristug|NO
+Idrettslaget Pasvik Hauk|NO
+Idun Idrettslag|NO
+IF Lyseng Volleyball|DK
+Ikar Legnica|PL
+Ikaros Kallitheas BC|GR
+IL TRY|NO
+Ilisiakos A.O.|GR
+Illinois Men's Volleyball Club|US
+Imus City–AJAA Spikers|PH
+Incheon Heungkuk Life Pink Spiders WVC R|KR
+Incheon Korean Air Jumbos VC R|KR
+Indios de Mayagüez|PR
+Indomita Salerno|IT
+Innsbrucker TV|AT
+Instituto de Cultura, Arte, Ciência e Esporte|BR
+Instituto Estetico Manila Phoenix Volley Masters|PH
+Inzingvolley|AT
+Iowa Hawkeyes women's volleyball|US
+Iriga City Oragons|PH
+Ishøj Volley|DK
+İstanbul Emlak Bankası|TR
+İstanbul Emniyet Spor Gücü Volleyball Club|TR
+İstanbul Üniversitesi Women's Volleyball|TR
+Itagüí Voleibol (femenino) Club|CO
+İzmir DSİ Women's Volleyball|TR
+İzmirspor Women's Volleyball|TR
+Jadar AZS Politechnika Radomska|PL
+Jaiyq VK|KZ
+Jakarta BIN|ID
+Jakarta Livin' Mandiri|ID
+Jakarta STIN BIN|ID
+Janta Volej|MK
+Jászberényi RK|HU
+Jeonnam-Gwangju Soop Soopers|KR
+Jeopark Kula Belediye Spor Kulübü|TR
+Jeunesse olympique de Sfax|TN
+Jiangsu Nanjing BS Maomao|CN
+Joc Volley|MA
+Johanneksen Pojat|FI
+Jörns IF|SE
+Joutsan Seudun Pallo|FI
+JSA Bordeaux Volley|FR
+JTV Brigand|BE
+Jujuy Vóley|AR
+Jundeportes|CO
+Junior Volley Civita Castellana|IT
+Kaarinan Ura|FI
+KAC de Kénitra|MA
+Kalaallit Nunaanni Volleyballertartut Kattuffiat||f
+Kalecik Belediyespor|TR
+Kallhälls BK|SE
+Kanebo Volleyball Club|JP
+Karadeniz Teknik Üniversitesi Women's Volleyball|TR
+Karantinaspor Women's Volleyball|TR
+Karhulan Veikot|FI
+Karnali Yashvis
+Karo Strzelce Opolskie|PL
+Karpaty Krosno|PL
+Karşıyaka Belediyespor|TR
+Kåsen IL|NO
+Katrineholms AIK|SE
+Kavala S.C.|GR
+Kayseri Yeni DSİ Women's Volleyball|TR
+Kazoku No Perú|PE
+Kempeleen Lentopallo|FI
+Keravnos Aigiou|GR
+KFUM Skellefteå|SE
+KFUM Stavanger Volleyball|NO
+Kia Forte|PH
+Kiimingin Urheilijat|FI
+Kimmo Volley|FI
+Kinden Trinity Blitzs|JP
+King Tornado|US
+King Tornado men's volleyball|US
+Kinki Club Sfida|JP
+Kocaelispor|TR
+Kochi Blue Spikers|IN
+Kokkolan Työväen Urheilijat|FI
+Kokkolan Veikot|FI
+Koksownia Wałbrzych|PL
+Kolkata Thunderbolts|IN
+Konak Belediyesi Gençlik ve Spor Kulübü|TR
+Korson Kaiku|FI
+KPS Siedlce|PL
+Kristall Voronezh|RU
+Kristiansund VBK
+Kristiansund Volleyballklubb|NO
+Krokstadøra IL|NO
+Kronan VBK|SE
+KS AZS Rafako Racibórz|PL
+KS Cracovia|PL
+KS Energetyk Poznań|PL
+KS Lechia Tomaszów Mazowiecki|PL
+KS Orzeł Międzyrzecz|PL
+KS Poznań|PL
+KSK|NO
+Kure naval arsenal volleyball team|JP
+Kurikan Ryhti|FI
+KV Skënderbeu|XK
+KVB Beveren|BE
+Kwai Tsing Women's Volleyball Team
+KyKy-Betset|FI
+Kyyjärven Kyky|FI
+La Rochelle Volley-Ball|FR
+La Torre Reggio Emilia|IT
+Ladies Volley Limburg As-Tongeren|BE
+Lalitpur Queens
+Lamar Lady Cardinals volleyball|US
+Lancaster Bible Chargers|US
+Lapinlahden Veto|FI
+Lappeenrannan Isku|FI
+Lauritsalan Kisa|FI
+Lee Flames|US
+Leeds Carnegie|GB
+Lees–McRae Bobcats|US
+Lees–McRae Bobcats men's volleyball|US
+Leichtathletik Klub Zug|CH
+Leonas Voleibol|MX
+Leones de Ponce|US
+Leontas Livadia Livadia|CY
+Leppävaaran Sisu|FI
+Letran Lady Knights volleyball|PH
+Lewis Flyers|US
+Lewis Flyers men's volleyball|US
+Liaoning Volleyball|CN
+Libertas Brianza|IT
+Lierne Idrettslag|NO
+Limingan Niittomiehet|FI
+Liu Jo Nordmeccanica Modena|IT
+Lixouri Nautical Sports Cultural Club|GR
+Llaneros de Toa Baja|PR
+Loisirs inter sport Saint-Pierre Calais|FR
+London Docklands|GB
+Los Angeles Orbit|US
+LOS Nowy Dwór Mazowiecki|PL
+Loyola Marymount Lions women's volleyball|US
+Lugi|SE
+Lumbini Lavas
+Lyceum Pirates|PH
+Lycurgus|NL
+Lyngby-Gladsaxe Volley|DK
+Maaningan Mahti|FI
+Maccabi Ashdod|IL
+Maccabi Hadera|IL
+Maccabi Haifa|IL
+Maccabi Ra'anana|IL
+Madhesh United
+Mafolofolo Volleyball Club|BW
+Mágicos de Caracas|VE
+Magna Grecia Volley|IT
+Mainzer Turnverein von 1817|DE
+Makedonikos Football Club|GR
+Maltepe Üniversitesi Marmara Koleji Women's Volleyball|TR
+Maltepe Yalı SK|TR
+Manaus Vôlei|BR
+Mane 'n Tail Lady Stallions|PH
+Mansfield Mountaineers women's volleyball|US
+Mapid Minsk|BY
+Maranhão Vôlei|BR
+Marathon Kato Varosion VC|CY
+Maraton Krzeszowice|PL
+Maratonistas de Coamo|PR
+Marikina Lady Shoemasters
+Marinerang Pilipina Lady Skippers|PH
+Marquette Golden Eagles women's volleyball|US
+Marseille Volley 13|FR
+Marshall Thundering Herd women's volleyball|US
+Martelli Meats Masters Butcher|PH
+Maryland Eastern Shore Hawks men's volleyball|US
+Marzahner Volleyball-Club|DE
+MAS Niki Aiginiou|GR
+Matabeleland South Volleyball Association|ZW|f
+Materdomini Volley|IT
+Maybank Tigers|PH
+MC Alger|DZ
+McKendree Bearcats men's volleyball|US
+MCKiS Jaworzno|PL
+Medan Falcons|ID
+Megabuilders Volley Bolts|PH
+Mehmet Erdem Marmara Akademi|TR
+Mende Volley Lozère|FR
+Meralco Power Spikers|PH
+Mercy Mavericks|US
+Merrimack Warriors men's volleyball|US
+Metallurg Magnitogorsk|RU
+Mevoc Meerbeke|BE
+MEZO|BE
+Mezzolombardo Volley|IT
+Miami Dade Sharks|US
+Miami Hurricanes women's volleyball|US
+Miami RedHawks women's volleyball|US
+Michigan State Men's Volleyball Club|US
+MidAmerica Nazarene Pioneers|US
+Midwestern State Mustangs women's volleyball|US
+Mielecki Klub Piłki Siatkowej Stal Mielec|PL
+Migrasiya
+Mihalıççıkspor|TR
+Mikkelin Passarit|FI
+Milangaz|TR
+Milas Belediyespor|TR
+Minchanka-2|BY
+Mississippi State Bulldogs women's volleyball|US
+Missouri State Lady Bears volleyball|US
+MKS Andrychów|PL
+MKS Kalisz|PL
+MKS Łańcut|PL
+MKS MDK Trzcianka|PL
+MKS Orzeł Międzyrzecz AZS-AWF|PL
+MKS Pruszcz Gdański|PL
+MKS Świdnica|PL
+MKS Wisłok Strzyżów|PL
+MKS Zawiercie|PL
+MOK Brčko-Jedinstvo
+MOK Grobničan Čavle|HR
+MOK Krka|SI
+MOK Zagrzeb|HR
+Monselice Pallavolo Femminile|IT
+Monte Plata Men
+Montpellier UC|FR
+MOS Wola Warszawa|PL
+MOSiR Mysłowice|PL
+Motolite Power Builders|PH
+Mount Olive Trojans men's volleyball|US
+Mountain Pacific Sports Federation|US|f
+MSU Denver Roadrunners|US
+MTV 1862 Pfaffenhofen|DE
+MTV 48 Hildesheim5|DE
+MTV Ludwigsburg|DE
+MTV Mittelnkirchen|DE
+MTV Vechelde|DE
+MTV Vorsfelde|DE
+Mulos de Juncos|PR
+Muratori Vignola|IT
+Myrskylän Myrsky|FI
+Nagano GaRons|JP
+Namur Volley|BE
+Nara Dreamers|JP
+Narvi-Pallo|FI
+Nasipit Lady Spikers
+National Aviation Academy|AZ
+Nauru Volleyball Association|NR|f
+Naxçıvan VK|AZ
+Nazareth Golden Flyers men's volleyball|US
+NC Béjaïa|DZ
+NC State Wolfpack women's volleyball|US
+NCAA Season 98 volleyball tournaments||f
+Ndejje Elites|UG
+NECホームエレクトロニクス・ホワイトブリッツ|JP
+NEC関西レイクスターズ|JP
+Neftchi volleyball club|AZ
+Negros–ICC Blue Hawks
+Nepal Police women's volleyball team|NP
+Neptun Końskie|PL
+New Mexico Lobos women's volleyball|US
+New Mexico State Aggies women's volleyball|US
+New San Jose Builders Victorias|PH
+New Volley Libertas|IT
+Newcastle Staffs Volleyball Club|GB
+NHHI|NO
+Nicholls Colonels women's volleyball|US
+Nigeria Customs Service|NG
+Niki Amaroussiou|GR
+Niki Volou|GR
+NKKナイツ|JP
+Norde Vôlei|BR
+Norsjö VK|SE
+North Alabama Lions women's volleyball|US
+North Carolina Tar Heels women's volleyball|US
+North Dakota Fighting Hawks women's volleyball|US
+North Dakota State Bison women's volleyball|US
+North Greenville Trailblazers men's volleyball|US
+Northern Cyprus Volleyball||f
+Northern Illinois Huskies women's volleyball|US
+Northern Iowa Panthers women's volleyball|US
+Northwestern Wildcats women's volleyball|US
+Nova Southeastern Sharks women's volleyball|US
+NTT西日本レグルス|JP
+NTT西日本女子バレーボール部|JP
+NU Bulldogs volleyball|PH
+NU Lady Bulldogs women's volleyball|PH
+Numune GSK|TR
+Numunespor|TR
+Nuova San Giorgio Pallavolo Sassuolo|IT
+Nxled Chameleons|PH
+Nyköpings FK|SE
+O.K.A. Arkadi|GR
+Obilic Belgrade|RS
+OD Flip-Flop
+OD Krim|SI
+Odakyu Juno|JP
+ODTÜ SK|TR
+ODTÜ Volleyball Club|TR
+OK Bosna|BA
+OK Don Bosco Zagreb|HR
+OK Formis|SI
+OK Grobničan Čavle|HR
+OK Ibar Rožaje|ME
+OK Kraguj
+OK Luka Koper|SI
+OK Međimurje Centrometal|HR
+OK Mediteran Budva|ME
+OK Nebo Zaprešić|HR
+OK Niš|RS
+OK Novi Pazar|RS
+OK Olimpik|HR
+OK Sloboda Tuzla|BA
+OK Smeč 5|RS
+OK Split|HR
+OK Strumica|MK
+OK Šumadija Aranđelovac|RS
+OK Valpovka Valpovo|HR
+OK Vardar|MK
+OK Vital
+OK Zrinski Nuštar|HR
+OKI Fantomi
+Øksnes Skoleidrettslag|NO
+Oldenborg Idrætsselskab|NO
+Olimpia Pallavolo|IT
+Olimpia VBC Vercelli|IT
+Olimpiada Neapolis VB|CY
+Olimpiada Neapolis women's volleyball|CY
+Omilos Filathlōn Īrakleiou|GR
+OMK El Milia
+Omonia Nicosia|CY
+Omonoia Nafpaktou|GR
+OOK Kolubara
+Orange County Stunners|US
+Oranspor Women's Volleyball|TR
+Oregon State Beavers women's volleyball|US
+Orion Sulechów|PL
+Orplid Darmstadt|DE
+Ørskog IL|NO
+Ortaköyspor|TR
+OS Arion Ptolemaidas
+Oslostudentenes Idrettsklubb|NO
+OTPS Ostrołęka|PL
+Oulaisten Huima|FI
+Oulun Kisko|FI
+Oulun Yliopiston Urheiluseura|FI
+Oulunsalon Vasama|FI
+Outokummun Partio|FI
+Oxyjeunes Farciennes|BE
+OŽK Split Volley Team|HR
+Pacific Tigers men's volleyball|US
+Pacific Tigers women's volleyball|US
+Pag Volley Taviano|IT
+Pagchaniakos OFC|GR
+Palandöken Belediyesi Spor Kulübü|TR
+Palladio Vicenza Volley|IT
+Pallavolo Alzano Lombardo|IT
+Pallavolo Aragona|IT
+Pallavolo Atripalda|IT
+Pallavolo Avellino|IT
+Pallavolo Azzurra Alessano|IT
+Pallavolo Brescia|IT
+Pallavolo Concorezzo|IT
+Pallavolo Donoratico|IT
+Pallavolo Falchi Ugento|IT
+Pallavolo Franco Tigano|IT
+Pallavolo Genova|IT
+Pallavolo Impavida Ortona|IT
+Pallavolo Lecco Alberto Picco|IT
+Pallavolo Macerata|IT
+Pallavolo Mantova|IT
+Pallavolo Massa|IT
+Pallavolo Montale|IT
+Pallavolo Motta|IT
+Pallavolo Ostiano|IT
+Pallavolo Palermo|IT
+Pallavolo Perugia|IT
+Pallavolo Piacentina|IT
+Pallavolo Rimini|IT
+Pallavolo Sabini|IT
+Pallavolo Sicilia|IT
+Pallavolo Virtus Fontanafredda|IT
+Pallavolo Zambelli Orvieto|IT
+Palmarès della Trentino Volley|IT
+Panachaiki Women's Volleyball Club
+Panasonic Bluebells|JP
+Panellinios V.C.|GR
+Panetolikos|GR
+Panidaliakos|CY
+Paris Université Club|FR
+Patriotas de Lares|PR
+Patriotas de San Juan|US
+Pavia Volley|IT
+PCSO Bingo Milyonaryo Puffins|PH
+Peak Form Lady Spikers|PH
+Pekpol Ostrołęka|PL
+Penicilina Iaşi|RO
+Penn Quakers women's volleyball|US
+Perlas Spikers|PH
+Perpetual Lady Altas volleyball|PH
+Petron Blaze Spikers|PH
+Philippine Air Force Air Spikers|PH
+Philippine Air Force Women's Volleyball Team|PH
+Philippine Army Lady Troopers|PH
+Philippine Army Troopers|PH
+Philippine Navy Fighting Stingrays|PH
+Philippine Super Liga All-Stars|PH
+Phoenix Ascension|US
+Piast Szczecin|PL
+Piemar Volley|IT
+Pigasos A.O. Thireas|GR
+Pirin Balkanstroy|BG
+Pirkkalan Pirkat|FI
+Pittsburgh Panthers men's volleyball
+PLDT High Speed Hitters|PH
+PLDT Home Telpad Turbo Boosters
+PLDT HOME TVolution team|PH
+PLDT myDSL Speed Boosters|PH
+PMKS Nike Węgrów|PL
+PNP Lady Patrollers|PH
+Pokuttia-Prybyliv|UA
+Police SC Qatar|QA
+Poliisien Palloseura|FI
+Polisportiva Cingoli|IT
+Polisportiva Due Principati|IT
+Polisportiva Libertas Aurora Siracusa|IT
+Polisportiva Libertas Martignacco|IT
+Polisportiva Virgilio|IT
+Polizei SV Bielefeld|DE
+Porto Vólei
+Post SV Hannover|DE
+Power Smashers|PH
+Prefeitura Municipal de São José dos Pinhais|BR
+Princeton Tigers women's volleyball|US
+Profilo Volleyball Club|TR
+Progetto Volley Team Modica|IT
+PSV Neustrelitz|DE
+PTSV Hof|DE
+Puerto Rico Pythons|PR
+Purdue Fort Wayne Mastodons men's volleyball|US
+PWSZ Karpaty Krosno|PL
+Pyhäselän Urheilijat|FI
+Qatar SC|QA
+Quakenbrücker TSV|DE
+Quattrovalli Pallavolo Alessandria|IT
+Queen's Golden Gaels|CA
+Quezon City Gerflor Defenders|PH
+Quezon Tangerines
+Quincy Hawks men's volleyball|US
+Raballder Trondheim|NO
+Rachat Almaty|KZ
+Rae Spordikool|EE
+Raja Club Athletic|MA
+Rajawali O2C Ciparay|ID
+Rajawali Pasundan Bandung|ID
+Rasensportverein Hannover von 1926|DE
+Rauman Kisa-Veljet|FI
+RC Cola Raiders|PH
+RC Sorpesee|DE
+Rebels Lier|BE
+Rebisco volleyball teams|PH
+Reims Volley 51
+Reve's Tochigi|JP
+RGUOR Minsk|BY
+Rhein-Sieg Volleys|DE
+Rheydter TV|DE
+Rice Owls women's volleyball|US
+Rīgas Volejbola skola|LV|a
+Rinascita Volley '78 Lagonegro|IT
+Rising Tide|US
+Ristiinan Urheilijat|FI
+RIT Tigers women's volleyball|US
+Rivier Raiders|US
+Rizal Golden Coolers
+RKS Grodziec|PL
+Roepovo Poperinge|BE
+Roma Volley Club|IT
+Romanelli Volley|IT
+Rosiek Syców|PL
+Rota Koleji (kadın voleybol takımı)|TR
+RSV Borken 22|DE
+RTV 1879 Bâle
+Rush & Cash Dream Six Volleyball Club
+Ruskon Pallo -67|FI
+Rutgers Scarlet Knights women's volleyball|US
+Rutospor Women's Volleyball|TR
+Rwanda Revenue Authority Women Volleyball Club|RW
+Saco Halle|BE
+Şahinbey Belediye Gençlik ve Spor Kulübü|TR
+Şahinbey Belediyespor Women's Volleyball|TR
+Saint Leo Lions|US
+Saint-Brieuc Côtes-d'Armor Volley-Ball|FR
+Saint-Maurice Côtière Volley|FR
+Saipa Tehran VC|IR
+Saitama Azalea|JP
+Sakarya Volleyball Club|TR
+Salon Viesti|FI
+Salonit ANHOVO KANAL|SI
+Salpis|FI
+Samsun DSİ Volleyball Club|TR
+Samsun Ladikspor Women's Volleyball|TR
+San Diego Toreros women's volleyball|US
+San Sebastian Stags volleyball|PH
+Sánchez Ramírez
+Sandecja Nowy Sącz|PL
+Sandnes VBK|NO
+Sanest Khánh Hòa|VN
+Şanlıurfa Gençlikspor Women's Volleyball|TR
+Santa Clara Broncos women's volleyball|US
+Santo Domingo Men
+Santo Domingo Women
+São Paulo|BR
+Sarpsborg Volleyballklubb|NO
+Saskatchewan Huskies women's volleyball|CA
+Saturnia Acicastello|IT
+Savitaipaleen Urheilijat|FI
+Savonlinnan East Volley|FI
+Savouge Spin Doctors|PH
+SC Alstertal-Langenhorn|DE
+SC Balta|UA
+SC Fortuna Bonn|DE
+SC Freising|DE
+SC Freital|DE
+SC Hemmingen-Westerfeld|DE
+SC Korb|DE
+SC Markranstädt|DE
+SC Regensburg|DE
+SC Traktor Schwerin|DD
+Schwimm- und Sportfreunde Bonn 1905|DE
+SCM Zalău|RO
+SCU Emlichheim|DE
+Seattle Pacific Falcons|US
+Şekerbank|TR
+Seoul GS Caltex Kixx WVT R|KR
+Seoul Woori Card Woori Won PVC R|KR
+Service of Physical and Pupil Education of Cities Police|GR
+Serviço Social do Comércio|BR
+Sestese Volley|IT
+Seton Hall Pirates women's volleyball|US
+SF Aligse|DE
+SG Düsseldorf/Ratingen|DE
+SG Erfurt electronic|DE
+SG Gittersee|DE
+SG LVB Leipzig|DE
+SG Mühlviertel Volleys|AT
+SG Nickelhütte Aue|DE
+SG Rodheim|DE
+SG Rotation Prenzlauer Berg|DE
+SG Rupenhorn Berlin
+SG VBV Trofaiach/WSV Eisenerz|AT
+SG Wenden|DE
+SGK VİK Women's Volleyball|TR
+Shahrdari Zahedan VC|IR
+Shakhtospecstroj|BY
+Sharjah Women Sports Club|AE
+Sheffield Volleyball Club|GB
+Shenzhen Phoenix|CN
+Shopinas.com Lady Clickers|PH
+Shoqëria Sportive Vllaznia|AL
+Siarka Tarnobrzeg|PL
+Sibbarps JUF|SE
+SIF/Hessa IL|NO
+Silesia Volley I Mysłowice/Chorzów|PL
+Şişlispor Women's Volleyball|TR
+Sivas Belediyespor Men's Volleyball Team|TR
+ŠK 98 Pruské|SK
+SK Aarhus
+SK Jēkabpils Lūši|LV
+ŠK Pomurje Deset|SI
+SK Rival|NO
+Skødstrup SF|DK
+Skovbakken Volley|DK
+SKP Nymburk|CZ
+Skra KPS Bełchatów|PL
+SKV Montana|BG
+Smart-Maynilad Net Spikers|PH
+SMS PZPS Spała|PL
+Snow Badgers|US
+Sobieski Żagań|PL
+Sociedade Ginástica Novo Hamburgo|BR
+Società Ginnastica Milanese Forza e Coraggio|IT
+Södertelge VBK|SE
+Sokół AZS AWF Katowice|PL
+Sokół Chorzów|PL
+Sokół Mogilno|PL
+Sokol Pardubice|CZ
+Solna VBK|SE
+Someron Pallo|FI
+Sortland VBK
+Sotra Volleyballklubb|NO
+Spangereid IL|NO
+Sparta Warszawa (siatkówka)|PL
+Spartak Irkutsk|RU
+Spartiatikos G.S.|GR
+Spårvägens VBK|SE
+Spikers' Turf Elite Team
+Sport Club Corinthians Paulista|BR
+Sport Club of Cyprus University
+Sport Club of Cyprus University|CY
+Sportfreunde Blau-Gelb Marburg|DE
+Sportfreunde Kladow|DE
+Sportunion McDonalds Supervolley Wels|AT
+Sportverein Warnemünde 1949|DE
+SPS Politechnika Częstochowska|PL
+SPS Prudnik|PL
+SSC Dodesheide|DE
+SSC Freisen|DE
+SSG Etzbach|DE
+SŠŠ Volejbal Nitra|SK
+SSV Blau-Weiß Gersdorf|DE
+SSV Bozen|IT
+SSV Fortschritt Lichtenstein|DE
+ST Bern|CH
+St. John's Red Storm women's volleyball|US
+St. Thomas Tommies|CA
+Sta. Lucia Lady Realtors|PH
+Stade athlétique spinalien volley-ball|FR
+Stal Mielec|PL
+Stal Sanok
+Standard Insurance-Navy Corvettes|PH
+Start Łódź|PL
+Stetson Hatters women's volleyball|US
+Stilon Gorzów Wielkopolski|PL
+Stöcke IF|SE
+Stolarka Wołomin|PL
+Storia della Trentino Volley|IT
+Strasbourg Volley-Ball|FR
+STS Skarżysko-Kamienna|PL
+Studentspretten|NO
+STV St.Gallen Volleyball|CH
+Su Ragazzi VC|GB
+Sudety Kamienna Góra|PL
+Sümerbankspor|TR
+Sundom IF|FI
+Suomussalmen Palloseura|FI
+Surabaya Bank Jatim|ID
+SuS Olfen|DE
+Suwon Hyundai Engineering and Construction Hillstate WVC R|KR
+Suwon Korea Electric Power Corporation Vixtorm VC R|KR
+SV 1845 Esslingen|DE
+SV 1908 Grün-Weiss Ahrensfelde|DE
+SV Adorf/Erzgebirge|DE
+SV Allstedt|DE
+SV Altencelle|DE
+SV Bad Laer|DE
+SV Blau-Weiß Aasee|DE
+SV Blau-Weiß Dingden|DE
+SV Chemnitz/Harthau|DE
+SV Donaustauf|DE
+SV Eintracht Dolberg|DE
+SV Energie Cottbus|DE
+SV Fortuna Langenau|DE
+SV Fortuna Regensburg|DE
+SV Fun-Ball Dortelweil|DE
+SV Germania Adelsheim|DE
+SV Groitzsch 1861|DE
+SV Hage|DE
+SV Hellern|DE
+SV Lindow-Gransee|DE
+SV Lok Engelsdorf|DE
+SV Lok Nossen|DE
+SV Lokomotive Aschersleben|DE
+SV Motor Mickten-Dresden|DE
+SV Münster 91|DE
+SV Neptun Aachen 1910|DE
+SV Reudnitz|DE
+SV Roland Belgern|DE
+SV Union Meppen|DE
+SV Warnemünde|DE
+SV-DJK Taufkirchen|DE
+SVC Nordhausen|DE
+Sveio IL|NO
+Svelgen TIF|NO
+SVS X-Volley|AT
+Sylvester Tallinn|EE
+Systema Active Smashers|PH
+ŠZ Soča|IT
+Szóstka Biłgoraj|PL
+Taichung Bank Club
+Tainionkosken Tähti|FI
+Taivalkosken Kuohu|FI
+Tallinna Ülikooli võrkpallinaiskond|EE
+Tambarskjelvar Idrettslag|NO
+Tapatías de Jalisco|MX
+Taraz Volley|KZ
+Tarımspor|TR
+Tarkhan Sterlitamak|RU
+Tarsus BSK|TR
+Tarsus Çukurovaspor|TR
+Tatai Atlétikai Club|HU
+TB Uphusen|DE
+TCA Volleyball|US
+TCU Horned Frogs women's volleyball|US
+Team Accel|PH
+Team Dasma Monarchs|PH
+Team Essex Volleyball Club|GB
+Team Est Cola|TH
+Team Gotland Volleyboll|SE
+Team Køge Volley|DK
+Team LVC|US
+Team Northumbria|GB
+Team Pineapple VBC|US
+Team Valla|SE
+Tectum Achel|BE
+Telekom Post SV Bielefeld
+Telekom-Post SV Köln|DE
+Texas Tech Red Raiders women's volleyball|US
+Texas Woman's Pioneers women's volleyball|US
+TG 1862 Rüsselsheim|DE
+TG Bad Soden|DE
+TG Friesen Klafeld-Geisweid|DE
+Th.O.I Avgorou|CY
+Th.O.I. Avgorou VC|CY
+Thái Bình|VN
+Than Quảng Ninh|VN
+The Citadel Bulldogs women's volleyball|US
+Thermomec Padova|IT
+Thetis Voulas|GR
+Thiel Tomcats|US
+Thiel Tomcats women's volleyball|US
+Thompson Rivers WolfPack|CA
+Tierps VBK|SE
+Tigina
+Tijuca Tênis Clube|BR
+TJ Spartak Myjava|SK
+TK Kaunas|LT
+TKC Wriezen|DE
+TKS Tychy|PL
+Tmīma Ameivomenōn Erasitechnōn Sōmateiou Pīgasos Polichnīs|GR
+TNK Kazchrome|KZ
+Tokyo Metropolitan Police Fort Fighters|JP
+Tomasovia Tomaszów Lubelski|PL
+Top Speed|TW
+Top Volley Gela|IT
+Tornion Lentis -88|FI
+Toros Koleji Women's Volleyball|TR
+Towson Tigers women's volleyball|US
+Toyota Mobility Tokyo Sparkle|JP
+Traktor Basel Volleyball|CH
+Transgaz Stavropol Volleyball Team|RU
+Tripoli Volleyball Athletic Club|GR
+Trolla Idrettslag|NO
+Troy Trojans women's volleyball|US
+Truman State Bulldogs|US
+TS "Liskowiak" Lisków|PL
+TS Casablanca
+TS Volley Rybnik|PL
+TSC Münster-Gievenbeck|DE
+TSG 1846 Bretzenheim|DE
+TSG Blankenloch|DE
+TSG Markkleeberg|DE
+TSG Tübingen|DE
+Tsukuba United Sun GAIA|JP
+TSV 1860 Ansbach|DE
+TSV 1863 Buchen|DE
+TSV 1875 Höchst|DE
+TSV Abensberg|DE
+TSV Bad Saulgau|DE
+TSV Berchtesgaden|DE
+TSV Bonn rrh.|DE
+TSV Deggendorf|DE
+TSV Eibelstadt|DE
+TSV Elektronik Gornsdorf|DE
+TSV Flacht|DE
+TSV Flöha|DE
+TSV Frankonia Höpfingen|DE
+TSV Georgii Allianz Stuttgart|DE
+TSV Grafing|DE
+TSV Hartberg Volleyball|AT
+TSV Hof 1861|DE
+TSV Ismaning|DE
+TSV Mühldorf|DE
+TSV Niederviehbach|DE
+TSV Nord Harrislee|DE
+TSV Scharnhausen|DE
+TSV Solingen-Aufderhöhe|DE
+TSV Turnerbund München|DE
+TSV Vilvoorde|BE
+TÜ/Bigbank VK|EE
+Tuborg Pilsener Volleyball Club|TR
+Tulsa Golden Hurricane women's volleyball|US
+Tunis Air Club|TN
+TuRa Harksheide|DE
+Turner-Club Gelsenkirchen 1874|DE
+Turngemeinde 1861 Mainz-Gonsenheim|DE
+Turnverein Passau|DE
+Turnverein Villingen|DE
+Turris Pisa|IT
+TuS 1859 Hamm|DE
+TuS Durmersheim|DE
+TuS Fürstenfeldbruck|DE
+TuS Holzkirchen|DE
+TuS Kriftel|DE
+TuS Mondorf
+TuS Stuttgart|DE
+Tuscania Volley|IT
+TuTo Volley|FI
+TV 05 Waldgirmes|DE
+TV 05 Wetter|DE
+TV 1846 Mosbach|DE
+TV 1860 Aschaffenburg|DE
+TV 1861 Cottbus|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+TV Baden|DE
+TV Biedenkopf|DE
+TV Bliesen|DE
+TV Creglingen|DE
+TV Dingolfing|DE
+TV Fischbek|DE
+TV Heppenheim|DE
+TV Holz|DE
+TV Hörde|DE
+TV Hülzweiler|DE
+TV Landau|DE
+TV Menden|DE
+TV Planegg-Krailling
+TV Schluttenbach|DE
+TV Wetzlar|DE
+TV/DJK Hammelburg|DE
+TVK Wattenscheid|DE
+U Mumba Volley|IN
+UC San Diego Tritons men's volleyball|US
+UC Santa Barbara Gauchos men's volleyball|US
+UC Santa Barbara Gauchos women's volleyball|US
+UE Lady Warriors volleyball
+Uganda Secondary Schools Sports Associations|UG|f
+Uijeongbu KB Insurance Stars VC R|KR
+UiS Stavanger|NO
+UiS Volley
+UiSI|NO
+Újpesti TE|HU
+UKS Jedynka Tarnów|PL
+UKS SMS Łódź|PL
+UKS Zielone Wzgórza Murowana Goślina|PL
+Ulbra São Luiz|BR
+UMBC Retrievers women's volleyball|US
+UMKS Kęczanin Kęty|PL
+Uniara|BR
+Union Ried|AT
+Union St. Pölten|AT
+Union Sud Volley 86 Couvin|BE
+Unione Sportiva Nike|IT
+Unione Volley Montecchio Maggiore|IT
+Unionvolleys Bisamberg/Hollabrunn|AT
+Universidad de Granada|ES
+UOK Banjaluka Volley|BA
+UP Fighting Maroons women's volleyball|PH
+Uppsala VBS|SE
+US Mulhousienne|FR
+USC Gießen|DE
+USC Konstanz|DE
+USC Magdeburg|DE
+UST Golden Spikers volleyball|PH
+UST Golden Tigresses|PH
+USV Potsdam|DE
+USV TU Dresden|DE
+UT Southern FireHawks|US
+Utah State Aggies women's volleyball|US
+Utah Stingers|US
+Utah Utes women's volleyball|US
+Utah Valley Wolverines women's volleyball|US
+UTEP Miners women's volleyball|US
+V.C. Heist Delhaize Herenthout|BE
+Vaasan Toverit|FI
+Vallentuna VBK|SE
+Valparaiso Beacons women's volleyball|US
+Vanderbilt Commodores women's volleyball|US
+Vansbro AIK|SE
+Vantaan Lentopallo|FI
+Värnamo Volley|SE
+Varyná Voleibol Club|VE
+VBA Olimpia Sant'Antioco|IT
+VBC Cossonay|CH
+VBC Kanti Baden|CH
+VBC Münchenbuchsee
+VBC Olympia 72 Ludwigshafen|DE
+VBC Paderborn|DE
+VBC Steinhausen
+VBC Voléro Zurich
+VBC Volleya OW
+VBC Zandhoven|BE
+VC 73 Freudenberg
+VC Antonius / VT Herentals|BE
+VC Dnipro|UA
+VC Dresden|DE
+VC Eintracht Mendig|DE
+VC Essen-Borbeck|DE
+VC Fakel Ivano-Frankivsk|UA
+VC Fortuna Kyritz|DE
+VC Gleisdorf
+VC Götzis|AT
+VC Helios Zonhoven|BE
+VC Kalken|BE
+VC La Loi|CD
+VC Maccabi Hadera|IL
+VC Offenburg|DE
+VC Olympia Berlin|DE
+VC Olympia Dresden|DE
+VC Olympia Innsbruck|AT
+VC Olympia München|DE
+VC Olympia Münster|DE
+VC Shirvan|AZ
+VC Smash Winterthur|CH
+VC Straubing|DE
+VC Temse|BE
+VC Walhain|BE
+VC Wolfurt|AT
+VC Zoersel|BE
+VC Zschopau|DE
+VCB Tecklenburger Land|DE
+VCK Bolderberg 73|BE
+VCU Rams women's volleyball|US
+VdS Berlin|DE
+Veddige Varberg VBK|SE
+Vederslöv/Dänningelanda IF|SE
+Veertien Mie|JP
+Velmez volejbal|CZ
+VfB Ulm|DE
+VfL Gladbeck 1921|DE
+VfL Lintorf|DE
+VfL Oberbieber|DE
+VfL Telstar Bochum|DE
+VG-62|FI
+VGA Saint-Maur|FR
+VGF Marktredwitz|DE
+Via Mare Voyagers|PH
+Viatin Mie Women's Volleyball Team|JP
+Vice Co. Blockbusters|PH
+Vihtavuoren Pamaus|FI
+Vikingos de Miranda|VE
+Virtus Volley Napoli|IT
+Viva Volley Tortoreto|IT
+VK Almaty|KZ
+VK Botev Lukovit|BG
+VK Ferram Opava|CZ
+VK Jelgava|LV
+VK Lāse-R/Rīga|LV
+VK Lokomotiv Sofia|BG
+VK Murom|RU
+VK Nové Mesto nad Váhom|SK
+VK Pavlodar|KZ
+VK Piejūra/MSĢ|LV
+VK Pirane Brusno|SK
+VK Popovo 09|BG
+VK Rasket|SE
+VK Slávia SPU Nitra|SK
+VK Sliven|BG
+VK Spartak 96|BG
+VK Spartak Pleven|BG
+VK Spišská Nová Ves|SK
+VK Strumica|MK
+VK Vestsjælland|DK
+VM Jakarta Electric PLN|ID
+Voleibol do Sport Club Corinthians Paulista|BR
+Voleibol José María de Pereda|ES
+Voley Playa Madrid|ES
+Volley Airone Tortolì|IT
+Volley Ball Club Mondovì|IT
+Volley Bartréng
+Volley Bellingen-Halle|BE
+Volley Bergamo 1991|IT
+Volley Brolo|IT
+Volley Castellana|IT
+Volley Catania|IT
+Volley Cavriago|IT
+Volley Club harnésien|FR
+Volley Club Valenciennes|FR
+Volley Fano|IT
+Volley Goats Mitteldeutschland|DE
+Volley Juniors Frankfurt|DE
+Volley Kruikenburg Ternat|BE
+Volley Lint|BE
+Volley Luzern|CH
+Volley Noventa|IT
+Volley Potentino|IT
+Volley Prato|IT
+Volley Segrate 1978|IT
+Volley Team Temse|BE
+Volley Tigers Ludwigslust|DE
+Volley16wien|AT
+Volleybalclub Packo Zedelgem|BE
+Volleyball Association of Hong Kong, China||f
+Volleyball Aversa|IT
+Volleyball Club Fully|CH
+Volleyball Club Lorentzweiler|LU
+Volleyball Club Steinfort
+Volleyball Club Uni Bern|CH
+Volleyball Club Val-de-Travers|CH
+Volleyball Federation of Yugoslavia|YU|f
+Volleyball Ireland|IE|f
+Volleyballclub Voléro Zürich
+VolleySLIDE||f
+VolleyTeam Wien|AT
+VolleyYoungStars Friedrichshafen|DE
+Volzhanin|RU
+VSK Technika Brno|CZ
+VSV Havel Oranienburg|DE
+VSV Oelsnitz|DE
+VT Lendelede|BE
+VTI Hasselt|BE
+VV 70 Meiningen|DE
+VV Grimma|DE
+VV Leipzig|DE
+VV Temse|BE
+Vzliot Orsha|BY
+Walddörfer SV|DE
+Wanda Kraków|PL
+Warta Działoszyn|PL
+Wartburg Knights women's volleyball|US
+Wayne State Wildcats|US
+Western European Volleyball Zonal Association||f
+Western Kentucky Lady Toppers volleyball|US
+Western Michigan Broncos women's volleyball|US
+Westminster Titans|US
+Wichita State Shockers women's volleyball|US
+Wieżyca 2011 Stężyca|PL
+Wild Grottazzolina|IT
+William & Mary Tribe women's volleyball|US
+Wolaita Dicha Volleyball Club|ET
+Wombourne V.C.|GB
+WSH Płomień Sosnowiec|PL
+WTS Solna Wieliczka|PL
+WTS Warka|PL
+Wüstenbrander SV 1862|DE
+WWK Volleys München|DE
+Wyoming Cowgirls volleyball|US
+Yale Bulldogs women's volleyball|US
+Yalovaspor|TR
+Yanam Tigers|IN
+Yeditepe Üniversitesi|TR
+Yeni Mamak Gençlikspor Women's Volleyball|TR
+Yli-Iin Naseva|FI
+Ylikiimingin Nuijamiehet|FI
+Yunnan Nuzi Paiqiu Dui
+Yurtkurspor|TR
+Zawisza Sulechów|PL
+Zhejiang Nanzi Paiqiu Dui|CN
+ZHVK Lokomotiv Moskva|RU
+ŽOK Braslovče
+ŽOK Budućnost Podgorica|ME
+ŽOK Drenova Rijeka|HR
+ŽOK Modriča|BA
+ŽOK Sinj|HR
+ŽOK Varadin
+ŽOK Župa Dubrovačka Mlini|HR
+Zus Coffee Thunderbelles|PH
+Α.Ο. Πελασγιώτις Λάρισας|GR
+Α.Π.Σ. Ναύαρχος Βότσης|GR
+ΑΟ Προοδευτική Τούμπας|GR
+Ένωση Πετοσφαιρικών Σωματείων Θεσσαλονίκης|GR|f
+Παλλεσβιακός|GR
+Аврора|LV
+Академия-Казань|RU
+Алматы|KZ
+Амурские тигрицы|RU
+Буревестник|RU
+ВК Арда (Кърджали)|BG
+Волей Град|RU
+Грация-KZ|KZ
+Динамо
+Динамо-Анапа|RU
+Динамо-ВятГУ|RU
+Динамо-Казыгурт|KZ
+Динамо-Костанай|KZ
+Дорожник
+Импульс-Спорт|RU
+Иртыш-Казхром|KZ
+Искра|RU
+Казыгурт|KZ
+Караганда|KZ
+Коркыт-Ата-КМУ|KZ
+Костанай|KZ
+Локоволей|RU
+Локомотив|RU
+Луч|RU
+Львівський комунальний заклад Клуб ігрових видів спорту|UA
+МВА
+МГФСО|RU
+Металлоинвест|RU
+Надежда|RU
+Обнинск|RU
+ОК Багдала|RS
+ОК Дубочица|RS
+Ока|RU
+Педуніверситет-ШВСМ|UA
+Расимпаша
+Сестезе
+Синтез
+Спартак|RU
+Спес
+Спортивная школа олимпийского резерва № 73|RU|a
+Текстильщик
+Университет|RU
+Университет-Визит|RU
+Уралочка-2|RU
+ЦСКА
+Штутгарт|DE
+Шыгыс-СвинецСтрой|KZ
+Экран|RU
+Энергетик|RU
+Юрмаш|RU
+Ярославна-ТМЗ|RU
+اتحاد طنجة للكرة الطائرة|MA
+النادي الأهلي للكرة الطائرة (السعودية)|SA
+باشگاه کاله جوان|IR
+باشگاه والیبال استقلال تهران|IR
+باشگاه والیبال بانک ملی تهران|IR
+باشگاه والیبال بیم مازندران|IR
+باشگاه والیبال پاس تهران|IR
+باشگاه والیبال پیشگامان کویر یزد|IR
+باشگاه والیبال تراکتورسازی تبریز|IR
+باشگاه والیبال تعاون گنبد|IR
+باشگاه والیبال دلیران دشتی|IR
+باشگاه والیبال ذوب آهن اصفهان|IR
+باشگاه والیبال گلگهر سیرجان|IR
+باشگاه والیبال مهر پارس فارس|IR
+باشگاه والیبال نوشیدنی شمس مازندران|IR
+باشگاه والیبال وزارت دفاع|IR
+クボタスピアーズ大阪|JP
+クラボウバレーボール部|JP
+トヨタ自動車ヴァルキューレ|JP
+トヨタ自動車サンホークス|JP
+三洋電機バレーボール部|JP
+中華民國大專院校體育總會|TW|f
+住友金属ギラソール|JP
+信州ブリリアントアリーズ|JP
+台湾電力男子バレーボールチーム|TW
+富士フイルム・プラネッツ|JP
+富士フイルム女子バレーボール部|JP
+日新製鋼ドルフィンズ|JP
+日立国分トルメンタ|JP
+旭化成スパーキッズ|JP
+東京ヴェルディバレーボールチーム|JP
+東芝シーガルズ|JP
+石川島播磨重工業呉女子バレーボール部
+神戸製鋼排球団|JP
+象印タフボーイズ|JP
+1. FC Beilngries|DE
+A.S.D. Polisportiva Olonia|IT
+AA São Mamede|PT
+Abilene Christian Wildcats women's volleyball|US
+Académico Universitario de Sevilla|ES
+Achaion Achti Gialousa|CY
+Achilleas Kaimakli VC|CY
+ACS Volei Turda|RO
+AD Algar Surmenor|ES
+AE Pedro Eanes Lobato|PT
+AEK Karava-Lampousa|CY
+AF Bila Tserkva|UA
+African School Sports Federation||f
+Agi Gorizia|IT
+AGS Byron|GR
+Aguilas UAS|MX
+Aikarakoz VT|KZ
+Ain Najem|LB
+Akkad Ankawa|IQ
+Al Ebdaa|PS
+Al Fatah|KW
+Al Hilal|SA
+Al Ittihad Tripoli Sports Club|LY
+Al Khowildiah|SA
+Al Muharraq SC|BH
+Al Nasr|JO
+Al Quds|PS
+Al Salmia|SY
+Al-Ain|AE
+Al-Khaleej Saihat|SA
+Al-Najma|BH
+Al-Nasr Dubai|AE
+Al-Seeb Club|OM
+Al-Taawon|JO
+Ala de Nun’Álvares de Gondomar|PT
+Alba Voleybol Kulübü|TR
+Alma Juventus Fano|IT
+Altınoluk Spor Kulübü|TR
+Altınordu Izmir|TR
+Amazones|GR
+American Eagles
+Anagenissi Neo Rysio|GR
+ANDALOS CLUB - OKAIBE|LB
+Anderlini|IT
+Ankara Eczacı SK|TR
+Anse Royale|SC
+Anwar|LB
+AO Markopoulo|GR
+Appalachian State Mountaineers women's volleyball|US
+Army Black Knights women's volleyball|US
+Arsu National VC|SC
+AS Elpis|GR
+AS Unrra Casas|IT
+ASAK Protathlites Pefkon|GR
+ASBF Mulhouse|FR
+ASBF Toulouse|FR
+Associacao Academica Maputo|MZ
+Associação de Voleibol de Braga|PT|f
+Associação Joseense|BR
+Association sportive des PTT Tunis|TN
+Atlas Kortrijk|BE
+Atletica Caixa Vigo|ES
+ATSV 1871 Kelheim|DE
+Aukra VBK|NO
+Austin Rover Indicasa|ES
+Azur SC|MU
+Bà Rịa Vũng Tàu Sports Team|VN
+Baabda|LB
+Bắc Ninh Sports Team|VN
+Bahçelievler Voleybol Kulübü|TR
+Baja California|MX
+Bakhdida|IQ
+Balàfia Volei|ES
+Ball State Cardinals women's volleyball|US
+Baniyas VC|AE
+BDF 6|BW
+Bechmezzin|LB
+Bellarmine Knights women's volleyball|US
+Belmont Bruins women's volleyball|US
+Berbara|LB
+Berel VK|KZ
+Binagar|TM
+Bình Định Sports Team|VN
+Blinn Buccaneers|US
+Blinn Buccaneers women's volleyball|US
+Blue Angels|NG
+Boston College Eagles women's volleyball|US
+Bowling Green Falcons women's volleyball|US
+Brandenburgischer Volleyball Verband|DE|f
+Brasil Esporte Clube|BR
+Brock Badgers men's volleyball|CA
+Brossolette Olympique Reims Volley-Ball|FR
+BSC Materials Sassuolo|IT
+BSC Team Work Ebersdorf|DE
+BTV Aarau Volleyball|CH
+Bumprom Gomel|BY
+Butler Bulldogs women's volleyball|US
+Byblos SC|LB
+CAEP Soria|ES
+Cafeteras de Córdoba|MX
+Cal State Fullerton Titans women's volleyball|US
+Cal State Los Angeles Golden Eagles women's volleyball|US
+Cal State Northridge Matadors women's volleyball|US
+Camagüey|CU
+CAPCI Ixelles|BE
+Capital Pride Volleyball|US
+Capital Punishment Volleyball Club|US
+Caribbean Zonal Volleyball Association||f
+Catamarca Voley|AR
+Cavagrande Messina|IT
+CD Amanecer|ES
+CD Aristos|ES
+CD Calero|DO
+CD Cedef de Lo Prado|CL
+CD Fiães|PT
+CD Ribeirense|PT
+CE Voleibol L'Hospitalet|ES
+Cell VBK|SE
+Central|LB
+Central Lechera Asturiana|ES
+Central Michigan Chippewas women's volleyball|US
+Centre Colonels women's volleyball|US
+CEP Poitiers Saint-Benoît VB|FR
+Chaiyaphum|TH
+Chesapeake Rising Tide|US
+Chief of Naval Staff VC|NG
+Chiyeh|LB
+Cienfuegos|CU
+Circolo Saves Alessandria|IT
+Cistellum Cislago|IT
+Ciudad Habana|CU
+Clas Cuesta Piedra|ES
+Club Al Anwar|LB
+Club Argentino Castelar|AR
+Club Atlético 9 de Julio|AR
+Club Atlético San Jorge|AR
+Club Banco de Córdoba|AR
+Club de Voleibol Spartans|MX
+Club Divino Maestro|PE
+Club Malanga|DO
+Club Vamos Perless|PE
+Club Voleibol Mediterráneo de Castellón|ES
+Club Voleibol Santa Coloma|ES
+Club Voleibol Torrejón|ES
+Clubul Sportiv Municipal Satu Mare|RO
+CO Descartes|CI
+Coastal Carolina Chanticleers women's volleyball|US
+Coburger Turnerschaft 1861|DE
+Colegio San Martín|AR
+Concordia Golden Bears women's volleyball|US
+Condors du CÉGEP Beauce-Appalaches|CA
+Coppin State Eagles women's volleyball|US
+Correctional Sunrise|SZ
+Cortona Volley|IT
+CP Mijas|ES
+CRA Catalònia|ES
+CS Medgidia|RO
+CSM Constanța|RO
+CSM Corona Brașov women's volleyball|RO
+CSU Știința București|RO
+CUV Alcorcón|ES
+CV Complutense|ES
+CV Aguas de Huelva|ES
+CV Benalmádena|ES
+CV Cajalmeria|ES
+CV Cisneros Isla Verde|ES
+CV Coral Garden|ES
+CV Escáner Cartagena|ES
+CV Esmena|ES
+CV Finestrat|ES
+CV Galdar Seven Up|ES
+CV Guía|ES
+CV Gupane|ES
+CV JAV Vigo|ES
+CV La Calzada|ES
+CV Larsa|ES
+CV Longchamps Gijón|ES
+CV Málaga|ES
+CV Mancha Dorada|ES
+CV Miranda|ES
+CV Orotava Puerto Cruz|ES
+CV Palma 99 Voleibol|ES
+CV Portuense|ES
+CV Premiá de Dalt|ES
+CV Pryconsa|ES
+CV Sagrat Cor Sarriá|ES
+CV Salesianos Atocha|ES
+CV San Pedro Bilbobús|ES
+CV Sayre CC La Ballena|ES
+CV Tarragona SPiSP|ES
+CV Tenerefito|ES
+CV Túpac Amaru|PE
+CV Universidad Complutense
+CV Universidad de Málaga|ES
+CV Universidad Guadalajara|ES
+CV Zaudin Arahal|ES
+D'Youville Saints men's volleyball|US
+Đắk Lắk Sports Team|VN
+DECO Denderhoutem|BE
+Denver Pioneers women's volleyball|US
+DePaul Blue Demons women's volleyball|US
+Deportivo Nacional VC|DO
+DGSP|CG
+Dilbeek-Itterbeek SC|BE
+Dinamo-Energetik Tiraspol|MD
+Diofior Volleyball|SN
+DJK Hockenheim|DE
+DJK Ingolstadt|DE
+DJK-SV Furth|DE
+Dodge City Conquistadors women's volleyball|US
+Doxa Strovolos|CY
+DPUPR Rafabinar Grobogan|ID
+Dresdner SV 1910|DE
+Dunaújváros|HU
+Dürener TV|DE
+DVTK Ongropack|HU
+East Swedish Volleyball Association|SE|f
+Eastern Caribbean Volleyball Association||f
+Eastern Illinois Panthers women's volleyball|US
+Eastern Kentucky Colonels women's volleyball|US
+EBS Talinn|EE
+EC Orléans Volley|FR
+Efoulan VBE|CM
+El Mokawloon|JO
+El Sayd|EG
+Elitzur Natan Ashkelon|IL
+Elvi Kuldiga|LV
+Empor Wanzleben|DE
+Eneryda Volley|SE
+Enosi Neon Agios Athanasios|CY
+Enosi Vyrona|GR
+EPA Larnaca VC|CY
+Erchim VC|MN
+Eskilstuna VK|SE
+Esperia Volley|AE
+Essex Rebels|GB
+Est Cola|TH
+Étudiant Club Orléans|FR
+Ezerzeme|LV
+Fairfield Stags women's volleyball|US
+Fairleigh Dickinson Knights women's volleyball|US
+FARI Bergamo|IT
+Fari Roma|IT
+FC Aschheim|DE
+FC Ehekirchen|DE
+FC Ergolding|DE
+FC Fürstenzell|DE
+FC Gerolfing|DE
+FC Schweitenkirchen|DE
+FCD de Santiago Nuevo León|MX
+Federação Baiana de Voleibol|BR|f
+Federación aragonesa de Voleibol|ES|f
+Federación Cubana de Voleibol|CU|f
+Federación Venezolana de Voleibol|VE|f
+Federal Prison Administration|ET
+Federation of East Africa Secondary Schools Sports Association||f
+Feel Volley Alcobendas
+Femina|BE
+Feniks Minsk|BY
+Festina Sanlúcar|ES
+FIU Panthers women's volleyball|US
+Florida Atlantic Owls women's volleyball|US
+Florida Gulf Coast Eagles women's volleyball|US
+Florida Southern Moccasins women's volleyball|US
+Florida SouthWestern Buccaneers|US
+Florida SouthWestern Buccaneers women's volleyball|US
+Florida WAVE|US
+Forces Armées et Police VB|CM
+Frigorífico Chapecó EC|BR
+Friguiagbe VBC|GN
+Frövi VK|SE
+FSCJ Manta Rays women's volleyball|US
+G-70
+Garuda Indonesia|ID
+GDC Gueifães
+Georgetown Hoyas women's volleyball|US
+Georgia State Panthers women's volleyball|US
+Gisagara VBC|RW
+GMadrid Sports|ES
+GMP Talinn|EE
+Gorla Volley|IT
+Göteborg United|SE
+Gotham Volleyball|US
+Gothia Volley|SE
+Grand Canyon Antelopes women's volleyball|US
+Groenenhoek Volleybalclub|BE
+Gruppo Lupi Pontadera|IT
+GSV Chemnitz|DE
+GŽOK Srem|RS
+Hà Nội Sports Team|VN
+Hà Phú Thanh Hóa|VN
+Haaner TV|DE
+Hafroun Ehmej|LB
+Haladas VSE
+Halmstad Volley|SE
+Hamat|LB
+Hapoel Bat Yam|IL
+Hapoel Ironi Kiryat Ata|IL
+Hapoel Rehovot|IL
+Harare City|ZW
+Hartford Hawks women's volleyball|US
+Hasta Volley Asti|IT
+Hästhagen IF|SE
+Hatta Club Dubai|AE
+Hermaea Olbia
+Hillsborough Lady Hawks volleyball|US
+Hip Hing VC|CN
+Hit UCM Trnava|SK
+Ho Chi Minh city Sports Team|VN
+Hofstra Pride women's volleyball|US
+Hormigones Vigo|ES
+HUNP in Donetsk oblast|UA
+Idaho Vandals women's volleyball|US
+Ifaistos Drama|GR
+Ikast KFUM Volleyball|DK
+Indomaret Sidoarjo|ID|a
+Instituto Tecnológico y de Estudios Superiores de Monterrey|MX
+International Palermo|IT
+Invicta Trieste|IT
+Iowa ICE|US
+Iraklis Kifisiás|GR
+Ireris Uruapan|MX
+Islamiska Azad-universitetet|IR
+IzhGTU-Dinamo|RU
+Jackson State Lady Tigers volleyball|US
+Jakarta TNI AL|ID
+Jakarta TNI AU|ID
+James Madison Dukes women's volleyball|US
+Jaraco As|BE
+Jertis-Kazkhrom|KZ
+Jeshi Stars|TZ
+Jiangxi Shangrao Aofei|CN
+Jos South Rock|NG
+Junior Milano|IT
+Juvolley Gottolengo|IT
+Kalamoun|LB
+Kalhat|LB
+Kampala VC|UG
+Kamplits|ZA
+Karlstads VBK|SE
+KCB Nkumba VC|UG
+Kennesaw State Owls women's volleyball|US
+Kentucky State Thorobreds volleyball|US
+Kenya Defence Forces|KE
+Kepler VC|RW
+KFUM Dalby|SE
+KFUM Umeå|SE
+Kharisma Premium Bandung|ID
+KJS Schaffhausen|CH
+Knack Volley Roeselare|BE
+Kolejarz Katowice|PL
+Kommunalnik-GrGU 2|BY
+Kooperativa Slávia EU Bratislava|SK
+Krostitzer SV|DE
+KS Drukarz Warszawa|PL
+KS Partizani|AL
+KS Skënderbeu|AL
+KSAH Volleybal|BE
+Ktisifon Peania|GR
+Kutlwano KYB|BW
+KV Fer Volley|XK
+KV Kastrioti Ferizaj|AL
+KV Partizani Tirana|AL
+KV Skenderaj|XK
+KVC Maasmechelen|BE
+L.E. Volleys|DE
+La Rocca Rumi Bergamo|IT
+Las Delicias VC|DO
+Latino Amisa|PE
+Latte Tre Valli Jesi|IT
+Leixões SC|PT
+Lemesos Volleyball Academy|CY
+Leones de La Habana|CU
+Les AS Volley|BI
+Lewis Flyers women's volleyball|US
+Libertas Pallavolo Trieste|IT
+Liberty Lady Flames volleyball|US
+Liga Antioqueña de Voleibol|CO
+Liga Bolivarense de Voleibol|CO
+Liga Cundinamarca de Voleibol|CO
+Liga Vallecaucana de Voleibol|CO
+Lileya VC|BY
+Lindower SV Grün-Weiß|DE
+Litto Volleyball|CM
+LIU Sharks women's volleyball|US
+Loko-Express Kharkov|UA
+Lokomotiv-SShOR|RU
+Louisiana Ragin' Cajuns women's volleyball|US
+Maani|LB
+Mag Stimela VC|BW
+Maliye Ihtisas|TR
+Malmö VK|SE
+Mangystau|KZ
+Manokwari Valeria Papua Barat|ID
+Mar Elias|LB
+Mardin Büyükşehir Başakspor|TR
+MÁV Előre Foxconn|HU
+MBB SG Manching|DE
+MEF Okulları|TR
+Menlo Oaks men's volleyball|US
+Merinos SK|TR
+Messaggerie Catania|IT
+Miami Dade Sharks women's volleyball|US
+MidAmerica Nazarene Pioneers women's volleyball|US
+Middle Tennessee Blue Raiders women's volleyball|US
+Mikkelin Lentopallo -73|FI
+Mikkelin Vauhdin|FI
+Minatori Rrëshen|AL
+MKS MDK Warszawa|PL
+MKST Astra Nowa Sól|PL
+Montana Lady Griz volleyball|US
+Morgan State Lady Bears volleyball|US
+MS Eilabun|IL
+MSK Dnipro Cherkasy|UA
+Mtein|LB
+MTK Budapest|HU
+Mübariz SK|AZ
+Murov Azterminal|AZ
+Muzinga VC|BI
+Nakovski Volej|MK
+Navtikos Omilos Lakatamias|CY
+Nedjmet Chlef|DZ
+Neuseenland-Volleys Markkleeberg|DE
+New Real Volley Gioia|IT
+Nordbadischer Volleyball-Verband|DE|f
+Normal Tres Rosario|AR
+North and Central Volleyball Zonal Association||f
+Northern Kentucky Norse women's volleyball|US
+Northern Michigan Wildcats women's volleyball|US
+Northwest Nazarene Nighthawks women's volleyball|US
+Nyong-et-Kéllé VB|CM
+Odbojkarski klub Fužinar|SI
+Odbojkaški klub Blok Aut
+OFA Apollonios|GR
+OFI Kreta
+Ohio Bobcats women's volleyball|US
+OK Beograd|RS
+OK Brda|HR
+OK FOK Novi Sad|RS
+OK Forza Volej|MK
+OK Goražde|BA
+OK Herceg Novi|ME
+OK Imzit Dobrinja|BA
+OK Jahorina|BA
+OK Karlovac|HR
+OK Kolubara Lazarevac|RS
+OK Kula Gradačac|BA
+OK Obilić|RS
+OK ORT Novo Sarajevo|BA
+OK Pula|HR
+OK Rabotnicki|MK
+OK Rudar Pljevlja|ME
+OK Šibenik|HR
+OK Šumadija|RS
+OK Zadar|HR
+OK Zrenjanin|RS
+Olimpik Teteven
+Olympiakos Nicosia VC|CY
+Omaha Mavericks women's volleyball|US
+Omonoia Xylotymbou|CY
+OPE Rethymno|GR
+Oxaco Volleybalclub|BE
+Pagrati B.C.|GR
+Pagrati Volleyball|GR
+Pallavolo Alzano Bergamo|IT
+Pallavolo Carrarese|IT
+Pallavolo Cesenatico|IT
+Pallavolo Chieti|IT
+Pallavolo Corridonia|IT
+Pallavolo Firenze|IT
+Pallavolo Nausicaa Reggio Calabria|IT
+Pallavolo Sacile|IT
+Pallavolo San Lazzaro|IT
+Pan-American Volleyball Union
+Paola Hibernians VC|MT
+Pavoniana Brescia|IT
+PEA Sisaket|TH
+Pinar Del Río|CU
+Playeros de San Juan|PR
+Police VC|RW
+Polisportiva Vedanese|IT
+Polissia|UA
+Politekhnik-Odesa|UA
+Portland Pilots women's volleyball|US
+Presolana Bergamo|IT
+PSV Meiningen|DE
+Puolangan Ryhti|FI
+Purdue Men's Club Volleyball|US
+Qnat|LB
+Quantum VBC|ZA
+Quatre Bornes VC|MU
+Queen's Golden Gaels women's volleyball|CA
+Queensland Pirates|AU
+Rahat Almaty|KZ
+RDM Pomezia Volley|IT
+REA BAS Białystok|PL
+Real Volley Mazzano|IT
+Recrea Volley Oostende|BE
+Rehina-MEGU-OSJVSM|UA
+Rieker UJS Komárno|SK
+Rīgas Volejbola Skola/LU|LV
+Rissne IF|SE
+Robur Messa|IT
+Rojas Scholem|AR
+Rosário Voleibol
+Rostov-Volley|RU
+Rotsidis Mammari|CY
+Roycan Socuéllamos|ES
+RSU/MSG Riga|LV
+S.C. Braga|PT
+Saarländischer Volleyballverband|DE|f
+Sabaudia Pallavolo|IT
+Sächsischer Sportverband Volleyball|DE|f
+Sacramento State Hornets women's volleyball|US
+Sacré Cœur|LB
+Saint Leo Lions women's volleyball|US
+Saint Mary's Huskies women's volleyball|CA
+Saint-Denis OIympus|FR
+Sakarya İl Özel İdarespor Women's Volleyball|TR
+Saltigue Rufisque|SN
+Sam Houston Bearkats women's volleyball|US
+Samia Vicenza Volley|IT
+San Giorgio Mestre|IT
+Sancti Spíritus|CU
+Sanitas CV|ES
+Santiago De Cuba|CU
+São José dos Pinhais|BR
+Sazman Omran|IR
+SC Baierbrunn|DE
+SC Ettmannsdorf|DE
+Schio Sport|IT
+Semarang Berlian Bank Jateng|ID
+SG 1978 Waldbrunn|DE
+SG Adelsberg|DE
+SG Novo Hamburgo|BR
+SG Sportfreunde Marmagen/Nettersheim|DE
+Shumen|BG
+Shygys SvinetsStroy|KZ
+Şiran Akademi Spor Kulübü|TR
+Sjövalla FK
+SK 15. ZŠ Plzeň
+ŠK ELBA Prešov|SK
+SK KP Brno|CZ
+ŠK Slovakoturist Bratislava|SK
+SK TU Liberec|CZ
+SK ZU Zalina|SK
+Skåne Volleyball Association|SE|f
+SKIF Tashkent|UZ
+ŠKO Miloslavov|SK
+Smålandsstenar VBK
+Snow Badgers women's volleyball|US
+Sococim VBC|SN
+Södermalms VBK|SE
+SOK Mostar|BA
+South Alabama Jaguars women's volleyball|US
+South Sudan Volleyball Federation (SSVF)|SS|f
+South Swedish Volleyball Association|SE|f
+Southeastern Louisiana Lady Lions volleyball|US
+Southern Idaho Golden Eagles women's volleyball|US
+Southern Nazarene Crimson Storm women's volleyball|US
+Southern Utah Thunderbirds women's volleyball|US
+Sparda BSP Stuttgart|DE
+Spartacus|BE
+Spartak Potrubí Praha|CZ
+Speed Ball Chekka|LB
+SpeedBall Chekka|LB
+SPEM Faenza|IT
+Spes Trieste|IT
+Spiking Stars VC|BW
+Sport Center 1|VN
+Sport Club Municipal Universitatea Craiova|RO
+Sport Club Siemensstadt Berlin|DE
+Sport Specialist Reggio Calabria|IT
+Sportvereinigung Schefflenz e.V.|DE
+Springfield Pride women's volleyball|US
+SpVgg Altenerding|DE
+SpVgg Attenkirchen|DE
+SpVgg Erdweg|DE
+SpVgg Wellheim/Konstein|DE
+ŠŠK Bilíkova Bratislava|SK
+SSV Chemnitz|DE
+SSV Wichern-Schule|DE
+St-Cloud Suresnes Volley|FR
+St. Xavier Bombers volleyball|US|a
+Stadium Mirandola|IT
+Star Volley Falconara|IT
+Stef'auto|MG
+Stephen F. Austin Ladyjacks volleyball|US
+Stirol Gorlovka|UA
+Stockholm–Gotland Volleyball Association|SE|f
+Stockholms vingar|SE
+Strasbourg Université Club|FR
+Super Vôlei Santo André|BR
+SV Aicha v. Wald|DE
+SV Altheim 1947|DE
+SV Amerang|DE
+SV Aschau|DE
+SV Ascholding|DE
+SV Bonbruck|DE
+SV Buxheim|DE
+SV Eitensheim|DE
+SV Fürstenstein|DE
+SV Großeicholzheim 1921|DE
+SV Hutthurm|DE
+SV Koweg Görlitz|DE
+SV Mauerstetten|DE
+SV Münsing-Ammerland|DE
+SV Parkstein|DE
+SV Quitt Ankum|DE
+SV Sistrans|AT
+SV UNION 1920 eV MICHELBACH|DE
+ŠVK Pezinok|SK
+Switch 87
+Syracuse Orange women's volleyball|US
+Szegedi RSE|HU
+Szent Benedek Balatonfüred|HU
+Tala'ea El-Gaish|EG
+Tannourine Club|LB
+TB Essen-Altendorf 1884|DE
+TB Osterfeld|DE
+Tchalou Volley|BE
+TCU Horned Frogs women's beach volleyball|US
+Team Volley Imola|IT
+Teldra Club|SY
+Temple Owls women's volleyball|US
+Tennessee Tech Golden Eagles women's volleyball|US
+Teodora Volley Ravenna|IT
+Texas A&M–Corpus Christi Islanders women's beach volleyball|US
+Texas A&M–Corpus Christi Islanders women's volleyball|US
+Texas State Bobcats women's volleyball|US
+TG Böckingen|DE
+TG Neureut|DE
+The Fatima Bint Mubarak Ladies Sports Academy|AE
+Thiel Tomcats men's volleyball|US
+Thompson Rivers WolfPack men's volleyball|CA
+Thompson Rivers WolfPack women's volleyball|CA
+Tigres UANL|MX
+TJ ABC Braník|CZ
+TJ Jiskra Třeboň|CZ
+TJ Lokomotiva Plzeň|CZ
+TJ Slávia UK Bratislava|SK
+TJ Sokol Frýdek-Místek|CZ
+Tokai Mermaids
+Toledo Rockets women's volleyball|US
+Tomei Livorno|IT
+Tønsberg VK|NO
+Topsportschool Vilvoorde|BE
+Topsportschool Vilvoorde B|BE
+Toray Arrows
+Tour & Taxis Padel Club Brussels|BE
+Tranquebar|MU
+Tremblay Athlétique Club|FR
+Trinity Western Spartans women's volleyball|CA
+Troon VC|GB
+Troyanos|MX
+Trudovyye Rezervy Moskva|SU
+TSU-Transcarpathia Uzhgorod|UA
+Tsukubas universitet|JP
+TSV 07 Grettstadt|DE
+TSV 1862 Bad Reichenhall|DE
+TSV Altenmarkt|DE
+TSV Altfraunhofen|DE
+TSV Altomünster|DE
+TSV Assamstadt|DE
+TSV Bad Griesbach 1888|DE
+TSV Berkheim|DE
+TSV Eintracht Karlsfeld|DE
+TSV Etting|DE
+TSV Gaimersheim|DE
+TSV Grub|DE
+TSV Haar|DE
+TSV Ingolstadt-Unsernherrn|DE
+TSV Landshut-Auloh|DE
+TSV Lichtenberg|DE
+TSV Mailing-Feldkirchen|DE
+TSV Neuried|DE
+TSV Pförring|DE
+TSV Pfuhl|DE
+TSV Tittmoning|DE
+TSV Waldkirchen|DE
+TSV Wolnzach|DE
+Turan Turkistan|KZ
+Turnverein 1848 Walldürn|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Ampen|DE
+TuS Bad Aibling|DE
+TuS Ebersdorf|DE
+TuS Eintracht Wiesbaden|DE
+TuS Harsefeld|DE
+TuS Prien|DE
+Tuspo Weende|DE
+TV 1879 Hilpoltstein|DE
+TV 1884 Neckarau|DE
+TV 1885 Eggenfelden|DE
+TV 1885 Morlautern|DE
+TV Friedrichstein|DE
+TV Passau 1862|DE
+TV Schierling|DE
+TV Stetten|DE
+TV Vohburg|DE
+Tya Marigliano|IT
+UBC Thunderbirds men's volleyball|CA
+UBC Thunderbirds women's volleyball|CA
+UC Irvine Anteaters women's volleyball|US
+UC Riverside Highlanders women's volleyball|US
+UC San Diego Tritons women's volleyball|US
+UConn Huskies women's volleyball|US
+UdeC/UniColombo|CO
+UKS Centrum Augustów|PL
+ULB Owls|BE
+Uneb/Brasília|BR
+Unincor Três Corações|BR
+Univalle|BO
+Universidad de Buenos Aires|AR
+UP Maputo|MZ
+UP Nampula|MZ
+Ürgüp Spor|TR
+USFA Volley|BF
+UT Southern FireHawks women's volleyball|US
+UZ Wolves|ZW
+VA Uniza Žilina|SK
+Vallijee Citizens SC|MU
+Vannes Volley 56|FR
+Västerås VBK|SE
+Växjö universitets Gymnastik- och idrottsförening|SE
+VB Halluin|FR
+VB Pays Viennois|FR
+VBC Alessandria|IT
+VBC Cassano d'Adda|IT
+VBC Diamant|MG
+VBC Fribourg|CH
+VBC Malters|CH
+VBC Münchenstein|CH
+VBC Wattignies|FR
+VC Akademik Sofia|BG
+VC Canon|CD
+VC Dornbirn|AT
+VC Kama|RU
+VC Marl
+VC Mosan|BE
+VC Neuseenland|DE
+VC Univerzita J. Selyeho Komárno|SK
+VC Verbroedering Ons Genoegen|BE
+VC Viana|PT
+VCH Van Houten|SE
+VCO Dresden|DE
+Vendelsö Volley|SE
+Verri Milano|IT
+VfB Suhl Lotto Thüringen|DE
+VfK Diedesheim|DE
+VfL Rastede|DE
+Vianello Pescara|IT
+Viljandi Metall
+Villa Clara|CU
+Viore Nagoya|JP
+Virginia Cavaliers women's volleyball|US
+Virtus Ravenna|IT
+Vision Volleyball Camp|UG
+Vita Solo|ID|a
+VK Astana|KZ
+VK Beroe|BG
+VK DKS Varna|BG
+VK Dobrodij|UA
+VK Hektor|BG
+VK Kharkivianka|UA
+VK Lokomotíva Zvolen|SK
+VK Prešov|SK
+VK Qaraghandy|KZ
+VK Rakovski|BG
+VK SKM Liptovský Hrádok|SK
+VK Slovan Bratislava|SK
+VK Volyn Lutsk|UA
+VKM Žilina|SK
+VO HIT Trnava|SK
+Vocasa Nijmegen
+Volejbol Tiranë|AL
+Voley Textil|ES
+Volley Ball Romans
+Volley Ball San Martino|IT
+Volley Calimera|IT
+Volley Sassuolo|IT
+Volley Team Club|IT
+Volley Trecate|IT
+Volley-ball Romanais|FR
+Volley-Ball Tulle Naves|FR
+Volleybalclub Bevo Roeselare|BE
+Volleybalclub Vojaka Brecht|BE
+Volleyball Academy|CH
+Volleyball Alberta|CA
+Volleyball Club Cassano|IT
+Volleyball Lamezia|IT
+Volleyball Ljubljana|SI
+Volleyball-Club Einsiedeln|CH
+Volleyball-Club Obrigheim|DE
+Volleyball-Verband Berlin|DE|f
+Volleyball-Verband Sachsen-Anhalt|DE|f
+Volleyrò Casal de’ Pazzi|IT
+Voluntas Asti|IT
+Vordingborg VK|DK
+VT Herentals|BE
+VT Kemzeke-Stekene|BE
+VV Gotteszell|DE
+VV Humann Essen|DE
+Wahana Express Group Bandung|ID
+Wandsbeker Turnerbund|DE
+Wayne State Wildcats women's volleyball|US
+Weber State Wildcats women's volleyball|US
+West Alabama Tigers women's volleyball|US
+West Swedish Volleyball Association|SE|f
+West Virginia Mountaineers women's volleyball|US
+Westminster Titans women's volleyball|US
+Wild Cats|AE
+Winthrop Eagles women's volleyball|US
+Wofford Terriers women's volleyball|US
+WOW Green House Aversa|IT
+Wright State Raiders women's volleyball|US
+WVC CSKA Moscow
+Xavier Musketeers women's volleyball|US
+Yarra Ranges VC|AU
+Yenişehir Belediye Spor Kulübü|TR
+Yenişehir Belediyespor|TR
+York Lions women's volleyball|CA
+Youth 20 Press|SD
+Yuso Yogyakarta|ID
+Zahra Club|LB
+Zahradní Město-Záběhlice|CZ
+Zgornja Gorenjska|SI
+Zinon Larnacas VC|CY
+ŽOK Borac|BA
+ZOK Futog|RS
+ZOK Galeb|ME
+ŽOK Hercegovac|RS
+ŽOK Igman Ilidža|BA
+ŽOK Klek Srbijašume|RS
+ŽOK Novo Mesto|SI
+ŽOK Osijek|HR
+ŽOK Smeč|BA
+Zorky|RU
+Zryw Chorzów|PL
+Α.Ο. Ακρωτηρίου|GR
+Α.Ο. Άρης Γουρνών Πεδιάδας|GR
+Γ.Α.Σ. Μεσσαράς|GR
+Εθνική Ενόπλων Κύπρου|CY
+Ιωνικός Νέας Φιλαδέλφειας|GR
+Κλειστή Αίθουσα Τεχνικής Σχολής Αυγόρου|CY
+Πορφύρας Φρεαττύδος|GR
+Προμηθέας Ανθούπολης|CY
+Владимир|RU
+Лучеськ-Підшипник|UA
+Муром|RU
+Олюртранс|UA
+Химпром|UA

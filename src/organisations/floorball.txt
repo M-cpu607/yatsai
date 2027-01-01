@@ -1,0 +1,778 @@
+Hanovre 96|DE||H96
+Grasshopper Zurich|CH||GC
+HK Kópavogur|IS||HK
+Allmänna Idrottsklubben|SE||AIK
+Fédération internationale de floorball||f|IFF
+Djurgårdens IF|SE||DIF
+Ullensaker/Kisa IL|NO
+BK Derby|SE
+SK Freidig|NO
+HIFK|FI||HIFK
+Sudet|FI
+Drøbak-Frogn IL|NO
+Huddinge IK|SE
+SV Wiler-Ersigen|CH
+Turun Palloseura|FI||TPS
+Bækkelagets SK|NO
+Ekenäs IF|FI
+Gävle Godtemplares IK|SE
+Grankulla IFK|FI
+IBF Falun|SE
+IBK Dalen|SE
+Oulun Luistinseura|FI
+Pixbo Wallenstam IBK|SE
+Storvreta IBK|SE
+Älvsjö AIK|SE
+Eimsbütteler TV|DE
+FBC Kalmarsund|SE
+Hasle-Løren IL|NO
+HC Rychenberg Winterthur|CH
+IK Sirius|SE
+NTNUI|NO
+SC Classic|FI
+SC DHfK Leipzig|DE
+Tatran Střešovice|CZ
+Warberg IC|SE
+EräViikingit|FI
+Espoon Oilers|FI
+FBC Třinec|CZ
+FC Helsingborg|SE
+Floorball Köniz|CH
+GC Unihockey|CH
+IKSU innebandy|SE
+Ilves|FI
+Jönköpings IK|SE
+Kloten-Dietlikon Jets|CH
+Mullsjö AIS|SE
+Nokian KrP|FI
+Norway's Bandy Association|NO|f
+Sandvikens AIK|SE
+SSV Helsinki|FI
+Team Thorengruppen SK|SE
+TSC Berlin|DE
+1. SC Vítkovice|CZ
+AIK Innebandy|SE
+Asia Oceania Floorball Confederation|CN|f
+Balrog Botkyrka/Södertälje IK|SE
+Chur Unihockey|CH
+FBC Ostrava|CZ
+Floorball Chur United|CH
+Florbal MB|CZ
+IF Vesta|NO
+IK Huge|SE
+KAIS Mora IF|SE
+Koovee|FI
+Korsvoll IL|NO
+Moelven IL|NO
+Salon Palloilijat|FI
+SF Grei|NO
+Skellefteå Innebandy IF|SE
+Slemmestad IF|NO
+Swedish Floorball Federation|SE|f
+UHC Alligator Malans|CH
+UHC Waldkirch-St. Gallen|CH
+UHC Weißenfels|DE
+Unihockey Tigers Langnau|CH
+Växjö Vipers|SE
+Zug United|CH
+ASV Köln|DE
+Berlin Rockets|DE
+Bulldogs Brno|CZ
+Caperio/Täby FC|SE
+Carlskrona IF|SE
+Eda IF|SE
+Endre IF|SE
+FBC Liberec|CZ
+Finnish Floorball Federation|FI|f
+Florbal Chodov|CZ
+Forsbacka IK|SE
+Frøyland IL|NO
+Guldstaden IB|SE
+Hammarby IF Innebandy|SE
+Happee|FI
+IK Sirius IBK|SE
+IL Braatt|NO
+JSK Tähe Jõgeva|EE
+Karlstad IBF|SE
+KS Szarotka Nowy Targ|PL
+Linköping IBK|SE
+Notvikens IK|SE
+Nurmon Jymy|FI
+Olofströms IBK|SE
+Öråns SK|SE
+Ottestad IL|NO
+Porvoon Salibandyseura|FI
+Red Ants Rychenberg Winterthur|CH
+Red Devils Wernigerode|DE
+Sarpsborg IBK|NO
+Skellefteå IBK|SE
+Skogens IF|SE
+Slevik IBK|NO
+Sveiva IBK|NO
+Swiss Unihockey|CH|f
+Tapanilan Erä|FI
+Tenhults IBK|SE
+TJ Znojmo|CZ
+Tornion Palloveikot|FI
+Tunet IBK|NO
+UHC Dietlikon|CH
+UHC Grünenmatt
+Uppsala City IBK|SE
+Västanfors IF|SE
+Västerås Rönnby IBK|SE
+Visby IBK|SE
+AC Sparta Prag Unihockey|CZ
+Ådalens IF|FI
+Armenian Floorball Federation|AM|f
+ASPTT Nancy-Laxou floorball|FR
+Australian Floorball Association|AU|f
+Butchis|CZ
+Česká florbalová unie|CZ|f
+Cēsu Alus \ Lekrings|LV
+Clemensnäs IF|SE
+Craftstaden IBK|SE
+Djurgårdens IF Innebandy|SE
+Eisbären Juniors Berlin|DE
+ESC Darmstadt Dukes|DE
+Estonian University of Life Sciences Sports Club|EE
+ETV Piranhhas|DE
+FaBK ATU Košice|SK
+FBC Česká Lípa|CZ
+FBC Engelholm|SE
+FbC Písek|CZ
+FBC Turku|FI
+FBC Uppsala|SE
+FBC Vikings Kopřivnice|CZ
+FBS Olomouc|CZ
+FBT Karhut United|FI
+Fjerdingby IBK|NO
+FK Kurši|LV
+FK Lielvārde|LV
+FK Talsi|LV
+Flaktveit IK|NO
+Floor Fighters Chemnitz|DE
+Floorball Canada|CA|f
+Floorball Danmark|DK|f
+Florbal Chomutov|CZ
+Greåker IBK|NO
+Hagunda IF|SE
+Hakadal IL|NO
+Hässelby SK|SE
+Hertzöga BK|SE
+Hjulsbro IK|SE
+Hof IL|NO
+Höllvikens IBF|SE
+Holmlia SK|NO
+IBF Älvstranden|SE
+IBF Blue Fox|FI
+IBK Lockerud|SE
+Idrettslaget Fri|NO
+IF Pors|NO
+IK Sture|SE
+IL Bryn|NO
+IL Kvernbit|NO
+IL ROS|NO
+Indonesian Floorball Association|ID|f
+Jomala IK|FI
+Jönköpings AIF|SE
+Kalandseid IL|NO
+Ķekavas Bulldogs|LV
+Kempeleen Kiri|FI
+Kolbu KK|NO
+Kuusamon Pallo-Karhut|FI
+Laitilan Jyske|FI
+Lithuanian Floorball Federation|LT|f
+Lura IL|NO
+Malmö FBC|SE
+Masters Ulbroka/LU|LV
+MFBC Leipzig|DE
+Monolitten IL|NO
+Nordiques Floorball Club de Tourcoing|FR
+Örnsköldsvik IBK|SE
+Oulun Tarmo|FI
+Pakistan Floorball Federation|PK|f
+Peräseinäjoen Toive|FI
+Phoenix Floorball Club|FR
+Pöytyän Urheilijat|FI
+Rubene|LV
+S.C. Dynamo|FI
+Sagene IF|NO
+Sala IBK|SE
+SB-Pro|FI
+SC Hawks|FI
+Scala|UA
+Seinäjoen Peliveljet|FI
+Sickla IF|SE
+Singapore Floorball Association|SG|f
+SK Latvijas Avīze|LV
+Sokoli Pardubice|CZ
+Sparta Team Automaailm|EE
+Sportvg Feuerbach|DE
+SSV Bolzano Floorball|IT
+Strängnäs IBK|SE
+TalTech|EE
+Tampereen Ilves|FI
+Team Århus Floorball|DK
+Telge SIBK|SE
+Ticino Unihockey|CH
+Tikkurilan Tiikerit|FI
+TJ Sokol Tasovice|CZ
+Torpedo Havířov|CZ
+Tsunami Záhorská Bystrica|SK
+TV Lilienthal|DE
+Tverlandet IL|NO
+Tyresö Trollbäcken IBK|SE
+UHC Döbeln 06|DE
+UHC Lok Reinach|CH
+UHC Uster
+UHC Zugerland|CH
+UKS Orły Suwałki|PL
+Umeå City IBK|SE
+Unihockey Igels Dresden|DE
+Unihockey Red Lions Frauenfeld|CH
+United States Floorball Association|US|f
+Västerås IBF|SE
+VfL Red Hocks Kaufering|DE
+VfL Stade|DE
+Viking Roma Floorball Club|IT
+Westend Indians|FI
+Wiener Floorball Verein|AT
+Wikings Zell am See|AT
+Ylöjärven Ilves|FI
+Zaporizhzhia|UA
+1. FBK Rožnov pod Radhoštěm|CZ
+1. UC Oker Joker Braunschweig|DE
+AaB Floorball Klub|DK
+Aalborg Flyers|DK
+Aberdeen Oilers Floorball Club|GB
+Ad Astra Sarnen|CH
+AFC Campus|FI
+ÅFS Floorball|DK
+Ajer IBK|NO
+Åkersberga IBF|SE
+Åland Floorball Federation|FI|f
+Ålandsbanken SC|FI
+Alfta IBK|SE
+Alnö IBK|SE
+Amager Floorball Klub|DK
+Ankarsvik BK|SE
+Aros IK|SE
+Årsta AIK|SE
+Asper Šumperk|CZ
+Association amiénoise de floorball|FR
+Atom Eagles|BE
+AZS Politechnika Wrocławska|PL
+Bærums Verk Hauger Idrettsforening|NO
+Baltic Storms|DE
+Bandy Boys -88|FI
+Bandýfélag Kópavogs|IS
+Bandýmannafélagið Viktor|IS
+Barbaarit|FI
+Bauska|LV
+Bele Barkarby IF|SE
+Belgische Floorball Federatie|BE|f
+Benløse Floorball|DK
+Bern Capitals|CH
+Besançon Floorball Club|FR
+Bielefelder TG|DE
+Billefjord Idrettslag|NO
+Bjørndal IF|NO
+Blackbirds United|FI
+Blau-Weiß Schenefeld|DE
+Bodø IBK|NO
+Boo Björknäs IBK|SE
+Boo IBK|SE
+Braås GoIF|SE
+Bräckans IBK|SE
+Brønderslev Hot Shots FC|DK
+Brønnøy IBK|NO
+Buffalo Billingsfors IBK|SE
+Bülach Floorball|CH
+Byske FF|SE
+Carlshamns IBK|SE
+Club Deportivo Unihockey Gijón|ES
+Copenhagen FC|DK
+CUF Leganés|ES
+Dalen IL|NO
+DJK Holzbüttgen|DE
+Donsö IS|SE
+Dragons bisontins|FR
+Dumptener Fuchse|DE
+Ellingsrud IL|NO
+Elverum IBK|NO
+Esbjerg Sharks FC|DK
+Estonian Floorball Union|EE|f
+Fagerhult Habo IB|SE
+Falköpings IBK|SE
+Farsta IBK|SE
+FBC Dragons|AT
+FBC Grasshoppers AC UNIZA Žilina|SK
+FBC Grasshoppers Zurndorf|AT
+FBC Heidelberg|DE
+FBC Latgale|LV
+FBC Lemberg|UA
+FBC Lerum|SE
+FBC Letka|CZ
+FBC Loisto|FI
+FbC Plzeň|CZ
+FbC Predator Sabinov|SK
+FBC Remix|FI
+FBC Skala Melitopol|UA
+FBI Tullinge|SE
+FBK AS Trenčín|SK
+FBK Insport Škofja Loka|SI
+FBK Olimpija Ljubljana|SI
+FBK Roter Stern Belgrad|RS
+FbO Florko Košice|SK
+FbŠ Bohemians|CZ
+FBŠ Jihlava|CZ
+FBV Haag|AT
+FC Outlaws|DK
+Fédération de floorball de Hambourg|DE|f
+Fédération de floorball du Schleswig-Holstein|DE|f
+Finspångs IBK|SE
+Fire|UA
+FK Ängen|SE
+FK Luleå|SE
+FLC Alfa|UA
+Flens IBF|SE
+Floda IBK|SE
+Floorball Bandyts Klagenfurt|AT
+Floorball Canonniers Nantes|FR
+Floorball Ciampino|IT
+Floorball club biterrois|FR
+Floorball Club Iceberg|UA
+Floorball Iisalmi FBI|FI
+Floorball klub Galaks|SI
+Floorball Mainz|DE
+Floorball Philippines|PH|f
+Floorball Riders Dürnten-Bubikon-Rüti
+Floorball South Africa|ZA|f
+Floorball Thurgau|CH
+Floorball Uri|CH
+Floorball Verband Berlin-Brandenburg|DE|f
+Floorball Verband Hessen|DE|f
+Floorball Verband Niedersachsen|DE|f
+Floorball zveza Slovenije|SI|f
+Floorball-Club Munich|DE
+Floorball-Fællesskabet Kopenhagen|DK
+Floorball-Verband Baden-Württemberg|DE|f
+Floorballbunnies|AT
+Floorballverband Rheinland-Pfalz/Saarland|DE|f
+Florbal Ústí|CZ
+Florbal Vsetín|CZ
+Fornudden IB|SE
+Forssan Alku|FI
+Forssan Suupparit|FI
+Fränsta IBK|SE
+Frederikshavn Blackhawks|DK
+Frederikshavn Bulldogs FK|DK
+Fredrikstad Innebandyklubb|NO
+Fröjereds IF|SE
+Frölunda IBK|SE
+Gårdarike IBK|SE
+GC Team|FI
+German floorball association|DE|f
+Gettorf Seahawks|DE
+Gladiateurs d'Orléans|FR
+Glommersträsk/Lappträsk IF|SE
+Górale Nowy Targ|PL
+Gorily Plzeň|CZ
+Götene AIS|SE
+Gränna AIS|SE
+Grizzlys du Hainaut|FR
+GSI|NO
+Haapaveden Urheilijat|FI
+Hafnia Floorball Club|DK
+Halmstad IBK|SE
+Hånes IF|NO
+Hangon Hyrskyt|FI
+Haninge FBC|SE
+Haninge IBK|SE
+Hässelby SK Innebandy|SE
+Haugerud IF|NO
+Hauketo Idrettsforening|NO
+Haukiputaan Heitto|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Helsingør Floorball Team|DK
+Herlev Floorball Club|DK
+Herning FC|DK
+Hestrafors IF|SE
+HFC Feldkirch Knights|AT
+HFlK Hope|UA
+HIFK Salibandy|FI
+Hisøy IL|NO
+Hjørring Hawks|DK
+Hofterups IBF|SE
+Högbo AIK|SE
+Högstorps IBF|SE
+Hollolan Urheilijat -46|FI
+Hommersåk IBK|NO
+Horten IBK|NO
+Hot Chilis Rümlang-Regensdorf|CH
+Hot Shots Innsbruck|AT
+Hudik/Björkberg IBK|SE
+Husqvarna IK|SE
+Hvidovre Attack FC|DK
+IBC Leoben|AT
+IBC Östersund|SE
+IBF Backadalen|SE
+IBF Backalirarna|SE
+IBF Örebro|SE
+IBF Tranås|SE
+IBK Alba|SE
+IBK Alingsås|SE
+IBK Boden|SE
+IBK Dalängen|SE
+IBK Finn - Lund|SE
+IBK Göteborg|SE
+IBK Landskrona|SE
+IBK Lund|SE
+IBK Nordic|SE
+IBK Runsten|SE
+IBK Söder|SE
+IBK Vänersborg|SE
+IBK Vöikers|SE
+IC Graz|AT
+Idrettslaget Fjell-Kameraterne|NO
+Idrettslaget Pasvik Hauk|NO
+IFK Hjo|SE
+IFK Kumla IBK|SE
+IFK Uleåborg|FI
+IK Akerselva|NO
+IK Stanstad|SE
+Ikaalisten Urheilijat|FI
+Ingelstad IBK|SE
+Iron Marmots Davos-Klosters|CH
+ISB Ilmajoki|FI
+Isère Grésivaudan Floorball|FR
+Jægerspris Underducks FC|DK
+Järfälla Bele IBF|SE
+JohnnyBros Olimpia Osowa Gdańsk|PL
+Jokerit Salibandy|FI
+Jona-Uznach Flames|CH
+Jörns IF|SE
+Josba|FI
+Joutsenon Kataja|FI
+KAC Floorball|AT
+Kainuun Ärjy|FI
+Kalmar IBK|SE
+Kälviän Tarmo|FI
+Kalvolan Keihäs|FI
+Karijoen Tappara|FI
+Karlholms GoIF|SE
+Karlskrona IBK|SE
+Kärra IBK|SE
+Kaustisen Pohjan-Veikot|FI
+Kempeleen Pyrintö|FI
+KG Young Boys|NO
+Kirkkonummi Rangers|FI
+Kista IBK|SE
+KLG Gymnastik|DK
+Kokkolan Jymy|FI
+Kolarbyns IBS|SE
+Kolnes IL|NO
+Korson Kaiku|FI
+Kurikan Ryhti|FI
+Kvarnsveden IBC|SE
+Lahden Salibandy|FI
+Lapin Veikot|FI
+Larkollen IL|NO
+LASB|FI
+Latvijas Florbola savienība|LV|f
+Lehmo Balls - 96|FI
+Lempäälän Kisa|FI
+Lempäälän Toivot|FI
+Les Dahuts du Lac|FR
+Lhokamo Prag|CZ
+Liechtenstein Unihockey|LI|f
+Lillån IBK|SE
+Limingan Niittomiehet|FI
+Limingan Niittomiehet floorball team|FI
+Lindås Waves IBK|SE
+Linderud IL|NO
+Lindome IBK|SE
+Lohjan Salibandy|FI
+London Sharks FC|GB
+Loviisan Tor|FI
+Lye IL|NO
+Lyon floorball club|FR
+M-Team|FI
+Malmabergs IK|SE
+Manse United|FI
+Marnardal Idrettslag|NO
+Marseille Floorball|FR
+Märserums IBK|SE
+Merikoski SBT|FI
+Milano Floorball Club|IT
+MLUKS „Jedynka” Trzebiatów|PL
+MMKS Podhale Nowy Targ|PL
+Mölndals IBF|SE
+MTV Mittelnkirchen|DE
+MUKS Zielonka|PL
+Munkfors IBK|SE
+Nannestad Idrettslag|NO
+Nazionalnaja Federazija Florbola Rossii|RU|f
+NHHI|NO
+Nibacos|FI
+NiceBandy|FI
+Nidaros IBK|NO
+NOR 92 IBK|NO
+Northern Stars|FI
+Nykvarns IBF|SE
+Nykvarns Innebandy|SE
+Nystars|FI
+Odelberg-Gustavsberg IBK|SE
+Odense FC|DK
+Odense Floorball Club|DK
+Ontario men's provincial floorball team|CA
+Onyx Innebandy|SE
+Örebro SK Innebandy|SE
+OSI Innebandy|NO
+Oslostudentenes Idrettsklubb|NO
+Osnabrücker SC|DE
+Österreichischer Floorball Verband|AT|f
+Oulun FC|FI
+Oulun Yliopiston Urheiluseura|FI
+Oxie SK|SE
+Palmstaden IK|SE
+Panthers Otrokovice|CZ
+Panthers Prag|CZ
+Papas|FI
+Paris Université Club|FR
+Partille IBS|SE
+Piranha Chur
+Pirkkalan Pirkat|FI
+PKS MOS Zbąszyń|PL
+PSV 90 Dessau-Anhalt|DE
+Puotinkylän Valtti|FI
+Québec men's provincial floorball team|CA
+Raahen Ponnistus|FI
+Raballder Trondheim|NO
+Råde IL Innebandy|NO
+Randers Raptors|DK
+Raufoss IL Allianse|NO
+Rauman SalBa|FI
+RBK Göteborg|SE
+Red Devils March-Höfe Altendorf|CH
+Rimforsa IF|SE
+Ristiinan Urheilijat|FI
+Robertshöjd BK|SE
+Rødovre FC|DK
+RSS Laaka|FI
+Rungsted Hockey Klub|DK
+Runsten|SE
+S.C. Dalmac|FI
+Sædalen IL|NO
+Säffle SK|SE
+Saint-Lô Floorball|FR
+SaiPa Salibandy|FI
+Saldus Florbols|LV
+Salems IF|SE
+Salibandyseura Konnat|FI
+Salibandyseura Vantage|FI
+Salibandyseura Welhot|FI
+Salon Vilpas|FI
+Saltsjöbadens IF|SE
+Salzburg Starbulls|AT
+Sandnes IBK|NO
+Savitaipaleen Urheilijat|FI
+Sävsjö IBK|SE
+SB Naantali|FI
+SB Vaasa|FI
+SB Vantaa|FI
+Sbandy|FI
+SBC Levi|FI
+SBS Eno|FI
+SBS Pori|FI
+SBS Rupu|FI
+SBS Wirmo|FI
+SC Kaneetti|FI
+SC Top|FI
+Schwimm- und Sportfreunde Bonn 1905|DE
+Seinäjoen Sisu|FI
+Sentinelles de Strasbourg|FR
+SFK Kozel|CZ
+SG Berlin|DE
+SG LVB Leipzig|DE
+Sigtuna IF|SE
+ŠK 1. FBC Trenčín|SK
+ŠK 98 Pruské|SK
+SK Bivoj Litvínov|CZ
+SK Blāzma|LV
+ŠK FBC Dragons Ružinov Bratislava|SK
+SK FbC ZP AGEL Třinec|CZ
+ŠK Lido Bratislava|SK
+SK Pārgauja|LV
+Skanderborg Real Killerbees|DK
+Skåne Floorball Federation|SE|f
+Skattkärrs IK|SE
+Skodje IL|NO
+Skoghalls IBK|SE
+Skövde IBF|SE
+SKP Nymburk|CZ
+SKS Olimpia Łochów|PL
+Skultuna IS|SE
+Skutskärs IBK|SE
+Slätafly IBK|SE
+Sledgehammer|FI
+Söderköpings IBK|SE
+Södra Kärrs IBK|SE
+Sokol Pardubice|CZ
+Sokol Wien|AT
+Sola IBK|NO
+Solfjäderstaden IBK|SE
+Solrød Floorball Team|DK
+Spartak Pelhřimov|CZ
+Sportiva Unihockey Mendrisiotto|CH
+Sportlife Kungälv IBK|SE
+Športno društvo Marmor Hotavlje|SI
+SS Rankat Ankat|FI
+SSC Hochdahl|DE
+SSF Dragons Bonn|DE
+Stavanger IBK|NO
+Steelers|FI
+Sunds Seahawks|DK
+Sundsvall City IBC|SE
+Sundsvall FBC|SE
+Suolahden Urho|FI
+SV Jeetze Salzwedel|DE
+SV Lok Nossen|DE
+Svenstrup Dolphins GF|DK
+Synkkä Uhma|FI
+Szegedi Floorball Egyesület|HU
+Täby IS IBK|SE
+Tampereen Gunners|FI
+Tatran Litovel|CZ
+TB Uphusen|DE
+Tetenbulls|DE
+TJ A-FbO Nižná|SK
+TJ Sokol Královské Vinohrady|CZ
+TKKF Jadberg Pionier Tychy|PL
+Torshälla IBK|SE
+Trond Innebandy|NO
+Troopers|CZ
+TSI Innebandy|NO
+Tuupovaaran Urheilijat|FI
+TV Schriesheim|DE
+Tvååkers IBK|SE
+TVK Leegid|EE
+UC Yverdon|CH
+UH Appenzell|CH
+UH Lejon Zäziwil|CH
+UHC Alligator Rum|AT
+UHC Astros Rotkreuz|CH
+UHC Biel-Seeland|CH
+UHC Dolo|IT
+UHC Elch
+UHC Laupen|CH
+UHC Lenzburg
+UHC Linz|AT
+UHC Nesslau Sharks|CH
+UHC Pfannenstiel Egg-Maur-Oetwil am See|CH
+UHC Sarganserland|CH
+UHC Sulz-Rickenbach|CH
+UHC Thun|CH
+UHC Trimbach|CH
+UHC Varese Wild Boars|IT
+UHC Vikinger Götzis|AT
+UHC Visper Lions|CH
+UHC Winterthur United|CH
+UHC Zuger Highlands|CH
+UHT Eggiwil|CH
+UHT Schüpbach|CH
+UHV Bulls|FI
+UHV Skorpion Emmental|CH
+UKS Absolwent Siedlec|PL
+UKS Fenomen Babimost|PL
+UKS Multi 75 Killers Krakau|PL
+UKS Ósemka Wejherowo|PL
+Unihockey Aergera Giffers|CH
+Unihockey Basel Regio|CH
+Unihockey Berner Oberland|CH
+Unihockey Fribourg|CH
+Unihockey Langenthal Aarwangen|CH
+Unihockey Limmattal|CH
+Unihockey Mittelland|CH
+Urheiluseura Hatsina|FI
+USV Saalebiber Halle|DE
+USV TU Dresden|DE
+Utskarpen Idrettslag|NO
+Vaasan Kylteriveljet|FI
+Vanløse Floorball|DK
+Vantaa Floorball Team|FI
+Varla innebandyklubb|SE
+Värnamo IK|SE
+Vehmersalmen Vesa|FI
+Verbano Unihockey Gordola|CH
+Veszprém Lizards|HU
+VfB Ulm|DE
+Viking Åland Sport Club|FI
+Vimmerby IB|SE
+Vipers InnerSchwyz|CH
+Virserums SGF|SE
+VK Rasket|SE
+VŠK FTVŠ Hurikán Bratislava|SK
+VSV Unihockey|AT
+Vuorelan Veikot|FI
+Vuosaaren Viikingit|FI
+Wedeby IBK|SE
+Westerviks IBK|SE
+White Sharks HC|HU
+Wibax-Patriots|SE
+Wizards Bern-Burgdorf|CH
+WSG Magdeburg-Reform|DE
+X3m team SSK Future|CZ
+Yli-Iin Naseva|FI
+Ylikiimingin Nuijamiehet|FI
+Zürisee Unihockey|CH
+ZZ Top Team|FI
+Лідер|UA
+0302 Gråbo/Lerum IBK|SE
+Åby Oilers|SE
+Alberta men's provincial floorball team|CA
+Arvidsjaur IF|SE
+Blekinge Floorball Federation|SE|f
+Caen Floorball|FR
+Dalarna Floorball Federation|SE|f
+Edmonton Nighthawks FC|CA
+Färjestadens IBK|SE
+FBC Göteborg|SE
+Floorball Spanish Asociation|ES|f
+Gästrikland Floorball Federation|SE|f
+Gotland Floorball Federation|SE|f
+Halland Floorball Federation|SE|f
+Hälsingland Floorball Federation|SE|f
+Icelandic Floorball Committee|IS|f
+Jämtland–Härjedalen Floorball Federation|SE|f
+Københavns FK|DK
+Koovee
+Lilienthaler Wolfe
+Nauka MP|RU
+Norrbotten Floorball Federation|SE|f
+Ödeshögs IK|SE
+Örebro County Floorball Federation|SE|f
+Östergötland Floorball Federation|SE|f
+Östra SK|SE
+Puolangan Ryhti|FI
+Rīgas Lauvas|LV
+RSU/Runway|LV
+Sandhems IF|SE
+Snipers Třebíč|CZ
+Södermanland Floorball Federation|SE|f
+Sport Club Siemensstadt Berlin|DE
+Stockholm Floorball Federation|SE|f
+Sturefors IF|SE
+Svärtinge SK|SE
+TJ Jiskra Třeboň|CZ
+UHC Hornets Bülach|CH
+Unihockey-Löwen Leipzig|DE
+Uppland Floorball Federation|SE|f
+Utbynäs SK|SE
+Värmland Floorball Federation|SE|f
+Västerbotten Floorball Federation|SE|f
+Västergötland Floorball Federation|SE|f
+Västernorrland Floorball Federation|SE|f
+Västmanland Floorball Federation|SE|f
+Vislanda IF|SE
+West Swedish Floorball Federation|SE|f

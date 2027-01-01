@@ -1,0 +1,174 @@
+Boca Juniors|AR||CABJ
+SE Palmeiras|BR||SEP
+Estudiantes de La Plata|AR
+CA Lanús|AR
+CA Rosario Central|AR||CARC
+CA Banfield|AR
+CD Godoy Cruz|AR
+Fédération mondiale de taekwondo|KR|f|WT WTF
+Smouha SC|EG
+Estudiantes de Buenos Aires|AR
+Club Atlético Los Andes|AR
+TUSEM Essen|DE
+Standard Athletic Club|FR
+CS Dinamo București|RO
+Union européenne de taekwondo||f|ETU
+Association iranienne de taekwondo|IR|f
+Athletica Vaticana|VA|f
+Club Atlético Palermo|AR
+Club Universitario de Buenos Aires|AR
+VfB Friedrichshafen|DE
+Asian Taekwondo Union|KR|f
+Club Atlético Sarmiento (La Banda)|AR
+Club Progresista|AR
+Korea Taekwondo Association|KR|f
+Regatas Corrientes|AR
+Sportivo Balcarce|AR
+AZS Poznań|PL
+Benfica Lisbonne|PT
+CSD La Emilia|AR
+Freiburger Turnerschaft von 1844|DE
+Italian Taekwondo Federation|IT|f
+Uruguayan Taekwondo Federation|UY|f
+All Japan Taekwondo Association|JP|f
+Armenian Taekwondo Federation|AM|f
+Austrian Taekwondo Federation|AT|f
+AZS UWM Olsztyn|PL
+Club Atlético Banco de la Provincia de Buenos Aires|AR
+Club Italiano|AR
+Fédération française de taekwondo et disciplines associées|FR|f
+German Taekwondo Union|DE|f
+Jeunesse athlétique de Bougatfa|TN
+Sandar IL|NO
+TSG Dülmen|DE
+TSV 1865 Dachau|DE
+Union africaine de taekwondo||f
+Vatican Taekwondo|VA|f
+Bangladesh Taekwondo Federation|BD|f
+British Student Taekwondo Federation|GB|f
+Chinese Taekwondo Association|CN|f
+Club Social y Deportivo Argentinos del Sud|AR
+Club Universitario de La Plata|AR
+Clubul Sportiv Central Dinamo|MD
+Estonian Taekwondo Federation|EE|f
+Federación Dominicana de Taekwondo|DO|f
+HSG Universität Greifswald|DE
+Kosovo Taekwondo Federation||f
+Pakistan Taekwondo Federation|PK|f
+Philippine Taekwondo Association|PH|f
+Potsdamer Sport-Union|DE
+Rhee Taekwon-Do||a
+Samarucs LGTBI+ Sport club of Taekwondo|ES
+SC Berlin|DE
+SC Nürnberg 04|DE
+Singapore Taekwondo Federation|SG|f
+Stade Français, Chile|CL
+Taekwondo Federation Of Iran|IR|f
+TSB Flensburg|DE
+TSV Schmiden|DE
+Union panaméricaine de taekwondo||f
+USA Taekwondo|US|f
+A.E. Psychikou|GR
+A.S. Zefyros '02 Anatolikis Aktis|GR
+Aix Université Club|FR
+Akademicki Klub Taekwondo "Udar" Politechniki Gdańskiej|PL
+ASKİ SK|TR
+Associació Sant Martí Esport|ES
+Bayerische Taekwondo Union|DE|f
+Chinese Taipei Taekwondo Association|TW|f
+Confederação Brasileira de Taekwondo|BR|f
+DJK Armada Euchen-Würselen|DE
+Federação de Taekwondo do Paraná|BR|f
+Federação Portuguesa de Taekwondo|PT|f
+Federació Catalana de Taekwondo|ES|f
+Federación de Taekwondo de la República Argentina|AR|f
+Federación Mexicana de Taekwondo|MX|f
+Fédération royale marocaine de taekwondo|MA|f
+Fédération tunisienne de taekwondo|TN|f
+Greenland Taekwon-Do Federation|GL|f
+Helsingin Taekwondoseura|FI
+Hong Kong Taekwondo Association||f
+Ikaalisten Urheilijat|FI
+KAC de Kénitra
+Korea Elementary School Taekwondo Federation|KR|f
+Korea Industry Taekwondo Federation|KR|f
+Korea Junior Taekwondo Federation|KR|f
+Korea Para Taekwondo Association|KR|f
+Korea University Taekwondo Federation|KR|f
+Korea Women Taekwondo Federation|KR|f
+MTV Ludwigsburg|DE
+Neptun Końskie|PL
+Niedersächsische Taekwondo Union|DE|f
+Nordrhein-Westfälische Taekwondo Union|DE|f
+Norges Kampsportforbund|NO|f
+Norsk Tae Kwon Do Forbund|NO|f
+NTN|NO|f
+Östersunds JK|SE
+Polski Związek Taekwondo Olimpijskiego|PL|f
+PTSV Hof|DE
+SC Alstertal-Langenhorn|DE
+Seropian Taekwondo|SE
+SG Motor Gohlis-Nord|DE
+SG Nickelhütte Aue|DE
+Soo Shim Taekwondo Klubb|SE
+Sportfreunde Kladow|DE
+Sports Taekwondo Australia|AU|f
+Stade lavallois omnisports|FR
+Suomen Taekwondoliitto|FI|f
+Surinamese Taekwondo Association|SR|f
+SV Weiß-Blau Untergriesbach|DE
+Taekwondo Federation of India|IN|f
+Taekwondo klub Imotski|HR
+Taekwondo New Zealand|NZ|f
+Taekwondo Union NRW|DE|f
+Trolla Idrettslag|NO
+TSC Münster-Gievenbeck|DE
+Turngemeinde Hochheim am Main 1845|DE
+TV 1846 Mosbach|DE
+TV 1861 Ingolstadt|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+TV Fischbek|DE
+USV Potsdam|DE
+Vejle Taekwondo Klub|DK
+VfL Lintorf|DE
+VSK Technika Brno|CZ
+Α.Ε.Σ. Αθλητική Ένωση Σαντορίνης|GR
+Ελληνική Ομοσπονδία Ταεκβοντό|GR|f
+Българска федерация по таекуондо - стил WT|BG|f
+الاتحاد السعودي للتايكوندو|SA|f
+1. SC Norderstedt|DE
+Bornova Belediyespor|TR
+Český svaz taekwon-do ITF, z. s.|CZ|f
+Coburger Turnerschaft 1861|DE
+Federação Portugal Taekwondo|PT|f
+Federació Valenciana de Taekwondo|ES|f
+Federación aragonesa de Taekwondo|ES|f
+Hwa Rang Taekwon-Do Club||a
+Krostitzer SV|DE
+La Cultura Del Barrio|AR
+Lebanese Taekwondo Federation||f
+Polizei SV Eichstätt|DE
+SC Baierbrunn|DE
+Spanish Taekwondo Federation|ES|f
+SSV Jandelsbrunn|DE
+SSV Wichern-Schule|DE
+SV Aschau|DE
+SV Landshut-Münchnerau|DE
+SV Parkstein|DE
+TB Osterfeld|DE
+TSV 08 Massing|DE
+TSV 1862 Bad Reichenhall|DE
+TSV Bad Wiessee|DE
+TSV Eichendorf|DE
+TSV Eintracht Karlsfeld|DE
+TSV Indersdorf|DE
+TSV Pfuhl|DE
+TSV Waldkirchen|DE
+TSV Wegscheid|DE
+TSV Wolnzach|DE
+TV 1879 Hilpoltstein|DE
+TV 1885 Eggenfelden|DE
+TV Freyung|DE
+TV Passau 1862|DE
+TV Schierling|DE

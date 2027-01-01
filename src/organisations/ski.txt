@@ -1,0 +1,646 @@
+Fédération internationale de ski et de snowboard|CH|f|FIS
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+FC Erzgebirge Aue|DE||FCE
+Dinamo Moscou|RU
+Tremplin d'Ōkurayama|JP|a
+Djurgårdens IF|SE||DIF
+FK Gjøvik-Lyn|NO
+Tremplin de Miyanomori|JP|a
+Edsbyns IF|SE
+Racing Club de France|FR||RCF
+Røa AIL|NO
+SK Freidig|NO
+Stade français|FR
+TSV Schwaben Augsburg|DE
+SBK Drafn|NO
+Worldloppet||f|WSF
+Drøbak-Frogn IL|NO
+Fédération norvégienne de ski|NO|f
+Runar AIL|NO
+Schwedischer Skiverband|SE|f
+Suomen Hiihtoliitto|FI|f
+Tampereen Pyrintö|FI
+Byåsen IL|NO
+Drammens BK|NO
+Fédération autrichienne de ski|AT|f
+Fédération française de ski|FR|f
+Glassverket IF|NO
+Hasle-Løren IL|NO
+Kongsberg IF|NO
+Kongsvinger IL|NO
+MTV Ingolstadt|DE
+Tehvandi Sports Center|EE
+TuS Erndtebrück|DE
+VfB Friedrichshafen|DE
+Asker SK|NO
+Borgå Akilles|FI
+Fédération allemande de ski|DE|f
+IF Ready|NO
+Koll Volleyball|NO
+U.S. Ski & Snowboard|US|f
+Vehkalahden Veikot|FI
+Alaska Nanooks|US
+Danmarks Skiforbund|DK|f
+Gjerpen IF|NO
+Grycksbo IF|SE
+IF Birkebeineren|NO
+IF Friska Viljor|SE
+IFK Helsingborg|SE
+IFK Mora|SE
+IL Heming|NO
+IL i BUL|NO
+Kubikenborgs IF|SE
+Lidingö SK|SE
+Moelven IL|NO
+Norsjö IF|SE
+SF Grei|NO
+SFK Trygg|NO
+Ski Federation of Kazakhstan|KZ|f
+Tärna IK Fjällvinden|SE
+TSG Weinheim|DE
+TSV Ampfing|DE
+Vikersund IF|NO
+Äänekosken Huima|FI
+Årvoll IL|NO
+AZS AWF Katowice|PL
+Bossekop UL|NO
+Confederação Brasileira de Desportos na Neve|BR|f
+CS Universitatea Cluj-Napoca|RO
+Estonian Ski Association|EE|f
+European Ski Federation||f
+Fossum IF|NO
+Fredensborg Ski- og Ballklubb|NO
+Geilo Idrettslag|NO
+Gruppi Sportivi Fiamme Gialle|IT
+Habo IF|SE
+Härnösands AIK|SE
+Hols IF|SE
+Idrettsforeningen Herkules|NO
+IL Jardar|NO
+IL Polarstjernen|NO
+IL Skarphedin|NO
+Kälarne IK|SE
+Lahti Ski Club|FI
+Lillehammer SK|NO
+Ljusdals IF|SE
+MTV Stuttgart|DE
+Namsos IL|NO
+Öråns SK|SE
+Ottestad IL|NO
+Øvrevoll Hosle IL|NO
+Øyestad IF|NO
+Puijon Hiihtoseura|FI
+Rælingen Skiklubb|NO
+Russian Ski Association|RU
+Sandar IL|NO
+SK Njård|NO
+Ski Association of Japan|JP|f
+Skiklubben Starkad|NO
+Sotkamon Jymy|FI
+Spjelkavik IL|NO
+Stångenäs AIS|SE
+Stokke IL|NO
+Trondhjems SK|NO
+UoIF Matteuspojkarna|SE
+Väderstads IK|SE
+VfL Pfullingen|DE
+Åmdal Idrettslag|NO
+Åmot IF|NO
+Åsarna IK|SE
+Åshammars IK|SE
+Askim Idrettsforening|NO
+Bærums Skiklub|NO
+Birkenes IL|NO
+British Ski and Snowboard|GB|f
+Canada Alpin|CA|f
+Carabins de l'Université de Montréal|CA
+Chinese Ski Association|CN|f
+Club Deportivo Eibar|ES
+Czech Ski Association|CZ|f
+Dæhlenengen Ski- og Ballklubb|NO
+Delsbo IF|SE
+Eldar IL|NO
+Fagersta AIK|SE
+Fédération des associations européennes de ski et snowboard||f
+Finlands Svenska Skidförbund|FI|f
+Freestyle Canada|CA|f
+Grovfjord IL|NO
+Hakadal IL|NO
+Hedesunda IF|SE
+Hof IL|NO
+Høvik Idrettsforening|NO
+Idrettslaget Leik|NO
+IF Kraft|FI
+IF Odd|NO
+IF Pors|NO
+IFK Hedemora|SE
+IFK Ölme|SE
+IFK Strömsund|SE
+IK Kronan|FI
+IL Hei|NO
+IL Nansen|NO
+IL ROS|NO
+IL Varden Meråker|NO
+Innstranda IL|NO
+Järva IS|SE
+Jomala IK|FI
+Jönköpings AIF|SE
+Jyväskylän Hiihtoseura|FI
+Kaipolan Vire|FI
+Kempeleen Kiri|FI
+Kolbu KK|NO
+Konnerud IL|NO
+Kosovo Ski Federation|XK|f
+Laitilan Jyske|FI
+Lapuan Virkiä|FI
+Målselv IL|NO
+Närkes Kils SK|SE
+National Skiing Association of Lithuania|LT|f
+Nesbyen IL|NO
+Nordre Sande IL|NO
+Odda IL|NO
+Oppdal Idrettslag|NO
+Osterøy IL|NO
+Otepää Spordiklubi|EE
+Piteå Elit|SE
+Pöytyän Urheilijat|FI
+Promotion Suédoise des Loisirs de Plein Air|SE|f
+Rosenhoff Idrettslag|NO
+Saint Michael's Purple Knights|US
+SC Dynamo Klingenthal|DD
+SC Partenkirchen|DE
+SFK Lyn|NO
+Sickla IF|SE
+SK Ceres|NO
+SK Triglav Kranj|SI
+Ski Federation ff Iran|IR|f
+Ski Federation of Ukraine|UA|f
+Snowsports Association of Ireland|GB|f
+Stovnerkameratene|NO
+SV Liebertwolkwitz|DE
+SV Tanne Thalheim|DE
+Team Ragde Charge|NO
+Team United Bakeries|NO
+TG Rüsselsheim|DE
+Trysil IL|NO
+TSV Schmiden|DE
+TSV Solln|DE
+Turebergs IF|SE
+Tverlandet IL|NO
+Tverrelvdalen IL|NO
+Union sportive dacquoise omnisports|FR
+Valkeakosken Haka|FI
+Wisła Zakopane|PL
+Ähtärin Urheilijat|FI
+Alastaron Urheilijat|FI
+Alatornion Pirkat|FI
+Ålen Idrettslag|NO
+Alpine Ski Club|GB
+ALV Kronspur|IT
+Åre SLK|SE
+Arjeplogs SK|SE
+Aron SK|NO
+Årsta AIK|SE
+Artjärven Ahjo|FI
+AT Ski Team|FI
+Bærums Verk Hauger Idrettsforening|NO
+Bankeryds SK|SE
+Billefjord Idrettslag|NO
+Bjølsen Idrettslag|NO
+Bjørndal IF|NO
+Botne Skiklubb|NO
+Breimsbygda IL|NO
+Bromma IL|NO
+Burseryds IF|SE
+Centrum Sportsklubb|NO
+Club Alpí Núria-Masella
+Colby Mules|US
+Cross Country Canada|CA|f
+Dala-Järna IK|SE
+Data accounting system of Cross Country Ski Federation of Russia|RU|f
+Denver Pioneers ski team|US
+Dolomiti Lublana|SI
+Drammens IF|NO
+Dukla Liberec|CZ
+Dynamit Chorzów|PL
+Eggedal IL|NO
+Emblem Idrettslag|NO
+Eslövs FK|SE
+Espoon Tapiot|FI
+Faaberg sports club|NO
+Falun-Borlänge SK|SE
+Fédération hongroise de ski|HU
+Fédération royale marocaine de ski et montagne|MA|f
+Fet SK|NO
+Finstad sportsklubb|NO
+Fjellhug/Vereide IL|NO
+Fon Idrettsforening|NO
+Forsa IF|SE
+Fossekallen IL|NO
+Froland IL|NO
+Gestrike-Hammarby IF|SE
+Gjerpekollen Hoppklubb|NO
+Gjerstad IL|NO
+Glommersträsk/Lappträsk IF|SE
+Grane IL|NO
+Grong IL|NO
+Gui Sportsklubb|NO
+Haapaveden Urheilijat|FI
+Harestua IL|NO
+Harstad Skiklubb|NO
+Haugen IL|NO
+Haukiputaan Veikot|FI
+Helsingin Latu|FI
+Hokksund IL|NO
+Hollolan Urheilijat -46|FI
+Huddinge SK
+Hudiksvalls IF|SE
+Hyen IL|NO
+Idrettsforeningen Frøy|NO
+Idrettslaget Dristug|NO
+Idrettslaget Dyre Vaa|NO
+Idrettslaget Pasvik Hauk|NO
+Idrettslaget Snøhetta|NO
+Idun Idrettslag|NO
+If Eiker Kvikk|NO
+IF Hallby SOK|SE
+IF Viking|NO
+IFK Lidingö SOK|SE
+IFK Uleåborg|FI
+IK Hinden|SE
+IK Myran|FI
+Ikaalisten Urheilijat|FI
+IL Blest|NO
+Il Korlevoll-odda|NO
+IL Ny Von|NO
+IL Rein|NO
+IL TRY|NO
+Ilmajoen Kisailijat|FI
+Imatran Urheilijat|FI
+Iveland Idrettslag|NO
+Jämin Jänne|FI
+Joensuun Kataja|FI
+Jømna/Heradsbygd IL|NO
+Jörns IF|SE
+Joutsan Pommi|FI
+Kalajoen Junkkarit|FI
+Kälviän Tarmo|FI
+Karihaaran Tenho|FI
+Karijoen Tappara|FI
+Kaustisen Pohjan-Veikot|FI
+Kempeleen Pyrintö|FI
+Kiimingin Urheilijat|FI
+Kirkenes og Omegn SK|NO
+Kokkolan Työväen Urheilijat|FI
+Kollenhopp|NO
+Korea Ski Association|KR|f
+Kouvolan Hiihtoseura|FI
+Krokstadøra IL|NO
+KS Eve-nement Zakopane|PL
+Kurikan Ryhti|FI
+Kuusamon Erä-Veikot|FI
+Kvås Idrettslag|NO
+Kylmäkosken Veikot|FI
+Lapin Veikot|FI
+Lapinlahden Veto|FI
+Lauttakylän Luja|FI
+Lees–McRae Bobcats|US
+Lempäälän Kisa|FI
+Leppävaaran Sisu|FI
+Lillesand IL|NO
+Lillhärdals IF|SE
+Lillomarka SkiKlubb|NO
+Limingan Niittomiehet|FI
+Loviisan Tor|FI
+Lundamo Idrettslag|NO
+Maaningan Mahti|FI
+Malungs IF|SE
+Markane Idrettslag|NO
+Marnardal Idrettslag|NO
+Meldal SK|NO
+Mikkelin Hiihtäjät|FI
+Mjøndalen IF|NO
+Morgedal Idrottslag|NO
+MTG Mannheim|DE
+MTV 48 Hildesheim5|DE
+Myrskylän Myrsky|FI
+Naantalin Löyly|FI
+Nakkilan Vire|FI
+Nannestad Idrettslag|NO
+Narvik Slalåmklubb|NO
+Nedre Sigdal IF|NO
+NeRo Alpin|NO
+Nerskogen Idrettslag|NO
+Nes Ski|NO
+Nivalan Urheilijat|FI
+Noormarkun Nopsa|FI
+Nord-Odal Idrettslag|NO
+Nordre Eidsvoll IL|NO
+Norge Ski Club|US
+Norrahammars GIS|SE
+Nybygda IL|NO
+Ockelbo IF|SE
+Ogndal IL|NO
+OK Gränsen|SE
+OK Skogsstjärnan|SE
+OK Skogsvargarna|SE
+Ørskog IL|NO
+Østre Aker SK|NO
+Oulaisten Huima|FI
+Oulun Hiihtoseura|FI
+Oulunsalon Vasama|FI
+Ounasvaara Ski Club|FI
+Outokummun Partio|FI
+Peer Gynt AK|NO
+Philippine Ski and Snowboard Federation|PH|f
+Pihtiputaan Tuisku|FI
+Plogen Skiklubb|NO
+Professional Ski Instructors of America|US
+Pyhä Allstars|FI
+Pyhäselän Urheilijat|FI
+Raufoss IL Allianse|NO
+Rheinbrüder Karlsruhe|DE
+Ring IL|NO
+Ristiinan Urheilijat|FI
+Sälens IF|SE
+Salon Vilpas|FI
+Saltsjöbadens IF|SE
+Sande SK|NO
+Savitaipaleen Urheilijat|FI
+SC Anger|DE
+SC Degenfeld|DE
+SC Hinterzarten|DE
+SC Marbach|CH
+SC Oberstdorf|DE
+SC Regensburg|DE
+SC Willingen|DE
+Schwäbischer Skiverband|DE|f
+Schwimmverein Hof 1911|DE
+SG Nickelhütte Aue|DE
+Siilinjärven Hiihtoseura|FI
+Siljan Idrettslag|NO
+Simpeleen Urheilijat|FI
+SK Brage|NO
+SK Rival|NO
+SK Samokow|BG
+SK Spero|NO
+SK Winterberg|DE
+Skatval Skilag|NO
+Ski & Snowboard Australia|AU|f
+Ski Association Hong Kong, China|CN|f
+Ski Jumping Canada|CA|f
+Ski Jyväskylä|FI
+Ski-Club Gstaad|CH
+Ski-Club Mayrhofen|AT
+Ski-Klub Bad Reichenhall|DE
+Skiforeningen i Stavanger|NO
+Skiteam 105|FI
+Skodje IL|NO
+Smučarsko skakalni klub Mislinja
+Sneeuwsport Vlaanderen|BE|f
+Snowsport England|GB|f
+Söderhamns Skidkamrater|SE
+Sokół Szczyrk|PL
+Someron Esa|FI
+Søndre Høland Idretts- og Ungdomslag|NO
+Spartak Moscou|RU
+Sportsklubben Borgg|NO
+Sportsklubben Funkis|NO
+Sportsklubben Kampørn|NO
+SSK Ilirija Ljubljana|SI
+SSK Ljubno BTC|SI
+SSK Mengeš|SI
+Stal Sanok
+Sunne Alpina Klubb|SE
+Suomussalmen Rasti|FI
+SV Eintracht Frankenhain|DE
+SV Innsbruck-Bergisel|AT
+SV Lok Nossen|DE
+SV Mackenbach|DE
+Svarstad IL|NO
+Taivalkosken Kuohu|FI
+Team Aker Dæhlie|NO
+Team BN Bank|NO
+Team Koteng|NO
+Team Koteng Eidissen|NO
+Team Næringsbanken
+Töcksfors IF|SE
+Tolga Idrettslag|NO
+Trångsvikens IF|SE
+Tromsø SK Langrenn|NO
+Tromsøhopp|NO
+Trønder-Lyn IL|NO
+Trønderhopp|NO
+Trøsken IL|NO
+TSV Abensberg|DE
+TSV Scharnhausen|DE
+TSV Turnerbund München|DE
+TuS Holzkirchen|DE
+TV 1861 Ingolstadt|DE
+TV 1967 Reisenbach e.V.|DE
+Ulefoss SF|NO
+USV TU Dresden|DE
+Utskarpen Idrettslag|NO
+Vaaler IF|NO
+Vammalan seudun Voima|FI
+Vansbro AIK|SE
+Vantaan Hiihtoseura|FI
+Varde IL|NO
+Vehmaisten Urheilijat|FI
+Vieremän Koitto|FI
+Viipurin Urheilijat|FI
+Visa Ski Team Kemi|FI
+VSC Dukla Banská Bystrica|SK
+Vuokatti Ski Team|FI
+Walddörfer SV|DE
+WSC Erzgebirge Oberwiesenthal|DE
+WSV 08 Lauscha|DE
+WSV Königssee|DE
+WSV Oberhof 05|DE
+WSV Reit im Winkl|DE
+WSV Unterammergau|DE
+WSV-DJK Rastbüchl|DE
+Yli-Iin Naseva|FI
+Ylikiimingin Nuijamiehet|FI
+Ylistaron Kilpa-Veljet|FI
+Ytre Snillfjord Il|NO
+Åheim Idrettslag|NO
+Albanian Ski Federation|AL|f
+Alpine Ski Academy|ES|a
+Ångermanland Skiing Association|SE|f
+Arvidsjaur IF|SE
+Aspen Valley Ski & Snowboard Club|US
+Banff Alpine Racers|CA
+Bergvik-Marma SK|SE
+Blekinge Skiing Association|SE|f
+Bohuslän–Dal Skiing Association|SE|f
+BVSV Ingolstadt|DE
+Byaasen SK|NO
+Club Alpí Falcó|ES
+Club de ski de fond Mont-Climont|CA
+Club des Sports de Chamonix|FR
+Club des Sports de Courchevel|FR
+Club des sports Les Saisies|FR
+Club Esquí Berguedà
+Club Natació Vic - Estadi Torras i Bages
+Club Nordique MSA|CA
+CSI Vatra Dornei|RO
+Dalarna Skiing Association|SE|f
+DJK Eintracht Passau|DE
+DJK Ingolstadt|DE
+DJK Kammer|DE
+DJK SV Schaibing|DE
+DJK-SV Dorfbach|DE
+Edsbyns SK|SE
+Etnedal SL|NO
+FC Aham|DE
+FC Aschheim|DE
+FC Schweitenkirchen|DE
+Federation of Ski-Jumping and Nordic Combined of Russia|RU|f
+Föllinge IK|SE
+Freestyle Federation of Russia|RU|f
+Freestyle-Club Zollernalb|DE
+Gästrikland Skiing Association|SE|f
+Göteborg Skiing Association|SE|f
+Gotland Skiing Association|SE|f
+Gusums IF|SE
+Haaner TV|DE
+Halland Skiing Association|SE|f
+Hällefors SK|SE
+Hälsingland Skiing Association|SE|f
+Haugsbygd IF|NO
+Hiroka SRC|JP
+Hulåns IF|SE
+Idre SK|SE
+Idrettsforeningen Ørn|NO
+IFK Mora SK|SE
+IK Sport|SE
+IL Vindbjart|NO
+Ingierkollen Rustad Slalomklubb|NO
+Jämtland–Härjedalen Skiing Association|SE|f
+Jönköpings SLK|SE
+Kainuun Hiihtoseura|FI
+Kalix Skidklubb|SE
+Kinder- und Jugendsportschule Klingenthal|DD|a
+Kinder- und Jugendsportschule Zella-Mehlis|DD|a
+Kirkwood Ski Education Foundation|US
+Kiruna BK|SE
+Klotens IF|SE
+Kvarnsvedens GoIF|SE
+Kviteseid Idrettslag|NO
+Lager 157 Ski Team|SE
+Laisvalls SK|SE
+Lappe Nordic|CA
+Latvijas Slēpošanas federācija|LV|f
+Leirådal IL|NO
+Lima IF|SE
+Loos IF|SE
+Lumijoen Lumiukot|FI
+Malax IF|FI
+MBB SG Manching|DE
+Medelpad Skiing Association|SE|f
+MOGUL CAMP|RU
+Mullsjö Alpina SK|SE
+Mullsjö SOK|SE
+Norrbotten Skiing Association|SE|f
+Norrköpings SK|SE
+Örebro County Skiing Association|SE|f
+Orsa IF|SE
+Östergötland Skiing Association|SE|f
+Oxbergs IF|SE
+Park City Ski & Snowboard|US
+Puerto Rican Winter Athletes Federation|PR|f
+Puolangan Ryhti|FI
+Real Eyes Sport|IT
+RKV Solidarität Dachau|DE
+S.C. Bormio|IT
+S.C. Gardena|IT
+Sandhems IF|SE
+Särna SK|SE
+SC Baierbrunn|DE
+SC Bischofshofen|AT
+SC Buch am Erlbach|DE
+SC Gerlafingen|CH
+SC Irgertsheim|DE
+SC Nordic 66|FR
+SC Zeležnicar|BA
+Skåne Skiing Association|SE|f
+Skarpnäcks IF|SE
+Skellefteå SK|SE
+Ski club "Windsbraut"|PL
+Ski-Club St. Andreasberg von 1896 e.V.|DE
+Skiclub Schaan|LI
+Skiclub Triesenberg|LI
+Skiclub Winterthur|CH
+Skíðafélag Ísfirðinga|IS
+Småland Skiing Association|SE|f
+SMS T2|US
+Smučarski klub Matajur|SI
+Södermanland Skiing Association|SE|f
+Sollefteå SK|SE
+Sollefteå Skidor IF|SE
+Sorsele IF|SE
+SpVgg Erdweg|DE
+SpVgg Steinkirchen|DE
+SpVgg Wellheim/Konstein|DE
+SSV Jandelsbrunn|DE
+Stockholm Skiing Association|SE|f
+Stoneham Ski Club|CA
+SU Ski Club|US
+Sugar Bowl Ski Team|US
+Sunne SK|SE
+SV Ascholding|DE
+SV Bad Heilbrunn|DE
+SV Essenbach|DE
+SV Finsterau|DE
+SV Grainet|DE
+SV Julbach|DE
+SV Landshut-Münchnerau|DE
+SV Sistrans|AT
+Team Engcon
+Team Kaffebryggeriet|NO
+Team Ramudden
+Team XPND Fuel of Norway|NO
+TSG Stadtbergen 1892|DE
+TSU St. Veit|AT
+TSV Allershausen|DE
+TSV Altenstadt|DE
+TSV Altfraunhofen|DE
+TSV Altomünster|DE
+TSV Dasing|DE
+TSV Eintracht Karlsfeld|DE
+TSV Etting|DE
+TSV Gaimersheim|DE
+TSV Großmehring|DE
+TSV Haar|DE
+TSV Kareth-Lappersdorf|DE
+TSV Mailing-Feldkirchen|DE
+TSV Neuried|DE
+TSV Nottau|DE
+TSV Pfuhl|DE
+TSV Wegscheid|DE
+TSV Wolnzach|DE
+TSV-DJK Johanniskirchen|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Harsefeld|DE
+TV 1862 Geiselhöring|DE
+TV 1924 Geisenhausen|DE
+TV Geisenfeld|DE
+TV Passau 1862|DE
+TV Schierling|DE
+Tvärreds IF|SE
+Uppland Skiing Association|SE|f
+Vålådalens SK|SE
+Värmland Skiing Association|SE|f
+Västerbotten Skiing Association|SE|f
+Västergötland Skiing Association|SE|f
+Västmanland Skiing Association|SE|f
+Veldre IL|NO
+Vilhelmina IK|SE
+Vörå IF
+Vrådal I.L|NO
+Wanaka Snowsports Club|NZ
+Wintersportverein Schlehdorf|DE
+WSV Clausthal-Zellerfeld|DE
+WSV Ilmenau|DE
+Федерация лыжных гонок Мурманской области||f

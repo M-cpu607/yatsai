@@ -1,0 +1,884 @@
+Eintracht Francfort|DE||SGE
+Clube de Regatas do Flamengo|BR
+Club Atlético River Plate|AR||CARP
+SE Palmeiras|BR||SEP
+Fluminense FC|BR
+Gimnasia La Plata|AR||GELP
+Hanovre 96|DE||H96
+CA Independiente|AR||CAI
+CA San Lorenzo|AR||CASLA
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+MKE Ankaragücü|TR
+Fédération internationale de gymnastique||f|FIG FEG WG
+CA Huracán|AR
+VfL Osnabrück|DE
+Sokol|CZ
+Ferro Carril Oeste|AR
+Dresdner SC|DE||DSC
+Atlético de Rafaela|AR
+Södertälje SK|SE||SSK
+Dinamo Moscou|RU
+Smouha SC|EG
+Club Atlético Talleres (Remedios de Escalada)|AR
+Estudiantes de Buenos Aires|AR
+Union européenne de gymnastique|CH|f|UEG EUG
+Club Atlético Los Andes|AR
+Strømmen IF|NO
+Sportclub Magdebourg|DD
+SSV Ulm 1846|DE
+CA Racing Córdoba|AR
+CS Dinamo București|RO
+Golden Gophers du Minnesota|US
+Wolverines du Michigan|US
+Klepp IL|NO
+Buckeyes d'Ohio State|US
+Cornhuskers du Nebraska|US
+Estudiantes de Río Cuarto|AR
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+Reale Società Ginnastica Torino|IT
+Società Ginnastica Andrea Doria|IT
+TSV Schwaben Augsburg|DE
+Ungmennafélagið Stjarnan|IS
+Asociación Deportiva Atenas de Córdoba|AR
+Golden Bears de Californie|US
+Grupo Desportivo de Sesimbra|PT
+HIFK|FI||HIFK
+Huskies de Washington|US
+Tigers de LSU|US
+USA Gymnastics|US|f|USGF USAG
+Drøbak-Frogn IL|NO
+Gators de la Floride|US
+Os TF|NO
+Club Universitario de Buenos Aires|AR
+DJK Vilzing|DE
+OSC Bremerhaven|DE
+Quimsa|AR
+Reinickendorfer Füchse|DE
+Solberg SK|NO
+Tigers du Missouri|US
+TuS Makkabi Berlin|DE
+Älvsjö AIK|SE
+Azerbaijan Gymnastics Federation|AZ|f
+Club Atlético Quilmes (Mar del Plata)|AR
+Deutscher Turner-Bund|DE|f
+Eimsbütteler TV|DE
+Falcons de Bowling Green|US
+Ferencváros TC|HU
+Hindú Club|AR
+Kongsberg IF|NO
+Kongsvinger IL|NO
+Midshipmen de la Navy|US
+MTV Ingolstadt|DE
+TSV Bayer Dormagen|DE
+TuS Erndtebrück|DE
+UAI Urquiza|AR
+ASC Göttingen von 1846|DE
+Cougars de BYU|US
+Futbol Club Barcelona|ES
+Russian Rhythmic Gymnastics Federation|RU|f
+Sportivo Balcarce|AR
+SV Lohhof|DE
+TSC Berlin|DE
+Union des sociétés de gymnastique de France|FR|f
+VfR Garching|DE
+Benfica Lisbonne|PT
+Bjørnevatn IL|NO
+Bremnes IL|NO
+Club Náutico Hacoaj|AR
+Deriugins School|UA|a
+Deutsche Turnerschaft|DE|f
+Eidsvold TF|NO
+Fédération française de gymnastique|FR|f
+Fédération suisse de gymnastique|CH|f
+Finlands Svenska Gymnastikförbund|FI|f
+Freiburger Turnerschaft von 1844|DE
+Grup Excursionista i Esportiu Gironí|ES
+Gymnastics Federation of Nigeria|NG|f
+Hamar IL|NO
+IFK Mora|SE
+Las Niñas de Oro|ES
+Moelven IL|NO
+Montevideo Rowing Club|UY
+Romanian Gymnastics Federation|RO|f
+SF Grei|NO
+TSC Eintracht Dortmund 48/95|DE
+TSG Weinheim|DE
+TSV Ampfing|DE
+Turun Urheiluliitto|FI
+Union africaine de gymnastique||f
+Union asiatique de gymnastique||f
+Budapesti Honvéd SE|HU
+Buenos Aires Rowing Club|AR
+Club Atlético Banco de la Provincia de Buenos Aires|AR
+Club de Golf del Uruguay|UY
+Club Deportivo Bilbao|ES
+Club Esportiu INEF Barcelona|ES
+Club Italiano|AR
+CSKA Kiev|UA
+Étoile de Monaco|MC
+Federação de Ginástica de Portugal|PT|f
+Fédération britannique de gymnastique|GB|f
+Fédération francophone de Gymnastique|BE|f
+Fédération royale espagnole de gymnastique|ES|f
+Fédération tunisienne de gymnastique|TN|f
+Frøyland IL|NO
+GAS Archelaos Katerinis|GR
+Görlitzer Turnverein 1847|DE
+Habo IF|SE
+Idrettsforeningen Herkules|NO
+IF Borg|NO
+IF Urædd AIL|NO
+IL Gneist|NO
+Ljusdals IF|SE
+Magnificent Seven
+Makkabi Vilnius|LT
+MTV Stuttgart|DE
+Norwegian Gymnastics Federation|NO|f
+Rakkestad IF|NO
+SK Stag|NO
+Sport Club do Porto|PT
+Sporting Athens Sports Club|GR
+Stokke IL|NO
+Tønsbergs TF|NO
+TSV 1865 Dachau|DE
+TSV Herrsching|DE
+TSV Landsberg|DE
+Ullevål IL|NO
+Vestfossen IF|NO
+Viby IF|DK
+World Olympic Gymnastics Academy|US
+Åshammars IK|SE
+Atlético Olimpo Asociación Mutual|AR
+ATSV Erlangen|DE
+Aurore de Vitré|FR
+Badischer Turner-Bund|DE|f
+Bayerischer Turnverband|DE|f
+Berliner Turn- und Freizeitsport-Bund|DE|f
+Bristol Hawks Gymnastics Club|GB
+Chinese Gymnastics Association|CN|f
+Club Atlético Montemar|ES
+Club Everton|AR
+Club Harrods Gath & Chaves|AR
+Club Natació Reus Ploms|ES
+Club Social y Deportivo Franja de Oro|AR
+Club y Biblioteca Mariano Moreno|AR
+Dürener Turnverein 1847|DE
+Estonian Gymnastics Federation|EE|f
+ESV Lokomotive Pirna|DE
+ESV Lokomotive Zwickau|DE
+Fårösunds GOIK|SE
+FC Schüttorf 09|DE
+Fédération française d'éducation physique et de gymnastique volontaire|FR|f
+Fédération italienne de gymnastique|IT|f
+Fédération Luxembourgeoise de Gymnastique|LU|f
+Fédération Royale Belge de Gymnastique|BE|f
+Forti e Liberi|IT
+G.N.O. Aris Nikaias|GR
+G.S. Niki Volou|GR
+Gymfed|BE|f
+Gymnastics Australia|AU|f
+Gymnastique Canada|CA|f
+Haugesund Turnforening|NO
+Helsingfors Gymnastikklubb|FI
+Hessischer Turnverband|DE|f
+Hof IL|NO
+Holmestrand IF|NO
+HSG Universität Greifswald|DE
+IF Pors|NO
+IK Kronan|FI
+IL ROS|NO
+Japan Gymnastics Association|JP|f
+Kalandseid IL|NO
+KDYUSSH Champion Kyiv|UA|a
+Københavns Kvindelige Gymnastikforening|DK
+Kotkan Kiri|FI
+Laitilan Jyske|FI
+Lübecker Turnerschaft von 1854|DE
+Malmöflickorna|SE
+Märkischer Turnerbund Brandenburg|DE|f
+Mens Sana in Corpore Sano 1871|IT
+Niedersächsischer Turner-Bund|DE|f
+Odda IL|NO
+Olos Gym 2000|IT
+Osterøy IL|NO
+Oulun Tarmo|FI
+Pakistan Gymnastic Federation|PK|f
+Pfälzer Turnerbund|DE|f
+Pro Patria Milano|IT
+Rheinhessischer Turnerbund|DE
+Salhus TIL|NO
+Sandane TIL|NO
+SC Berlin|DE
+SC Nürnberg 04|DE
+Schwäbischer Turnerbund|DE|f
+Sem IF|NO
+SG Eltmann|DE
+Sicoris Club|ES
+Sjundeå gymnastikförening|FI
+Smögens IF|SE
+Società Ginnastica Fortitudo
+Società Italiana di Tiro a Segno|AR
+Société de gymnastique de Porto Alegre|BR
+Sotra SK|NO
+South Essex Gymnastics Club|GB
+Sportvg Feuerbach|DE
+SV Germania Obrigheim|DE
+SV Halle|DE
+SV Karlsruhe-Beiertheim|DE
+SV Tanne Thalheim|DE
+TeamBath|GB
+TG Rüsselsheim|DE
+TG Saar|DE
+The Finnish Gymnastics Federation|FI|f
+Trysil IL|NO
+TS Wolfurt|AT
+TSB Flensburg|DE
+TSGL Schöneiche|DE
+TSV 1896 Rintheim|DE
+TSV Bad Königshofen|DE
+TSV Mimmenhausen|DE
+TSV Schmiden|DE
+TSV Solln|DE
+TSV Tauberbischofsheim|DE
+Turngemeinde Bornheim|DE
+Turnverein Gladbeck|DE
+Turun Riento|FI
+TV Hardheim 1895|DE
+TV Hegi|CH
+TV Rheinbach|DE
+TV Rottenburg|DE
+Varbergs GIF|SE
+Verband für Turnen und Freizeit|DE|f
+VfB Hellerau-Klotzsche|DE
+VfL Oythe|DE
+VfL Pirna-Copitz|DE
+VfL Stade|DE
+Vorarlberger Turnerschaft|AT
+Welsh Gymnastics|GB|f
+World Champions Centre
+1. FC Spich|DE
+A.E. Psychikou|GR
+Aachener TG|DE
+Aargauer Turnverband|CH
+ABCgym Dinant|BE
+Aeltere Casseler Turngemeinde|DE
+Agrinio Gymnastics Club|GR
+Aigle-Alliance|CH
+Alabama Crimson Tide gymnastics|US
+Ålen Idrettslag|NO
+Arkansas Razorbacks gymnastics|US
+Årsta AIK|SE
+Artistica '81|IT
+ASC Düsseldorf|DE
+ASKİ SK|TR
+Åsklosters IF|SE
+Asso Gym Sarreguemines|FR
+Associació Esportiva Bellsport|ES
+Associació Esportiva Santa Eulàlia,|ES
+Associació Sant Martí Esport|ES
+Association cantonale Neuchâteloise de gymnastique|CH
+Association cantonale vaudoise de gymnastique|CH
+Association sportive et culturelle Notre-Dame-de-Toutes-Aides|FR
+Associazione cantonale Ticinese di ginnastica|CH
+ATSV Sebaldsbrück|DE
+Aurore Oetrange|LU
+Bangor Gymnastics Club|GB
+Baselbieter Turnverband|CH
+Basingstoke Gymnastics Club|GB
+Bele Barkarby IF|SE
+Blé qui lève, Tinlot|BE
+Bofors Gymnastikförening|SE
+Bollebygds SK|SE
+Bremer Turnverband|DE
+BTV Luzern|CH
+Buckeye Gymnastics|US
+Burgenländischer Fachverband für Turnen|AT
+Bury Gymnastics Club|GB
+California Golden Bears women's gymnastics|US
+Camden Gymnastics Club|GB
+Cardiff Central Youth Club|GB
+Centre Régional Bretagne|FR
+CEP Strassen|LU
+Chène Gymnastique Genève|CH
+Cincinnati Gymnastics Academy|US
+City of Aberdeen Gymnastics|GB
+City of Birmingham Gymnastics Club|GB
+City of Glasgow Gymnastics Club|GB
+City of Manchester Institute of Gymnastics|GB
+City of Newcastle Gymnastics Academy|GB
+Club Gimnàstica Egiba|ES
+Club Muntanyenc Sant Cugat|ES
+Colchester School of Gymnastics|GB
+Conjunto nacional de Bulgaria de gimnasia rítmica
+Croatian Gymnastic Federation|HR|f
+CSM Léglise|BE
+Dals Långeds IK|SE
+Darmstädter TSG 1846|DE
+De Gympies Keerbergen|BE
+De Studerendes Idræt Odense|DK
+Diamonds Gymnastics Club|GB
+Diddelenger Turnveräin|LU
+DJK Gebenbach|DE
+DJK Schwarz-Weiß Wiesbaden|DE
+Donsö IS|SE
+Dronfield Gymnastics Academy|GB
+Dundee Gymnastics Club 2k|GB
+Earls Gymnastics Club|GB
+École Simon-Siégel|FR|a
+El Equipaso|ES
+Esbo Idrottsförening|FI
+Espoon Telinetaiturit|FI
+Estate '83|IT
+ESV Lok Erfurt|DE
+Exeter Gymnastics Club|GB
+Falcons Gymnastics Academy|GB
+FC Schweinberg|DE
+FC Viktoria e.V. Hettingen|DE
+Federația Română de Gimnastică Ritmică|RO|f
+Fédération de gymnastique du Québec|CA|f
+Fédération des sociétés catholiques de gymnastique du Rhône et du sud-est|FR|f
+Fédération féminine française de gymnastique et d'éducation physique|FR|f
+Fédération Française de Gymnastique Comité régional Provence Alpes-Côte d'Azur|FR
+Fédération Fribourgeoise de gymnastique|CH
+Fédération russe de trampoline||f
+Fimleikasamband Íslands
+Final Five|US
+Fisk Lady Gymdogs|US
+Florida Gators women's gymnastics|US
+Földeáki TC|HU
+Forza e Virtù 1892|IT
+Fóti SE|HU
+Fratellanza Ginnastica Savonese|IT
+Froland IL|NO
+FSG Vevey-Ancienne|CH
+Fusion Gymnastics Wales|GB
+GAL Lissone|IT
+Georgia Gymdogs|US
+Ginnastica Ardor Padova 1908|IT
+Ginnastica Giglio|IT
+Ginnastica Meda|IT
+Ginnastica Moderna Legnano|IT
+Ginnastica Romana|IT
+GK Motus Salto|SE
+Go4Gym Wevelgem|BE
+Górnik Pszów|PL
+Gränna AIS|SE
+Graubündner Turnverband|CH
+Great American Gymnastics Express|US
+Gym Club La Courtoise|BE
+Gym Club Malmedy|BE
+GYM Izegem|BE
+Gym Phenix|BE
+Gym Waasland|BE
+Gym Wardin|BE
+GymFlex|BE
+Gymgroep A.S.|BE
+Gymmax|BE
+Gymnastics and Sports Club Elise|FI
+Gymnastics Association of the Philippines|PH|f
+Gymnastics Society Ligure Christopher Columbus|IT
+Gymnastikföreningen i Helsingfors|FI
+Gymnastique Artistique Genève|CH
+Gymnos Charleroi|BE
+Gymteam Sint-Niklaas|BE
+Hamilton Gymnastics Club|GB
+Hamna IL|NO
+Harestua IL|NO
+Harrow School of Gymnastics|GB
+Haukiputaan Heitto|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Hawth Gymnastics|GB
+Heathrow Gymnastics Club|GB
+Helsingin Jyry|FI
+Helsingin Normaalilyseon Turnarit|FI
+Hendon Gymnastics Club|GB
+Herøya IF|NO
+HIFK Gymnastics|FI
+HSG DHfK Leipzig|DD
+HSG Uni Rostock|DE
+Hülser Sportverein|DE
+Huntingdon Gymnastics Club|GB
+Immer Vooruit Dans & Gym|BE
+Iowa State Cyclones women's gymnastics
+Irish Gymnastics||f
+Joensuun Kataja|FI
+Jong & Moedig Genk|BE
+Jong en Moedig Genk|BE
+Jonica Gym|IT
+Kallithea S.C.|GR
+Kantonal-Schwyzer Turnverband|CH
+Karihaaran Tenho|FI
+Kärntner Fachverband für Turnen|AT
+Kaustisen Pohjan-Veikot|FI
+Keravnos Aigiou|GR
+Kokkolan Jymy|FI
+Kokkolan Veikot|FI
+Koninklijke Katholieke Turnvereniging Nut en Vermaak Vzw|BE
+Koninklijke Turnkring Rust-Roest Brugge|BE
+KTV Chemnitz|DE
+Kunstturnen Kanton Bern|CH
+Kunstturner-Vereinigung des Kantons Solothurn|CH
+KunstTurnVereinigung Ruhr-West|DE
+L'Espérance Esch|LU
+La Jeune Garde de Villefranche|FR
+Landesfachverband für Turnen in Tirol|AT
+Landesturnverband Sachsen-Anhalt|DE|f
+Las Primeras Chicas de Oro|ES
+Le Réveil Bettembourg|LU
+Le Royal Gymnastique Club d'Antheit|BE
+Leatherhead and Dorking Gymnastics Club|GB
+Leeds Gymnastics Club|GB
+Lempäälän Kisa|FI
+Lenig en Vlug Nijlen|BE
+Lillesand IL|NO
+Lista IL|NO
+LSU Lady Tigers gymnastics|US
+LZ Rocherath|BE
+Mainzer Turnverein von 1817|DE
+Malaysian Gymnastics Federation|MY|f
+Manx Gymnastics Centre of Excellence|GB
+Marriotts Gymnastics Club|GB
+Meldal SK|NO
+Michigan Wolverines men's gymnastics|US
+Michigan Wolverines women's gymnastics|US
+Minnesota Golden Gophers men's gymnastics|US
+Minnesota Golden Gophers women's gymnastics|US
+Missouri Tigers women's gymnastics|US
+Mjøndalen IF|NO
+Moroccan Royal Gymnastics Federation|MA|f
+Mountain Pacific Sports Federation|US|f
+MTV 1862 Pfaffenhofen|DE
+MTV 48 Hildesheim5|DE
+MTV Ludwigsburg|DE
+MTV Vechelde|DE
+Niederösterreichischer Fachverband für Turnen|AT
+Nordstad Turnveräin|LU
+Northampton Gymnastics Academy|GB
+Northern Illinois Huskies women's gymnastics|US
+Notts Gymnastics Academy|GB
+Notts Gymnastics Club
+Nyborg GIF|DK
+Nyköpings gymnastikförening|SE
+O.K.A. Arkadi|GR
+Oberösterreichischer Fachverband für Turnen|AT
+Oberrheinischer Turnerbund|DE|f
+Ockelbo IF|SE
+Oklahoma Sooners women's gymnastics|US
+Olympia Houthalen|BE
+Opleidingscentrum Topsportbeloften Antwerpen|BE
+Österreichischer Fachverband für Turnen|AT|f
+Oulun Pyrintö|FI
+Palfit Paal|BE
+Pegasus Gymnastics Club|GB
+Pelops Meladias|TR
+Pipers Vale Gymnastics Club|GB
+Porin Tarmo|FI
+Portsmouth Gymnastics Centre|GB
+PSV 90 Dessau-Anhalt|DE
+PTSV Hof|DE
+Quakenbrücker TSV|DE
+Raufoss IL Allianse|NO
+Retford Gymnastics Club|GB
+Rheinbrüder Karlsruhe|DE
+Rheinischer Turnerbund|DE
+RLZ Ostschweiz|CH
+Rødovre og Omegns Gymnastikforening|DK
+Rollag og Veggli Idrettslag|NO
+Rørvik Idrettslag|NO
+Royal Glenora Club|CA
+Royal Vaillante Saint Georges|BE
+RSV Borken 22|DE
+Rugby Gymnastics Club|GB
+SAADI Gymnastics|GB
+Saarländischer Turnerbund|DE|f
+Sächsischer Turn-Verband|DE|f
+SAGA|DK
+Sala Calvet|ES|a
+Sälens IF|SE
+Saltaire gymnastics club
+Saltsjöbadens IF|SE
+Salzburger Fachverband für Turnen|AT
+Sande SK|NO
+Sapphire Gymnastics|GB
+SC Alstertal-Langenhorn|DE
+SC Anger|DE
+SC Bernburg|DE
+SC Freital|DE
+SC Hemmingen-Westerfeld|DE
+SC Korb|DE
+SC Riesa|DE
+Schaffhauser Turnverband|CH
+Schleswig-Holsteinischer Turnverband|DE
+Selänpään Jäykät|FI
+SF Aligse|DE
+SG Motor Gohlis-Nord|DE
+SG Wenden|DE
+Siegerländer Kunstturnvereinigung|DE
+Skive Gymnastikforening|DK
+Società Ginnastica Angiulli|IT
+Società Ginnastica Artistica Gymnasium|IT
+Società Ginnastica Milanese Forza e Coraggio|IT
+Società Ginnastica Pro Novara|IT
+Sofielunds IF|SE
+Sokol Pardubice|CZ
+South African Gymnastics Federation|ZA|f
+Sportfreunde Kladow|DE
+Sportgymnasium Chemnitz|DD|a
+Sporting Club Belvaux|LU
+SpVgg Rommelshausen|DE
+SSC Freisen|DE
+SSD Brixia|IT
+SSV Blau-Weiß Gersdorf|DE
+St. Galler Turnverband|CH
+Stadtturnverein Winterthur|CH
+Stal Sanok
+Stanford Cardinal men's gymnastics
+Steirischer Landesturnverband|AT
+STV Neuenkirch|CH
+STV Rain|CH
+Sulsted Idrætsforening|DK
+SuS Olfen|DE
+SV 1908 Grün-Weiss Ahrensfelde|DE
+SV 1927 e.V. Seckach|DE
+SV Adler Osterfeld|DE
+SV Blau-Weiß Dingden|DE
+SV Donaustauf|DE
+SV Fortuna Langenau|DE
+SV Fortuna Regensburg|DE
+SV Fun-Ball Dortelweil|DE
+SV Groitzsch 1861|DE
+SV Lok Engelsdorf|DE
+SV Lokomotive Aschersleben|DE
+SV Motor Mickten-Dresden|DE
+SV Rippberg|DE
+SV Roland Belgern|DE
+SV Union Velbert|DE
+SV Warnemünde|DE
+SV Weiß-Blau Untergriesbach|DE
+Swedish Gymnastics Federation|SE|f
+T.J. Sokol Kolín|CZ
+T.J. Sokol Zlín|CZ
+Tampereen Sisu|FI
+Tenis Eskrim Dağcılık SK|TR
+TG Bad Soden|DE
+TG Friesen Klafeld-Geisweid|DE
+TGS Bieber|DE
+The Gymnastics Association of Hong Kong, China|CN|f
+Thurgauer Turnverband|CH
+Thüringer Turnverband|DE|f
+Tolworth Gymnastics Club|GB
+Trainingszentrum Fürstenland Frauen|CH
+TS Riemann Eutin|DE
+TSC Münster-Gievenbeck|DE
+TSG Kaiserslautern|DE
+TSG Tübingen|DE
+TSV 1863 Buchen|DE
+TSV 1875 Höchst|DE
+TSV 1907 Allendorf/Lumda|DE
+TSV Abensberg|DE
+TSV Berchtesgaden|DE
+TSV Deggendorf|DE
+TSV Dittwar|DE
+TSV Eintracht Immenbeck|DE
+TSV Flacht|DE
+TSV Flöha|DE
+TSV Frankonia Höpfingen|DE
+TSV Grafing|DE
+TSV Hof 1861|DE
+TSV Hollerbach|DE
+TSV Ismaning|DE
+TSV Niederviehbach|DE
+TSV Nord Harrislee|DE
+TSV Turnerbund München|DE
+TuRa Harksheide|DE
+Turner-Club Gelsenkirchen 1874|DE
+Turnfabrik|CH
+Turngemeinde Hochheim am Main 1845|DE
+Turnkring Kerels Waasmunster|BE
+Turnkring Reynaert Kemzeke|BE
+Turnsport Rüti|CH
+Turnverband Luzern Ob- und Nidwalden|CH
+Turnverband Mittelrhein|DE
+Turnzentrum Saarländischer Turnerbund|DE
+TuS Durmersheim|DE
+TuS Eisbergen|DE
+TuS Fürstenfeldbruck|DE
+TuS Holzkirchen|DE
+TuS Kriftel|DE
+TuS Schildgen|DE
+TuS Vinnhorst|DE
+TV 1846 Mosbach|DE
+TV 1861 Cottbus|DE
+TV 1861 Ingolstadt|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+TV Bliesen|DE
+TV Creglingen|DE
+TV Fischbek|DE
+TV Holz|DE
+TV Hörde|DE
+TV Töss|CH
+TV Uster Handball|CH
+TV Veltheim|CH
+TV Wädenswil|CH
+TZ Bochum|DE
+TZ Fürstenland|CH
+TZ Rheintal|CH
+Ulefoss SF|NO
+Unió Gimnàstica i Esportiva de Badalona|ES
+Union St. Pölten|AT
+USV Potsdam|DE
+USV TU Dresden|DE
+Utah Red Rocks|US
+Uttoxeter Gymnastics Club|GB
+UTY
+Vadsø Turnforening (Vtf)|NO
+Valleys Gymnastics Academy|GB
+Vaste Vuist Lauwe|BE
+VDT-Turnleistungszentrum Amel|BE
+Vederslöv/Dänningelanda IF|SE
+VfL Sankt Augustin|DE
+Walddörfer SV|DE
+West Lothian Gymnastics Club|GB
+Westfälischer Turnerbund|DE
+Wiener Fachverband für Turnen|AT
+Woking Gymnastics Club|GB
+Wolds Gymnastics Club|GB
+WSG Magdeburg-Reform|DE
+WSV Unterammergau|DE
+X.A.N. Athens|GR
+YMCA Barry|GB
+Zürcher Turnverband|CH
+Α.Π.Σ. Ναύαρχος Βότσης|GR
+Ολυμπιακός Σ.Φ.Π. (ενόργανη γυμναστική)|GR
+Πανιώνιος (ενόργανη γυμναστική)
+Ροδόπη 87|GR
+الاتحاد العربي السعودي للجمباز|SA|f
+대한체조협회|KR|f
+1. FC Beilngries|DE
+1. SC Norderstedt|DE
+1. VfL Fortuna Marzahn|DE
+Asker TF|NO
+Asti Leku Club|ES
+ASV Au|DE
+ATSV 1871 Kelheim|DE
+BC Attaching|DE
+Bornova Belediyespor|TR
+BSV Guben-Nord|DE
+BSV Neuburg|DE
+BVSV Ingolstadt|DE
+Central Turnverein, Chicago
+CGS Loquidy|FR
+Club de Gymnastique Olympique de Mouscron|BE
+Coburger Turnerschaft 1861|DE
+CP Mijas|ES
+Dalarna Gymnastics Association|SE|f
+Denver Pioneers gymnastics
+DJK Borussia Eberhardsberg|DE
+DJK Hockenheim|DE
+DJK Ingolstadt|DE
+DJK Sonnen|DE
+DJK SV Winden am Aign|DE
+DJK-SSV Dietersburg|DE
+DJK-SV Dorfbach|DE
+Don Bosco Sports Nantes|FR
+EPIC Casino del Comerç|ES
+Evolution Gym Club|BE
+FC Aldersbach|DE
+FC Büchlberg|DE
+FC Ehekirchen|DE
+FC Ergolding|DE
+FC Fürstenzell|DE
+FC Gerolfing|DE
+FC Sandersdorf|DE
+FC Schweitenkirchen|DE
+Federación aragonesa de gimnasia|ES|f
+Fédération tchèque de gymnastique|CZ|f
+FSV Emmersdorf|DE
+Gym Concordia|FR
+Gym Hémérocallis Mons|BE
+Gymkana|US
+Héritage 2024 Plongeon & Natation|FR
+Hoppensprett Turn Jessheim|NO
+Horbelev IF|DK
+Houston Gymnastics Associates|US
+HSV Rottenegg|DE
+Hüffenhardter Sportverein e.V.|DE
+I.V. Dans & Gym|BE
+KFUM Umeå|SE
+Kinder- und Jugendsportschule "Heinrich Rau" Berlin|DD|a
+Kinder- und Jugendsportschule Cottbus|DD|a
+Kinder- und Jugendsportschule Halle|DD|a
+Kinder- und Jugendsportschule Jena|DD|a
+Kinder- und Jugensportschule Frankfurt (Oder)|DD|a
+Kinder- und Jugensportschule Potsdam|DD|a
+Kinder- und Jugensportschule Rostock|DD|a
+Kinder- und Jugensportschule Schwerin|DD|a
+KING'S Rhythmic Gymnastics & Dance Academy of Hong Kong|CN
+Koninklijke Berchemse Turn- en Sportkring|BE
+KTV 68 Wetzlar|DE
+LFT Tirol|AT
+MBB SG Manching|DE
+MTV Barfelde von 1911|DE
+MTV Schrobenhausen|DE
+New York Turnverein
+Norfolk Academy of Gymnastics
+North West Gymnastics|AU
+Norwegian-American Athletic Association|US
+Olympische Turn Vereniging Nazareth|BE
+Orlando Metro Gymnastics
+Östergötland Gymnastics Association|SE|f
+Penryn Gymnastics Centre|GB
+Philadelphia Turngemeinde
+Polizei SV Eichstätt|DE
+Post SV Ingolstadt|DE
+Rhythmic Ribbon of Texas|US
+Sandhems IF|SE
+Şavkar Cimnastik Spor Kulübü|TR
+SC Baierbrunn|DE
+SC Bischofshofen|AT
+SC Bodenkirchen|DE
+SC Bruckberg|DE
+SC Buch am Erlbach|DE
+SC Ettmannsdorf|DE
+SC Fortuna Oberschefflenz e.V.|DE
+SC Hamm 02|DE
+SC Irgertsheim|DE
+SG 1978 Waldbrunn|DE
+SG Sandbach|DE
+SG Sportfreunde Marmagen/Nettersheim|DE
+SG Traktor Neukirchen|DE
+Sport Club Siemensstadt Berlin|DE
+Sportclub Cottbus Turnen|DE
+Sporting Athens (rhythmic gymnastics)|GR
+Športni klub Salto Koper|SI
+Sportverein Katzental e.V.|DE
+Sportvereinigung 1920 e.V. Neunkirchen|DE
+Sportvereinigung Ahorn|DE
+SpVgg Altenerding|DE
+SpVgg Erdweg|DE
+SpVgg Hainstadt 1927 e.V.|DE
+SpVgg Sindolsheim 1964|DE
+SpVgg Steinkirchen|DE
+SpVgg Wellheim/Konstein|DE
+SSV Jahn 1889 Regensburg|DE
+SSV Jandelsbrunn|DE
+Stockholm Gymnastics Association|SE|f
+SV 1921 e.V. Ballenberg|DE
+SV 1956 Muckental|DE
+SV 1957 Zwingenberg e.V.|DE
+SV Adelshofen-Nassenhausen|DE
+SV Aigen/Inn|DE
+SV Amerang|DE
+SV Ampermoching|DE
+SV Anzing|DE
+SV Apfeldorf|DE
+SV Aschau|DE
+SV Buxheim|DE
+SV Eggmühl|DE
+SV Eitensheim|DE
+SV Essenbach|DE
+SV Fürstenstein|DE
+SV Grainet|DE
+SV Julbach|DE
+SV Lippertshofen|DE
+SV Münsing-Ammerland|DE
+SV Neukirchen v.W.|DE
+SV Osterburken|DE
+SV Quitt Ankum|DE
+SV Unterferrieden|DE
+SV Zuchering|DE
+Svaz moderní gymnastiky|CZ|f
+T.J. Sokol Kladno|CZ
+TB Essen-Altendorf 1884|DE
+TG Böckingen|DE
+TG Neureut|DE
+TJ Jiskra Třeboň|CZ
+TSG Reisenbach/Mudau e.V.|DE
+TSG Stadtbergen 1892|DE
+TSV 07 Grettstadt|DE
+TSV 08 Massing|DE
+TSV 1862 Bad Reichenhall|DE
+TSV Aidenbach|DE
+TSV Allershausen|DE
+TSV Altenmarkt|DE
+TSV Altfraunhofen|DE
+TSV Altomünster|DE
+TSV Assamstadt|DE
+TSV Bad Griesbach 1888|DE
+TSV Bad Wiessee|DE
+TSV Bergkirchen|DE
+TSV Berkheim|DE
+TSV Bodenmais|DE
+TSV Burgheim|DE
+TSV Dasing|DE
+TSV Eintracht Karlsfeld|DE
+TSV Erlau|DE
+TSV Etting|DE
+TSV Fortuna Götzingen e.V.|DE
+TSV Gaimersheim|DE
+TSV Gangkofen|DE
+TSV Großmehring|DE
+TSV Gruibingen|DE
+TSV Haar|DE
+TSV Indersdorf|DE
+TSV Ingolstadt-Nord|DE
+TSV Ingolstadt-Unsernherrn|DE
+TSV Jahn Freising|DE
+TSV Kareth-Lappersdorf|DE
+TSV Landshut-Auloh|DE
+TSV Lichtenberg|DE
+TSV Mailing-Feldkirchen|DE
+TSV Mauth|DE
+TSV Nottau|DE
+TSV Pförring|DE
+TSV Pfuhl|DE
+TSV Tittmoning|DE
+TSV Wegscheid|DE
+Turn- und Sportverein Sulzbach 1912 e.V.|DE
+Turn-Gym-Union Salzburg|AT
+Turn-und Sportverein Billigheim 1895 e.V.|DE
+Turnkring Atlas Tielt|BE
+Turnkring Volharding, Berchem|BE
+Turnverein 1848 Walldürn|DE
+Turnverein Tiengen
+TuS 1860 Pfarrkirchen|DE
+TuS 1861 Chemnitz-Altendorf|DE
+TuS Ampen|DE
+TuS Bad Aibling|DE
+TuS Eintracht Wiesbaden|DE
+TuS Prien|DE
+Tuspo Weende|DE
+TV 1862 Geiselhöring|DE
+TV 1879 Hilpoltstein|DE
+TV 1884 Neckarau|DE
+TV 1885 Eggenfelden|DE
+TV 1896 Aglasterhausen e.V.|DE
+TV 1924 Geisenhausen|DE
+TV Bad Birnbach 1900|DE
+TV Freyung|DE
+TV Friedrichstein|DE
+TV Kaufleute Winterthur|CH
+TV Passau 1862|DE
+TV Pflanzschule Winterthur|CH
+TV Pflugscheid-Hixberg|DE
+TV Rheinfelden 1898|DE
+TV Stetten|DE
+TV Vohburg|DE
+TV Wattenscheid 01 Rhythmische Sportgymnastik|DE
+TVD Velbert 1870 e.V.|DE
+TZ DSHS Köln|DE
+ULB Owls|BE
+Unione Sportiva San Vittore Olona 1906|IT
+VfB Friedrichshofen|DE
+VfB Pörnbach|DE
+VfB-Altheim 1920 e.V.|DE
+VfK Diedesheim|DE
+VfL Rastede|DE
+Volontaires Dison|BE
+Wandsbeker Turnerbund|DE
+Wintersportverein Schlehdorf|DE
+WSV Clausthal-Zellerfeld|DE
+Ylioppilasvoimistelijat|FI
+Ιωνικός Νέας Φιλαδέλφειας (γυμναστική)|GR
+Κ.Ο. Ποσειδώνας Ιλισίων|GR

@@ -1,0 +1,789 @@
+Eintracht Francfort|DE||SGE
+SE Palmeiras|BR||SEP
+Fluminense FC|BR
+Hanovre 96|DE||H96
+CA San Lorenzo|AR||CASLA
+MKE Ankaragücü|TR
+SC Fortuna Cologne|DE
+VfL Osnabrück|DE
+Fédération internationale de tennis de table||f|ITTF FITT
+Tennis Borussia Berlin|DE
+Fenerbahçe Spor Kulübü|TR||FBSK
+HK Kópavogur|IS||HK
+Olympiacos SFP|GR
+Smouha SC|EG
+Wiener AC|AT
+Allmänna Idrottsklubben|SE||AIK
+TUSEM Essen|DE
+SSV Ulm 1846|DE
+Union européenne de tennis de table||f|ETTU ETTF
+FC Memmingen|DE
+SV Arminia Hanovre|DE
+Beyoğluspor|TR
+BK Derby|SE
+BSV 92 Berlin|DE
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+SCC Berlin|DE||SCC
+TSV Schwaben Augsburg|DE
+Eintracht Duisburg 1848|DE
+Panellinios GS Athènes|GR
+Asian Tennis Table Union||f|ATTU
+Borussia Düsseldorf|DE
+Obras Sanitarias de Buenos Aires|AR
+Association chinoise de tennis de table|CN|f
+BSE Budapest|HU
+Budaörsi SC|HU
+Centre Natació Mataró|ES
+DJK Vilzing|DE
+GS Iraklis Thessalonique|GR
+OSC Bremerhaven|DE
+Reinickendorfer Füchse|DE
+SV Saar 05 Saarbrücken|DE
+TTF Liebherr Ochsenhausen|DE
+TuS Makkabi Berlin|DE
+MTV Ingolstadt|DE
+Royal Villette Charleroi|BE
+TuS Erndtebrück|DE
+VfB Friedrichshafen|DE
+AS Pontoise-Cergy TT|FR
+ASC Göttingen von 1846|DE
+Falkenbergs BTK|SE
+Fédération africaine de tennis de table||f
+Fédération de Norvège de tennis de table|NO|f
+Futbol Club Barcelona|ES
+Regatas Corrientes|AR
+SC Fürstenfeldbruck|DE
+SC Waldgirmes|DE
+SV Lohhof|DE
+SV Südwest Ludwigshafen|DE
+APOEL Nicosia|CY
+Barij Essence|IR
+Benfica Lisbonne|PT
+Club Gimnasia y Esgrima de Rosario|AR
+Équipe nationale chinoise de tennis de table|CN
+Eslövs AI|SE
+FC Sarrebruck|DE
+Fédération autrichienne de tennis de table|AT|f
+Fédération d'Océanie de tennis de table||f
+Fédération française de tennis de table|FR|f
+Freiburger Turnerschaft von 1844|DE
+Gwiazda Bydgoszcz|PL
+Irakleio B.C.|GR
+Levallois Sporting Club|FR
+Lidingö SK|SE
+Norsjö IF|SE
+Roter Stern Leipzig|DE
+SC Einheit Dresden|DD
+SF Grei|NO
+Sparta Prague|CZ
+Spårvägens GoIF|SE
+SV Plüderhausen|DE
+SVS Niederösterreich|AT
+Székesfehérvári MÁV Előre SC|HU
+Tennis de table sport club de l'UMMC Ekaterinbourg|RU
+TSC Eintracht Dortmund 48/95|DE
+TSV Ampfing|DE
+TSV Giesen|DE
+TTC Berlin Eastside|DE
+TTC Zugbrücke Grenzau|DE
+Union d'Amérique latine de tennis de table||f
+USATT|US|f
+A.S. Apollon Patras|GR
+AE Karava|CY
+Ängby SK|SE
+Apollon Kalamarias|GR
+Ärtemarks IF|SE
+ATSV Sarrebruck|DE
+CFC Hertha 06|DE
+Chartres ASTT|FR
+DJK Don Bosco Bamberg|DE
+Estonian Table Tennis Federation|EE|f
+Fédération Suisse de Tennis de Table|CH|f
+Fenerbahçe SK|TR
+FSV Kroppach|DE
+Geilo Idrettslag|NO
+Habo IF|SE
+Halmstad BTK|SE
+Huskvarna Södra IS|SE
+IF Linnéa|SE
+Japan Table Tennis Association|JP|f
+Kalmar BTK|SE
+KTS Zamek Tarnobrzeg|PL
+Lithuanian Sports Club Makabi|LT
+Lyckeby BTK|SE
+MTV Stuttgart|DE
+Neckarsulmer SU|DE
+Nigerian Table Tennis Federation||f
+Norrköpings BTK|SE
+Öråns SK|SE
+Panathinaikós Athlitikós Ómilos|GR
+PTSV Aachen|DE
+Skogens IF|SE
+Söderhamns UIF|SE
+Stångenäs AIS|SE
+Statisztika PSC Budapest
+Sterilgarda TT Castel Goffredo|IT
+Table Tennis Federation of Kosovo||f
+Tennis de table club du Fakel Gazprom Orenbourg|RU
+Trabzonspor|TR
+TSG Dülmen|DE
+TSV 1865 Dachau|DE
+TSV Herrsching|DE
+TSV Kronshagen|DE
+TSV Landsberg|DE
+TSV Milbertshofen|DE
+TTC Langweid|DE
+TTV Re-Bau Gönnern|DE
+VfB Altena|DE
+VfL 1860 Marburg|DE
+VfL Wolfsburg|DE
+1. FC Schöneberg|DE
+Armenian Table Tennis Federation|AM|f
+ATSV Erlangen|DE
+Aurore de Vitré|FR
+Bordtennis Danmark|DK|f
+Bramfelder SV|DE
+Budapesti Spartacus SC
+Club Siete a Nueve TM|ES
+CTM Cajagranada|ES
+Czech Table Tennis Association|CZ|f
+Deutscher Tischtennis-Bund|DE|f
+DSC Kaiserberg|DE
+Dürener Turnverein 1847|DE
+ESV Lokomotive Pirna|DE
+ESV Lokomotive Zwickau|DE
+Fårösunds GOIK|SE
+FC Schüttorf 09|DE
+Federación Finlandesa de Tenis de Mesa|FI|f
+Fédération tunisienne de tennis de table|TN|f
+G.N.O. Aris Nikaias|GR
+Hjulsbro IK|SE
+HSG Universität Greifswald|DE
+IFK Ölme|SE
+Kinoshita Abyell|JP
+Les Loups d'Angers|FR
+Linz AG Froschberg|AT
+Mariedals IK|SE
+Müller Würzburger Hofbräu|DE
+Närkes Kils SK|SE
+Olympiacos|GR
+OSC Berlin|DE
+Paghiakos GS|GR
+Pakistan Table Tennis Federation|PK|f
+Paris 13 TT|FR
+Peräseinäjoen Toive|FI
+Ping Pong Club Villeneuvois|FR
+Potsdamer Sport-Union|DE
+Saint-Denis US 93 TT|FR
+SC Krefeld 05|DE
+SC Nürnberg 04|DE
+SC Poppenbüttel|DE
+South African Table Tennis Board|ZA|f
+Sporting Clube de Portugal|PT
+Sportvg Feuerbach|DE
+Spvg Steinhagen|DE
+SS La Romagne|FR
+Stahl Brandenburg Rugby|DD
+Stolnoteniski športski klub Virovitica|HR
+SV Germania Obrigheim|DE
+SV Hafen Rostock|DE
+SV Karlsruhe-Beiertheim|DE
+SV Tanne Thalheim|DE
+SV Union Salzgitter|DE
+Swedish Table Tennis Association|SE|f
+Table Tennis England|GB|f
+Table Tennis Federation of India|IN|f
+TG Rüsselsheim|DE
+TG Würzburg|DE
+Thorigné-Fouillard tennis de table
+TSB Flensburg|DE
+TSGL Schöneiche|DE
+TSV Bad Königshofen|DE
+TSV Haunstetten|DE
+TSV Mimmenhausen|DE
+TSV Röthenbach|DE
+TSV Schmiden|DE
+TSV Solln|DE
+TSV Tauberbischofsheim|DE
+TT Saint-Quentin|FR
+TTC Frickenhausen|DE
+TTC indeland Jülich|DE
+TTC Neu-Ulm|DE
+TTC RhönSprudel Fulda-Maberzell|DE
+TTK Großburgwedel|DE
+Turn-Klubb zu Hannover|DE
+Turngemeinde Bornheim|DE
+Turnverein Seckbach 1875|DE
+TuS 1860 Magdeburg-Neustadt e.V.|DE
+TV Busenbach|DE
+TV Hardheim 1895|DE
+TV Rheinbach|DE
+TV Rottenburg|DE
+Uzbekistan Table Tennis Federation|UZ|f
+VfB Hellerau-Klotzsche|DE
+VfL Pirna-Copitz|DE
+VfL Stade|DE
+Westdeutscher Tischtennis-Verband|DE|f
+Zouk Mosbeh SC|LB
+Норд|UA
+4S Tours TT|FR
+A.E.K. Tripoli|GR
+A.E.N. Kifissias|GR
+A.O. Alexandroupoleos|GR
+Al Ahly
+ALCL Grand-Quevilly|FR
+Amicale Laïque Bruz TT|FR
+Amicale laïque Échirolles-Eybens TT|FR
+Amiens Sport Tennis de table|FR
+AMTV Hamburg|DE
+Årsta AIK|SE
+AS Messine Paris|FR
+ASKİ SK|TR
+Askims IK|SE
+Asociación de Tenis de Mesa del Estado Miranda|VE
+ASRTT Étival-Raon|FR
+Assistance Coesfeld|DE
+Association Tennis de Table de Serris Val d'Europe|FR
+Åstorps BTK|SE
+ASTT Miramas|FR
+ASV Grünwettersbach|DE
+ASV Sangerhausen|DE
+Athletic Club de Boulogne-Billancourt|FR
+Atlanta Blazers|US
+ATSV Sebaldsbrück|DE
+ATSV Wolfsberg|AT
+AZS Politechnika Wrocławska|PL
+Bærums Verk Hauger Idrettsforening|NO
+Bankeryds SK|SE
+Bay Area Blasters|US
+Bayard Argentan tennis de table|FR
+Bayerischer Tischtennis-Verband|DE|f
+Beauchamp CTT|FR
+Berliner Tisch-Tennis Verband|DE|f
+Billund IF|DK
+BK Hird|SE
+Boo KFUM|SE
+Borðtennisdeild KR
+Borðtennisfélagið Örninn|IS
+BSG Osram Berlin|DE
+BTTC Grün-Weiß Berlin|DE
+BTW Bünde|DE
+Byttorps IF|SE
+Caen TTC|FR
+CAM Bordeaux|FR
+Cercle pongiste auscitain|FR
+CfT Sinzig|DE
+Chicago Wind|US
+Chugoku Electric Power Lysis|JP
+Club Ariel|ES
+Club athlétique mayennais tennis de table|FR
+Club Bàsquet Grup Barna|ES
+Club de tennis de table de Moschendorf|DE
+Club Natació Tàrraco|ES
+Club Sport Emelec (tenis de mesa)|EC
+Club Tennis Barcino|ES
+Club Tennis Taula Bagà|ES
+Club Tennis Taula Borges Blanques|ES
+Club Tennis Taula Parets|ES
+Club Universitario de Deportes|PE
+Confederação Brasileira de Tênis de Mesa|BR|f
+CP Lys-lez-Lannoy Lille Métropole|FR
+Croatian Table Tennis Association|HR|f
+CTT Silver Star Genève|CH
+Cyprus Table Tennis Association|CY
+DJK Falke Nürnberg|DE
+DJK Schwäbisch Gmünd|DE
+DJK Sportbund Stuttgart|DE
+DJK TuS Essen-Holsterhausen|DE
+DJK TuSA 06 Düsseldorf|DE
+DJK VfL Willich|DE
+Djurgårdens IF Bordtennisförening|SE
+Dommitzscher SV Grün-Weiß|DE
+Emaia Vittoria|IT
+Entente pongiste isséenne|FR
+ESV Blau-Rot Bonn|DE
+ESV Dresden|DE
+ESV Jahn Kassel|DE
+ESV Lok Erfurt|DE
+Évreux Étudiant Cercle|FR
+Fachverband Tischtennis Bremen|DE|f
+FC Junkersdorf|DE
+FC Viktoria e.V. Hettingen|DE
+Federação Portuguesa de Ténis de Mesa|PT|f
+Federación Catalana de Tenis de Mesa|ES|f
+Federación de Tenis de Mesa de Azerbaiyán|AZ|f
+Federația Română de Tenis de Masă|RO|f
+Fédération colombienne de tennis de table|CO|f
+Fédération de tennis de table du Québec||f
+Fédération haïtienne de tennis de table|HT|f
+Federazione Italiana Tennistavolo|IT|f
+Florida Crocs|US
+Foment Deportiu Cassanenc|ES
+Fóti SE|HU
+FTG Frankfurt|DE
+Gießener SV|DE
+GKS Gorzovia Gorzów Wielkopolski|PL
+Górnik Pszów|PL
+Gui Sportsklubb|NO
+Haga FF|SE
+Hamburger SV|DE
+Hammarby IF Bordtennisförening|SE
+Harestua IL|NO
+Haukiputaan Heitto|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Hellenic Table Tennis Federation|GR
+Helsingør Bordtennisklub|DK
+Hessischer Tischtennis-Verband|DE|f
+Hillerød GI Bordtennis|DK
+Homberger TS|DE
+HSG DHfK Leipzig|DD
+HSG Uni Rostock|DE
+Hudiksvalls IF|SE
+Hülser Sportverein|DE
+Hyvinkään Urheilutoverit|FI
+Idrettslaget Fjell-Kameraterne|NO
+IF Norcopensarna|SE
+IFK Mariehamn|FI
+Ishida Table Tennis Club|JP
+Istres TT|FR
+Jersey Table Tennis Association
+Jeunesse Cugnaux-Villeneuve Tennis de table|FR
+Jönköpings BK|SE
+Jörns IF|SE
+Joutsan Seudun Pallo|FI
+Kadima Timișoara|RO
+Kanazawa Port|JP
+Kieler TTK Grün-Weiß|DE
+Kinoshita Meister Tokyo|JP
+Klub Sportowy LUKS Chełmno|PL
+Korea Table Tennis Association|KR|f
+Korean Air Women's Table Tennis Team|KR
+Korup Idrætsforening|DK
+Kyoto Kaguyalyze|JP
+Kyushu Carina|JP
+Lappeenrannan Työväen Urheilijat|FI
+Larkollen IL|NO
+Lille Métropole Tennis de table
+Los Angeles Spinners|US
+Lüneburger SV|DE
+Lye IL|NO
+Magyar Asztalitenisz Szövetség|HU|f
+Malta Table Tennis Association|MT|f
+Mariebo IK|SE
+Mariestad BoIS|SE
+Marma IF|SE
+Meidericher TTC|DE
+Mettmanner TV|DE
+Metz TT|FR
+MKSTS Polkowice|PL
+Montpellier tennis de table|FR
+Morez Haut-Jura Tennis de table|FR
+MTG Horst-Essen|DE
+MTG Mannheim|DE
+MTV 1862 Pfaffenhofen|DE
+MTV Mittelnkirchen|DE
+MTV Tostedt|DE
+MTV Vorsfelde|DE
+Mulhouse Tennis de Table|FR
+National Collegiate Table Tennis Association|CA
+New York Slice|US
+Nice Cavigal Tennis de Table|FR
+Nippon Paint Mallets|JP
+Nissay Red Elf|JP
+Norrahammars GIS|SE
+Northern American Table Tennis Union||f
+NSC Watzenborn-Steinberg|DE
+Nyborg GIF|DK
+Okayama Rivets|JP
+Östermalms IS|SE
+Palestine Table Tennis Federation|PS|f
+Pan American Table Tennis Confederation||f
+Philippine Table Tennis Federation|PH|f
+Pocztowiec-Joolla|PL
+Polski Związek Tenisa Stołowego|PL|f
+Post SG Stuttgart|DE
+Post SV Düsseldorf|DE
+Post SV Gera|DE
+Post SV Mühlhausen 1951|DE
+Post SV Telekom Mülheim|DE
+PSV Kaiserslautern|DE
+PSV Neustrelitz|DE
+PTM Sanjaya|ID
+PTSV Hof|DE
+Qatar Table Tennis Association||f
+Rheydter TV|DE
+Rimforsa IF|SE
+Rollstuhl-Sport-Club Frankfurt|DE
+Rot-Weiß Klettham-Erding|DE
+Rugby Ricklingen|DE
+Ryukyu Asteeda|JP
+S.L. Benfica|PT
+Saarländischer Tischtennisbund|DE|f
+SC Alstertal-Langenhorn|DE
+SC Freital|DE
+SC Hemmingen-Westerfeld|DE
+SC Korb|DE
+SC Regensburg|DE
+SC Riesa|DE
+Schwimmverein Hof 1911|DE
+SCM Gloria Buzău|RO
+SG Jänschwalde|DE
+SG Motor Gohlis-Nord|DE
+SG Nickelhütte Aue|DE
+SG Rotation Prenzlauer Berg|DE
+Shizuoka Jade|JP
+Sigtuna IF|SE
+Sisu/MBK|DK
+ŠK 98 Pruské|SK
+Skodje IL|NO
+Società Tennis Tavolo Riva San Vitale
+Sofielunds IF|SE
+SPG Walter Wels|AT
+Sport athlétique Gazinet-Cestas|FR
+Sportfreunde Kladow|DE
+Sportverein Neckarburken 1947 e.V.|DE
+SpVgg Rommelshausen|DE
+SSV Blau-Weiß Gersdorf|DE
+SSV Bornheim|DE
+SSV Fortschritt Lichtenstein|DE
+Stade lavallois omnisports|FR
+Stade philippin omnisports Rouen|FR
+Stal Sanok
+Südbadischer Tischtennisverband|DE|f
+Surinaamse Table Tennis Bond|SR|f
+SuS Olfen|DE
+SV 1927 e.V. Seckach|DE
+SV Adorf/Erzgebirge|DE
+SV Blau-Weiß Dingden|DE
+SV DJK Kolbermoor|DE
+SV Donaustauf|DE
+SV Eintracht Dolberg|DE
+SV Eintracht Ruwer|DE
+SV Fortuna Langenau|DE
+SV Fun-Ball Dortelweil|DE
+SV Germania Adelsheim|DE
+SV Groitzsch 1861|DE
+SV Hellern|DE
+SV Lok Nossen|DE
+SV Lokomotive Aschersleben|DE
+SV Lokomotive Rangsdorf|DE
+SV Moltkeplatz Essen|DE
+SV Motor Mickten-Dresden|DE
+SV Rippberg|DE
+SV Roland Belgern|DE
+SV Union Velbert|DE
+SV Warnemünde|DE
+SV Weißblau-Allianz München|DE
+SVS Strock|AT
+Swaythling Club International
+T.T Saitama|JP
+Tabergs SK|SE
+Table Tennis Association of Wales||f
+Table Tennis Australia|AU|f
+Table Tennis Canada|CA|f
+Table Tennis Federation of Russia|RU|f
+Table Tennis Victoria|AU|f
+Tatai Atlétikai Club|HU
+TB Uphusen|DE
+Tennis de Table Club Dr. Casl Zagreb
+Tennistavolo Brescia|IT
+Tennistavolo Polisportiva Bagnolese
+Tennistavolo Senigallia|IT
+Texas Smash|US
+TG Friesen Klafeld-Geisweid|DE
+TGS Rödelheim|DE
+Thüringer Tischtennis-Verband|DE|f
+Tischtennis Baden-Württemberg|DE|f
+Tischtennis-Verband Niedersachsen|DE|f
+Tischtennis-Verband Sachsen-Anhalt|DE|f
+Tischtennis-Verband Schleswig-Holstein|DE|f
+Tischtennis-Verband Württemberg-Hohenzollern|DE|f
+Tischtennisclub 1990 Hof e.V.|DE
+Tischtennisverband Rheinland|DE|f
+TJ Mikulčice|CZ
+Tokelau Table Tennis Association||f
+Top Nagoya|JP
+Trinité Sports TT|FR
+TSG Kaiserslautern|DE
+TSG Markkleeberg|DE
+TSV 1875 Höchst|DE
+TSV 1907 Allendorf/Lumda|DE
+TSV Abensberg|DE
+TSV Berchtesgaden|DE
+TSV Betzingen|DE
+TSV Deggendorf|DE
+TSV Elektronik Gornsdorf|DE
+TSV Frankonia Höpfingen|DE
+TSV Georgii Allianz Stuttgart|DE
+TSV Hof 1861|DE
+TSV Ismaning|DE
+TSV München-Ost|DE
+TSV Nord Harrislee|DE
+TSV Sachsenhausen 1857|DE
+TSV Scharnhausen|DE
+TSV Schwalbe Tündern|DE
+TSV Sontheim|DE
+TSV Tempelhof-Mariendorf|DE
+TSV Travemünde|DE
+TSV Turnerbund München|DE
+TSV Union Wuppertal|DE
+TT Joué-lès-Tours|FR
+TT La Tronche-Meylan-Grenoble|FR
+TT Saint-Louis|FR
+TTBG Steiner-Optik Bayreuth|DE
+TTC 1946 Weinheim|DE
+TTC Basel|CH
+TTC Bern|CH
+TTC Blau-Gold Berlin|DE
+TTC Calw|DE
+TTC Egmont|BE
+TTC Esslingen|DE
+TTC Friedenau|DE
+TTC Fritzdorf|DE
+TTC Gelb-Weiß Berlin|DE
+TTC Grün-Weiß Staffel|DE
+TTC Grünweiß Bad Hamm|DE
+TTC Hagen|DE
+TTC Helga Hannover|DE
+TTC Herbornseelbach|DE
+TTC Heusenstamm|DE
+TTC HS Schwarza|DE
+TTC Karlsruhe-Neureut|DE
+TTC Kloten|CH
+TTC Mörfelden|DE
+TTC Nantes Atlantique|FR
+TTC Neuhausen|CH
+TTC Olympia Koblenz|DE
+TTC Ramsharde|DE
+TTC Remlingen|DE
+TTC Rio-Star Muttenz|CH
+TTC Rot-Weiß Hamburg|DE
+TTC Ruhrstadt Herne|DE
+TTC Sachsenring Hohenstein-Ernstthal|DE
+TTC Schwalbe Bergneustadt|DE
+TTC Tamara Hoeselt|BE
+TTC Troisdorf|DE
+TTC Virton|BE
+TTC Wil|CH
+TTC Winterthur|CH
+TTF Bad Honnef|DE
+TTF Neuhausen|DE
+TTFC Burgwedel|DE
+TTG Hoengen|DE
+TTG Remscheid|DE
+TTG Weitmar-Munscheid|DE
+TTK Anröchte|DE
+TTSV Saarlouis-Fraulautern|DE
+TTV Metelen|DE
+TuRa Harksheide|DE
+Türkiye Table-Tennis|TR
+Turngemeinde Hochheim am Main 1845|DE
+TuS Durmersheim|DE
+TuS Eintracht Minden|DE
+TuS Fürstenfeldbruck|DE
+TuS Glane|DE
+TuS Holzkirchen|DE
+TuS Kriftel|DE
+TuS Niederpleis|DE
+TuS Uentrop|DE
+TuS Vahr-Bremen|DE
+TV 1846 Mosbach|DE
+TV 1861 Ingolstadt|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+TV Dingolfing|DE
+TV Fischbek|DE
+TV Grambke-Bremen|DE
+TV Leiselheim|DE
+Tvøroyri Table Tennis Club|DK
+UCAM Himoinsa Cartagena TM|ES
+Union sportive de tennis de table de Valenciennes|FR
+Union St. Pölten|AT
+US Fontenay Tennis de Table|FR
+US Kremlin-Bicêtre|FR
+US Saint-Berthevin/Saint-Loup TT|FR
+USC Magdeburg|DE
+USO Mondeville TTO|FR
+USV Potsdam|DE
+UTTC-Stockerau|AT
+Varbergs BTK|SE
+Vårgårda IK|SE
+Vartofta Sportklubb|SE
+VfB Sennfeld 1923|DE
+VfB Ulm|DE
+VfL Lintorf|DE
+VfL Sankt Augustin|DE
+VGA Saint-Maur|FR
+Vic Tennis Taula|ES
+Victoria Moscou|RU
+Volley Tigers Ludwigslust|DE
+VSC 1862 Donauwörth|DE
+VSK Technika Brno|CZ
+Walddörfer SV|DE
+Wandsbeker Männer-Turnverein von 1872|DE
+Wargöns IK|SE
+Weiß-Rot-Weiß Kleve|DE
+Ylikiimingin Nuijamiehet|FI
+Zamalek SC
+Α.Π.Σ. Ναύαρχος Βότσης|GR
+ΑΟ Προοδευτική Τούμπας|GR
+Ομοσπονδία Επιτραπέζιας Αντισφαίρισης Νήσων Φερόες
+Стонотениски клуб Партизан|RS
+Федерация настольного тенниса Красноярского края|RU
+Федерація настільного тенісу України|UA
+Штутгарт|DE
+الاتحاد العربي السعودي لكرة الطاولة|SA|f
+الاتحاد المصري لتنس الطاولة|EG|f
+نادي دسوق لتنس الطاولة|EG
+上海均瑶乒乓球俱乐部|CN
+八一大商乒乓球俱乐部
+宁波海天塑机乒乓球俱乐部
+山东鲁能乒乓球俱乐部
+江苏中超电缆乒乓球俱乐部
+陕西银河国梁乒乓球俱乐部
+1. FC Beilngries|DE
+1. SC Norderstedt|DE
+ASV Au|DE
+ATSV 1871 Kelheim|DE
+Badischer Tischtennis-Verband|DE|f
+BJC Buchen e. V.|DE
+BSV Guben-Nord|DE
+BSV Neuburg|DE
+BVSV Ingolstadt|DE
+Club Mayda|ES
+Club Tennis Taula Calella|ES
+Coburger Turnerschaft 1861|DE
+Coqs Rouges|FR
+DJK Ingolstadt|DE
+DJK Kammer|DE
+DJK Kösching|DE
+DJK Schönfeld|DE
+DJK Sonnen|DE
+DJK-SV Furth|DE
+EPIC Casino del Comerç|ES
+FC Binau|DE
+FC Ehekirchen|DE
+FC Gerolfing|DE
+FC Schweitenkirchen|DE
+FC Tegernheim|DE
+Federación aragonesa de Tenis de Mesa|ES|f
+Federation of East Africa Secondary Schools Sports Association||f
+Groenendaal TTC|BE
+Gusums IF|SE
+Haaner TV|DE
+Krostitzer SV|DE
+Lekstorps IF|SE
+Lidan BTK|SE
+MBB SG Manching|DE
+MTV Schrobenhausen|DE
+Pagrati B.C.|GR
+Polizei SV Eichstätt|DE
+Post SV Dachau|DE
+Post SV Ingolstadt|DE
+RKV Solidarität Dachau|DE
+Royal Spanish Table Tennis Federation|ES|f
+SC Hamm 02|DE
+SC Lenting|DE
+SC Oberbärenburg|DE
+SG 1978 Waldbrunn|DE
+SG Adelsberg|DE
+SG Auerbach e.V.|DE
+SG Sandbach|DE
+SG Sportfreunde Marmagen/Nettersheim|DE
+ŠKO Miloslavov|SK
+SpG Walldürn|DE
+Sport Club Siemensstadt Berlin|DE
+Sportvereinigung 1920 e.V. Neunkirchen|DE
+SpVgg Attenkirchen|DE
+SpVgg Erdweg|DE
+SpVgg Hainstadt 1927 e.V.|DE
+SpVgg Sindolsheim 1964|DE
+SpVgg Steinkirchen|DE
+SpVgg Wellheim/Konstein|DE
+SSV Chemnitz|DE
+SSV Jandelsbrunn|DE
+SV 1957 Zwingenberg e.V.|DE
+SV Adelshofen-Nassenhausen|DE
+SV Adler Dellbrück|DE
+SV Aicha v. Wald|DE
+SV Ampermoching|DE
+SV Anzing|DE
+SV Ascha|DE
+SV Bischofsmais|DE
+SV Bonbruck|DE
+SV Buxheim|DE
+SV Eitensheim|DE
+SV Essenbach|DE
+SV Finsterau|DE
+SV Koweg Görlitz|DE
+SV Lippertshofen|DE
+SV Quitt Ankum|DE
+SV Unterferrieden|DE
+SV Zuchering|DE
+Tamkang University Table Tennis Club|TW
+TFC Ludwigshafen|DE
+TG Böckingen|DE
+Tívoli Ping Pong Club|ES
+TJ ABC Braník|CZ
+TJ Jiskra Třeboň|CZ
+TSG Stadtbergen 1892|DE
+TSV 07 Grettstadt|DE
+TSV 08 Massing|DE
+TSV 1862 Bad Reichenhall|DE
+TSV 1891 Kassel-Oberzwehren|DE
+TSV Altenmarkt|DE
+TSV Altenstadt|DE
+TSV Altmannstein|DE
+TSV Altomünster|DE
+TSV Assamstadt|DE
+TSV Bad Abbach|DE
+TSV Bad Griesbach 1888|DE
+TSV Bayerbach 1946|DE
+TSV Bergkirchen|DE
+TSV Berkheim|DE
+TSV Burgheim|DE
+TSV Eintracht Karlsfeld|DE
+TSV Etting|DE
+TSV Gaimersheim|DE
+TSV Großmehring|DE
+TSV Haar|DE
+TSV Indersdorf|DE
+TSV Ingolstadt-Nord|DE
+TSV Ingolstadt-Unsernherrn|DE
+TSV Mailing-Feldkirchen|DE
+TSV Neuried|DE
+TSV Oberwittstadt e.V.|DE
+TSV Pfuhl|DE
+TSV Waldkirchen|DE
+TSV Wolnzach|DE
+TT de l'arche|FR
+TTC Fortuna Passau|DE
+TTC Ober-Erlenbach|DE
+TTF Ilmmünster|DE
+TTSG Möckenlohe/Pietenfeld|DE
+TTV Nüstenbach|DE
+Turn- und Sportverein Sulzbach 1912 e.V.|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Bad Aibling|DE
+TuS Ebersdorf|DE
+TuS Eintracht Wiesbaden|DE
+TuS Harsefeld|DE
+TuS Prien|DE
+Tuspo Weende|DE
+TV 1879 Hilpoltstein|DE
+TV 1885 Morlautern|DE
+TV 1896 Aglasterhausen e.V.|DE
+TV 1911 Münchsmünster|DE
+TV 1924 Geisenhausen|DE
+TV Freyung|DE
+TV Geisenfeld|DE
+TV Schierling|DE
+TV Stetten|DE
+TV Vohburg|DE
+UAE Table Tennis and Badminton Association|AE|f
+Union Sportive Cheminots Clermontois Tennis De Table|FR
+VfB Friedrichshofen|DE
+VfB Pörnbach|DE
+Vilhelmina IK|SE
+Wandsbeker Turnerbund|DE
+Α.Ο. Ακρωτηρίου|GR

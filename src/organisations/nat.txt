@@ -1,0 +1,760 @@
+Clube de Regatas do Flamengo|BR
+Boca Juniors|AR||CABJ
+Hambourg SV|DE||HSV
+Fluminense FC|BR
+Gimnasia La Plata|AR||GELP
+Botafogo FR|BR
+CA Independiente|AR||CAI
+CA San Lorenzo|AR||CASLA
+Estudiantes de La Plata|AR
+World Aquatics|CH|f|FINA WA
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+CA Lanús|AR
+FC Erzgebirge Aue|DE||FCE
+VfL Osnabrück|DE
+European Aquatics|CH|f|EA LEN
+Quilmes AC|AR
+Ferro Carril Oeste|AR
+Club Olimpo|AR
+Dresdner SC|DE||DSC
+Atlético de Rafaela|AR
+Dinamo Moscou|RU
+Olympiacos SFP|GR
+Smouha SC|EG
+Club Deportivo Universidad César Vallejo|PE
+Club Atlético Temperley|AR
+Asia Swimming Federation||f|AA AASF
+Club Atlético Los Andes|AR
+International Swimming League||f|ISL
+Vaterpolski klub Jug|HR
+Club Atlético Central Córdoba|AR
+Sportclub Magdebourg|DD
+SSV Ulm 1846|DE
+Club Natació Sabadell|ES
+Standard Athletic Club|FR
+Club de natation de Barcelone|ES
+CS Dinamo București|RO
+Estudiantil Porteño|AR
+New York Athletic Club|US||NYAC
+African Aquatics||f
+Alvarado de Mar del Plata|AR
+BSV 92 Berlin|DE
+Buckeyes d'Ohio State|US
+Club Natació Atlètic-Barceloneta|ES
+Cornhuskers du Nebraska|US
+Hoosiers de l'Indiana|US
+Racing Club de France|FR||RCF
+SCC Berlin|DE||SCC
+Società Ginnastica Andrea Doria|IT
+Stade français|FR
+Club Atlético Acassuso|AR
+Golden Bears de Californie|US
+Grupo Desportivo de Sesimbra|PT
+Wildcats de Northwestern|US
+Aris Salonique|GR
+Blue Devils de Duke|US
+Club Esportiu Mediterrani|ES
+Drøbak-Frogn IL|NO
+Gators de la Floride|US
+Minas Tênis Clube|BR
+Obras Sanitarias de Buenos Aires|AR
+Unión Americana de Natación de las Américas|||UANA ASUA
+Bearcats de Cincinnati|US
+Centre Natació Mataró|ES
+Circolo Canottieri Napoli|IT
+Club Natació Catalunya|ES
+Club Universitario de Buenos Aires|AR
+CSM Bucarest|RO
+General Paz Juniors|AR
+GS Iraklis Thessalonique|GR
+OSC Bremerhaven|DE
+Reinickendorfer Füchse|DE
+Tigers du Missouri|US
+U Sports|CA|f
+Älvsjö AIK|SE
+Club Atlético Provincial|AR
+Club Natació Sant Andreu|ES
+Club Natació Terrassa|ES
+Fédération française de natation|FR|f
+Fédération italienne de natation|IT|f
+IFK Stockholm|SE
+IMG Academy|US|a
+Midshipmen de la Navy|US
+SG Essen|DE
+TSV Bayer Dormagen|DE
+TuS Erndtebrück|DE
+ASC Duisburg|DE
+ASC Göttingen von 1846|DE
+Club Banco Nación|AR
+Club Natació Montjuïc|ES
+Club Progresista|AR
+Cougars de BYU|US
+Fédération de Norvège de natation|NO|f
+Futbol Club Barcelona|ES
+Liniers de Bahía Blanca|AR
+Regatas Corrientes|AR
+Sportivo Balcarce|AR
+Sportivo Las Parejas|AR
+SV Lohhof|DE
+TSC Berlin|DE
+Uerdinger SV 08|DE
+Unión de Sunchales|AR
+Alaska Nanooks|US
+Aqua Centurions
+Bains des Pâquis|CH
+Belgrano San Nicolás|AR
+Benfica Lisbonne|PT
+Benin Swimming Federation|BJ|f
+Charilaos Trikoupis Messolonghi B.C.|GR
+Circolo Canottieri Aniene|IT
+Club Ciclista Olímpico|AR
+Club Deportivo San Andrés Basquet|AR
+Club Gimnasia y Esgrima de Rosario|AR
+Club Náutico Hacoaj|AR
+Crusaders de Valparaiso|US
+DC Trident|US
+Energy Standard|FR
+Fédération allemande de natation|DE|f
+Fédération royale espagnole de natation|ES|f
+Fédération suédoise de natation|SE|f
+Freiburger Turnerschaft von 1844|DE
+Grup Excursionista i Esportiu Gironí|ES
+Hamar IL|NO
+Hurlingham Club|GB
+Koovee|FI
+Kortrijkse Zwemkring|BE
+Les Red Leafs|CA
+Libellule de Paris|FR
+National Junior College Athletic Association|US|f
+Pajulahti Sports Institute|FI|a
+Retrievers d'UMBC|US
+Sestao Swimming Club|ES
+Stockholms KK|SE
+Stockholmspolisens IF|SE
+Tala Rugby Club|AR
+TSG Weinheim|DE
+Urunday Universitario|UY
+USA Swimming|US|f
+Apollon Kalamarias|GR
+Association Hongroise de Natation|HU|f
+Aurskog-Finstadbru SK|NO
+Basque Swimming Federation|ES|f
+Bondi Icebergs|AU
+Budapesti Honvéd SE|HU
+Buenos Aires Rowing Club|AR
+Cali Condors|US
+Canada Aquatiques|CA|f
+CCCAN
+ČH Hornets Košice|SK
+Club Atlético Banco de la Provincia de Buenos Aires|AR
+Club de Golf del Uruguay|UY
+Club Deportivo Bilbao|ES
+Club Italiano|AR
+Club Mercedes|AR
+Club Natació Banyoles|ES
+Club Natació Poble Nou|ES
+Club Natación Martiánez|ES
+Club Náutico Sevilla|ES
+Croatian Swimming Federation|HR|f
+CS Universitatea Cluj-Napoca|RO
+CSKA Kiev|UA
+Enfants de Neptune de Tourcoing|FR
+Esporte Clube Futuro|BR
+Estudiantes de Paraná|AR
+Fédération finlandaise de natation|FI|f
+Fédération tunisienne de natation|TN|f
+GAS Archelaos Katerinis|GR
+Genève Natation 1885|CH
+Gruppo Sportivo FIAT|IT
+Hellenic Nautical Club of Alexandria|EG
+Helsingfors Simsällskap|FI
+Icelandic Swimming Association|IS|f
+Ionikos Nikaias|GR
+Israel Swimming Association|IL
+Japan Swimming Federation|JP|f
+LA Current|US
+Lagardère Paris Racing|FR
+Ljusdals IF|SE
+MTV Braunschweig|DE
+MTV Stuttgart|DE
+Neckarsulmer SU|DE
+New York Breakers|US
+North Baltimore Aquatic Club|US
+Oslo IL|NO
+PTSV Aachen|DE
+Real Club Náutico de Vigo|ES
+Real Sociedad de Tenis de La Magdalena|ES
+Reds du Nouveau-Brunswick|CA
+Regatta Club Guanabara|BR
+Royal Brussels Poseidon|BE
+Schwimmclub Horgen|CH
+SG EWR Rheinhessen-Mainz|DE
+SK Neptun|SE
+Skjetten Sportsklubb|NO
+Södertörns SS|SE
+Sport Club Cañadense|AR
+Sport Club do Porto|PT
+Team Iron|HU
+Thunderbirds de la UCB|CA
+TJ Bohemians Praha|CZ
+Tokyo Frog Kings|JP
+Tucumán Lawn Tennis Club|AR
+United States Aquatic Sports|US|f
+A.S. Olympiakos Volou|GR
+Afghanistan National Swimming Federation|AF|f
+Amateur Swimming Union of Malaysia|MY|f
+AONS Milon|GR
+Armenian Swimming Federation|AM|f
+Asker SK|NO
+Askim Idrettsforening|NO
+Asociación de Natación de la República Srpska|BA
+Associação de Educação Física e Desportiva de Torres Vedras|PT
+Associazione Sportiva Reggiana Nuoto 1947
+Bramfelder SV|DE
+Brazilian Confederation of Aquatic Sports|BR|f
+Brighton Icebergers|AU
+Budapesti Spartacus SC
+Calgary Dinos|CA
+Campana Boat Club|AR
+Çanakkale BSK|TR
+Carabins de l'Université de Montréal|CA
+CDN Bidasoa XXI|ES
+Central African Republic Swimming Federation|CF|f
+Centro Natación Helios|ES
+Cercle des Nageurs de Fontainebleau-Avon|FR
+Chinese Swimming Association|CN|f
+Club de Regatas L'Aviron|AR
+Club de Regatas Rosario|AR
+Club des Vikings de Rouen|FR
+Club Natació Molins de Rei|ES
+Club Natació Olot|ES
+Club Natació Reus Ploms|ES
+Club Natació Rubí|ES
+Club Natació Sant Feliu|ES
+Club Natación Avilés|ES
+Club Natación Santa Olaya|ES
+Club Natación Santurtzi|ES
+Club Palermo Bajo|AR
+Club Social y Deportivo Argentinos del Sud|AR
+Club Social y Deportivo Franja de Oro|AR
+Club Universitario de Córdoba|AR
+Club Universitario de La Plata|AR
+Clubul Sportiv Central Dinamo|MD
+CSM Târgoviște|RO
+Dauphins du TOEC|FR
+Deportiva Náutica Portugalete|ES
+Dolphin Club|US
+Dürener Turnverein 1847|DE
+Estonian Swimming Federation|EE|f
+ESV Lokomotive Zwickau|DE
+F.C. Porto|PT
+Fagersta AIK|SE
+FC Schüttorf 09|DE
+Federación Venezolana de Deportes Acuáticos|VE|f
+Fédération algérienne de natation|DZ|f
+Freibad Gimbsheim|DE
+Fremad Valby|DK
+G.N.O. Aris Nikaias|GR
+G.S. Niki Volou|GR
+Getxo Igeriketa Bolue Kirol Elkartea|ES
+Golden Bears et Pandas de l'Alberta|CA
+Gruppo Sportivo Fiamme Rosse|IT
+Hapoel Dolphin Netanya|IL
+Hellenic Swimming Federation|GR|f
+Holmestrand IF|NO
+Howard Bison|US
+HSG Universität Greifswald|DE
+HTU Stadi|FI
+IFK Strömsund|SE
+IL ROS|NO
+International Winter Swimming Association|LV
+Jönköpings SS|SE
+Kalmar SS|SE
+Kinder- und Jugendsportschule Luckenwalde|DD|a
+Kosovo Swimming Federation||f
+Latvijas Peldēšanas federācija|LV
+Lebanese Swimming Federation|LB|f
+Lithuanian Swimming Federation|LT
+Magnisiakos Volos S.C.|GR
+Malmö KK|SE
+Minas Tênis Clube (swimming)|BR
+Mission Viejo Nadadores|US
+O.F.I.|GR
+Olympiacos|GR
+OSC Berlin|DE
+Pakistan Swimming Federation|PK|f
+Paleo Faliro B.C.|GR
+PAS Giánnina|GR
+Philippine Columbian Association|PH
+Pico Football Club|AR
+Polizei SV Rostock|DE
+Porfyras Freattidos Sports Club|GR
+Real Grupo de Cultura Covadonga|ES
+Saint Michael's Purple Knights|US
+SC Berlin|DE
+SC Winterthur|CH
+Serbian Swimming Federation|RS|f
+SG Stadtwerke München|DE
+Società milanese di nuoto Nettuno|IT
+South End Rowing Club|US
+Sportiva Sturla|IT
+Sportsklubben Speed|NO
+Sportvg Feuerbach|DE
+SSV Undine 08|DE
+Stade Français, Chile|CL
+Sundsvalls SS|SE
+SV Halle|DE
+SV Tanne Thalheim|DE
+Swimming Australia|AU|f
+Swimming New Zealand|NZ|f
+Tampa Spartans|US
+TeamBath|GB
+TG Rüsselsheim|DE
+Thailand Aquatics Association|TH|f
+The Race Club|US
+TSB Flensburg|DE
+TSV Schmiden|DE
+TSV Solln|DE
+Turebergs IF|SE
+Turngemeinde Bornheim|DE
+TV Rheinbach|DE
+Tverlandet IL|NO
+Union sportive dacquoise omnisports|FR
+Varbergs GIF|SE
+Waterpolo Donostia|ES
+Yacht Club de Rio de Janeiro|BR
+Yenimahalle Belediyesi SK|TR
+Zwemfed|BE|f
+1. FCN Schwimmen|DE
+A.O. Alexandroupoleos|GR
+A.O. Egaleo|GR
+Åbo Simklubb-Uintiklubi|FI
+AD Fogar da Xuventude|ES
+Aeltere Casseler Turngemeinde|DE
+Albanian Swimming Federation|AL|f
+All-Russian Swimming Federation|RU|f
+Anderson Ravens and Lady Ravens|US
+Andorran Swimming Federation|AD|f
+Angolan Swimming Federation|AO|f
+ASC Brandenburg|DE
+Associação Atlética São Paulo|BR
+Associació Esportiva Santa Eulàlia,|ES
+Associació Natació Gramenet|ES
+Åstveit svømmeklubb|NO
+ASV Sangerhausen|DE
+ATSV Sebaldsbrück|DE
+Auburn Tigers swimming and diving|US
+Aurelia Nuoto Unicusano
+Austrian Swimming Federation|AT|f
+Bærumsvømmerne|NO
+Bahamas Aquatic Federation|BS|f
+Bavarian Swimming Association|DE|f
+Bergens Svømme Club|NO
+Bergensvømmerne|NO
+Botswana Swimming Sport Association|BW|f
+British Columbia Summer Swimming Association|CA
+British Swimming|GB|f
+British Swimming Coaches Association|GB
+Bryn Mawr Owls|US
+Burkinabé Swimming and Life Saving Federation|BF|f
+California Community College Athletic Association|US|f
+Cameroon Swimming and Life Saving Federation|CM|f
+Canet 66 natation|FR
+Canottieri Milano|IT
+Central SC|BR
+Centre Colonels|US
+Cercle des nageurs d'Antibes|FR
+Cercle des nageurs d'Avignon|FR
+Cercle des nageurs de Lyon|FR
+Cercle des nageurs de Melun Val de Seine|FR
+Cetus|FI
+Chinese Taipei Swimming Association|TW|f
+Cincinnati Marlins|US
+Club africain|TN
+Club Aquatique Lasalle Aquatique Club|CA
+Club de natation des Piscines du Parc Olympique|CA
+Club Deportivo Masterhuelva|ES
+Club Deportivo Natación Inacua Málaga|ES
+Club des Nageurs de Paris|FR
+Club Fluvial de Lugo|ES
+Club Hércules Termaria|ES
+Club Marina Ferrol|ES
+Club Natació Calella|ES
+Club Natació Lleida|ES
+Club Natació Martorell|ES
+Club Natació Sitges|ES
+Club Natació Tàrraco|ES
+Club Natació Tortosa|ES
+Club Natación A Coruña|ES
+Club Natación Arteixo|ES
+Club Natación Arzúa|ES
+Club Natación Boiro|ES
+Club Natación Ciudad de Santiago|ES
+Club Natación Ferrol|ES
+Club Natación Galaico|ES
+Club Natación Jerez|ES
+Club Natación Metropole|ES
+Club Natación Monforte|ES
+Club Natación Pabellón Ourense|ES
+Club Natación Padrón|ES
+Club Natación PortaMiñá Lugo|ES
+Club Natación Waterpolo Santoña|ES
+Club Natación Xove|ES
+Club Sport Emelec (natación)|EC
+Colby Mules|US
+Comoros Swimming Federation|KM|f
+Concordia Golden Eagles|US
+Congolese Amateur Swimming Federation|CG|f
+Cyprus Swimming Federation|CY|f
+De Beringse Tuimelaars|BE
+Egyptian Swimming Federation|EG|f
+EOSC Offenbach
+Erie Kats|US
+Escuela Nacional de Natación Marcelo Salado|CU
+Espérance sportive de Tunis|TN
+ESV Lok Erfurt|DE
+Federación Colombiana de Natación|CO|f
+Federación Deportiva Catalana de Personas con Lesión Cerebral|ES|f
+Federación Venezolana De Karate|BO|f
+Federația Română de Natație și Pentatlon Modern|RO|f
+Fédération catalane de natation|ES|f
+Fédération sénégalaise de natation et de sauvetage|SN|f
+Fiji Swimming|FJ|f
+Florida Gators swimming and diving|US
+Foment Deportiu Cassanenc|ES
+Fribourg Natation|CH
+Froland IL|NO
+George Mason Patriots swimming and diving|US
+George Washington Revolutionaries swimming and diving|US
+Girondins de Bordeaux Natation|FR
+Gjerstad IL|NO
+Göteborgs Damers Simklubb|SE
+Göteborgs Simsällskap|SE
+Grimstad Svømmeklubb|NO
+GSI|NO
+Halegatos|ES
+Hamburger Turnerbund von 1862|DE
+Hapoel Jerusalem|IL
+Haszten Kirol Elkartea|ES
+Haukiputaan Heitto|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Hendrix Warriors|US
+Holstebro Swimming Club|DK
+Homenetmen Athens|GR
+HSG DHfK Leipzig|DD
+HSG Uni Rostock|DE
+Hülser Sportverein|DE
+Idun Idrettslag|NO
+IL Varg|NO
+Ilisiakos A.O.|GR
+Ilmajoen Kisailijat|FI
+Institute of Swimming
+Interessengemeinschaft für Langstreckenlauf Hof e.V.|DE
+Iowa Hawkeyes swimming and diving|US
+Iowa State Cyclones women's swimming and diving|US
+Irish Amateur Swimming Association|IE
+Jörns IF|SE
+Kempeleen Pyrintö|FI
+Kokkolan Työväen Urheilijat|FI
+Korea Aquatics|KR|f
+Korea Para Swimming Federation|KR|f
+Korea University Swimming Federation|KR|f
+Kristiansand SA|NO
+Kuopion Uimaseura|FI
+Kurikan Ryhti|FI
+Kuusamon Erä-Veikot|FI
+Lambertseter Svømmeklubb|NO
+Lapin Veikot|FI
+Lappeenrannan Uimarit|FI
+Lausanne Natation|CH
+Les Mouettes de Paris|FR
+Lewis Flyers|US
+Lillesand IL|NO
+LSU Lady Tigers swimming and diving|US
+LSU Tigers swimming and diving|US
+Lüneburger SV|DE
+Madla Svømmeklubb|NO
+Mainzer Schwimmverein 1901|DE
+Makedonikos Football Club|GR
+Malmö SS|SE
+Masters Swimming Canada|CA
+Masthuggets sim och idrottssällskap|SE
+Mölndals allmänna simsällskap|SE
+Mountain Pacific Sports Federation|US|f
+MTV 1862 Pfaffenhofen|DE
+MTV Vechelde|DE
+MTV Vorsfelde|DE
+Mulhouse Olympic Natation|FR
+Natation Sportive Genève
+Nautic Club angérien|FR
+New Jersey Swimming|US|f
+Nigeria Aquatics Federation|NG|f
+Norrahammars GIS|SE
+Ockelbo IF|SE
+OI Svømming|NO
+Oulun Uinti|FI
+Outdoor Swimming Society
+Panathinaïkós (natation)|GR
+Pelops Meladias|TR
+Philippine Aquatics|PH|f
+Philippine Swimming League|PH
+Polish Swimming Federation|PL|f
+PSV 90 Dessau-Anhalt|DE
+Quakenbrücker TSV|DE
+Rasensportverein Hannover von 1926|DE
+Raufoss IL Allianse|NO
+RIT Tigers men's swimming and diving|US
+RIT Tigers women's swimming and diving|US
+Saltsjöbadens IF|SE
+Sandnes SLK|NO
+SC Alstertal-Langenhorn|DE
+SC Aqua Köln|DE
+SC Freital|DE
+SC Hemmingen-Westerfeld|DE
+SC Korb|DE
+SC Poseidon Berlin|DE
+SC Riesa|DE
+Schleswig-Holsteinischer Schwimmverband|DE|f
+Schwimm-Union Wien|AT
+Schwimmklub Bern|CH
+Schwimmklub Thun|CH
+Schwimmverein Hof 1911|DE
+Scottish Swimming|GB
+Seccio Esportiva Universitat D'Alacant|ES
+Section natation des Cavaliers de la Virginie|US
+Section natation des Wolverines du Michigan|US
+SG Motor Gohlis-Nord|DE
+Sigma Nordsjælland|DK
+Simklubben Vänersborg|SE
+Singapore Swimming Association|SG|f
+Sioux Falls Cougars|US
+SK Brage|NO
+SK Delfana|NO
+SK Najaden|SE
+Slovenská plavecká federácia|SK|f
+Società Sportiva Nicola Mameli|IT
+Someron Esa|FI
+Søndre Høland Idretts- og Ungdomslag|NO
+Spartak Moscou|RU
+Speedo Masters Finland|FI
+Sportgymnasium Chemnitz|DD|a
+Sports school "Ekran" (Saint Petersburg)|RU|a
+SSG Leipzig|DE
+SSV Blau-Weiß Gersdorf|DE
+SSV Fortschritt Lichtenstein|DE
+SSV-Trier 1932|DE
+Stade lavallois omnisports|FR
+Startgemeinschaft Dortmund|DE
+Surinaamse Zwem Bond|SR|f
+SV Fun-Ball Dortelweil|DE
+SV Lokomotive Aschersleben|DE
+SV Neptun Aachen 1910|DE
+Svelgen TIF|NO
+Svømmeklubben KVIK, Kastrup|DK
+Svømmeklubben NORD|DK
+Swim England|GB|f
+Swim Ireland|IE|f
+Swim Team Odense|DK
+Swim Wales||f
+Swimming Association of Bosnia and Herzegovina|BA|f
+Swimming club Poseidon|SE
+Swimming Federation of India|IN|f
+Swimming South Africa|ZA
+Syro-lebanese Club of Buenos Aires|AR
+Täby Sim|SE
+TaTU Tampere|FI
+Tennessee Volunteers swimming and diving|US
+The Woodlands Swim Team|US
+Thüringer Schwimmverband|DE|f
+Tritons Lillois|FR
+Trollhättans simsällskap|SE
+Trondhjems Svømme & Livredningsklub|NO
+TSC Münster-Gievenbeck|DE
+TSG Markkleeberg|DE
+TSV 1863 Buchen|DE
+TSV 1875 Höchst|DE
+TSV Abensberg|DE
+TSV Berchtesgaden|DE
+TSV Nord Harrislee|DE
+TSV Solingen-Aufderhöhe|DE
+TuRa Harksheide|DE
+Turngemeinde Hochheim am Main 1845|DE
+TuS Vinnhorst|DE
+TV Altdorf|DE
+Uganda Kuchus Aquatic Team|UG
+Uganda Secondary Schools Sports Associations|UG|f
+Uimaseura Kangasalan Kuohu|FI
+Uinti Tampere|FI
+USV Potsdam|DE
+USV TU Dresden|DE
+UT Southern FireHawks|US
+Vestkantsvømmerne|NO
+VfL Gladbeck 1921|DE
+VfL Lintorf|DE
+VSC Dukla Banská Bystrica|SK
+Walddörfer SV|DE
+Warrender Baths Club|GB
+West London Penguin Swimming and Water Polo Club|GB
+Westminster Titans|US
+Wided sportif de Montfleury|TN
+Zwemclub Labio-FIRST|BE
+Белорусская федерация плавания|BY|f
+הפועל הוד השרון|IL
+הפועל יובלים|IL|f
+הפועל כפר סבא בית ברל|IL
+1. SC Norderstedt|DE
+Abulense Swimming Club|ES
+American Swimming Coaches Association|US
+An Giang Sports Team|VN
+Anderson Barracudas|US
+ATSV 1871 Kelheim|DE
+Bà Rịa Vũng Tàu Sports Team|VN
+Bắc Giang Sports Team|VN
+Bắc Kạn Sports Team|VN
+Bạc Liêu Sports Team|VN
+Bắc Ninh Sports Team|VN
+Bến Tre Sports Team|VN
+Bình Định Sports Team|VN
+Bình Dương Sports Team|VN
+Bình Phước Sports Team|VN
+Bình Thuận Sports Team|VN
+Biscayan Swimming Federation|ES|f
+Burundi Swimming Federation|BI|f
+BVSV Ingolstadt|DE
+Cà Mau Sports Team|VN
+Cần Thơ Sports Team|VN
+Central Arkansas Swim Club|US
+Cercle des tritons pontoisiens|FR
+Club Natació Castellfollit|ES
+Club Natació Farners|ES
+Club Natació Igualada|ES
+Club Natació Sant Boi|ES
+Club Natació Vic - Estadi Torras i Bages
+Club Natación Las Palmas|ES
+CN Calédoniens|FR
+CNIN|PT
+Condors du CÉGEP Beauce-Appalaches|CA
+Coqs Rouges|FR
+Criptana Gigantes Swimming Club|ES
+CSKA Volgograd|RU
+Çukurambar Sports Club|TR
+Czech Swimming Federation|CZ|f
+Đà Nẵng Sports Team|VN
+Đắk Lắk Sports Team|VN
+Đắk Nông Sports Team|VN
+Debreceni Sportiskola|HU
+Đồng Nai Sports Team|VN
+Đồng Tháp Sports Team|VN
+Drammen SK|NO
+Eleanor Roosevelt High School varsity swim team|US
+FC Ergolding|DE
+Federación aragonesa de Natación|ES|f
+Federation of East Africa Secondary Schools Sports Association||f
+Federazione Ticinese di Nuoto|CH|f
+Gia Lai Sports Team|VN
+GMadrid Sports|ES
+GSV Chemnitz|DE
+Hà Giang Sports Team|VN
+Hà Nam Sports Team|VN
+Hà Nội Sports Team|VN
+Hà Tĩnh Sports Team|VN
+Hải Dương Sports Team|VN
+Hải Phòng Sports Team|VN
+Hậu Giang Sports Team|VN
+Héritage 2024 Plongeon & Natation|FR
+Ho Chi Minh city Sports Team|VN
+Hòa Bình Sports Team|VN
+Hưng Yên Sports Team|VN
+Khánh Hòa Sports Team|VN
+Kiên Giang Sports Team|VN
+Kinder- und Jugendsportschule "Heinrich Rau" Berlin|DD|a
+Kinder- und Jugendsportschule Erfurt|DD|a
+Kinder- und Jugendsportschule Halle|DD|a
+Kinder- und Jugensportschule Potsdam|DD|a
+Kinder- und Jugensportschule Rostock|DD|a
+Kinder- und Jugensportschule Schwerin|DD|a
+Kon Tum Sports Team|VN
+Koninklijke Antwerpse Zwemclub Scaldis|BE
+Koninklijke Brugse Zwemkring vzw|BE
+Lai Châu Sports Team|VN
+Lạng Sơn Sports Team|VN
+Lào Cai Sports Team|VN
+Le Boulou Natation|FR
+Long An Sports Team|VN
+Loughborough Sport|GB
+Moskvich|RU|a
+Nam Định Sports Team|VN
+Natation Dollard|CA
+Neptune Club de France|FR
+Nghệ An Sports Team|VN
+Ninh Bình Sports Team|VN
+Ninh Thuận Sports Team|VN
+Oulun Lohet|FI
+Phú Thọ Sports Team|VN
+Phú Yên Sports Team|VN
+Plavalni klub Ljubljana|SI
+Polizei SV Eichstätt|DE
+Quảng Bình Sports Team|VN
+Quảng Nam Sports Team|VN
+Quảng Ngãi Sports Team|VN
+Quảng Ninh Sports Team|VN
+Real Eyes Sport|IT
+SB Bayern 07|DE
+Schwimmgemeinschaft Steglitz Berlin e.V.|DE
+Schwimmverein Berolina|DE
+Schwimmverein Neptun Waldbrunn|DE
+Secció de natació del Futbol Club Barcelona|ES
+SG Sportfreunde Marmagen/Nettersheim|DE
+SK Spiggarna|SE
+Sóc Trăng Sports Team|VN
+Sơn La Sports Team|VN
+Sport Club Siemensstadt Berlin|DE
+Sportovní plavecký klub Slavia Liberec|CZ
+SSV Jahn 1889 Regensburg|DE
+St. Xavier Aquabombers|US|a
+Stanford Cardinal men's swimming and diving|US
+Swimming Team Zennevallei|BE
+Swimming WA|AU|f
+Tây Ninh Sports Team|VN
+Tenisquash Sports Centre|ES
+Tennessee Lady Volunteers swimming and diving|US
+Tennessee State TigerSharks|US
+Thái Bình Sports Team|VN
+Thái Nguyên Sports Team|VN
+Thanh Hóa Sports Team|VN
+Thừa Thiên Huế Sporst Team|VN
+Tiền Giang Sports Team|VN
+Trà Vinh Sports Team|VN
+TSG Stadtbergen 1892|DE
+TSV 08 Massing|DE
+TSV 1862 Bad Reichenhall|DE
+TSV Berkheim|DE
+TSV Eintracht Karlsfeld|DE
+TSV Haar|DE
+TSV Indersdorf|DE
+TSV Jahn Freising|DE
+TSV Wegscheid|DE
+Turnverein 1848 Walldürn|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Harsefeld|DE
+Tuyên Quang Sports Team|VN
+TV 1862 Geiselhöring|DE
+TV 1885 Eggenfelden|DE
+TV Passau 1862|DE
+TV Rheinfelden 1898|DE
+ULB Owls|BE
+VfL Rastede|DE
+Viet Nam Army Sports Team|VN
+Viet Nam Public Security Sports Team|VN
+Vila-real Swimming Club|ES
+Vilhelmina IK|SE
+Vĩnh Long Sports Team|VN
+Vĩnh Phúc Sports Team|VN
+VUB Foxes|BE
+Wandsbeker Turnerbund|DE
+Yên Bái Sports Team|VN
+Zwemclub De IJsberen, Antwerpen|BE
+Zwemclub De Waterleeuwen|BE|a
+Α.Σ.Α.Α. Ηρόδικος Κομοτηνής|GR
+Κ.Ο. Ποσειδώνας Ιλισίων|GR
+Ν.Ο. Λάρισας|GR

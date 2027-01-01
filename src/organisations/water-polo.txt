@@ -1,0 +1,537 @@
+Clube de Regatas do Flamengo|BR
+Club Atlético River Plate|AR||CARP
+Fluminense FC|BR
+Botafogo FR|BR
+Newell's Old Boys|AR
+World Aquatics|CH|f|FINA WA
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+European Aquatics|CH|f|EA LEN
+Olympiacos SFP|GR
+Pro Recco|IT
+Budapest VSC|HU||BVSC
+Asia Swimming Federation||f|AA AASF
+Vaterpolski klub Jug|HR
+Association des sports aquatiques de Malte|MT|f
+Club Natació Sabadell|ES
+Fédération de water-polo et de natation du Monténégro|ME|f
+Club de natation de Barcelone|ES
+CS Dinamo București|RO
+Hrvatski akademski vaterpolski klub Mladost|HR
+New York Athletic Club|US||NYAC
+Vaterpolo klub Primorac|ME
+Wolverines du Michigan|US
+Sintez Kazan|RU
+Vaterpolski klub Jadran Split|HR
+Wasserfreunde Spandau 04|DE
+Club Natació Atlètic-Barceloneta|ES
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+Naftikós Ómilos Vouliagménis|GR
+Olympiakós (water-polo)|GR
+Orizzonte Catania|IT
+Plivački Klub Primorje|HR
+Racing Club de France|FR||RCF
+Società Ginnastica Andrea Doria|IT
+Trojans de l'USC|US
+Vaterpolo klub Partizan|RS
+Associazione Nuotatori Brescia|IT
+Athletikós Naftikós Ómilos Glyfádas|GR
+Ferencvárosi TC|HU
+Golden Bears de Californie|US
+Shturm 2002|RU
+Club Esportiu Mediterrani|ES
+Dynamo Moscow|RU
+Étoile rouge Belgrade|RS
+Kinef Kirichi|RU
+Oceania Swimming Association|AU|f|OSA
+Orvosegyetem Sport Club|HU
+Plivački vaterpolo klub Jadran Herceg Novi|ME
+Rari Nantes Savona|IT
+Real Canoe Natación Club|ES
+SoIK Hellas|SE
+Szeged Vízilabda Egyesület|HU
+Unión Americana de Natación de las Américas|||UANA ASUA
+Vaterpolo Akademija Cattaro|ME
+Vaterpolo klub Bečej|RS
+VK Mornar|HR
+Centre Natació Mataró|ES
+Cercle des nageurs de Marseille|FR
+Circolo Canottieri Napoli|IT
+Circolo Nautico Posillipo|IT
+Club Al Shams|EG
+Club Natació Catalunya|ES
+Domino Budapest Honvéd Sport Egyesület|HU
+Egri Vízilabda Klub|HU
+Ethnikós|GR
+GS Iraklis Thessalonique|GR
+NO Patras|GR
+Rari Nantes Florentia|IT
+Szolnoki Vízilabda SC|HU
+Vasas SC water-polo|HU
+Vaterpolo klub Budva|ME
+AS Acquachiara|IT
+Circolo Canottieri Ortigia|IT
+Club Natació Sant Andreu|ES
+Club Natació Terrassa|ES
+Eimsbütteler TV|DE
+Fédération française de natation|FR|f
+Fédération italienne de natation|IT|f
+Midshipmen de la Navy|US
+Újpesti Torna Egylet|HU
+VK Radnički Kragujevac|RS
+Volturno SC|IT
+Water Polo Club Spartak Volgograd|RU
+ASC Duisburg|DE
+ASC Göttingen von 1846|DE
+CSM Digi Oradea|RO
+Dauphins de Créteil|FR
+Debreceni Cívis Póló Vízilabda SE|HU
+Fédération de Norvège de natation|NO|f
+Galatasaray Men's Water Polo Team|TR
+Pallanuoto Sport Management|IT
+Rari Nantes Camogli|IT
+RN Arenzano|IT
+Szentesi VK|HU
+Uralochka Zlatoust|RU
+VK Medveščak
+VK ŽAK|RS
+Waves de Pepperdine|US
+APOEL Nicosia|CY
+ASPTT Nancy water-polo|FR
+Associazione Sportiva Racing Sporting Club Nuoto Roma|IT
+Broncos de Santa Clara|US
+Charilaos Trikoupis Messolonghi B.C.|GR
+Club Gimnasia y Esgrima de Rosario|AR
+Dunaújvárosi FVE|HU
+Fédération allemande de natation|DE|f
+Fédération royale espagnole de natation|ES|f
+Grup Excursionista i Esportiu Gironí|ES
+Järfälla water polo|SE
+Kortrijkse Zwemkring|BE
+KPK Korcula|HR
+Lions de Loyola Marymount|US
+Panathinaikós Athlitikós Ómilos|GR
+Panionios G.S.S.|GR
+Polisportiva Gifa Città di Palermo|IT
+Rari Nantes Bogliasco|IT
+RN Imperia|IT
+SG Neukölln Berlin|DE
+Société de natation de Strasbourg|FR
+Stockholms KK|SE
+SV Würzburg 05|DE
+TSG Weinheim|DE
+UVSE|HU
+VK Beograd|RS
+VK Novi Beograd|RS
+VK Singidunum|RS
+Waterpolo Navarra|ES
+Waterpolo Pla-Za Zaragoza|ES
+Aris Water Polo Club|GR
+Australian Water Polo|AU|f
+Basque Swimming Federation|ES|f
+Blau-Weiß Bochum|DE
+Bondi Icebergs|AU
+Budapesti Honvéd SE|HU
+Club Deportivo Bilbao|ES
+Club Natació Banyoles|ES
+Club Natació Poble Nou|ES
+Club Natación Ondarreta Alcorcón|ES
+Clube Fluvial Portuense|PT
+CS Plebiscito Padova|IT
+CSA Steaua București|RO
+Dinamo București|RO
+EW Zaragoza|ES
+Fédération croate de water-polo|HR|f
+Fédération finlandaise de natation|FI|f
+Fédération hongroise de water-polo|HU|f
+G.S. Nireas Lamias
+Genève Natation 1885|CH
+Hellenic Nautical Club of Alexandria|EG
+Helsingfors Simsällskap|FI
+Ionikos Nikaias|GR
+Kaposvári VK|HU
+Linköpings ASS|SE
+Łódzkie Sportowe Towarzystwo Waterpolowe|PL
+MTV Stuttgart|DE
+NC Chios|GR
+Olympiacos women's water polo team|GR
+P.A.O.K. Water Polo Club|GR
+Pays d’Aix Natation|FR
+Portuguese Swimming Federation|PT|f
+Rari Nantes Npoli|IT
+Regatta Club Guanabara|BR
+Roma Pallanuoto|IT
+Royal Brussels Poseidon|BE
+SC Hellas Magdeburg|DE
+SC Kreuzlingen|CH
+Schwimmclub Horgen|CH
+SG Waspo'98 Hannover|DE
+SK Neptun|SE
+SKIF-CSP Izmailovo|RU
+Sporting Club Pallanuoto Acicastello|IT
+Sporting Club Quinto|IT
+Sportiva Nervi|IT
+Sportivnyj Klub Vodnogo Polo Astana|KZ
+SV Cannstatt|DE
+Unión de Waterpolo de la República Srpska|BA
+United States Aquatic Sports|US|f
+VK Šabac|RS
+VK Spartak Subotica|RS
+Water Polo Federation of Armenia|AM|f
+Water Polo Federation of Ukraine|UA|f
+X.A.N. Thessaloniki|GR
+AEK|GR
+Al Ahly
+AONS Milon|GR
+Asociación Española de Clubes de Waterpolo|ES
+Associação de Natação de Portimão|PT
+Association des clubs de water-polo français|FR
+AVK Branik Maribor|SI
+AVK Triglav Kranj|SI
+Bissolati Cremona|IT
+Brisbane Barracudas|AU
+CDN Bidasoa XXI|ES
+Centro Natación Helios|ES
+Cercle des nageurs noiséens|FR
+Club africain|TN
+Club Aquatique de Montreal|CA
+Club Deportivo Waterpolo 9802|ES
+Club Natació L'Hospitalet|ES
+Club Natació Molins de Rei|ES
+Club Natació Rubí|ES
+Club Natació Sant Feliu|ES
+Club Natación Avilés|ES
+Club Natación Maristas|ES
+Club Natación Santurtzi|ES
+Club Waterpolo Sevilla|ES
+Clube Natação da Amadora|PT
+CSM Târgoviște|RO
+CUS Bologna|IT
+CW Dos Hermanas|ES
+Duisburg club de natation de 1898|DE
+Dürener Turnverein 1847|DE
+Espérance sportive de Tunis|TN
+Exiles S.C.|MT
+FC Schüttorf 09|DE
+Firenze Waterpolo|IT
+G.N.O. Aris Nikaias|GR
+G.S. Iraklis Thessalonikis (water polo)|GR
+G.S. Niki Volou|GR
+Galatasaray Women's Water Polo Team|TR
+Getxo Igeriketa Bolue Kirol Elkartea|ES
+Hannoverscher Schwimmverein von 1892|DE
+Hellas 1899 Hildesheim|DE
+İzmir Büyükşehir Belediyesi GSK|TR
+Koninklijke Antwerpse Zwemclub Scaldis|BE
+Larraina|ES
+Lautada Urpolo Gazteiz|ES
+Leioa Igeri Taldea|ES
+LSF water polo team|SE
+Lugano NPS|CH
+Miskolci VLC|HU
+NC Milano|IT
+NC Vouliagméni|GR
+Neptunes WPSC|MT
+O.F.I.|GR
+Omladinski vaterpolski klub POŠK|HR
+OSC Potsdam|DE
+Paleo Faliro B.C.|GR
+Pallanuoto Trieste|IT
+Pécsi VSK|HU
+Pélican Club Valenciennes|FR
+Poseidon Hamburg|DE
+Pulpos de Miranda|VE
+Queensland Breakers|AU
+Racing Swimming Club Mechelen Waterpolo|BE
+Rapallo Pallanuoto|IT
+Rari Nantes Roma|IT
+Rari Nantes Sori|IT
+San Giljan A.S.C.|MT
+SC Rote Erde Hamm|DE
+SC Schaffhausen
+SC Winterthur|CH
+Schwimmsportverein Esslingen|DE
+SG Stadtwerke München|DE
+SG W98/Waspo Hannover|DE
+Sirens A.S.C.|MT
+ŠK Olympia Košice|SK
+ŠKP Košice|SK
+Sliema A.S.C.|MT
+Slovenský Zväz Vodného Póla|SK|f
+Società milanese di nuoto Nettuno|IT
+SPD Radnički|RS
+Sport Algés e Dafundo|PT
+Sportiva Sturla|IT
+SS Lazio Nuoto|IT
+Stilon Gorzów Wielkopolski|PL
+SV Halle|DE
+SV Nikar Heidelberg|DE
+Tatabányai Vízmű SE|HU
+TSV Hannover-Anderten|DE
+Türkiye Swimming|TR|f
+Union Saint-Bruno|FR
+USA Water Polo|US|f
+USV Paris Lodron Salzburg|AT
+Vaterpolo klub Nais|RS
+Vaterpolo Klub Zemun
+Vitória S.C. (water polo)|PT
+VK Banjica|RS
+VK Bura|HR
+VK Dunav|RS
+VK Opatija|HR
+VK Solaris|HR
+VKZPK|HR
+Water Polo Canada|CA|f
+Water Polo Federation of Serbia|RS|f
+Waterpolo Donostia|ES
+Waterpolo Fontalba Messina|IT
+Waterpolo Tenerife Echeyde|ES
+WBC Tirol
+WC Yugra|RU
+Ženski vaterpolski klub Jug|HR
+Ženski vaterpolski klub Primorje|HR
+ŽVK Mladost|HR
+Айша-Биби|KZ
+Динамо|KZ
+Динамо|UA
+Мариуполь|UA
+1. FCN Schwimmen|DE
+A.S. Roma Nuoto|IT
+Adelaide Jets|AU
+Akademik TU Košice|SK
+Antwerpse waterpolo|BE
+Anzio Waterpolis|IT
+Arbeiter-Schwimm-Verein Wien|AT
+Arkonia Szczecin (klub wielosekcyjny)|PL
+ASC Brandenburg|DE
+Asociación Coruñesa de Waterpolo|ES
+Associació Esportiva Santa Eulàlia,|ES
+Associazione Sportiva Anzio Nuoto e Pallanuoto|IT
+Associazione Sportiva Chiavari Nuoto|IT
+Associazione Sportiva Nuoto Catania|IT
+Associazione Sportiva Nuoto e Canottaggio Civitavecchia|IT
+Associazione Sportiva Polisportiva Messina|IT
+Associazione Sportiva President Bologna|IT
+Austrian Swimming Federation|AT|f
+Avenir sportif de La Marsa|TN
+Balmain Water Polo Club|AU
+Bergens Svømme Club|NO
+Berliner Swimming Club|DE
+Birzebbuga A.S.C.|MT
+Brescia Waterpolo|IT
+Budapesti Honvéd SE (női vízilabda)|HU
+Budapesti VSC|HU
+Calgary Renegades
+California Community College Athletic Association|US|f
+California Golden Bears men's water polo|US
+Canottieri Olona|IT
+Canottieri Olona Milano|IT
+Canottieri Ortigia|IT
+Cercle de Natation Bruxelles
+Cercle des nageurs d'Aix-les-Bains|FR
+Cercle des nageurs de Lyon|FR
+Cercle des Nageurs de Monthey
+Cercle des nageurs de Senlis|FR
+Circolo Nautico Salerno|IT
+Club aquatique water-polo de Montréal|CA
+Club Deportivo Aragua|VE
+Club Deportivo Waterpolo Turia|ES
+Club Deportivo y Social Sportsmen Unidos|AR
+Club Marina Ferrol|ES
+Club Natació Martorell|ES
+Club Natació Tàrraco|ES
+Club Natación A Coruña|ES
+Club Natación Jerez|ES
+Club Natación La Latina|ES
+Club Natación Metropole|ES
+Club Natación Monforte|ES
+Club Natación Moscardó|ES
+Club Natación Padrón|ES
+Club Natación Pontevedra|ES
+Club Natación Waterpolo Santoña|ES
+Club Waterpolo Pabellón Ourense|ES
+Club Waterpolo Santiago|ES
+CN Alcorcón|ES
+CNCウォーターポロクラブびわこ|JP
+Como Nuoto|IT
+Concordia Golden Eagles|US
+Cosenza Nuoto|IT
+Cronulla Sharks Water Polo Club|AU
+Cronulla sharks waterpolo
+CW Redondela|ES
+De Akker Team|IT
+Dollard Water Polo Club
+Drummoyne Devils|AU
+Dunaújvárosi VE
+Entente des Nageurs Louviérois
+Équipe féminine de water-polo des Bruins de l'UCLA|US
+Équipe féminine de water-polo des USC Trojans|US
+Équipe masculine de water-polo des Bruins de l'UCLA|US
+Fezko Strakonice
+FIAT Torino|IT
+Freie Schwimmer Hannover|DE
+Fremantle Mariners|AU
+Fremantle Marlins|AU
+Galatasaray Istanbul
+Genoa Cricket and Football Club Waterpolo|IT
+Hamburger Turnerbund von 1862|DE
+Hamilton Aquatic Club
+Hapoel Gush Zevulun|IL
+Hohenlimburger SV|DE
+Hunter Hurricanes|AU
+Ilisiakos A.O.|GR
+Koninklijke Antwerpse Zwemclub
+Koninklijke Zwemclub Neptunus Aalst|BE
+Koninklijke Zwemclub Scaldis
+Korea Aquatics|KR|f
+Korea University Swimming Federation|KR|f
+KS Waterpolo Poznań|PL
+KSI SE|HU
+Kuopion Uimaseura|FI
+Lancaster City Water Polo
+London Polytechnic Water Polo Club
+M.G.S. Panserraikos|GR
+Malmö SS|SE
+Marsaskala S.C.|MT
+Marsaxlokk A.S.C.|MT
+Melville Water Polo Club
+Michigan Wolverines women's water polo|US
+Mountain Pacific Sports Federation|US|f
+Niki Volou (water polo)|GR
+Nuoto 2000 Napoli|IT
+Nuoto Club Caserta|IT
+Ockelbo IF|SE
+Olympic Roma Pallanuoto|IT
+Osborne Swimming Club|GB
+Otters A.S.C.|MT
+Pacific Tigers men's water polo|US
+Pallanuoto bergamo|IT
+Pallanuoto Livorno|IT
+Pelops Meladias|TR
+Pepperdine Waves men's water polo|US
+Pescara Nuoto e Pallanuoto|IT
+Pittsburgh Panthers men's water polo|US
+Polisportiva Muri Antichi|IT
+Polo aquático do Fluminense|BR
+Promogest|IT
+Rari Nantes Bologna|IT
+Rari Nantes Cagliari|IT
+Rari Nantes Crotone|IT
+Rari Nantes Salerno|IT
+Rasensportverein Hannover von 1926|DE
+San Diego State Aztecs women's water polo|US
+San Donato Metanopoli Sport ASD|IT
+SC Aqua Köln|DE
+SC Chemnitz 1892|DE
+SC Frosch Aegeri
+SC Neustadt|DE
+SC Poseidon Koblenz|DE
+SC Wedding Berlin|DE
+Schwimm-Union Wien|AT
+Schwimmclub Innsbruck|AT
+SG Dynamo Magdeburg
+SGW Köln|DE
+Singapore Swimming Association|SG|f
+Skif MFP Moscú
+Slovenská plavecká federácia|SK|f
+Società Albaro Nervi|IT
+Società Romana di Nuoto|IT
+Società Sportiva Nicola Mameli|IT
+Società Sportiva Roma Vis Nova Pallanuoto|IT
+Sports school "Ekran" (Saint Petersburg)|RU|a
+SSF Aegir Uerdingen 07|DE
+SSV Union 06 Hannover|DE
+SSV-Trier 1932|DE
+Stanford Cardinal men's water polo|US
+Stanford Cardinal women's water polo|US
+SV Augsburg|DE
+SV Basel
+SV Gronau
+SV Hohenlimburg
+SV Krefeld 72|DE
+SV Neuenhof|DE
+SV Wasserfreunde 1898 Hannover|DE
+SV Weiden|DE
+Swim Ireland|IE|f
+Swim Wales||f
+Swimming Sports Association Varese Olona|IT
+SWV TuR Dresden|DE
+Sydney Uni Water Polo Club|AU
+Sydney University Lions
+Ta' Xbiex W.C.|MT
+TaTU Tampere|FI
+Telimar Palermo|IT
+Tiroler Wassersportverein|AT
+Torino '81|IT
+Tritons Lillois|FR
+UC Irvine Anteaters men's water polo|US
+UC Santa Barbara Gauchos men's water polo|US
+Uinti Tampere|FI
+Uintiseura Kuhat|FI
+Unión Waterpolo Tenerife|ES
+UNSW Wests Magpies|AU
+USC Trojans men's water polo|US
+UWA Torpedoes|AU
+Valletta United W.P.C.|MT
+VfL Gladbeck 1921|DE
+Victorian Seals|AU
+Victorian Tigers
+VK Koper
+Wasserball-Union Magdeburg|DE
+Wasserballclub Tirol|AT
+Wasserballverein Graz|AT
+Wasserfreunde Wuppertal|DE
+Wassersport Hannover-Linden|DE
+Water Polo Federation of Bosnia and Herzegovina|BA|f
+Water polo les hydres de Ste-Foy
+Weston-super-Mare Swimming Club
+Wests waterpolo Magpies
+White Sharks Hannover|DE
+WTS Polonia Bytom|PL
+Ydraikos Nautikos Omilos
+Ženski vaterpolski klub Viktoria|HR
+Zveza Vaterpolskih Društev Slovenije|SI|f
+Zwem- en waterpolovereniging De Ham ZC
+ΑΟ Καστέλλας Πειραιά|GR
+Εθνικός Όμιλος Φιλάθλων Πειραιώς-Φαλήρου|GR
+Львівський комунальний заклад Клуб ігрових видів спорту|UA
+Севастополь|SU
+Торпедо
+אס"א תל אביב|IL
+Arizona State Sun Devils women's water polo|US
+ASA Tel Aviv Water Polo|IL
+Biscayan Swimming Federation|ES|f
+Brussels Mannekenfish|BE
+Cal Poly Mustangs men's water polo|US
+California Golden Bears women's water polo|US
+Český svaz vodního póla|CZ|f
+Club Natació Igualada|ES
+Club Natació Vic - Estadi Torras i Bages
+Club Natación Las Palmas|ES
+Federazione Ticinese di Nuoto|CH|f
+Harvard Crimson men's water polo|US
+Kinder- und Jugendsportschule "Heinrich Rau" Berlin|DD|a
+Long Beach State Beach men's water polo|US
+Long Beach State Beach women's water polo|US
+Oulun Lohet|FI
+Oxford University Water Polo Club
+Pacific Storm
+Penn Quakers men's water polo|US
+RN Bogliasco|IT
+RN Bologna|IT
+Santa Clara Broncos men's water polo|US
+Santa Clara Broncos women's water polo|US
+SB Bayern 07|DE
+Schwimmgemeinschaft Steglitz Berlin e.V.|DE
+St. Xavier Bombers water polo|US|a
+SV 1899 München|DE
+TJ Slávia UK Bratislava|SK
+Trujillanos Waterpolo Club|VE
+TV Passau 1862|DE
+ULB Owls|BE
+Water polo club Gradac|HR
+Zamalek SC|EG
+Zurich Barbato Cesport Italia|IT
+Α.Ο. Τρίτων Αμαρουσίου|GR
+Άρης Θεσσαλονίκης|GR
+Κ.Ο. Ποσειδώνας Ιλισίων|GR
+Ν.Ο. Λάρισας|GR

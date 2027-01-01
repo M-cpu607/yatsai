@@ -1,0 +1,3378 @@
+Eintracht Francfort|DE||SGE
+Boca Juniors|AR||CABJ
+Club Atlético River Plate|AR||CARP
+Hambourg SV|DE||HSV
+1. FSV Mayence 05|DE
+CA Independiente|AR||CAI
+CA San Lorenzo|AR||CASLA
+Grasshopper Zurich|CH||GC
+Racing Club de Avellaneda|AR
+Estudiantes de La Plata|AR
+CA Vélez Sarsfield|AR
+SV Holstein Kiel|DE
+Fédération internationale de handball|CH|f|IHF
+CA Lanús|AR
+Gençlerbirliği SK|TR
+Al-Gharafa Sports Club|QA
+CA Banfield|AR
+CA Huracán|AR
+CD Godoy Cruz|AR
+Arsenal Fútbol Club|AR
+FC Barcelone|ES
+Fédération européenne de handball|AT|f|EHF
+Fylkir Reykjavik|IS
+SC Fortuna Cologne|DE
+THW Kiel|DE
+Al-Arabi SC|QA
+GIF Sundsvall|SE
+SG Flensburg-Handewitt|DE
+Montpellier Handball|FR||MAHB MHB
+RK Zagreb|HR
+CSKA Moscou|RU||CSKA
+Al-Hazem SC|SA
+Füchse Berlin|DE
+HSV Hambourg|DE
+Ferro Carril Oeste|AR
+VfL Gummersbach|DE
+Jönköpings Södra IF|SE
+KS Kielce|PL
+RK Vardar Skopje|MK
+Veszprém KSE|HU
+Paris Saint-Germain Handball|FR
+Rhein-Neckar Löwen|DE
+Rokometni klub Celje|SI
+SV Wacker Burghausen|DE
+TBV Lemgo|DE
+Club Atlético Platense|AR
+Győri ETO KC|HU
+SC Magdebourg|DE
+Fédération asiatique de handball||f|AHF
+HK Kópavogur|IS||HK
+HSG Wetzlar|DE
+Club Atlético All Boys|AR
+Club Balonmano Ademar León|ES
+Handball Club de Nantes|FR
+Olympiacos SFP|GR
+RK Borac Banja Luka|BA
+Frisch Auf Göppingen|DE
+RK Gorenje Velenje|SI
+SC Pick Szeged|HU
+Smouha SC|EG
+BM Granollers|ES
+HC Meshkov Brest|BY
+Medvedi Tchekhov|RU
+MT Melsungen|DE
+Rokometni Klub Krim|SI
+SKA Minsk|BY
+Steaua Bucarest|RO
+TSV Hannover-Burgdorf|DE
+ŽRK Budućnost Podgorica|ME
+Aalborg Håndbold|DK
+Club Atlético Temperley|AR
+Confédération africaine de handball||f|CAHB
+IL Hødd|NO
+Larvik Turn & IF|NO
+RK Metalurg Skopje|MK
+Rostov-Don|RU
+CB Ciudad de Logroño|ES
+Club Atlético Talleres (Remedios de Escalada)|AR
+Fédération du continent océanien de handball||f
+Hypo Niederösterreich|AT
+Larvik HK|NO
+Metaloplastika Šabac|SK
+RK Bjelovar|HR
+Sporting Clube de Portugal|PT
+TV Großwallstadt|DE||TVG
+Atlético de Madrid|ES
+CD Bidasoa Irun|ES
+Club Atlético Los Andes|AR
+Djurgårdens IF|SE||DIF
+HSG Nordhorn|DE
+Metz Handball|FR
+SønderjyskE|DK
+Team Esbjerg|DK
+TUSEM Essen|DE
+Västra Frölunda IF|SE
+Viborg HK|DK
+Wisła Płock|PL
+AaB Ålborg|DK
+ÅIFK Turku|FI
+Avaldsnes IL|NO
+Club Atlético Central Córdoba|AR
+Fédération norvégienne de handball|NO|f
+HC Motor Zaporijjia|UA||ZAS
+Odense Håndbold|DK
+Slagelse FH|DK
+Spartak Kiev|UA
+Sportclub Magdebourg|DD
+SSV Ulm 1846|DE
+ŽRK Podravka Koprivnica|HR
+CB Cangas|ES
+CS Oltchim Râmnicu Vâlcea|RO
+CSM Bucarest|RO||CSM
+Dinamo Bucarest|RO
+Dukla Prague|CZ
+Dunkerque Handball Grand Littoral|FR
+FC Porto|PT
+GOG Håndbold|DK||GOG
+GWD Minden|DE
+HK Drott Halmstad|SE||HKD
+Kadetten Schaffhausen|CH
+KIF Kolding|DK
+Kometal Gjorče Petrov Skopje|MK
+Saint-Raphaël Var Handball|FR
+Skövde AIK|SE||SAIK
+Tatran Prešov|SK
+Ullensaker/Kisa IL|NO
+Zvezda Zvenigorod|RU
+AEK Athènes|GR||AEK
+AG Copenhague|DK
+Bergischer Handball-Club 06|DE
+BM Aragón|ES
+BM Ciudad Encantada|ES
+Chambéry Savoie Mont Blanc Handball|FR
+CS Dinamo București|RO
+Elverum Handball|NO
+Étoile rouge de Belgrade|RS
+Fédération allemande de handball|DE|f|DHB
+HBW Balingen-Weilstetten|DE
+HC Lada|RU
+HC Minaur Baia Mare|RO
+HCM Constanța|RO
+IF Fram Larvik|NO
+Ikast Håndbold|DK||IBEH
+KIF Helsinki|FI
+Limoges Handball|FR
+New York Athletic Club|US||NYAC
+Redbergslids IK|SE
+RK Partizan Belgrade|RS
+Sociedad Deportiva Octavio|ES
+TuS Nettelstedt-Lübbecke|DE
+Ungmennafélagið Afturelding|IS
+ŽRK Lokomotiva Zagreb|HR
+ŽRK Vardar Skopje|MK
+Académico Basket Clube Braga/UMinho|PT
+Alta IF|NO
+Bjerringbro-Silkeborg|DK
+BM Huesca|ES
+Breiðablik Kopavogur|IS
+Club Comunicaciones|AR
+Drammen HK|NO
+Fédération d'Islande de handball|IS|f|HSÍ
+Fédération royale espagnole de handball|ES|f|RFEBM
+Grótta Seltjarnarnes|IS
+Handball-Club Leipzig|DE||HCL
+HC Dinamo Volgograd|RU
+IK Sävehof|SE
+Klepp IL|NO
+Kolbotn IL|NO
+Kolstad Håndball|NO
+Randers Sportsklub Freja|DK
+Rapid Bucarest|RO
+RK Bosna Sarajevo|BA
+RK Metković|HR
+RK Nexe Našice|HR
+SC DHfK Leipzig Handball|DE
+SCDR Anaitasuna|ES
+Skjern Håndbold|DK
+SV Arminia Hanovre|DE
+TuRU Düsseldorf|DE
+Union sportive d'Ivry Handball|FR
+ZTR Zaporijia|SU
+AD Ciudad de Guadalajara|ES
+Alvarado de Mar del Plata|AR
+Balonmano Alcobendas|ES
+Beşiktaş Jimnastik Kulübü|TR
+BK Derby|SE
+Borussia Dortmund|DE
+Brabrand IF|DK
+Brest Bretagne Handball|FR
+BSV 92 Berlin|DE
+CB Puerto Sagunto|ES
+CB Torrevieja|ES
+Club Balonmano Femenino Elda|ES
+Confédération d'Amérique du Sud et centrale de handball|CL|f|SCAHC
+Edsbyns IF|SE
+Egersunds IK|NO||EIK
+Fédération croate de handball|HR|f|HRS
+Fédération danoise de handball|DK|f
+Fédération française de handball|FR|f|FFH FFHB
+Fédération roumaine de handball|RO|f
+Fédération suédoise de handball|SE|f|SHF
+Fredericia HK|DK
+Handball Club Astrakhanochka|RU
+Haslum HK|NO
+Paris 92|FR
+RK Izviđač Ljubuški|BA
+RK Lovćen Cetinje|SK
+RK Vojvodina|RS
+SD Teucro|ES
+SK Freidig|NO
+Sociedad Deportiva Itxako|ES
+Stade français|FR
+Thüringer HC|DE||THC
+TTH Holstebro|DK
+Ungmennafélagið Stjarnan|IS
+VSG Altglienicke|DD
+Ajax Heroes|DK
+AS Otohô|CG
+Balonmano Remudas|ES
+Benfica Lisbonne|PT
+BM Bera Bera|ES
+Bregenz Handball|AT
+CJF Fleury Loiret Handball|FR
+Eintracht Duisburg 1848|DE
+Entente sportive bisontine féminin|FR
+Esporte Clube Pinheiros|BR
+FC Racing Club Luxembourg|LU
+Fédération autrichienne de handball|AT|f|ÖHB
+Fédération portugaise de handball|PT|f
+Fenix Toulouse Handball|FR||ASEAT
+Ferencvárosi TC|HU
+Granitas Kaunas|LT
+HIFK|FI||HIFK
+IFK Kristianstad|SE
+København Håndbold|DK
+MKS Lublin|PL
+Nykøbing Falster Håndboldklub|DK
+Pfadi Winterthur|CH
+Randers HK|DK||RHK
+Riihimäen Cocks|FI
+RK Medveščak Zagreb|HR
+RK Pelister Bitola|MK
+SG Wallau-Massenheim|DE
+Stabæk IF|NO
+ThSV Eisenach|DE
+TSV Unterhaching|DE
+TVB Stuttgart|DE
+USAM Nîmes Gard|FR
+Valur Reykjavik|IS
+Wacker Thun|CH
+Ystads IF|SE
+Zénith Saint-Pétersbourg|RU
+Alingsås HK|SE
+AZS Wrocław|PL
+CB Villa de Aranda|ES
+CD Zarautz|ES
+Club Balonmano Elche|ES
+Confédération d'Amérique du Nord et des Caraïbes de handball||f|NACHC
+CS Minaur Baia Mare|RO
+Csurgo KK|HU
+DHK Baník Most|CZ
+Drøbak-Frogn IL|NO
+Fédération de Slovénie de handball|SI|f
+Frederiksberg IF|DK
+Hammarby IF Handboll|SE
+Hapoël Rishon LeZion|IL
+HC Erlangen|DE
+IF Saab|SE
+IFK Skövde HK|SE
+IL Stjørdals-Blink|NO
+IUVENTA Michalovce|SK
+KIF Copenhague|DK
+Madeira Andebol SAD|PT
+Nantes Loire Féminin Handball|FR
+Nordstrand IF|NO
+Oppsal IF|NO
+Os TF|NO
+Pays d'Aix Université Club handball|FR||AIX PAUC
+Runar AIL|NO
+Salzburger AK 1914|AT
+Shakhtar Akademiya Donetsk|UA
+Siófok KC|HU
+SKIF Krasnodar|RU
+SoIK Hellas|SE
+Storhamar Håndball|NO
+Tatabánya Carbonex KC|HU
+Tertnes IL|NO
+Toulon Métropole Var Handball|FR
+TSV Bayer 04 Leverkusen|DE
+TSV St. Otmar Saint-Gall|CH
+AHC Potaissa Turda|RO
+Al Ahly Handball|EG
+Al Sadd Handball Team|QA
+Bækkelagets SK|NO
+Balonmano Sinfín|ES
+BM Antequera|ES
+Buxtehuder SV|DE
+Byåsen Håndball Elite|NO
+Cesson Rennes Métropole Handball|FR
+Club Al Shams|EG
+Club Balomano Atlético Guardés|ES
+Club Balonmano Puente Genil|ES
+Club sportif de l'Institut d'aviation de Moscou|RU
+CS Gloria 2018 Bistrița-Năsăud|RO
+CSM Corona Brașov|RO
+Debreceni VSC|HU
+Dunaferr SE|HU
+Ekenäs IF|FI
+Fédération polonaise de handball|PL|f
+Fédération russe de handball|RU|f
+Fédération Suisse de Handball|CH|f
+Florø SK|NO
+GC Amicitia Zurich|CH
+General Paz Juniors|AR
+Grankulla IFK|FI
+GS Iraklis Thessalonique|GR
+Handballclub Empor Rostock|DD
+Handballclub Fivers Margareten|AT
+HB Dudelange|LU
+HB Esch
+HC Baník Karviná|CZ
+HC Dunărea Brăila|RO
+HC Kehra Tallinn|EE
+HC Odorhei|RO
+HC Zalău|RO
+Helsingør HF|DK
+HSG Düsseldorf|DE
+Hungarian Handball Federation|HU|f
+IK Skovbakken|DK
+IL Sandviken|NO
+Klaipeda Dragunas|LT
+Kuban Krasnodar|RU
+Lemvig-Thyborøn Håndbold|DK
+Nordsjælland Håndbold|DK
+OGC Nice Côte d'Azur Handball|FR
+OSC Bremerhaven|DE
+Reinickendorfer Füchse|DE
+RK Poreč|HR
+Sandefjord TIF|NO
+Sélestat Alsace Handball|FR
+Sola HK|NO
+Solberg SK|NO
+Tremblay Handball|FR
+TuS Metzingen|DE
+Union sportive de Créteil handball|FR
+VfB Leipzig|DE
+Wilhelmshavener HV|DE
+Zagłębie Lubin|PL
+ŽRK Radnički Belgrade|RS
+1. FC Nürnberg Handball 2009|DE
+1. MHK Košice|SK
+AC Diomidis Argous|GR
+Al Rayyan Handball Team|QA
+ASKV Francfort/Oder|DD
+Balatonfüredi KC|HU
+BM Barakaldo|ES
+Bourg-de-Péage Drôme Handball|FR
+Byåsen IL|NO
+C' Chartres Métropole handball|FR
+Chambray Touraine Handball|FR
+Chinese Handball Association|CN|f
+Confédération brésilienne de handball|BR|f
+CSKA Moscou|SU
+CSU Cluj-Napoca|RO
+Dunaújvárosi Kohász KA|HU
+Eimsbütteler TV|DE
+Érd NK|HU
+Espérance sportive de Tunis|TN
+Fana IL|NO
+Fédération algérienne de handball|DZ|f
+Fédération biélorusse de handball|BY|f
+Fédération de Bosnie-Herzégovine de handball|BA|f
+Fédération égyptienne de handball|EG|f
+Fédération tunisienne de handball|TN|f
+Federazione Italiana Giuoco Handball|IT|f
+Fehérvár KC|HU
+Ferencváros TC|HU
+Finnish Handball Association|FI|f
+Glassverket IF|NO
+Gwardia Koszalin|PL
+H 43 Lund|SE
+Halkbank Spor Kulübü|TR
+Handball Federation of Ukraine|UA|f
+Handball Käerjeng|LU
+Hasle-Løren IL|NO
+HC Kriens-Lucerne|CH
+HC Linz AG|AT
+HC Midtjylland|DK
+HC Naisa Niš|RS
+HC Zubří|CZ
+Helsinki IFK|FI
+HH Elite|DK
+HK Malmö|SE
+HSC 2000 Coburg|DE
+IK Heim|SE
+Initia Hasselt|BE
+IS Gota|SE
+Japan Handball Association|JP|f
+Jeanne d'Arc Dijon Handball|FR
+Kastamonu Belediyesi GSK|TR
+Kirkenes IF|NO
+Kongsvinger IL|NO
+KS Azoty-Puławy|PL
+KS Warszawianka|PL
+Kyndil Tórshavn|DK
+London GD Handball Club|GB
+Lugi HB|SE
+Maccabi Rishon LeZion|IL
+Macedonian Handball Federation|MK|f
+Mors-Thy Håndbold|DK
+MTV Ingolstadt|DE
+NTNUI|NO
+OV Helsingborg|SE
+RD Slovan Ljubljana|SI
+Real Madrid Handball|ES
+RK Alkaloid|MK
+RK Crvenka|RS
+RK Maribor Branik|SI
+RK Olimpija Ljubljana|SI
+RK Sloga Doboj|BA
+RK Split|HR
+RK Trimo Trebnje|SI
+SCM Craiova|RO
+SG BBM Bietigheim|DE
+SK Tirfing|SE
+Skanderborg AGF Håndbold|DK
+Skånela IF|SE
+Skive fH|DK
+Skuru IK|SE
+Śląsk Wrocław|PL
+Storhamar IL|NO
+TSG Ludwigshafen Friesenheim|DE
+TSV Altenholz|DE
+TSV Bayer Dormagen|DE
+Turkey Handball Federation|TR|f
+TV 1893 Neuhausen|DE
+TV Emsdetten|DE
+TV Hüttenberg|DE
+UAI Urquiza|AR
+Üsküdar BSK|TR
+Váci NKSE|HU
+VfB Friedrichshafen|DE
+Viking HK Stavanger|NO
+WAT Atzgersdorf|AT
+Wybrzeże Gdańsk|PL
+ŽRK Zaječar|RS
+AB Gijón Jovellanos|ES
+Al Zamalek|EG
+Algeciras BM|ES
+Alpla HC Hard|AT
+Arka Gdynia|PL
+Aruküla SK|EE
+ASA Tel-Aviv|IL
+ASC Göttingen von 1846|DE
+Asker SK|NO
+Association qatarienne de handball|QA|f
+BK-46 Karis
+BM Servigroup Benidorm|ES
+BNTU Minsk|BY
+Borgå Akilles|FI
+CB Porriño|ES
+CBF Málaga Costa del Sol|ES
+Charlottenlund SK|NO
+Club africain|TN
+Club Central Entrerriano|AR
+Confédération argentine de handball|AR|f
+CSKA Kyiv|UA
+Dijon Métropole Handball|FR
+Eskilstuna Guif|SE
+ESN Vrilision
+Estonian Handball Association|EE|f
+Faroe Islands national handball federation|FO|f
+Federata e Hendbollit e Kosovës|XK|f
+Fédération de Corée du Sud de handball|KR|f
+Fédération du Groenland de handball|GL|f
+Flekkerøy IL|NO
+Frankfurter HC|DE
+Futbol Club Barcelona|ES
+GRK Varaždin|HR
+Grüner Ishockey|NO
+H 65 Höör|SE
+Handebol Clube Taubaté|BR
+Haukar Hafnarfjörður|IS
+HC Karpaty Oujhorod|UA
+HC Neistin
+HK Topoľčany|SK
+HSC Plzeň|CZ
+HSG Blomberg-Lippe|DE
+I-69|GL
+IF Ready|NO
+IK Göta|SE
+IK Junkeren|NO
+IL Vestar|NO
+Istres Provence Handball|FR
+Kolstad IL|NO
+Kristiansands IF|NO
+Kvinnliga IK Sport|SE
+LC Brühl Handball|CH
+Le Havre AC Handball|FR
+Levanger HK|NO
+Ligue nationale de handball|FR|f
+MMTS Kwidzyn|PL
+Molde HK|NO
+Nærbø IL|NO
+Pallamano Trieste|IT
+Pargas Idrottsförening|FI
+PLER KC Budapest|HU
+Pogoń Szczecin|PL
+Põlva Serviti|EE
+Racing de Olavarría|AR
+Rapid București|RO
+Ribe-Esbjerg HH|DK
+RK Eurofarm Pelister|MK
+RK Gračanica|BA
+RK Zamet Rijeka|HR
+RK Železničar Niš|RS
+RK Željezničar Sarajevo|BA
+RK Zomimak-M Strumica|MK
+RTV 1879 Basel|CH
+Sandefjord Håndball|NO
+Sävsjö HK|SE
+SC Galytchanka Lviv|UA
+SCM Politehnica Timisoara|RO
+SG Leutershausen|DE
+SK Nessegutten|NO
+Skanderborg Håndbold|DK
+Skara HF|SE
+Skövde HF|SE
+Slovak Handball Federation|SK|f
+SønderjyskE Håndbold|DK
+SønderjyskE Herrehåndbold|DK
+Spono Nottwil Lucerne|CH
+Stal Mielec|PL
+SV Henstedt-Ulzburg|DE
+SV Todesfelde|DE
+Sverresborg IF|NO
+TMS Ringsted|DK
+Toledo BM|ES
+TSC Berlin|DE
+Tyresö Handboll|SE
+Vasas SC Handball|HU
+VfR Garching|DE
+Virum-Sorgenfri HK|DK
+Zarja Kaspija Astrakhan|RU
+ŽRK Metalurg Skopje|MK
+Aarhus United|DK
+AC Doukas|GR
+Afghanistan Handball Federation|AF|f
+Aker Topphåndball|NO
+APOEL Nicosia|CY
+Armenian Handball Federation|AM|f
+AS Fílippos Véria|GR
+Associação Atlética de Águas Santas|PT
+Association sportive d'Hammamet|TN
+Athinaïkós|GR
+Avanti Lebbeke|BE
+Belgrano San Nicolás|AR
+Bergen Håndball|NO
+Bergen Studentidrettslag|NO
+Bjørnevatn IL|NO
+BM Aula|ES
+BM La Calzada|ES
+BM Zuazo|ES
+Borlänge HK|SE
+Bremnes IL|NO
+BSV Berne|CH
+CB Mar Alicante|ES
+CC Ortigia Siracusa|IT
+Český svaz házené|CZ|f
+Chrobry Głogów|PL
+Club Cisne|ES
+Club Deportivo Balonmano Atlético Valladolid|ES
+Club Deportivo Beti Onak|ES
+Club León Balonmano|ES
+Club Sol de Mayo|AR
+Clube de Futebol Os Belenenses|PT
+CS UCM Reșița|RO
+CSM Bacău|RO
+CSM Roman|RO
+CSU Neptun Constanţa|RO
+CSU Suceava|RO
+Deutsche Turnerschaft|DE|f
+DHC Slavia Prague|CZ
+DHK Zora Olomouc|CZ
+Dinamo Viktor Stavropol|RU
+East Kilbride 82 Handball Club|GB
+Eiðis Bóltfelag|FO
+Eidsvold TF|NO
+Eintracht Hildesheim|DE
+El Jaish SC|QA
+Eslövs IK|SE
+FC Bayern Munich handball team|DE
+Fédération américaine de handball|US|f
+Fédération angolaise de handball|AO|f
+Fédération congolaise de handball|CG|f
+Fédération Guinéenne de Handball|GN|f
+Fédération Luxembourgeoise de Handball|LU|f
+Fédération monténégrine de handball|ME|f
+Fédération royale marocaine de handball|MA|f
+Fédération serbe de handball|RS|f
+Fédération sud africaine de handball|ZA|f
+Fémina Visé Handball|BE
+Filippos Veria H.C.
+Fjellhammer IL|NO
+Fram Reykjavik|IS
+Freiburger Turnerschaft von 1844|DE
+Fyllingen Håndball|NO
+Gjerpen IF|NO
+Gladsaxe HG Copenhague|DK
+Górnik Zabrze|PL
+Grup Excursionista i Esportiu Gironí|ES
+Handball Club Conversano|IT
+Hapoël Petah Tikva|IL
+Hapoël Ramat Gan|IL
+Hapoël Rehovot|IL
+HC Bosna Visoko|BA
+HC Dinamo Poltava|UA
+HC Eynatten-Raeren|BE
+HC Homiel|BY
+HC MŠK Považská Bystrica|SK
+HC Portovik|UA
+Hellerup IK|DK
+HRK Karlovac|HR
+HSG Raiffeisen Bärnbach/Köflach|AT
+IF Birkebeineren|NO
+IFK Ystad HK|SE
+IK Grane|NO
+IK Huge|SE
+IK Våg|NO
+IL Bjarg|NO
+IL Brodd|NO
+Islamic Republic of Iran Handball Federation|IR|f
+Israel Handball Association|IL|f
+Jevnaker IF|NO
+Kaustik Volgograd|RU
+Kautokeino IL|NO
+Kazakhstan Handball Federation|KZ|f
+Kisvárdai KC|HU
+Koovee|FI
+Korsvoll IL|NO
+Kragerø IF|NO
+KV Sasja|BE
+Lidingö SK|SE
+Lyngbø SK|NO
+Maccabi Avishai Motzkin|IL
+Maccabi Tel-Aviv|IL
+Medvedi Perm|RU
+Mérignac Handball|FR
+Moelven IL|NO
+Montevideo Rowing Club|UY
+Nidelv IL|NO
+Nilüfer Belediyespor|TR
+Nynäshamns IF|SE
+ØIF Arendal|NO
+Olympiacos Handball Club|GR
+Oppsal Håndball|NO
+Orkdal Idrettslag|NO
+Ormi Patras|GR
+Orosházi FKSE|HU
+Pallamano Junior Fasano|IT
+Paris Saint-Germain|FR
+Rabita de Casablanca|MA
+Red Boys Differdange
+Ringkøbing Håndbold|DK
+RK Dakovo|HR
+RK Derventa|BA
+RK Hrpelje-Kozina|SI
+RK Jugović|RS
+RK Ovce Pole Sveti Nikole|MK
+RK Proleter Zrenjanin|RS
+RK Radnički Kragujevac|RS
+RK Sutjeska Nikšić|ME
+ROC Flémalle|BE
+Roter Stern Leipzig|DE
+RSV Mülheim|DE
+Rukometni klub Sloboda Tuzla|BA
+S-68
+S.A.R. Balonmán|ES
+Saint-Amand Handball|FR
+Saran Loiret Handball|FR
+Saudi Arabian Handball Federation|SA|f
+SF Grei|NO
+SG Handball Vienne-Ouest|AT
+Silkeborg-Voel KFUM|DK
+SK Århus Handbold|DK
+SK Falk|NO
+SK Nationalkameratene|NO
+SK Rollon|NO
+SK Træff|NO
+Slemmestad IF|NO
+SønderjyskE Damehåndbold
+SSV Bozen Loacker|IT
+Staal Jørpeland IL|NO
+Stade Marseillais Université Club|FR
+Stella Saint-Maur Handball|FR
+Stockholmspolisens IF|SE
+Stord Idrettslag|NO
+Stralsunder HV|DE
+Strømsgodset IF|NO
+SV Polizei Hambourg|DE
+SV Union Halle-Neustadt|DE
+Sydney University HC|AU
+Székesfehérvári MÁV Előre SC|HU
+TSF Ditzingen|DE
+TSG Weinheim|DE
+TuS Schutterwald|DE
+TV Niederwürzbach|DE
+UHK Krems|AT
+Ullern IF|NO
+Union royale belge de handball|BE|f
+Union sportive municipale de Gagny|FR
+United HC Tongeren|BE
+Växjö HF|SE
+Vendsyssel Håndbold|DK
+Verdal IL|NO
+Victoria-Berestie|BY
+Vikersund IF|NO
+Yenimahalle Belediyesi SK|TR
+ŽRK Osijek|HR
+Ομοσπονδία Χειροσφαιρίσεως Ελλάδος|GR|f
+Българска федерация по хандбал|BG|f
+1. VfL Potsdam|DE
+Achilles Bocholt|BE
+ADC Metodista|BR
+AIK Handboll|SE
+Alvdal IL|NO
+Anagennisi Arta|GR
+Åndalsnes IF|NO
+Apollon Kalamarias|GR
+ARS Palma del Río|ES
+Årstad IL|NO
+Årvoll IL|NO
+Åssiden IF|NO
+Association Flamande de Handball|BE|f
+ASV Hamm 04/69 Handball|DE
+Atlético Novás|ES
+ATSE Waagner Biro Graz|AT
+ATV Bâle|CH
+Aurskog-Finstadbru SK|NO
+Australian Handball Federation|AU|f
+Azerbaijan Handball Federation|AZ|f
+AZS AWF Katowice|PL
+AZS UMK Toruń|PL
+AZS UWM Olsztyn|PL
+Bahrain Handball Federation|BH|f
+Balmazújváros KK|HU
+Bangladesh Handball Federation|BD|f
+Bergsøy IL|NO
+Bjerringbro FH|DK
+BK Heid|SE
+BM La Roca|ES
+Borre IF|NO
+Bossekop UL|NO
+Brandval IL|NO
+Brønnøysund IL|NO
+BSV Borba Lucerne|CH
+BSV Sachsen Zwickau|DE
+Budapest Spartacus SC|HU
+Budapesti Honvéd SE|HU
+Buscaglione Rome|IT
+CA Dudelange
+Calisia Kalisz|PL
+CD de São Bernardo-Aveiro|PT
+Ceglédi KKSE|HU
+Changwon Doosan HC|KR
+Círculo Deportivo y Cultural 3 de Mayo|ES
+Club athlétique bizertin|TN
+Club Balonmano Caserío Ciudad Real|ES
+Club Deportivo Torrebalonmano|ES
+Club Esportiu Handbol Castelldefels|ES
+Club Ferrocarril Mitre|AR
+Club sportif de Sakiet Ezzit|TN
+Club Sportivo General San Martín|AR
+Clube Desportivo Primeiro de Agosto|AO
+Colégio de Gaia|PT
+Concórdia/UNC|BR
+CS Măgura Cisnădie|RO
+CS Ştiinţa Bacău|RO
+CS Universitatea Cluj-Napoca|RO
+CSKA Kiev|UA
+CSM Cetate Devatrans Deva|RO
+CSM Ploiești|RO
+CSU UV Timișoara|RO
+CUS Pallamano L'Aquila|IT
+DHC Sokol Poruba|CZ
+Dinamo București|RO
+Dundee Handball Club|GB
+Eger-Eszterházy SzSE|HU
+El Makarem de Mahdia|TN
+Elverum IL|NO
+ESCA Arnhem
+Étoile sportive du Sahel|TN
+Farsund IL|NO
+Federación de Balonmano de la República de Srpska
+Fédération Canadienne de handball par équipe|CA|f
+Fédération de handball de la République démocratique du Congo|CD|f
+Fédération gambienne de handball|GM|f
+Fédération ivoirienne de handball|CI|f
+Fédération nigériane de handball|NG|f
+FH|IS
+FH Hafnarfjörður
+Figgjo IL|NO
+Fjøra FK|NO
+Flå IL|NO
+Flint Tønsberg|NO
+Flisa AIL|NO
+Førde IL|NO
+Forsbacka IK|SE
+Fredensborg Ski- og Ballklubb|NO
+Frederikshavn FOX Team Nord|DK
+Fredrikstad BK|NO
+Frøyland IL|NO
+GAS Archelaos Katerinis|GR
+Gjerpen Håndball|NO
+GoIF Fram|SE
+Gossen IL|NO
+Grue IL|NO
+Gwardia Opole|PL
+Gymnastiki Enosi Véria|GR
+Habo IF|SE
+Halden Topphåndball|NO
+Halsen IF|NO
+Hana IL|NO
+Handball Casarano|IT
+Handball Club Taganrog|RU
+Handball Federation of Uzbekistan|UZ|f
+Handball Grauholz
+Hareid Idrettslag|NO
+HC Berchem
+HC Macheka Moguilev|BY
+HC Sassari|IT
+HC Sporta Hlohovec|SK
+HC Vaslui|RO
+HC Veselí nad Moravou|CZ
+HC Visé BM|BE
+HCD Gröbenzell|DE
+Heimdal IF|NO
+HF ÅIFK|FI
+HK 47 Trnava|SK
+HK Aranäs|SE
+HK Lokomotiv Varna
+HMRK Zrinjski Mostar|BA
+HØJ Håndbold|DK
+Hokkoku Bank Honey Bee|JP
+Hols IF|SE
+HSC Suhr Aarau|CH
+HSG Ahlen-Hamm|DE
+HSG Bensheim/Auerbach|DE
+HSG Graz|AT
+Huddinge HK|SE
+HŽRK Grude|BA
+HŽRK Zrinjski Mostar|BA
+Idrettsforeningen Herkules|NO
+IF Borg|NO
+IF Linnéa|SE
+IF Urædd AIL|NO
+IFK Karlskrona|SE
+IFK Strängnäs|SE
+IK Tord|SE
+IL Fram|NO
+IL Gneist|NO
+IL Jardar|NO
+IL Skarphedin|NO
+IL Solid|NO
+IL Sørfjell|NO
+IL Valder|NO
+Indeco Conversano|IT
+Iraqi Handball Federation|IQ|f
+Irsta HF|SE
+İstanbul Bankası Yenişehir|TR
+Izmir BSB SK|TR
+Izumi Maple Reds|JP
+Jags Vöslau|AT
+Jar Hockey|NO
+Jockey Club Córdoba|AR
+Jordan Handball Federation|JO|f
+Karlskrona Handboll|SE
+KFUM Jönköping|SE
+KFUMs Boldklub|DK
+Kjelsås Idrettslag|NO
+Komlói BSK|HU
+Konyaaltı BSK|TR
+Kopervik IL|NO
+Köpings IS|SE
+KPR Legionowo|PL
+Kronon Hrodna|BY
+KS Anilana Łódź|PL
+KS Polonia Środa Wielkopolska|PL
+Kumamoto Beaust Pindys|JP
+Kuwait Handball Association|KW|f
+Langevåg IL|NO
+Lekhwiya Handball Team|QA
+Lietuvos rankinio federacija|LT|f
+LIF Lindesberg|SE
+Ljusdals IF|SE
+LK Zug Handball|CH
+Lyngdal IL|NO
+Malta Handball Association|MT|f
+Malvik IL|NO
+Melhus IL|NO
+Mezőkövesdi KC|HU
+MKS Kalisz|PL
+Mosonmagyaróvári KC SE|HU
+Mouloudia Club d'Alger|DZ
+Mouloudia Club d'Oran|DZ
+MRK Krka|SI
+MTV Braunschweig|DE
+MTV Stuttgart|DE
+Nata AZS-AWFiS Gdansk|PL
+Nordnes IL|NO
+Nordre Land IL|NO
+Nordreisa IL|NO
+Odder Håndbold|DK
+Olse Merksem Handbal Club|BE
+Önnereds HK|SE
+Örebro SK|SE
+Orkanger IF|NO
+Ørsta IL|NO
+Oslo-Studentenes IL|NO
+Ottestad IL|NO
+Øvrevoll Hosle IL|NO
+Oxford University Handball Club|GB
+Øyestad IF|NO
+Pakistan Handball Federation|PK|f
+PAOK Salonique|GR
+PDO Handball Salerno 1985|IT
+PF Cassano Magnago|IT
+Piotrkowianin Piotrków Trybunalski|PL
+Polizei SV Berlin|DE
+Pontault-Combault Handball|FR
+Progrès HC Seraing|BE
+Randers HH|DK
+Ranheim Idrettslag|NO
+RD Ribnica RH|SI
+Rissa IL|NO
+RK Berane|ME
+RK Boka|ME
+RK Borec Vélès|MK
+RK Budućnost Podgorica|ME
+RK Čelik Zenica|BA
+RK Dubrava Zagreb|HR
+RK GEN-I Zagorje|SI
+RK Jeruzalem Ormož|SI
+RK Kolubara|RS
+RK Kumanovo|MK
+RK Kvarner|HR
+RK Leotar|BA
+RK Moslavina Kutina|HR
+RK Ohrid 2011|MK
+RK Prespa Resen|MK
+RK Prolet|MK
+RK Siscia|HR
+RK Slovenj Gradec|SI
+RK Spacva Vinkovci|HR
+RK Tekstilec Stip|MK
+RK Umag|HR
+Sandar IL|NO
+Sandnessjøen IL|NO
+SC Union 03 Altona|DE
+SCM Gloria Buzău|RO
+SCM Râmnicu Vâlcea|RO
+Seljord IL|NO
+Selsbakk IF|NO
+Shevardeni STU Tbilissi
+Sjetne IL|NO
+Sjundeå IF|FI
+SK Forward|NO
+SK Kountsevo|SU
+SK Njård|NO
+SK Nord|NO
+SK Stag|NO
+Skiens BK|NO
+Skjervøy IK|NO
+Skjetten Sportsklubb|NO
+Skogens IF|SE
+Skogn IL|NO
+Sogndal IL|NO
+Sørskogbygda IL|NO
+Sparta Helsinki|FI
+Sparta Katowice|PL
+Spjelkavik IL|NO
+Spor Toto SK|TR
+Sport Club Cañadense|AR
+Sport Club Merano Handball|IT
+Sportfreunde Eintracht Freiburg|DE
+Sporting La Rioja|ES
+Sporting Pelt|BE
+Sportist Kremikovtzi
+SSV Brixen Handball|IT
+Stabæk Håndball|NO
+Stange SK|NO
+Start Elbląg|PL
+Stokke IL|NO
+Stranda IL|NO
+Strindheim IL|NO
+Stryn TIL|NO
+Sungul Snejinsk|RU
+Surnadal IL|NO
+SV Arild|NO
+SV BVB 49|DE
+Svalbard Turn IL|NO
+Team Sydhavsoerne|DK
+TIF Viking|NO
+Tiller IL|NO
+TJ Štart Nové Zámky|SK
+TM Tønder Håndbold|DK
+Tønsbergs TF|NO
+Trud Moscou|RU
+TSG Haßloch|DE
+TSV 1865 Dachau|DE
+TSV Herrsching|DE
+TSV Landsberg|DE
+TSV Milbertshofen|DE
+TV Zofingen|CH
+Tynset IF|NO
+UHC Salzbourg|AT
+UHC Stockerau|AT
+UK-51 Helsinki
+Union Beynoise|BE
+Union Mios-Biganos-Bègles Handball|FR
+UoIF Matteuspojkarna|SE
+Váci KSE|HU
+Vadmyra IL|NO
+Varhaug IL|NO
+Vénissieux handball|FR
+Vestfossen IF|NO
+VfL Eintracht Hagen|DE
+VfL Engelskirchen|DE
+VfL Lübeck-Schwartau|DE
+VfL Oldenburg|DE
+VfL Pfullingen|DE
+VfL Wolfsburg|DE
+Viby IF|DK
+Viciaź-RDVAR|BY
+VIF Dimitrov Sofia
+WKS Grunwald Poznań|PL
+X.A.N. Thessaloniki|GR
+Žalgiris Kaunas|LT
+ŽORK Jagodina|RS
+ŽRK Koumanovo|MK
+ŽRK Zrinski Čakovec|HR
+A.S. Ionikos Lamias|GR
+AaB Håndbold|DK
+Aarhus Håndbold|DK
+ABU SC Baku|AZ
+AC Alavarium|PT
+AD Sagardía|ES
+Adana Şakirpaşa HEM|TR
+AEL Limassol|CY
+Åfjord IL|NO
+AG Håndbold|DK
+AGF Håndbold|DK
+Ahlener SG|DE
+Åkra IL|NO
+Aksla IL|NO
+Akureyri Handboltafélag|IS
+Al Jazeera SC|EG
+Al-Ahli SC Handball|JO
+Al-Arabi|SA
+Alstermo IF Handboll|SE
+American Samoa Handball Association|AS|f
+Åmot IF|NO
+Andenes IL|NO
+Angers SCO Handball|FR
+Antalya Anadolu SK|TR
+Antalyaspor|TR
+Apolloon Kortrijk|BE
+Ardeşen GSK|TR
+Ariosto Pallamano Ferrara|IT
+ASC Bouaké|CI
+ASKİ SK|TR
+Askvoll og Holmedal IL|NO
+ASPOM Bègles handball|FR
+Association sportive de la police de Paris|FR
+Association sportive féminine de Kasserine|TN
+Astana|KZ
+Atlético Petróleos de Luanda|AO
+Atlético Sport Aviação|AO
+ATSV Linz|AT
+Austrått IL|NO
+Avesta Brovallen HF|SE
+AZS Katowice|PL
+AZS Koszalin|PL
+AZS UKW Bydgoszcz|PL
+Balonmano Base Oviedo|ES
+Balonmano Burgos|ES
+Balonmano Morvedre|ES
+Bangsund IL|NO
+Bardufoss og Omegn IF|NO
+Bataillon de Joinville handball|FR
+Beach Bazis Schleissheim|DE
+Békéscsabai Előre NKSE|HU
+Belfort Aire Urbaine Handball|FR
+Biri IL|NO
+Birkenes IL|NO
+Bjerkreim IL|NO
+BKS Bydgoszcz|PL
+Blindheim IL|NO
+BM Castellón|ES
+BM Gijón|ES
+BM Granollers Femení|ES
+BM Pedro Alonso Niño Moguer|ES
+Boden Handboll IF|SE
+Bodø HK|NO
+Bologna United|IT
+Borhave Bornse HV
+Bossmo & Ytteren IL|NO
+Bramfelder SV|DE
+Bravo HK|NO
+Brekken IL|NO
+BSV Stans|CH
+BT Füchse|AT
+Budaörs Handball|HU
+Budapest Honvéd
+Budapest SE
+Budapesti Építők SC
+Budapesti Spartacus SC
+Burevestnik Tbilissi|SU
+Buvik IL|NO
+Cambridge HC|GB
+Campana Boat Club|AR
+Çankaya Belediyesi|TR
+CD Aiete|ES
+CD Beti Onak|ES
+CE Vilanova i la Geltrú|ES
+Celtnieks/LSPA|LV
+CH Sant Quirze|ES
+CH Schaerbeek Brussels|BE
+Cheongju SK Hawks HC|KR
+CHEV Handball Diekirch
+Círculo de Comunidad (CI.DE.CO.)|AR
+Club Balonmano Los Dólmenes Antequera|ES
+Club Balonmano Nava|ES
+Club Balonmano Pizarro|ES
+Club Balonmano San José Obrero|ES
+Club Balonmano Sporting Alicante|ES
+Club Balonmano Zonzamas|ES
+Club Deportivo Amaikak Bat|ES
+Club Esportiu Hispano Francès|ES
+Club Handbol Bordils|ES
+Club Handbol Garbí|ES
+Club Handbol Gavà|ES
+Club sportif d'El Ouardia|TN
+Club sportif de Hammam Lif|TN
+Club sportif féminin de Bizerte|TN
+Club sportif sfaxien|TN
+Club Tiro Federal|AR
+Club Universitario de Córdoba|AR
+Clube Balonmán Lalín|ES
+Confédération méditerranéenne de handball||f
+Cook Islands Handball Association|CK|f
+CP Goya Almería|ES
+CS Politehnica Iași|RO
+CS Universitatea Știința București|RO
+CS Universitatea Transilvania Cluj-Napoca|RO
+CSKA Sofia
+CSM Slatina|RO
+CSM Târgu Jiu|RO
+CSU Reșița|RO
+Dale IL|NO
+Dames Hoboken Wilrijk Antwerpen|BE
+Deportivo Balonmano Zamora|ES
+Dessau-Roßlauer HV|DE
+DHC Meeuwen|BE
+DHC Overpelt|BE
+DHC Waasmunster|BE
+DHK Flensborg|DE
+Dicken|FI
+DIKE.AS. Nea Ionia
+Dinamo Tcheliabinsk|RU
+DJK Rimpar|DE
+DJK/MJC Trier|DE
+Djurgårdens IF Handboll|SE
+Dominican Republic Handball Federation|DO|f
+Dublin International Handball Club|IE
+Düsseldorfer SV|DE
+Egle Vilnius|LT
+EHV Aue|DE
+Eid IL|NO
+Eidsvåg IL|NO
+Eintracht Baunatal|DE
+Eintracht Lüneburg|DE
+Elbehexen|DE
+Ellingsøy IL|NO
+Elnesvågen og Omegn IL|NO
+England Handball Association|GB|f
+Esbjerg IF 92|DK
+Espoir sportif de Rejiche|TN
+Estudiantes Handball Club Tournai|BE
+ESV Lokomotive Pirna|DE
+ESV Lokomotive Zwickau|DE
+Esztergomi KC|HU
+Faaborg HK|DK
+Färöische Frauen-Handballnationalmannschaft|FO
+Fårösunds GOIK|SE
+FC Schüttorf 09|DE
+Federación Ecuatoriana de Balonmano|EC|f
+Federata Shqiptare e Hendbollit|AL|f
+Fédération burkinabè de handball|BF|f
+Fédération camerounaise de handball|CM|f
+Fédération chilienne de handball|CL|f
+Fédération malienne de handball|ML|f
+Fitjar IL|NO
+Flaktveit IK|NO
+Folldal IF|NO
+Follo Håndballklubb|NO
+Fremad Valby|DK
+Frol Idrettslag|NO
+Fútbol Club Barcelona "B"|ES
+G.N.O. Aris Nikaias|GR
+GAS Kilkis|GR
+Georgian National Handball Federation|GE|f
+GF Kroppskultur|SE
+Gorodnichanka|BY
+Göztepe S.K.|TR
+Göztepe S.K. Handball Team|TR
+Gracemount Edinburgh Handball Club|GB
+Grasshopper Club Zurich|CH
+Grenaa IF|DK
+GrIFK- Handboll|FI
+Grindsted GIF Håndbold|DK
+GRK Tikveš|MK
+Gulset IF|NO
+Gyöngyösi FKK|HU
+Győri ETO FKC|HU
+Hadsten Sports Klub Håndbold|DK
+Hafslund Idrettsforening|NO
+Halden HK|NO
+Hanam City Government HC|KR
+Handbal Club Aalst|BE
+Handball Association of Ghana|GH|f
+Handball Association of Thailand|TH|f
+Handball Association of the DPR Korea|KP|f
+Handball Carpi|IT
+Handball Club Celles-sur-Belle|FR
+Handball Club des Volcans|FR
+Handball Club Holon
+Handball Club Toronto|CA
+Handball Erice|IT
+Handball Federation of India|IN|f
+Handball Federation of Yugoslavia|YU
+Handball Federation Singapore|SG|f
+Handball Sassari|IT
+Handball Scafati|IT
+Handball Tirol|AT
+Håndbold Spiller Foreningen|DK
+Handebol UNOPAR/FEL Londrina|BR
+HáO TJ Slovan Modra|SK
+Hapoel Ashdod|IL
+Hapoël Herzelia
+Hapoel Netanya
+Hästö IF|SE
+HB Echternach
+HB Eschois Fola
+HB Saint-Trond|BE
+HBC Gien Loiret|FR
+HBC Izegem|BE
+HC Aschersleben|DE
+HC Atomix|BE
+HC Buzău|RO
+HC Don Bosco Gent|BE
+HC Elbflorenz|DE
+HC Fenix|FI
+HC Flaminio Genovesi Rome|IT
+HC Fyn|DK
+HC Inter Herstal|BE
+HC La Fraternelle Esch
+HC Maasmechelen 65|BE
+HC Malters|CH
+HC Olva Brugge|BE
+HC Oppenweiler/Backnang|DE
+HC Pentagoon Kortessem|BE
+HC Rabotnichki
+HC Rhino|BE
+HC Rödertal|DE
+HC Rovereto|IT
+HC SCP Banska Bystrica|SK
+HC SM Garliava|LT
+HC Sparkasse Bruck
+HC Ufa-Alisa|RU
+HC Vilnius|LT
+HCM Slobozia|RO
+HG Oftersheim/Schwetzingen|DE
+HK "Etar-64" Veliko Tarnovo
+HK Cliff|SE
+HK Herulf|NO
+HK Slávia Partizánske|SK
+HK Varberg|SE
+HKM Sala|SK
+HL Buchholz 08-Rosengarten|DE
+Hódmezővásárhelyi NKC|HU
+Hof IL|NO
+Holmestrand IF|NO
+Holte IF|DK
+Hommelvik IL|NO
+Honningsvåg Turn & Idrettsforening|NO
+HP Warta|SE
+HRK Gorica|HR
+HSG Bad Wildungen|DE
+HSG Freiburg|DE
+HSG Konstanz|DE
+HSG Tarp-Wanderup|DE
+HSG Universität Greifswald|DE
+HSV Insel Usedom|DE
+HSV Peenetal Loitz|DE
+HSV Solingen-Gräfrath|DE
+HT Norderstedt|DE
+Hubo Handbal|BE
+HV Arena|BE
+HV Uilenspiegel Wilrijk|BE
+ÍB Vestmannaeyja|IS
+Idrettslaget Leik|NO
+IF Pors|NO
+IF Trauma|NO
+IFK Malmö Handboll|SE
+IFK Rättvik|SE
+IFK Strömsund|SE
+IFK Trelleborg Handboll|SE
+IFK Tumba Handboll|SE
+IK Bolton|SE
+IK Sture|SE
+IL Bryn|NO
+IL Express|NO
+IL Hei|NO
+IL Høyang|NO
+IL Jotun|NO
+IL Nansen|NO
+IL ROS|NO
+IL Skade|NO
+IL Syril|NO
+IL Varden Meråker|NO
+Incheon Metropolitan City|KR
+Inderøy Idrettslag|NO
+Innstranda IL|NO
+Irish Olympic Handball Association|GB|f
+Isfjorden Idrettslag|NO
+Jeunesse sportive de Cherbourg|FR
+Jeunesse Sportive Espérance de Skikda|DZ
+JKS Jarosław|PL
+Jönköpings AIF|SE
+KA Akureyri|IS
+KA/Þór|IS
+Kabelvåg Idrettslag|NO
+Kalandseid IL|NO
+Kärra HF|SE
+KB 65|SE
+KH BESA Famiglia|XK
+KH Kastrioti|XK
+KH Kopřivnice|CZ
+KHF Prishtina
+KHF Shqiponja
+Kjøkkelvik IL|NO
+KK Željezničar Sarajevo|BA
+Kolbu KK|NO
+Konnerud IL|NO
+KPR Kobierzyce|PL
+KPR Ostrovia Ostrów Wielkopolski|PL
+Kreasa HB Houthalen|BE
+Kristianstad Handboll|SE
+KS Cracovia|PL
+KS Spójnia Gdańsk|PL
+KTSV Eupen 1889|BE
+Kungälvs HK|SE
+Kvaløya SK|NO
+Lærdal IL|NO
+Lebanese Handball Federation|LB|f
+Leksvik Idrettslag|NO
+Lemvig GF|DK
+Levski-Spartak Sofia
+LHC Cottbus|DE
+Lia IL|NO
+Lier IL|NO
+Liverpool Handball Club|GB
+Livry-Gargan handball|FR
+Lura IL|NO
+Lysekloster IL|NO
+Maccabi Petah Tikva|IL
+Maccabi Ramat Gan|IL
+Maccabi Rehovot|IL
+Manisa Büyükşehir Belediyespor|TR
+Maristas Málaga|ES
+Meknassy Sport|TN
+Mexican Handball Federation|MX|f
+Midsund Idrettslag|NO
+MKS Jelenia Góra|PL
+Monolitten IL|NO
+MRK Sesvete|HR
+MTSV Schwabing|DE
+Mudhar Club|SA
+Mulhouse Handball Sud Alsace|FR
+Muratpaşa Bld. SK|TR
+Muratpasa BSK|TR
+Mureșul Târgu Mureș|RO
+Nesbyen IL|NO
+New Zealand Handball Federation|NZ|f
+Nielba Wagrowiec|PL
+NIt-Hak Handball Club|NO
+Nordre Fjell IL|NO
+Norrøna IL|NO
+Northeimer HC|DE
+Nøtterøy IF|NO
+OAR Ciudad 1952|ES
+OAR Gràcia|ES
+Odda IL|NO
+OF Néa Ionía|GR
+Oppdal Idrettslag|NO
+Ørland BK|NO
+Osaki Osol|JP
+OSC Berlin|DE
+Osterøy IL|NO
+Otta IL|NO
+Overhalla Idrettslag|NO
+Oviedo BF|ES
+Øyer-Tretten IF|NO
+P.A.O.K. women's Handball|GR
+Pallamano Alcamo|IT
+Pallamano Prato|IT
+Pallamano Romagna|IT
+Paris Université Club|FR
+Pau Billère Handball|FR
+Philippine Handball Federation|PH|f
+Piotrcovia Piotrków Trybunalski|PL
+Polizei SV Rostock|DE
+Port Saïd|EG
+Ramat Ha-Sharon HC|IL
+Randesund IL|NO
+Rapid Vienne
+Ratzeburger SV|DE
+RD Izola
+RD Merkur Skofja Loka|SI
+RD Rudar Trbovlje|SI
+Redalen IL|NO
+Refstad IL|NO
+Remyra IL|NO
+Rena IL|NO
+Rimbo HK|SE
+Rjukan IL|NO
+RK Bitola|MK
+RK Borac Travnik|BA
+RK Budvanska Rivijera|ME
+RK Crikvenica|HR
+RK Danilovgrad|ME
+RK Dinamo Pančevo|RS
+RK Kastela Adriachem|HR
+RK Krško|SI
+RK Mladost|MK
+RK Mojkovac|ME
+RK Mornar Bar|ME
+RK Osijek|HR
+RK Radovis
+RK Rudar Pljevlja|ME
+RK Sevnica|SI
+RK Tutunski Kombinat|MK
+RK Ulcinj|ME
+RK Vogošća|BA
+RK Vrbas|RS
+Rodovre HK|DK
+Rokometni klub SVIŠ Ivančna Gorica|SI
+Røros Idrettslag|NO
+Rosenhoff Idrettslag|NO
+Roskilde Håndbold|DK
+Runar Håndball|NO
+Rygene IL|NO
+Sadaka SC|LB
+Saint Gratien-Sannois Handball|FR
+Saint-Cyr Handball|FR
+Salhus TIL|NO
+Salud Tenerife|ES
+San Fernando Handball|AR
+San Francisco CalHeat|US
+Sandane TIL|NO
+Sandnes HK|NO
+SC Berlin|DE
+SC Dynamo Berlin-Est|DD
+SC Krefeld 05|DE
+Sem IF|NO
+SG 74 Hannover|DE
+SG H2Ku Herrenberg|DE
+SG Mintraching/Neutraubling|DE
+SG Ratingen 2011|DE
+SK Frem-31|NO
+SK Sugar Gliders|KR
+SK Tapa|EE
+SK Trygg/Lade|NO
+Skavøypoll IL|NO
+Skjold IL|NO
+ŠKP Bratislava|SK
+ŠKP Sečovce|SK
+Skreia IL|NO
+Skrim Kongsberg|NO
+Sośnica Gliwice|PL
+Sotra SK|NO
+Spånga IS|SE
+Spårvägens HF|SE
+SPD Radnički|RS
+SPE Strovolos Nicosie
+Spentrup IF|DK
+Sporting Clube da Horta|PT
+Sportunion Edelweiss Linz
+Sportvg Feuerbach|DE
+SPR Tarnów|PL
+Stade tunisien|TN
+Stårheim IL|NO
+Stavanger Håndball|NO
+Steglitzer SC Südwest|DE
+Steigen SPK|NO
+Stockholms-Flottans IF|SE
+Strasbourg Eurométropole Handball|FR
+Supercoupe d'Afrique de handball féminin
+SV Germania Obrigheim|DE
+SV Tanne Thalheim|DE
+Svendborg HK|DK
+Svolvær IL|NO
+Syrian Arab Handball Federation|SY|f
+Teramo Handball|IT
+Tertnes HE|NO
+TG Rüsselsheim|DE
+Tingvoll IL|NO
+Tjølling IF|NO
+Trabzon Büyükşehir Belediyespor|TR
+Trysil IL|NO
+Tryst 77 HC|GB
+TS Großburgwedel|DE
+TSB Flensburg|DE
+TSGL Schöneiche|DE
+TSV 1896 Rintheim|DE
+TSV Bremervörde|DE
+TSV Burgdorf|DE
+TSV Ellerbek|DE
+TSV Fortitudo Gossau|CH
+TSV Hannover-Anderten|DE
+TSV Haunstetten|DE
+TSV Mimmenhausen|DE
+TSV Schmiden|DE
+TSV Solln|DE
+TSV Tauberbischofsheim|DE
+Turngemeinde Bornheim|DE
+Turngemeinde in Berlin|DE
+Turnverein Gladbeck|DE
+TuS Ferndorf|DE
+TuS Griesheim|DE
+TUS Hofweier|DE
+TuS Lübeck 93|DE
+TV Bissendorf-Holte|DE
+TV Hardheim 1895|DE
+TV Jahn Duderstadt|DE
+TV Kirchzell|DE
+TV Lilienthal|DE
+TV Nellingen|DE
+TV Oppum|DE
+TV Rheinbach|DE
+TV Rottenburg|DE
+Tverlandet IL|NO
+Tverrelvdalen IL|NO
+Tydal IL|NO
+UHC Admira Wien|AT
+UHC Tulln|AT
+Union Helsinki
+United Arab Emirates Handball Federation|AE|f
+University of Queensland Handball Club|AU
+Vågå IL|NO
+Varbergs GIF|SE
+Vardø IL|NO
+Västerås HF|SE
+VästeråsIrsta HF|SE
+Vaulen IL|NO
+Växjö BK|SE
+Vestli IL|NO
+VfB Forchheim|DE
+VfL Bad Schwartau|DE
+VfL Günzburg|DE
+VfL Stade|DE
+VfL Waiblingen Handball|DE
+VHC Šviesa|LT
+Vigra IL|NO
+Viljandi HC|EE
+Villefranche Handball Beaujolais|FR
+Vitória S.C.|PT
+Volda Handball|NO
+Voll IL|NO
+VOO HC Herstal|BE
+VOO HC Herstal-Flémalle ROC|BE
+Weißenfelser HV|DE
+Welta Mechelen|BE
+Westdeutscher Handball-Verband|DE|f
+Xico Andebol|PT
+Yalıkavakspor|TR
+Yellow Winterthur|CH
+Yozgat GSK|TR
+Zağnos SK|TR
+Zgoda Ruda Śląska|PL
+Zitouna Sports|TN
+ZMC Amicitia Zürich|CH
+ZORK Napredak Krusevac|RS
+ŽRK Aranđelovac|RS
+ŽRK Arena|HR
+ŽRK Borac|BA
+ŽRK Crvena zvezda|RS
+ŽRK Koka Varaždin|HR
+ŽRK Mira Prijedor
+ŽRK Samobor|HR
+ŽRK Trešnjevka Zagreb|HR
+ŽRK Tvin|HR
+ŽRK Zamet Rijeka|HR
+1. SV Eberswalde|DE
+A.A.P.M. Vigili del Fuoco Siracusa
+A.M. Madeira Andebol SAD|PT
+A.S Dragon
+A.S. Polisport Siracusa|IT
+Aalborg HK|DK
+AASI Håndbold|DK
+AC Latsia Nicosia
+Academia|UA
+Académico do Funchal|PT
+AD Maravillas Benalmádena|ES
+AD Xiria|ES
+ADC Cátedra 70|ES
+Aetos Patras|GR
+Africa Sports
+AGU ADYIF Maïkop|RU
+AHC Dunărea Călărași|RO
+Aigle sportif de Téboulba|TN
+Ajax Farum|DK
+AK 28|NO
+Ak Bars|RU
+Akademischer Turnverein zu Berlin|DE
+Akademisk Boldklub|DK
+Akitaka Wakunaga handball club|JP
+Al Ahly Women's Handball|EG
+Al-Sharjah Sports Club|AE
+Ala IF|SE
+Albatro Siracusa|IT
+Ålen Idrettslag|NO
+Alfta GIF Handboll|SE
+Ålgård HK|NO
+Amasya Taşova YİBO SK
+Amateur Sport Verein Eppan Handball|IT
+Amiens Picardie Hand|FR
+Ammerud Håndball|NO
+Anderstorps SK|SE
+Angoulême Charente Handball|FR
+Antigua and Barbuda Handball Association|AG|f
+APEN Agiou Athanasiou
+Arçelik SK|TR
+Argentinos Juniors handball|AR
+Arminia Bielefeld
+Årsta AIK|SE
+Årsta handboll|SE
+AS Cannes Mandelieu Handball|FR
+AS Dumbea
+AS Faa'a
+ASD Capua Pallamano|IT
+ASD Pallamano Aretusa
+ASD Pallamano Musile 2006|IT
+Askims IK|SE
+Asociación Alemana de Quilmes|AR
+Asociación Antiguos Alumnos de La Salle|ES
+Asociación Atlética Avilesina|ES
+Asociación Correntina de Handball|AR
+Asociación Deportiva de Handball Nuestra Señora del Luján|AR
+Asociación Mendocina de Balonmano|AR
+ASPR Zawadzkie|PL
+Associação de Handebol Brasileira São Carlos|BR
+Associação Desportiva de Handebol 15 de Piracicaba|BR
+Associació Sant Martí Esport|ES
+Association Nesrine féminine de Zaghouan|TN
+Association Sporta Evere Kraainem 1972
+Association sportive de Bondy|FR
+Association sportive de l'Ariana|TN
+Association sportive Ennour de l'Ariana|TN
+Association sportive féminine de Djerba|TN
+Association sportive féminine de Gabès|TN
+Association sportive féminine de Mahdia|TN
+Association sportive féminine de Sfax|TN
+Association sportive féminine de Tazerka|TN
+Association sportive féminine de Téboulba|TN
+Association sportive féminine du Sahel|TN
+Associazione Sportiva Handball EOS Siracusa|IT
+Astra HC Dublin (ženy)
+ASUL Vaulx-en-Velin|FR
+ASV Dachau|DE
+ASV Einigkeit Süchteln|DE
+ASV Senden|DE
+Athletic Club de Boulogne-Billancourt|FR
+ATW Winterthur|CH
+Aunis HB La Rochelle-Périgny|FR
+Aure IL|NO
+Avanti Femina Lebbeke|BE
+Avenir sportif de La Marsa|TN
+Avenir sportif sfaxien|TN
+Avtomobilist|UA
+AZS Uniwersytet Warszawski|PL
+AZS-AWFiS Gdańsk|PL
+B.S.B. Batumi
+Backa HK|SE
+Baden-Württembergischer Handball-Verband|DE|f
+Badischer Handball-Verband|DE|f
+Bækkelaget Håndball Elite|NO
+Bærums Verk Hauger Idrettsforening|NO
+Bahamas Handball Association|BS|f
+Balestrand IL|NO
+Balonmán Ártabro Novo Mesoiro|ES
+Balonmán Seis do Nadal-Coia|ES
+Balonmano Base Villaverde|ES
+Balonmano Ciudad de Algeciras|ES
+Bamble IF|NO
+Bandama HBC Tiassalé
+Bankeryds SK|SE
+Bardu IL|NO
+Barkåker IF|NO
+Bassin Mussipontain Handball|FR
+Bavarian Handball Association|DE|f
+Békési FKC|HU
+Belassitza Petritch
+Belize Handball Federation|BZ|f
+Bergerac Périgord Pourpre Handball|FR
+Berliner SV 92|DE
+Berliner Turner-Verein von 1850|DE
+Berliner Turngenossenschaft|DE
+BFS BK|NO
+Bhutan Handball Federation|BT|f
+BI Athletics Håndball|NO
+Biała Podlaska|PL
+Billefjord Idrettslag|NO
+Billund IF|DK
+Bjølsen Idrettslag|NO
+Bjørnar Håndball|NO
+Bjørndal IF|NO
+BK Söder|SE
+BKS Bochnia|PL
+BM Almoradí|ES
+BM Bolaños|ES
+BM Castro Urdiales|ES
+BM Ciudad de Salamanca|ES
+BM Colores|ES
+BM Lalín|ES
+BM Mislata|ES
+BM Montequinto|ES
+BM Pozuelo|ES
+BM Roquetas|ES
+Bnei Herzliya|IL
+Bnot Herzliya|IL
+Bø IL|NO
+Bogafjell IL|NO
+Boldklubben Ydun|DK
+Bollebygds SK|SE
+Bønes IL|NO
+Borås HK 84|SE
+Bordeaux Étudiants Club|FR
+Børkop HK|DK
+Bosnisch handbalteam|BA
+Bouillargues Handball Nîmes Méditerranée|FR
+Brane IL|NO
+Bratsberg IL|NO
+Bredstrup-Pjedsted Idrætsforening|DK
+Breimsbygda IL|NO
+Bremanger IL|NO
+Bremer Handballverband|DE|f
+Brentwood'72 HC
+Brisbane Wolves|AU
+Bristol Handball Club|GB
+Bromma IL|NO
+Brüder Ismaning|DE
+Brühler TV 1879|DE
+Brunei Darussalam Handball Federation|BN|f
+Brussels HC|BE
+BSG Chemie PCK Schwedt|DE
+BSG Chemie Piesteritz|DE
+BSG Chemie Radebeul|DE
+BSG Einheit Waren|DE
+BSG Einheit Weimar|DE
+BSG Halloren Halle
+BSG Motor Eisenach|DE
+BSG Motor Fraureuth|DE
+BSG Motor Roßlau|DE
+BSG Stahl Kirchmöser|DD
+BSG Union Halle-Neustadt|DE
+BSV 93 Magdeburg|DE
+BTB Aachen|DE
+BTV San Gallo|CH
+Budapesti Elektromos|HU
+Busan Infrastructure Corporation|KR
+Byneset IL|NO
+Byttorps IF|SE
+C.D. Exército
+C.S. Esercito Roma|IT
+C.S. Marítimo|PT
+Caen Handball|FR
+Cambodian Handball Federation|KH|f
+Cambridge University Handball Club|GB
+Campeonato Paulista de Handebol|BR|f
+Carolina THC
+Casa do Pessoal do Porto do Lobito
+Cassano Magnago HC|IT
+Cavigal Nice Handball|FR
+CB Calpisa Alicante|ES
+CB Huétor Tájar|ES
+CD Agustinos Alicante|ES
+CDES Gil Eanes|PT
+CE Handbol Marítim|ES
+Centre d'Esports Tortosa|ES
+Cercle Jules Ferry Fleury-les-Aubrais|FR
+Cercle sportif Vesoul Haute-Saône|FR
+Cergy Handball|FR
+CFK Håndballklubb|NO
+Chabab Riadhi Oued Athmania
+Chabab Riadi Baladiat Baraki|DZ
+Charlottenburger HC|DE
+Chernomorets Bourgas
+Chernomorochka Novorossiysk|RU
+Chinese Taipei Handball Association||f
+Chungnam Provincial Government HC|KR
+Chypre Collège
+CK Assesoria Vallparadis|ES
+Club Athlétique Béglais Handball|FR
+Club Atlético Boca Juniors|AR
+Club Balonmano Alarcos Ciudad Real|ES
+Club Balonmano Badajoz|ES
+Club Balonmano Ciudad de Málaga|ES
+Club Balonmano Estepa|ES
+Club Balonmano Femenino Monóvar|ES
+Club Balonmano Jaén|ES
+Club Balonmano Kukullaga|ES
+Club Balonmano Leganés|ES
+Club Balonmano Marcol Valencia|ES
+Club Balonmano Mislata|ES
+Club Balonmano Palautordera - Salicru|ES
+Club Balonmano Perdoma|ES
+Club Balonmano Pereda|ES
+Club Balonmano Pozoblanco|ES
+Club Balonmano Puerto del Carmen|ES
+Club Balonmano Romo|ES
+Club Balonmano Santander|ES
+Club Balonmano Soria|ES
+Club Balonmano Torrelavega|ES
+Club Balonmano Triana|ES
+Club de Amigos del Balonmano de Villarrobledo|ES
+Club de Balonmano Cantera Sur El Ejido|ES
+Club de Balonmano Reconquista de Vigo|ES
+Club de handball de Jemmal|TN
+Club de handball de Sidi Bouzid|TN
+Club Deportivo Balonmano Colindres|ES
+Club Deportivo Balopal|ES
+Club Deportivo de Puerto Sajonia|PY
+Club Deportivo San Francisco (Bahía Blanca)|AR
+Club Deportivo Urci Almería|ES
+Club Dorrego Handball|AR
+Club Estudiantes de La Plata|AR
+Club Ferro Carril Oeste|AR
+Club Handbol Palautordera|ES
+Club La Rosales|AR
+Club Ministros|MX
+Club olympique de Médenine|TN
+Club olympique des transports|TN
+Club omnisports de Meknès|MA
+Club Siero Deportivo Balonmano|ES
+Club sportif de Hiboun|TN
+Club sportif hilalien|TN
+Club Sportif Marseille Provence Handball|FR
+Clube de Handebol Japy|BR
+Clube Desportivo Marinha de Guerra de Angola|AO
+Clube Ferroviário de Luanda
+Clube Português do Recife|BR
+CNOE Râmnicu Vâlcea|RO|a
+Cocody HBC
+Colegio Ward Handball|AR
+Colombes sportives de la Manouba|TN
+Commonwealth Handball Association||f
+Córdoba Balonmano|ES
+Coventry handball club
+CPB Rennes HB|FR
+CS Activ Prahova Ploiești|RO
+CS Dacia Mioveni 2012|RO
+CS Madeira|PT
+Csernomorec Burgas
+CSM Deva|RO
+CSM Făgăraș
+CSM Focșani
+CSM Iași 2020|RO
+CSM Oradea
+CSM Satu Mare|RO
+CSU Oradea|RO
+CSV Charleroi|BE
+CUS Palermo Pallamano|IT
+Cypriotisch handbalteam|CY
+Czuwaj Przemyśl|PL
+Daegu Metropolitan Government WHC|KR
+Daido Steel|JP
+Dalhems IF|SE
+Dameshandbalclub Aalst Sportief|BE
+De Gasperi Enna|IT
+Debreceni Dózsa|HU
+Degernes Idrettslag|NO
+Dessauer HV|DE
+Dessauer SV ZAB|DE
+Desselgemse HC|BE
+Detmolder Turnverein von 1860|DE
+DHB Rotweiss Thun|CH
+DHT Middelkerke-Izegem|BE
+DJK Eintracht Coesfeld|DE
+DJK St. Michael Marpingen|DE
+DJK Turnerbund 08 Ratingen|DE
+Djurgårdshofs IK|SE
+Dobroudja Dobritch|BG
+Dolmøy IL|NO
+Dombås IL|NO
+Dominica Handball Association|DM|f
+Dorica Pallamano Ancona|IT
+Drammen Kvinnehåndball|NO
+Dreux Athletic Club Handball|FR
+DSC Wanne-Eickel|DE
+Dynamo Riihimäki|FI
+E.G.S. Zafeirakis Naousas|GR
+Earth Friends BM|JP
+EBK Copenhague
+École Simon-Siégel|FR|a
+Efterslægtens Boldklub|DK
+Egen Ungdoms- & Idrætsforening|DK
+Egge IL|NO
+Eikefjord IL|NO
+Eintracht Oberlübbe|DE
+El Fouladh Sport|TN
+El Menzah Sport|TN
+El Wak Wings|GH
+Electro SC do Lobito
+Ellingsrud IL|NO
+Energiya Voronej|RU
+Entente amicale laïque Abbeville|FR
+Entente du Centre CLH|BE
+Entente Sportive Ain Touta|DZ
+Ereintza Eskubaloia|ES
+Ermuko Errotabarri EKE|ES
+ES Nanterre Handball|FR
+Esbo Idrottsförening|FI
+Escuela de Balonmano Maristas|ES
+Esercito-FIGH Futura Roma
+Eskişehir ETİ Bisküvi
+Eslövs HF|SE
+Espérance Rumelange|LU
+Espoir sportif de Hammam Sousse|TN
+Estnische Frauen-Handballnationalmannschaft
+ESV Dresden|DE
+ESV Lok Meiningen|DE
+ESV Neuaubing|DE
+Ethiopian Handball Federation|ET|f
+Étoile sportive colombienne|FR
+Étoile sportive de Ghardimaou|TN
+Ettihad sportive fataiat olympique riadhi de Tougourt
+EV Aalst|BE
+F 11 IF|SE
+Faaberg sports club|NO
+Fagernes IL|NO
+Falkeid IL|NO
+Fana HE|NO
+FAR de Rabat|MA
+Farsund og Lista IK|NO
+FC Barcelone B|ES
+FC Mulhouse Handball|FR
+FC Schalke 04|DE
+Federació Andorrana d'Handbol|AD|f
+Federación Catalana de Balonmano|ES|f
+Federación Deportiva Peruana de Handball|PE|f
+Federación Ecuatoguineana de Balonmano|GQ|f
+Federación Gallega de Balonmano|ES|f
+Federación Hondureña de Balonmano|HN|f
+Federación Metropolitana de Balonmano|AR|f
+Federación Nacional de Balonmano de Guatemala|GT|f
+Federación Nicaragüense de Balonmano|NI|f
+Federación Salvadoreña de Balonmano|SV|f
+Federación Uruguaya de Handball|UY|f
+Federación Venezolana de Balonmano|VE|f
+Federated States of Micronesia Handball Federation|FM|f
+Federația Moldovenească de Handbal|MD|f
+Fédération cap-verdienne de handball|CV|f
+Fédération Libanaise de Handball|LB|f
+Fédération Monégasque de Handball|MC|f
+Fédération Nigérienne de Handball (FENIHAND)|NE|f
+Fédération Tahitienne de Handball|FR|f
+Fédération Vanuatuane de Handball|VU|f
+Fémina Grâce-Hollogne|BE
+Finneid IL|NO
+Fiorentina Handball|IT
+Fjellhug/Vereide IL|NO
+Flatanger IL|NO
+Flatås Idrettslag|NO
+Følling IL|NO
+Fon Idrettsforening|NO
+Foolad Mobarakeh Sepahan|IR
+Forsand IL|NO
+Førslev Idrætsforening|DK
+Forus og Gausel IL|NO
+Fóti SE|HU
+Froland IL|NO
+Frosta IL|NO
+Frøya IL|NO
+Funder Gymnastikforening|DK
+FUS de Rabat|MA
+FV Fortuna Magdeburg|DE
+G.D. Interclube|AO
+G.S. Esperos Lamias|GR
+GAIS|SE
+Galatasaray Handball Team|TR
+Ganddal IL|NO
+GAS Megas Alexandros Giannitson
+Gaular IL|NO
+Generation Sportive de Boufarik|DZ
+Gerorgian Handball Association||f
+GFCO Ajaccio handball|FR
+GG Bern
+GHC|BR
+GIK Wasaiterna Handboll|SE
+GIK Wasaiterna U|SE
+Gimonäs Umeå IF|SE
+Ginasio do Sul|PT
+Girondins de Bordeaux Bastide HBC
+Girondins de Bordeaux HBC|FR
+Gjerstad IL|NO
+Gjøvik HK|NO
+Glomfjord IL|NO
+Gloppen HK|NO
+GO Gudme Svendborg TGI
+Godøy Idrettslag|NO
+Gökstens BK|SE
+Gol IL|NO
+Golden Wolves Fukuoka|JP
+Gonfreville Handball|FR
+Göteborgs Kvinnliga IK|SE
+Grand Besançon Doubs Handball|FR
+Grefsen IL|NO
+Greipstad IL|NO
+Grenoble Saint-Martin-d'Hères Métropole Isère Handball|FR
+Grindsted Gymnastik og Idrætsforening|DK
+GRK Kavadarci
+Grønlands Handbold Forbund|DK|f
+Grün-Weiß Hofweier|DE
+GSI|NO
+GSP Ariosto Ferrara|IT
+GSPR Gorzów Wielkopolski|PL
+GT Söder|SE
+Guam Handball Federation|US|f
+Gudme HK|DK
+Gui Sportsklubb|NO
+Gullhaug Idrettslag|NO
+Guyana Handball Federation|GY|f
+GW Landskrona HK|SE
+Gwangju Metropolitan City Corporation|KR
+Gyeongnam Development Corporation|KR
+Hadsten Sports Klub|DK
+Halkbank Ankara
+Halmstad HP|SE
+Hamborn 07|DE
+Hamburger Handball-Verband|DE|f
+Hammarby IF Handboll Dam|SE
+Handbal Club Argeș|RO
+Handbal Club Sibiu|RO
+Handbal Putte|BE
+Handbalclub Duffel|BE
+Handbalclub Schoten|BE
+Handball Association of Hong Kong|CN|f
+Handball Association of Hong Kong, China|CN
+Handball Association of Hong Kong, China|HK|f
+Handball Association of Maharashtra|IN|f
+Handball Association of Swaziland|SZ|f
+Handball Association of Württemberg|DE|f
+Handball Association West|SE|f
+Handball Bad Salzuflen|DE
+Handball Camargo 1974|ES
+Handball Clermont Auvergne Métropole 63|FR
+Handball Club Cassa Rurale Pontinia|IT
+Handball Club Cournon d’Auvergne|FR
+Handball Club de Souk Ahras
+Handball Club Fondi|IT
+Handball Club Libourne|FR
+Handball Club Messana|IT
+Handball Club Nuorese|IT
+Handball Club Pescara|IT
+Handball Club Rosolini|IT
+Handball Club Villeneuve-d'Ascq|FR
+Handball Emmen
+Handball Emmeti|IT
+Handball Estense|IT
+Handball Federation of Sri Lanka|LK|f
+Handball Federation of St Kitts and Nevis|KN|f
+Handball Federation of the Kyrgyz Republic|KG|f
+Handball Federation of the Republic of Tajikistan|TJ|f
+Handball Federation of Turkmenistan|TM|f
+Handball Fiji|FJ|f
+Handball Leno|IT
+Handball Maldives|MV|f
+Handball Malo|IT
+Handball Mougins Mouans-Sartoux|FR
+Handball New Zealand|NZ|f
+Handball Octeville-sur-Mer|FR
+Handball Plan-de-Cuques|FR
+Handball SA|AU|f
+Handball Salerno|IT
+Handball Siena|IT
+Handball Sportunion Leoben|AT
+Handball Villers 59|BE
+Handball-Verband Berlin|DE|f
+Handball-Verband Saar|DE|f
+Handballclub BW Feldkirch|AT
+Håndballklubben Landsås|NO
+Handballverband Mecklenburg-Vorpommern|DE|f
+Handballverband Niedersachsen-Bremen|DE|f
+Handballverband Rheinland|DE|f
+Handballverein Herzogenbuchsee
+Handbol Arrahona|ES
+Håndboldklubben 1937|DK
+Håndboldklubben Maribo/Hunseby|DK
+Håndboldklubben Schneeklothianerne|DK
+Handbollsklubben Lidköping|SE
+Hånes IF|NO
+Haninge HK|SE
+Harestua IL|NO
+Hasle KFUM|DK
+Haslum IL|NO
+Hastedter TSV|DE
+Haugaland Håndballklubb|NO
+Haugen IL|NO
+Haugerud IF|NO
+Hauketo Idrettsforening|NO
+Hausbruch-Neugrabener Turnerschaft|DE
+Hazebrouck HB 71|FR
+Házená Kynžvart|CZ
+HB3M|FR
+HBC Charleroi-Ransart|BE
+HBC Semur-en-auxois|FR
+HBC Villefranche-en-Beaujolais
+HBR Ludwigsburg|DE
+HBV Jena 90|DE
+HC Adrian Petrea Reşiţa
+HC Ajax Lebbeke|BE
+HC Akbuzat Ufa|RU
+HC Alba Sebeș|RO
+HC Amay|BE
+HC Arbon|CH
+HC Birkenhead
+HC Burgenland|DE
+HC Dnipryanka Kherson|UA
+HC Dresden|DE
+HC Einheit Halle|DE
+HC Glauchau/Meerane|DE
+HC Grün-Weiss Effretikon|CH
+HC Herstal/Trooz|BE
+HC Horgen
+HC Kärnten|AT
+HC Kiffen
+HC Köflach
+HC Kraainem|BE
+HC Leuven|BE
+HC Lyulin Sofia
+HC Motor-Politehnika Zaporizhzhia
+HC Mouscron|BE
+HC Nagoya|JP
+HC Odense|DK
+HC Old Blacks|BE
+HC Olimpus-85 Chișinău|MD
+HC Port Burgas|BG
+HC Riviera Chișinău
+HC Sachsen Neustadt-Sebnitz|DE
+HC San Giorgio Molteno
+HC SKA-Lviv|UA
+HC Sprimont|BE
+HC Svilengrad
+HC Teramo 2002|IT
+HC TuRa Bergkamen|DE
+HC Verviers|BE
+HC Westfalia Herne|DE
+HC Zlín|CZ
+HCA Lommel|BE
+Heidal IL|NO
+Helgerød IL|NO
+Helsingborgs AIS|SE
+Helsingor IF|DK
+Hemnes IL|NO
+Herceg-Bosna Handball Association|BA|f
+Hermes Den Haag
+Hernes IL|NO
+Herøya IF|NO
+HerrElit Handboll|SE
+Hessischer Handball-Verband|DE|f
+HF Kroppskultur Dam|SE
+HF Kroppskultur Herr|SE
+HF Olympia|SE
+HG 85 Köthen|DE
+HG Bödeli
+HG Copenhague
+HG Hamburg-Barmbek|DE
+HG Norderstedt|DE
+HG Odense|DK
+HG Owschlag-Kropp-Tetenhusen|DE
+HHV Meeuwen|BE
+Hida Takayama Black Bulls Gifu|JP
+Hisingens HK
+Hisøy IL|NO
+Historique du parcours européen du Achilles Bocholt|BE
+Historique du parcours européen du KV Sasja HC Hoboken|BE
+Historique du parcours européen du Olse Merksem HC|BE
+Historique du parcours européen du United HC Tongeren|BE
+HIT Innsbruck|AT
+Hjelmeland IL|NO
+Hjerk-Harre-Roslev Håndboldklub af 1974|DK
+HK Ankaret|SE
+HK Country|SE
+HK Dio Riga|LV
+HK Eskil|SE
+HK Guldkroken|SE
+HK Nitra|SK
+HK Shumen
+HK Slovan Duslo Šaľa|SK
+HK Vestre Toten|NO
+HK71|SE
+HKW Waasmunster|BE
+Hobro IK|DK
+HOC Saint-Cyr-sur-Mer|FR
+Hohner SV|DE
+HØJ Elite|DK
+Hokksund IL|NO
+Hokuriku Electric Power Blue Thunder|JP
+Holbæk Elitesport|DK
+HS Biel
+HSC 2000 Magdeburg|DE
+HSC Bad Neustadt|DE
+HSC Ingelheim|DE
+HSC Kreuzlingen|CH
+HSC Landwehrhagen|DE
+HSC Wels|AT
+HSG Aargau Ost|CH
+HSG Albstadt|DE
+HSG Augustdorf/Hövelhof|DE
+HSG Baden-Endingen|CH
+HSG Barnstorf-Diepholz|DE
+HSG Bergische Panther|DE
+HSG FrankfurtRheinMain|DE
+HSG Freiberg
+HSG Gedern/Nidda|DE
+HSG Gensungen/Felsberg|DE
+HSG Gütersloh|DE
+HSG Hanau|DE
+HSG Hannover-Badenstedt|DE
+HSG Irmenach-Kleinich-Horbruch|DE
+HSG Krefeld Niederrhein|DE
+HSG Kropp-Tetenhusen|DE
+HSG Marne/Brunsbüttel|DE
+HSG Mimmenhausen-Mühlhofen|DE
+HSG Mülheim-Kärlich/Bassenheim|DE
+HSG Ostsee N/G|DE
+HSG Pohlheim|DE
+HSG Refrath/Hand|DE
+HSG Rodgau Nieder-Roden|DE
+HSG Römerwall|DE
+HSG Siebengebirge|DE
+HSG Suhl|DE
+HSG Sulzbach/Leidersbach|DE
+HSG Uni Rostock|DE
+HSG Union 92 Halle|DE
+HSG Unterdürrbach/Veitshöchheim|DE
+HSG Varel|DE
+HSG Verden-Aller|DE
+HSG VfR/Eintracht Wiesbaden|DE
+HSG Wittlich|DE
+HSG Würm-Mitte|DE
+HSV 1956 Marienberg
+HSV Apolda|DE
+HSV Bad Blankenburg|DE
+HSV Minden-Nord|DE
+HSV Püttlingen|DE
+HT München|DE
+HTV Hemer|DE
+Hülser Sportverein|DE
+Husøy og Foynland IF|NO
+Hutnik Kraków|PL
+HV Chemnitz|DE
+HV Stuttgarter Kickers|DE
+HV Vallendar|DE
+Hvarnes IL|NO
+Hyen IL|NO
+Idrætsforeningen Hasle Fuglebakken|DK
+Idrætsklubben Viking Rønne|DK
+Idrettsforeningen Frøy|NO
+Idrettslaget Pasvik Hauk|NO
+IF Hallby HK|SE
+IF Hellton|SE
+IF Helsinge-Atlas|FI
+IF Skade|SE
+IF Skovbakken|DK
+IF Stadion|DK
+IF Stadion Brøndby
+IF Start|SE
+IF Swithiod|SE
+IF Thor|SE
+IFK Bankeryd|SE
+IFK Borås|SE
+IFK Uleåborg|FI
+IK Baltichov|SE
+IK Cyrus|SE
+IK Gimletroll|NO
+IK Lågan|SE
+IK Ramunder|SE
+IKN Larnacas
+IL Aasguten|NO
+IL Blest|NO
+IL Framsteg|NO
+IL Frea|NO
+IL Giv Akt|NO
+IL Hållingen|NO
+IL Havdur|NO
+IL Holeværingen|NO
+IL Høvdingen|NO
+IL Imås|NO
+IL Moingen|NO
+IL Rival|NO
+IL Splint|NO
+IL Trond|NO
+Ilisiakos A.O.|GR
+Incheon Metropolitan Government WHC|KR
+Initia HC Hasselt|BE
+Ionikós de Néa Filadélphia
+Ionikos Nea Filadelfeia H.C.|GR
+Irish Collegiate Handball Association||f
+IS Orion|SE
+ISAVE|PT
+Istochnik Rostov|RU
+IVH Västerås
+İzmir Büyükşehir Belediyesi GSK|TR
+Jamaica Handball Federation|JM|f
+Jendouba Sports|TN
+Jeunesse Jemeppe|BE
+Jeunesse sportive de Chihia|TN
+Jeunesse sportive de Kabylie|DZ
+Jeunesse sportive kairouanaise|TN
+Jølster IL|NO
+Jømna/Heradsbygd IL|NO
+Jönköpings BK|SE
+JS Herstal|BE
+JS Mont Dore
+Just IL|NO
+Juve Lis|PT
+Jysk Akademisk Idrætsforening|DK
+KA Akureyri
+Kabuscorp S.C.P.|AO
+KAC de Kénitra|MA
+Kagawa Bank Team Hand|JP
+Kano Pyramids|NG
+Karhun Pojat|FI
+Karlskrona BK|SE
+Kåsen IL|NO
+Katajanokan Haukat|FI
+Katrineholms AIK|SE
+Kävlinge HK|SE
+Kawkab de Marrakech|MA
+KC Grün-Weiß|DE
+Kecskemét SE|HU
+Kecskemét SE (kézilabda)|HU
+Kecskeméti NKSE|HU
+Kecskeméti TE|HU
+Kenya Polytechnic Handball Club
+Keravnos Aigiou|GR
+Kiribati Handball Federation|KI|f
+Kirkby HC Liverpool
+Kjellerup Håndboldklub|DK
+Klæbu IL|NO
+Klub Mechelen Handbal|BE
+Klub Sportowy Vive Tauron Kielce|PL
+Klyve IL|NO
+KN Anthoupolis
+Knack HBT Roeselare|BE
+Knattspyrnufélag Reykjavíkur Handball|IS
+Knattspyrnufélagið Víkingur
+Kolbotn Håndball|NO
+Kolnes IL|NO
+Komáromi AC|HU
+Kongeå HK|DK
+Königsborner SV|DE
+Korgen Idrettslag|NO
+Korup Idrætsforening|DK
+KPR Wolsztyniak Wolsztyn|PL
+Kringlebotn IL|NO
+Kristiansandkameratene FK|NO
+Kristiansund Håndballklubb|NO
+KS Hutnik Cracovie|PL
+KSI|NO
+KSS Kielce|PL
+KSSPR Końskie|PL
+KSZO Ostrowiec Świętokrzyski|PL
+KuSG Leimen|DE
+Kusy Szczecin|PL
+Kvæfjord Idrettslag|NO
+Kvam IL|NO
+Kvindelig Idrætsforening|DK
+La Gauloise de Trinité|FR
+La Maquinita|AR
+La Roche-sur-Yon Vendée handball|FR
+Łącznościowiec Szczecin|PL
+Lakers Stäfa|CH
+Lanester Handball|FR
+Langangen IL|NO
+Lånke Idrettslag|NO
+Laos Handball Federation|LA|f
+Larkollen IL|NO
+Latvijas Handbola federācija|LV|f
+Le Pouzin Handball 07|FR
+Leeds Carnegie Handball Club|GB
+Lehrter SV|DE
+Leichlinger TV|DE
+Lensbygda SK|NO
+Liechtensteiner Handball-Verband|LI|f
+Ligue de Handball de Martinique|FR|f
+Ligue de Handball de Nouvelle Calédonie|FR|f
+Ligue de Mayotte de Handball|FR|f
+Ligue féminine de handball|FR|f
+Ligue Guadeloupéenne de Handball|FR|f
+Ligue Régional de Handball de Guyane|FR|f
+Ligue Réunionnaise de Handball|FR|f
+Lillesand IL|NO
+Lillestrøm HK|NO
+Lillestrøm Topphåndball|NO
+Lillpite IF|SE
+Linderud IL|NO
+LiT Handball NSM|DE
+Lødingen Idrettslag|NO
+Lokomotiv Sofia
+Lomme Lille Métropole handball|FR
+Longericher Sport Club|DE
+Løv-Ham Håndball|NO
+LTV Wuppertal|DE
+Lundamo Idrettslag|NO
+Lye IL|NO
+Lyngby HK|DK
+Lysekils HK|SE
+M.G.S. Panserraikos|GR
+Macau-China Handball Association|CN|f
+Maccabi Arazim Ramat Gan|IL
+Magdeburger SV 90|DE
+Maghreb de Fès|MA
+Mainzer Turnverein von 1817|DE
+Malaysian Handball Federation|MY|f
+Maliye Milli Piyango SK|TR
+Malm IL|NO
+Malungs IF|SE
+Manchester United
+Mantorps IF|SE
+Marnardal Idrettslag|NO
+Marshall Islands Handball Federation|MH|f
+Massy Essonne Handball|FR
+Mastra IL|NO
+Mathopen IL|NO
+Mauritius Handball Federation|MU|f
+McDonald’s Wr. Neustadt|AT
+Meble Wójcik Elbląg|PL
+Mecklenburger Stiere Schwerin|DE
+Meldal SK|NO
+Melhus/Gimse Håndballklubb|NO
+Metz Handball
+MHáK Martin|SK
+Midtbygdens IL|NO
+Mie Violet Iris|JP
+Miedź Legnica|PL
+Mjøndalen IF|NO
+MK 31|DK
+MKS Drumed Nicrometal Grudziądz|PL
+MKS Jurand Ciechanów|PL
+Mohácsi TE|HU
+Moi IL|NO
+Mölndals HF|SE
+Mongolian Handball Federation|MN|f
+Montpellier Université Club|FR
+Moško rokometno društvo Dobova|SI
+Mouloudia Club de Saïda|DZ
+Mouloudia Club Oranais|DZ
+Mouloudia de Marrakech|MA
+Mountada Derb Sultan|MA
+MSG Groß-Bieberau/Modau|DE
+MSV Lüneburg|DE
+MTG Mannheim|DE
+MTK Budapest|HU
+MTS Chrzanów|PL
+MTS Żory|PL
+MTV 1862 Pfaffenhofen|DE
+MTV Großenheidorn|DE
+MTV Herzhorn|DE
+MTV Rheinwacht Dinslaken|DE
+MTV Vorsfelde|DE
+Mungyeong Sangmu Phoenix HC|KR
+Nadit Alger|DZ
+Næstved/Herlufsholm Håndbold|DK
+Namdalseid Idrettslag|NO
+Nancy Handball|FR
+Nannestad Idrettslag|NO
+National Academy of Handball|HU|a
+Nedre Sigdal IF|NO
+Neptun Końskie|PL
+Nerskogen Idrettslag|NO
+Nes SK|NO
+Nesjar IF|NO
+Nesna IL|NO
+Ness Ziona handball association|IL
+Neusser HV|DE
+NFØ Håndbold|DK
+NHHI|NO
+Niger United
+Nödinge SK Handboll|SE
+Noisy-le-Grand Handball|FR
+Nordstrand Håndball|NO
+Nordstranda Idrettslag|NO
+Nore Neset IL|NO
+Nørrebro United|DK
+Norrköpings AIS|SE
+Norrköpings Kvinnliga IK|SE
+North East Manchester Hawks Handball Club|GB
+Northern Panthers|AU
+Nøvling IF|DK
+Nyborg GIF|DK
+Odense hf|DK
+Ogndal IL|NO
+Ohligser TV|DE
+OHV Aurich|DE
+Oldenborg Idrætsselskab|NO
+Ølen IL|NO
+Olimp Grodków|PL
+Olimpia La Salle|IT
+Olimpia Piekary Śląskie|PL
+Olimpia-Beskid Nowy Sącz|PL
+Olympia HC|GB
+Olympic Catuvellauni|GB
+Olympique Club d'Alger|DZ
+Olympique de Gafsa|TN
+Olympique de Soliman|TN
+Olympique El Oued|DZ
+Oman Handball Association|OM|f
+Oranienburger HC|DE
+Organización Panameña de Balonmano|PA|f
+Ørnes IL|NO
+Orre IL|NO
+Orstad IL|NO
+OS Arion Ptolemaidas
+Osaka Lovvits|JP
+OSC Dortmund|DE
+Oslo Håndballklubb|NO
+Oslostudentenes Idrettsklubb|NO
+Otmęt Krapkowice|PL
+Otra IL|NO
+Otterup HK|DK
+Øygarden IL|NO
+Øystre Slidre IL|NO
+Ózdi KC|HU
+Palau Handball Federation|PW|f
+Palencia Women's Handball Club|ES
+Palente Besançon Handball|FR
+Palestinian Handball Association|PS|f
+Pallamano 85 Castenaso|IT
+Pallamano Altamura|IT
+Pallamano Ambra|IT
+Pallamano Ascoli|IT
+Pallamano Benevento|IT
+Pallamano C.U.S. Chieti|IT
+Pallamano Cellini Padova
+Pallamano Città Sant'Angelo|IT
+Pallamano Cologne|IT
+Pallamano Follonica Starfish|IT
+Pallamano Haenna|IT
+Pallamano Messina|IT
+Pallamano Mezzocorona|IT
+Pallamano Noci|IT
+Pallamano Oderzo|IT
+Pallamano Olimpica Dossobuono|IT
+Pallamano Oriago|IT
+Pallamano Parma|IT
+Pallamano Pressano|IT
+Pallamano Rapid Nonantola|IT
+Pallamano Rimini|IT
+Pallamano Rovereto|IT
+Pallamano Secchia Rubiera|IT
+Pallamano Spallanzani Casalgrande|IT
+Pallamano Tavarnelle
+Pallamano UISP 80 Putignano|IT
+Panellínios Athènes
+Panetolikos|GR
+Papua New Guinea Handball Federation|PG|f
+Pas Aeropos Edessas
+Pau Nousty Sports|FR
+PEC/JC Handball Féminin|FR
+Peterborough Handball Club
+Pfälzer Handball-Verband|DE|f
+PGU Tiraspol
+Polisportiva Cingoli|IT
+Polisportiva Gioventù Pentapoli|IT
+Polizei SV Osnabrück|DE
+Portland San Antonio|ES
+Post SV Gera|DE
+Post SV Oppeln|DE
+Prestige International Aranmare|JP
+Progresso Associação do Sambizanga|AO
+PSG Lyss|CH
+PSV Grünweiß Frankfurt|DE
+PSV Neustrelitz|DE
+PSV Recklinghausen|DE
+PTT Marrakech|MA
+Quakenbrücker TSV|DE
+Raballder Trondheim|NO
+RAC
+Racing Club de Strasbourg handball|FR
+Raed Chabab Kouba|DZ
+Rælingen Håndballklubb|NO
+Raja de Casablanca|MA
+Rákosmenti KSK|HU
+RD Koper 2013|SI
+Real Grupo de Cultura Covadonga|ES
+Real Kiewit|BE
+Red Star OJA|CI
+Renaissance de Berkane|MA
+Rennebu Idrettslag|NO
+Rheydter TV|DE
+Ribe HK|DK
+Rindal Idrettslag|NO
+Ring IL|NO
+Risør HK|NO
+River Plate Handball|AR
+RK Brskovo Mojkovac
+RK Buzet|HR
+RK Cepelin|ME
+RK Dalmatinka Ploče|HR
+RK Dračevo|MK
+RK Lipovac Vranjic|HR
+RK Orijent Rijeka|HR
+RK Pljevlja|ME
+RK Radnicki Kragujevac
+RK Struga
+RK Varteks|HR
+RK Žito Prilep|MK
+ROC Flémalle Mat.599|BE
+Rokometni klub Ajdovščina|SI
+Rokometni klub Arcont Radgona|SI
+Rokometni klub Brežice|SI
+Rokometni klub Cerklje|SI
+Rokometni klub Dol TKI Hrastnik|SI
+Rokometni klub Grosuplje|SI
+Rokometni klub Metlika|SI
+Rokometni klub Pomurje|SI
+Rokometni klub Radovljica|SI
+Rokometni klub Velika Nedelja|SI
+Rokometno društvo Šmartno|SI
+Rom Cri Brașov|RO
+Rombo Sports
+Rørvik Idrettslag|NO
+Rostocker HC|DE
+Ruch Chorzów|PL
+Ruislip Eagles Handball Club|GB
+Runar Sandefjord|NO
+Ryger HK Stavanger|NO
+Ryukyu Corazon|JP
+S.A.G. Lomas de Zamora Handball|AR
+S.C. Espinho|PT
+S.S. Lazio Pallamano|IT
+Saase³Leutershausen Handball|DE
+Sædalen IL|NO
+Sætre IF Graabein|NO
+SAG Ballester|AR
+Saint Kilda Handball Club|AU
+Saint-Grégoire Rennes Métropole Handball|FR
+Saint-Marcel Vernon Handball|FR
+Sambre Avesnois Handball|FR
+Samcheok City Government WHC|KR
+Samoa Handball Association|WS|f
+San Antonio Balonmano Club Deportivo|ES
+Sandvikens HK|SE
+Sanna IF|SE
+Sannadals SK|SE
+Särökometernas HK|SE
+Sarrebourg Moselle-Sud Handball|FR
+Sauda IL|NO
+SC Alstertal-Langenhorn|DE
+SC Buntekuh Lübeck|DE
+SC Ferlach|AT
+SC Freising|DE
+SC Korb|DE
+SC Markranstädt|DE
+SC Phönix Essen|DE
+SC Regensburg|DE
+SC Riesa|DE
+SC Westfalia Kinderhaus|DE
+Schwaaner SV
+Scottish Handball Association|GB|f
+SE Beaune Handball|FR
+Seccio Esportiva Universitat D'Alacant|ES
+SEDALO|AR
+Selbjørn IL|NO
+Selbu IL|NO
+Selfoss men's handball|IS
+Seoul Metropolitan Government|KR
+SFN Vechta|DE
+SG 09 Kirchhof|DE
+SG Achim/Baden|DE
+SG ASC/VfV Spandau|DE
+SG Chênois & Servette
+SG Dietzenbach|DE
+SG Dynamo Halle-Neustadt
+SG Hamburg-Nord|DE
+SG Köndringen/Teningen|DE
+SG Leipzig-Eutritzsch|DE
+SG LVB Leipzig|DE
+SG Massen|DE
+SG Menden Sauerland Wölfe|DE
+SG Motor Gohlis-Nord|DE
+SG Nickelhütte Aue|DE
+SG Nußloch|DE
+SG Pforzheim/Eutingen|DE
+SG Rotation Prenzlauer Berg|DE
+SG Schalksmühle-Halver|DE
+SG Schozach-Bottwartal|DE
+SG Schurwald|DE
+SG Solingen|DE
+SG Überruhr|DE
+SG Wilhelmsburg
+SG Zentralschweiz
+SHBC La Motte-Servolex|FR
+SHC Angleur|BE
+SIF Håndball|NO
+SIF/Hessa IL|NO
+SK Reidulf|NO
+SK Rival|NO
+SK Vedavåg Karmøy|NO
+Skåla IL|NO
+Ski IL Håndball|NO
+Skibotn IL|NO
+Skjeberg Idrettsforening|NO
+Skodje IL|NO
+Skoger IL|NO
+Skogstrand IL|NO
+SKP Frýdek-Místek|CZ
+Skudenes UIL|NO
+Skurups Handboll|SE
+SKV Oberstenfeld|DE
+SM Tauras-Vilniaus kolegija|LT
+SMS ZPRP Gdańsk|PL
+Snarøya Sportsklubb|NO
+Snejbjerg SG&I|DK
+Snertingdal IF|NO
+Sociedad Alemana de Gimnasia de Los Polvorines|AR
+Soester TV|DE
+Sokna IL|NO
+Sokndal IK|NO
+Sollentuna HK|SE
+Solomon Islands Handball Association|SB|f
+Sømna IL|NO
+Søndre Land IL|NO
+Sony Semiconductor Manufacturing BLUE SAKUYA Kagoshima|JP
+Sørlia IL|NO
+Sørreisa IL|NO
+Sorunda IF|SE
+South Sudan Handball Federation|SS|f
+Spånga HK|SE
+Spangereid IL|NO
+Sparbu IL|NO
+Sparta Aalst Handbalclub|BE
+Sparta Prague HC
+Sport athlétique Gazinet-Cestas|FR
+Sport-Club Eilbek|DE
+Sport-Union Neckarsulm|DE
+Sporta Evere|BE
+Sportcentrum De Rode Loop|BE
+Sporting Club de Ben Arous|TN
+Sporting Club de Moknine|TN
+Sporting Club Gaeta|IT
+Sporting Handball Club Mont-sur-Marchienne|BE
+Sportsklubben Hugin|NO
+Sportsklubben Oslo-Mjølner|NO
+SPR Gorzyce Wielkie|PL
+SPR Olkusz|PL
+SPR Wisła Sandomierz|PL
+SpVg Heepen|DE
+SSG Humboldt zu Berlin|DE
+SSV Brixen Damen Handball|IT
+SSV Dornbirn Schoren|AT
+SSV Fortschritt Lichtenstein|DE
+St. Hallvard Håndballklubb|NO
+St. Lucia Handball Association||f
+Stade clermontois Handball|FR
+Stade Lorrain Université Club Nancy Handball|FR
+Stade marocain|MA
+Stade Marseillais Université Club
+Stade nabeulien|TN
+Stadtturnverein Winterthur|CH
+Stal Gorzów Wielkopolski|PL
+Stavstens IF|SE
+Stegaberg IL|NO
+Stensballe Idræts-Klub|DK
+Stenums IF|SE
+Stenungsunds HK|SE
+Stjarnan women's handball|IS
+Stoholm Håndbold|DK
+Stord Handball|NO
+Storsteinnes IL|NO
+Stowarzyszenie Pilki Recznej WKS Grunwald Poznan|PL
+Strasbourg Achenheim Truchtersheim Handball|FR
+Stridsklev IL|NO
+Strømm IL|NO
+Struer FH|DK
+Sula SK|NO
+Sund SK|NO
+Sunde IL|NO
+Sundsvalls handbollsklubb|SE
+Sunndal IL|NO
+SuS Olfen|DE
+SV 08 Auerbach|DE
+SV 1860 Minden|DE
+SV 1946 Crumstadt|DE
+SV Allensbach|DE
+SV Anhalt Bernburg|DE
+SV Aue Liebenau|DE
+SV Beckdorf|DE
+SV Blau-Weiß Dingden|DE
+SV Blau-Weiß Hand|DE
+SV Chemie Guben|DE
+SV Chemnitz/Harthau|DE
+SV Concordia Staßfurt|DE
+SV Eintracht Dolberg|DE
+SV Fides St. Gallen
+SV Fun-Ball Dortelweil|DE
+SV Grün-Weiß Schwerin|DE
+SV Grün-Weiß Wittenberg-Piesteritz|DE
+SV Hellern|DE
+SV Möhringen|DE
+SV Mönkeberg|DE
+SV Motor Mickten-Dresden|DE
+SV Munster|DE
+SV Roland Belgern|DE
+SV Warnemünde|DE
+SV Westerholt|DE
+Sveio IL|NO
+Svendborg TGI|DK
+Sverresborg HK|NO
+SVG Celle|DE
+SVH Kassel|DE
+SVO Innsbruck|AT
+Svorkmo/NOI|NO
+Sydals Håndboldklub|DK
+Százhalombattai KE|HU
+Szombathelyi KKA|HU
+Täby Handbollsklubb|SE
+Tana BK|NO
+Tarm-Foersum Håndbold|DK
+Tatai AC|HU
+Tatai Atlétikai Club|HU
+Tatran Prešov in European handball|SK
+TB 03 Roding|DE
+TB Uphusen|DE
+Team Handball Lippe|DE
+Team Handball Reggio Calabria|IT
+Team LH-DT|DK
+Team Vesthimmerland|DK
+Team Vestjylland|DK
+Teutonia Riemke|DE
+TG Bad Soden|DE
+TG Landshut|DE
+TG Münden|DE
+TG Nürtingen|DE
+TGS Niederrodenbach|DE
+TGS Pforzheim|DE
+TGS Vorwärts Frankfurt|DE
+Thames HC|GB
+The Commonwealth of the Northern Mariana Islands Handball Federation|US|f
+The Terrace Hotels La Tida|JP
+Tiassalé HBC
+Timor Leste Handball Federation|TL|f
+TJ Cement Hranice|CZ
+TJ Lokomotiva Vršovice|CZ
+TJ Plzeň Újezd|CZ
+Tjøme IL|NO
+Tofte Fremad IF|NO
+Tolereds AIK|SE
+Tommerup HK|DK
+Tønder SF|DK
+Tonga Handball Federation|TO|f
+Torcy Handball Marne-la-Vallée|FR
+Torneo Internacional de balonmano Ciudad de Granollers|ES
+Törökszentmiklósi KE|HU
+Torridal IL|NO
+Torslanda HK|SE
+Torvikbukt IL|NO
+Toten HK|NO
+Toulouse Féminin Handball|FR
+Toyota Auto Body Brave Kings|JP
+Toyota Boshoku Kyushu Red Tornado|JP
+Toyota Gosei Blue Falcon|JP
+Toyota Motor East Japan Regarosso|JP
+Traveland Olsztyn|PL
+Trelleborg HBK|SE
+Trinidad and Tobago Team Handball Association|TT|f
+Tromsø HK|NO
+Tromsøstudentenes IL|NO
+Trønder-Lyn IL|NO
+TS Esslingen 1890|DE
+TS Herzogenaurach|DE
+TS Riemann Eutin|DE
+TS Steinheim|DE
+TSB Heilbronn-Horkheim|DE
+TSC Münster-Gievenbeck|DE
+TSG Altenhagen-Heepen|DE
+TSG Calbe|DE
+TSG Groß-Bieberau|DE
+TSG Herdecke|DE
+TSG Kaiserslautern|DE
+TSG Ketsch|DE
+TSG Munster|DE
+TSG Oßweil|DE
+TSG Tübingen|DE
+TSG Wismar|DE
+TSV 05 Rot|DE
+TSV 1846 Butzbach|DE
+TSV 1860 Ansbach|DE
+TSV 1863 Buchen|DE
+TSV 1907 Allendorf/Lumda|DE
+TSV Alt Duvenstedt|DE
+TSV Birkenau|DE
+TSV Dachau 1865|DE
+TSV Eiche Köpenick|DE
+TSV Friedberg|DE
+TSV Grafing|DE
+TSV GutsMuths Berlin|DE
+TSV Hahlen|DE
+TSV Heiningen 1892|DE
+TSV Helmstedt|DE
+TSV Hof 1861|DE
+TSV Hürup|DE
+TSV Ismaning|DE
+TSV Jarplund-Weding|DE
+TSV Limmer|DE
+TSV Motor Gispersleben|DE
+TSV Neuhausen|DE
+TSV Nord Harrislee|DE
+TSV Oerlinghausen|DE
+TSV Oftersheim|DE
+TSV Owschlag|DE
+TSV Rödelsee|DE
+TSV Scharnhausen|DE
+TSV Schwabmünchen|DE
+TSV Solingen-Aufderhöhe|DE
+TSV St. Otmar Saint-Gall Handball|CH
+TSV Tarp|DE
+TSV Wandsetal|DE
+TSV Zschopau|DE
+TuRa Harksheide|DE
+Turn- und Sportverein 1888 Nürnberg|DE
+Turnerbund Hamburg-Eilbeck|DE
+Turnerschaft Bergisch Gladbach 1879|DE
+Turnerschaft Göppingen|DE
+Turngemeinde Hochheim am Main 1845|DE
+TuS 04 Kaiserslautern-Dansenberg|DE
+TuS 05 Dortmund-Wellinghofen|DE
+TuS 82 Opladen|DE
+TuS 97 Bielefeld-Jöllenbeck|DE
+TuS Altwarmbüchen|DE
+TuS Borgholzhausen|DE
+TuS Brockhagen|DE
+TuS Derschlag|DE
+TuS Durmersheim|DE
+TuS Eintracht Minden|DE
+TuS Fürstenfeldbruck|DE
+TuS Helmlingen|DE
+TuS Jahn Werdohl|DE
+TuS Kriftel|DE
+TuS Lintfort|DE
+TuS Neukölln 1865|DE
+TuS Niederpleis|DE
+TuS Spenge|DE
+TuS Sulingen|DE
+TuS Vinnhorst|DE
+TuS Weibern|DE
+TuS Wermelskirchen|DE
+Tuse Idrætsforening|DK
+Tushe Pallamano Prato
+TUSPO Obernburg|DE
+Tuvalu Handball Association|TV|f
+TV 08 Willstätt|DE
+TV 1844 Idstein|DE
+TV 1846 Mosbach|DE
+TV 1861 Erlangen-Bruck|DE
+TV 1861 Ingolstadt|DE
+TV 1861 Marktsteft|DE
+TV 1864 Altötting|DE
+TV Aldekerk|DE
+TV Altdorf|DE
+TV Angermund|DE
+TV Beyeröhde|DE
+TV Brombach|DE
+TV Büttelborn|DE
+TV Dingolfing|DE
+TV Eitra|DE
+TV Endingen|CH
+TV Fischbek|DE
+TV Gelnhausen|DE
+TV Groß-Umstadt|DE
+TV Hannover-Badenstedt|DE
+TV Holz|DE
+TV Homburg|DE
+TV Kaufleute Basel|CH
+TV Korschenbroich|DE
+TV Länggasse Bern
+TV Lemgo|DE
+TV Lenzinghausen|DE
+TV Mainzlar|DE
+TV Möhlin
+TV Nieder-Olm|DE
+TV Oyten|DE
+TV Petterweil|DE
+TV Sachsenroß Hille|DE
+TV Schwetzingen 1864|DE
+TV Stammheim|DE
+TV Steffisburg|CH
+TV Unterstrass
+TV Uster Handball|CH
+TV Veltheim|CH
+TV Werther|DE
+Tveit IL|NO
+TVG Großsachsen|DE
+Tvis KFUM|DK
+TVS 1907 Baden-Baden|DE
+U.S.C. Atellana Handball|IT
+UAE Saratov|RU
+Uganda Amateur Handball Federation|UG|f
+Uganda Secondary Schools Sports Associations|UG|f
+UHC Gänserndorf|AT
+UHC Hollabrunn|AT
+UiSI|NO
+UKS PCM Kościerzyna|PL
+UKSE Szekszárd|HU
+Ulefoss SF|NO
+Umeå HF|SE
+Unió Esportiva Sarrià|ES
+Union Edelweiss Linz|AT
+Union sportive des forces armées et sécurité de Bamako|ML
+Union sportive madinet Annaba
+Union sportive Mios-Biganos Handball|FR
+Union sportive témimienne|TN
+Union St. Pölten|AT
+United Brussels HC|BE
+Universidad de León Ademar|ES
+Universitatea Craiova|RO
+Université de Liège|BE
+Uppsala HK|SE
+Urædd Håndball|NO
+US Saintes HB|FR
+USAFA Team Handball|US
+USC Magdeburg|DE
+USV TU Dresden|DE
+Utah State Aggies Handball
+Utleira IL|NO
+UTS-UC Hawks Handball Club|AU
+Vaaler IF|NO
+Vadsø Turnforening (Vtf)|NO
+Værløse Håndboldklub|DK
+Vaksdal IL|NO
+Valence Drôme Handball|FR
+Vålerenga Håndball|NO
+Valle IL|NO
+Vallset IL|NO
+Valnesfjord IL|NO
+Vang Håndball|NO
+Vanvik IL|NO
+Varde IL|NO
+Vårgårda IK|SE
+Västerås IK Handboll|SE
+Västerhaninge IF|SE
+VB Vágur|FO
+Vear IF|NO
+Vegårshei IL|NO
+Vejle Håndbold|DK
+Vester Hassing Gymnastikforening|DK
+Vestnes Varfjell Idrettslag|NO
+Veszprém Barabás KC|HU
+Vevelstad IL|NO
+VfL Edewecht|DE
+VfL Gladbeck 1921|DE
+VfL Handball Mennighüffen|DE
+VfL Horneburg|DE
+VfL Mennighüffen|DE
+VfL Sankt Augustin|DE
+VfL Westercelle|DE
+Viborg HK
+Viby Idrætsforening|DK
+Vietnam Handball Federation|VN|f
+Viimsi HC|EE
+Vik IL|NO
+Vikhammer HK|NO
+Viking Malt Panevėžys
+Vikingarnas IF|SE
+Vikingur Reykjavik Handbolti|IS
+Villemomble Handball|FR
+Villeurbanne handball association|FR
+Vinslövs HK|SE
+Viret Zawiercie|PL
+Visby IF Gute HK|SE
+Vitória F.C.|PT
+VKLSE Győr|HU
+Voo Royal Handball Club Grâce-Hollogne/Ans|BE
+Vorwärts Nordhorn|DE
+VTZ Saarpfalz|DE
+W.A.T. Floridsdorf|AT
+Walddörfer SV|DE
+Wambeler SV|DE
+WAT Fünfhaus|AT
+Waterloo ASH|BE
+Wermelskirchener TV|DE
+Weseler TV|DE
+West Point Team Handball
+Widad Smara Handball|MA
+Wided sportif de Montfleury|TN
+Wing Orienteringsklubb|NO
+Women's Handball Bundesliga|DE|f
+WSG Magdeburg-Reform|DE
+Yellow Red Koninklijke Voetbalclub Mechelen
+Yemen Handball Association|YE|f
+Yutz Handball Féminin|FR
+Żagiew Dzierżoniów|PL
+Zalaegerszegi TE NKK|HU
+Zeekstar Tokyo|JP
+ŽORK Vrnjačka Banja|RS
+ŽRK Ajdovščina|SI
+ŽRK Biseri|ME
+ŽRK Bjelovar|HR
+ŽRK Celje|SI
+ŽRK Danilovgrad|ME
+ŽRK Ilidža|BA
+ŽRK Kikinda|RS
+ŽRK Radnički Kragujevac|RS
+ŽRK Split|HR
+ŽRK Trogir|HR
+ŽRK Žalec|SI
+Zwickauer HC Grubenlampe|DE
+Α.Ο. Κύδων Χανίων
+Γ.Σ.Σ. Ιδομενέας Γαλατά 1908|GR
+Κυπριακή Ομοσπονδία Χειροσφαίριση|CY|f
+Παναθλητικός Σ.Φ. Συκεών
+Πανιώνιος
+Буревісник|UA
+Воронеж|RU
+Локомотив|UA
+Львівський комунальний заклад Клуб ігрових видів спорту|UA
+РК ПКБ|RS
+Сейхун|KZ
+Скиф|SU
+Хандбален клуб Спартак Плевен|BG
+ХК Локомотив Горна Оряховица|BG
+הפועל ירושלים (כדוריד)|IL
+הפועל כפר מנחם
+إتحاد شبيبة زغاية
+الاتحاد الفلسطيني لكرة اليد|PS|f
+النادي الأهلي السعودي لكرة اليد|SA
+النادي الأهلي لكرة اليد
+النادي العربي لكرة اليد
+شبيبة غليزان
+نادي السد اللبناني|LB
+نادي السلط لكرة اليد
+نادي باربار|BH
+نادي عمان لكرة اليد
+中华台北手球协会|TW|f
+東海大学女子ハンドボール部|JP
+1 Mannschaft BSV Bern Muri|CH
+1. SC Norderstedt|DE
+A Pie de Pista|ES
+AA São Mamede|PT
+AC Issoudun Handball|FR
+ADA São Pedro do Sul|PT
+Åheim Idrettslag|NO
+AKK Szabadegyháza|HU
+Al Wehda|SA
+Alba Regia Kézilabda Sportegyesület|HU
+Almassora BM|ES
+Aloysians Handball Club
+Alsóörsi SE|HU
+Åmdal IL|NO
+Åsane Håndball|NO
+Askøy HK|NO
+Asociación Deportiva de Handball Nuestra Señora de Luján|AR
+Associação de Andebol do Porto|PT
+ATSV 1871 Kelheim|DE
+Bålsta IF|SE
+Barleber HC|DE
+Bjergsted HK|DK
+BK Spartanerna|SE
+Borgo San Lorenzo|IT
+Bornova Belediyespor|TR
+Boston THC
+BSV Görlitz|DE
+BSV Guben-Nord|DE
+BSV Weinfelden|CH
+BTV Saint-Gall|CH
+Busan Bisco|KR
+CB Tejina|ES
+CB Valencia|ES
+Central Swedish Handball Association|SE|f
+CID Moreno|AR
+Club Handbol Sant Vicenç
+Club Handbol Vilamajor|ES
+Coburger Turnerschaft 1861|DE
+CS Medgidia|RO
+CSM Alexandria|RO
+CSU Știința București|RO
+D.C. Diplomats THC
+D.C. Silencers THC
+Dala–Gävleborg Handball Association|SE|f
+Debreceni Sportiskola|HU
+DHC Plzeň|CZ
+DHC Zürich|CH
+DHG Odense|DK
+DJK Ingolstadt|DE
+DJK Tura 05 Dümpten|DE
+Dronninglund IF|DK
+DRŠ Vrhnika|SI
+Ejsing BK|DK
+El Baath sportif de Béni Khiar|TN
+Empor Wanzleben|DE
+EMT Pegaso|ES
+EPIC Casino del Comerç|ES
+Eszterházy SC|HU
+Federación aragonesa de Balonmano|ES|f
+Federación extremeña de Balonmano|ES|f
+Fédération djiboutienne de handball|DJ|f
+Federation of East Africa Secondary Schools Sports Association||f
+GC Amicitia Zürich
+Gelb-Schwarz Schaffhausen|CH
+Glasgow Handball Club|GB
+GMadrid Sports|ES
+Güstrower HV|DE
+Haaner TV|DE
+Habo HK|SE
+Halland Handball Association|SE|f
+Handbal Vereniging Uilenspiegel Wilrijk vzw|BE
+Handball Club Forchheim 2011|DE
+Handball-Verband Brandenburg|DE|f
+Handbol Adrianenc|ES
+Haugsbygd IF|NO
+Havørn AIL|NO
+HBC Strakonice 1921|CZ
+HC Danubius Galati
+HC Kriens-Luzern
+HC Romanshorn|CH
+HF Orust|SE
+HG Bremerhaven|DE
+HIK Håndbold
+Hinna Håndball|NO
+HMS HC|MT
+Hønefoss SK|NO
+Horbelev IF|DK
+HSC Suhr Aarau
+HSG Biewer-Pfalzel/Trier|DE
+HV Rotweiss Buchs|CH
+IFK Jönköping|SE
+IK Borhaug|NO
+IK Pandora|SE
+IL Løv-Ham|NO
+IL Vindbjart|NO
+Jetsmark HK|DK
+Kadetten Schaffhausen
+Kastamonu BSK|TR
+Kavallieri HC|MT
+Kinder- und Jugendsportschule "Heinrich Rau" Berlin|DD|a
+Kinder- und Jugensportschule Frankfurt (Oder)|DD|a
+Kinder- und Jugensportschule Schwerin|DD|a
+Kiskőrösi KC|HU
+Kispest NKK|HU
+KJS Schaffhausen|CH
+Køge Håndbold|DK
+Körmendi DMTE|HU
+La Salle HC|MT
+Laetitia Nantes Handball|FR
+Lakers Stäfa
+Liechtenstein Handball Association|LI|f
+MBB SG Manching|DE
+MKS Gniezno|PL
+MKS Karczew|PL
+New England Freeze|US
+New York Athletic Club handball team
+New York City THC
+New York City THC 1
+New York City THC 2
+NOR HK|NO
+Nordkøbenhavn Håndbold|DK
+Norrbotten Handball Association|SE|f
+Orlęta Zwoleń|PL
+Panellinios Handball|GR
+Podatkova University|UA
+Pors Håndball|NO
+Reistad IL|NO
+RIP Beach Handball Club|US
+RK Levalea 2010|ME
+RK Omišalj|HR
+RK Sesvete Agroproteinka|HR
+Røyken og Hurum HK|NO
+RSK Eglė
+RSV Rath-Heumar|DE
+Rukometni savez Beograda|RS
+SC Hamm 02|DE
+SC Siggenthal|CH
+Seen Tigers|CH
+SG 1978 Waldbrunn|DE
+SG Sportfreunde Marmagen/Nettersheim|DE
+SK Latgols|LV
+Skåne Handball Association|SE|f
+Skedsmo HK|NO
+Skogås HK|SE
+Småland–Blekinge Handball Association|SE|f
+Son HK|NO
+Sörhaga IK|SE
+SpG Walldürn|DE
+Sport Club Siemensstadt Berlin|DE
+Sportvereinigung Ahorn|DE
+SpVgg Altenerding|DE
+SpVgg Erdweg|DE
+SSV Jahn 1889 Regensburg|DE
+Stade Hendayais Handball|FR
+Stade sportif midien|TN
+Stockholm Handball Association|SE|f
+Støren SK|NO
+SV Anzing|DE
+SV Koweg Görlitz|DE
+SV Quitt Ankum|DE
+Svärtinge SK|SE
+Szentendrei NKE|HU
+TG Neureut|DE
+Tibro HK|SE
+TSV 1862 Bad Reichenhall|DE
+TSV Bad Abbach|DE
+TSV Bergkirchen|DE
+TSV Berkheim|DE
+TSV Eintracht Karlsfeld|DE
+TSV Fortitudo Gossau
+TSV Gaimersheim|DE
+TSV Haar|DE
+TSV Indersdorf|DE
+TSV Lohr|DE
+TSV St. Otmar St. Gallen
+TuS 1860 Pfarrkirchen|DE
+TuS Eintracht Wiesbaden|DE
+TuS Harsefeld|DE
+TuS Prien|DE
+Tuspo Weende|DE
+TV 1879 Hilpoltstein|DE
+TV 1885 Eggenfelden|DE
+TV Friedrichstein|DE
+TV Kaufleute Winterthur|CH
+TV Königsberg 1862 e.V.|DE
+TV Passau 1862|DE
+TV Schierling|DE
+TV Stetten|DE
+TVD Velbert 1870 e.V.|DE
+ULB Owls|BE
+Union sportive de Gremda|TN
+Uppland Handball Association|SE|f
+Urbanscape Loka|SI
+US Alfortville|FR
+USMA-West Point Black
+USMA-West Point Gold
+Värmland Handball Association|SE|f
+Västerbotten Handball Association|SE|f
+Västergötland Handball Association|SE|f
+Västernorrlands and Jämtland County Handball Association|SE|f
+VfL Rastede|DE
+Wydad de Casablanca|MA
+ŽJRK Bor|RS
+ŽRD Litija|SI
+ŽRK Devetka|ME
+ŽRK Medicinar|RS
+ŽRK Rovinj-Rovigno|HR
+ŽRK Srem|RS
+ŽRK Velenje|SI
+ŽRK Železničar|RS
+ŽRK Zelina|HR
+Zryw Chorzów|PL
+Zürcher Handball-Verband||f
+Γ.Σ. Δράμα '86|GR
+Балтийская Заря|RU
+Самара-Агро|RU
+Сокол|RU
+Ставрополье|RU
+Трэмп-Спартак|RU

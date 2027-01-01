@@ -1,0 +1,272 @@
+Grasshopper Zurich|CH||GC
+Fédération mondiale de curling||f|WCF
+Fédération italienne des sports de glace|IT|f|FISG
+European Curling Federation||f|ECF
+SC Riessersee|DE
+Fédération andorrane des sports de glace|AD|f|FAEG
+Real Federación Española de Deportes de Hielo|ES|f|FEDH RFEDH
+Skautafelag Akureyrar|IS
+U Sports|CA|f
+Ferencváros TC|HU
+Confederação Brasileira de Desportos no Gelo|BR|f
+Hamar IL|NO
+Loco Solare|JP
+Royal Caledonian Curling Club|GB|f
+Club de Curling le Royal Montréal|CA
+Curling Canada|CA|f
+IL Braatt|NO
+Münchener Eislauf-Verein|DE
+Reds du Nouveau-Brunswick|CA
+Slovak curling team|SK
+St. George's Golf and Country Club|CA
+Team Aomori|JP
+Toronto Cricket, Skating and Curling Club|CA
+Türkiye Buz Pateni Federasyonu|TR|f
+Australisch curlingteam
+Belgisch curlingteam|BE
+Bemidji Curling Club|US
+Bosnisch curlingteam|BA
+Braziliaans curlingteam|BR
+Canadees curlingteam|CA
+CC Legija|HR
+CC Zagreb|HR
+CK Croling|HR
+CK HPB-Čudnovati čunjaš|HR
+CK Silent|HR
+CK Vis|HR
+CK Zapruđe|HR
+Club de curling de granit|CA
+Curling Québec|CA|f
+Deens curlingteam|DK
+Duits curlingteam|DE
+Équipe masculine israélienne de curling|IL
+Filipijns curlingteam|PH
+German Curling Association|DE|f
+GKS Stoczniowiec Gdańsk|PL
+Golden Bears et Pandas de l'Alberta|CA
+Hongkongs curlingteam|HK
+Jamaicaans curlingteam|JM
+Kazachs curlingteam|KZ
+Keniaans curlingteam|KE
+Kirgizisch curlingteam
+Kölner EK|DE
+Mexicaans curlingteam
+Mexicaans curlingteam|MX
+Mongools curlingteam|MN
+Nigeriaans curlingteam
+Nigeriaans curlingteam|NG
+Nigerian curling team|NG
+Noors curlingteam|NO
+Nutana Curling Club|CA
+Puerto Ricaans curlingteam|PR
+Qatarees curlingteam|QA
+Rideau Curling Club|CA
+Saoedi-Arabisch curlingteam
+Sutherland Curling Club|CA
+Swedish Curling Association|SE
+Thais curlingteam|TH
+Türkiye Curling|TR|f
+Amerikaans curlingteam|US
+Ardsley Curling Club|US
+Assiniboine Memorial Curling Club|CA
+Association finlandaise de curling|FI|f
+Australian Curling Federation|AU|f
+Belarusian Curling Association|BY|f
+Belgische Curlingassociatie|BE|f
+Bergen Curling Club|NO
+Bohuslänska Curlingklubben|SE
+Brandon Curling Club|CA
+Broomstones Curling Club|US
+Burlington Curling Club|CA
+Bygdøy Curling Club|NO
+Caledonian Curling Club|CA
+Calgary Curling Club|CA
+Český svaz curlingu z.s.|CZ|f
+Charleswood Curling Club|CA
+Chatham Granite Club|CA
+Chicago Curling Club|US
+Chinese Curling Association|CN|f
+Chubu Electric Power Curling|JP
+CK Črni|HR
+CK Ledene|HR
+CK Skvadern|SE
+Club de curling de Buckingham|CA
+Club des sports sur glace Strasbourg-Alsace|FR
+CN Curling Club
+College Curling USA|US|f
+Cornwall Curling Club
+Crestwood Curling Club|CA
+Curl BC||f
+Curl Manitoba||f
+Curl PEI|CA|f
+Curling Alberta|CA|f
+Curling Club 66 Cortina|IT
+Curling Club Anpezo|IT
+Curling Club Dolomiti|IT
+Curling Club New Wave|IT
+Curling Club Olimpia|IT
+Curling Club Tofane|IT
+Curling Club Tre Cime|IT
+Curling Pilipinas|PH|f
+CurlON|CA|f
+Curlsask||f
+Dakota Curling Club|US
+Dalgety Bay Curling Club|GB
+Detroit Curling Club|US
+Deutscher Eislauf-Verband|DD|f
+Duluth Curling Club|US
+Dunsinane Curling Club|GB
+Eissport-Verband Baden-Württemberg|DE|f
+English Curling Association|GB|f
+Evenie Water Curling Club|GB
+Fédération néo-zélandaise de curling||f
+Fort Rouge Curling Club|CA
+FORTIUS|JP
+Frans curlingteam|FR
+Garrison Golf and Curling Club|CA
+Grand National Curling Club|US
+Granite Curling Club|US
+Great Lakes Curling Association|US|f
+Halifax Curling Club|CA
+Heather Curling Club|CA
+High Park Club|CA
+Ice Melters Curling Club|GB
+Iers curlingteam|IE
+IFK Uleåborg|FI
+Illinois Curling Association|US
+Indiaas curlingteam|IN
+Israel Curling Federation|IL|f
+Israëlisch curlingteam gemengd|IL
+JAPAN CURLING ASSOCIATION|JP|f
+Kelowna Curling Club|CA
+Kilsyth Curling Club|GB
+Korea Curling Federation|KR|f
+Kroatisch curlingteam|HR
+Lag Anna Hasselborg|SE
+Lag Arfwidsson|SE
+Lag Branäs|SE
+Lag Edin|SE
+Lag Gustafson|SE
+Lag Hasselborg|SE
+Lag Högström|SE
+Lag Johansson|SE
+Lag Kamp|SE
+Lag Lindholm|SE
+Lag Nils Carlsén|SE
+Lag Norberg|SE
+Lag Norgren|SE
+Lag Oscarius|SE
+Lag Per Carlsén|SE
+Lag Sigfridsson|SE
+Lag Sjöström|SE
+Lag Viktorsson|SE
+Leaside Curling Club|CA
+Lethbridge Curling Club|CA
+Lithuanian Curling Association|LT|f
+Litouws curlingteam|LT
+Luxemburgs curlingteam|LU
+Madison Curling Club|US
+Markinch Curling Club|GB
+Mayflower Curling Club|CA
+Milwaukee Curling Club|US
+Minnesota Curling Association|US|f
+Mountain Pacific Curling Association|US|f
+Nanaimo Curling Club|CA
+New Brunswick Curling Association
+Newfoundland and Labrador Curling Association||f
+Newtonmore Curling Club Hut|GB
+Nieuw-Zeelands curlingteam|NZ
+Norges Curlingforbund|NO|f
+Northern Ontario Curling Association|CA|f
+Nova Scotia Curling Association||f
+Oekraïens curlingteam|UA
+Oekraïens curlingteam
+Oslo Curlingklubb|NO
+Österreichischer Curling Verband|AT|f
+Ottawa Curling Club|CA
+Ottawa Hunt and Golf Club|CA
+Ottawa Valley Curling Association|CA|f
+Penicuik Curling Club|GB
+Pittsburgh Curling Club|US
+Plainfield Curling Club|US
+Pools curlingteam|PL
+Port Glasgow Curling Club|GB
+Portugees curlingteam|PT
+Potomac Curling Club|US
+Quinte Curling Club|CA
+Red Deer Curling Club|CA
+Richmond Hill Curling Club|CA
+Roemeens curlingteam|RO
+Royal Canadian Curling Club|CA
+Royal City Curling Club|CA
+Royal Glenora Club|CA
+Royal Kingston Curling Club|CA
+Russian Curling Federation|RU
+Sächsische Eissport Verband|DE|f
+San Francisco Bay Area Curling Club|US
+Scheen Curling Klubb|NO
+Servisch curlingteam|RS
+Sloveens curlingteam|SI
+Slowaaks curlingteam|SK
+Snarøen CC|NO
+Söderhamns CK|SE
+Soo Curlers Association|CA
+Sopot Curling Club|PL
+St. John's Curling Club
+St. Paul Curling Club|US
+St. Vital Curling Club|CA
+Steinbach Curling Club|CA
+Sundbybergs CK|SE
+Sundsvalls CK|SE
+Swisscurling Association|CH|f
+Taiwanees curlingteam|TW
+Team Fujikyu
+Team Verreycken|BE
+The Glencoe Club|CA
+TM Karuizawa|JP
+Turks curlingteam|TR
+Txuri Berri Izotz Taldea|ES
+Unionville Curling Club|CA
+United States Curling Association|US|f
+University of Nebraska Curling Guild|US
+Utica Curling Club|US
+Victoria Curling Club|CA
+Wisconsin State Curling Association|US|f
+Zuid-Koreaans curlingteam|KR
+Тихоокеанско-Азиатская федерация кёрлинга
+1. OÖ Curling Club Traun|AT
+Aichi Curling Association|JP
+Akita Curling Association|JP
+All Kanto Curling Conference|JP
+Aomori Curling Association|JP
+CC Füssen|DE
+Chiba Curling Association|JP
+Club de Curling Glenmore|CA
+Club de curling Laval‑sur‑le‑Lac|CA
+Club de Curling Montréal-Ouest|CA
+Club de curling Pointe Claire|CA
+Curling Association of Toyama|JP
+Curling club de Baie-D’Urfé|CA
+Ehime Curling Association|JP
+Federația Română de Curling|RO|f
+Fukushima Curling Association|JP
+Granite Curling Club|CA
+Hiroshima Curling Association|JP
+Hokkaido Curling Association|JP
+Ilderton Curling Club|CA
+Kanagawa Curling Association|JP
+Kitzbühel Curling Club|AT
+Miyagi Curling Association|JP
+Moskvich|RU|a
+Nagano Curling Association|JP
+New Caledonian Curling Club|CA
+Niigata Curling Association|JP
+Okayama Curling Association|JP
+Ottakringer Curlingclub|AT
+Øvre Holen Curlingforening|NO
+Tochigi Curling Associacion|JP
+Tokyo Curling Club|JP
+TuS Harsefeld|DE
+Yamagata Curling Association|JP
+Yamanashi Curling Association|JP
+Yellowknife Curling Centre|CA

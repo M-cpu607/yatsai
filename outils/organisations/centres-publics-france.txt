@@ -1,0 +1,24 @@
+# Établissements publics du sport de haut niveau, absents de Wikidata ou mal
+# rangés. Simples propositions de saisie : à relire à chaque réorganisation.
+INSEP
+CREPS Île-de-France
+CREPS de Bordeaux
+CREPS de Toulouse
+CREPS de Montpellier-Font-Romeu
+CREPS Provence-Alpes-Côte d'Azur
+CREPS Auvergne-Rhône-Alpes
+CREPS de Vichy
+CREPS de Poitiers
+CREPS des Pays de la Loire
+CREPS Centre-Val de Loire
+CREPS de Wattignies
+CREPS de Reims
+CREPS de Nancy
+CREPS de Strasbourg
+CREPS Bourgogne-Franche-Comté
+CREPS de La Réunion
+CREPS Antilles-Guyane
+École nationale de voile et des sports nautiques
+École nationale des sports de montagne
+Centre national de ski nordique et de moyenne montagne
+Institut français du cheval et de l'équitation

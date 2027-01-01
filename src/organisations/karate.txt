@@ -1,0 +1,213 @@
+Boca Juniors|AR||CABJ
+SE Palmeiras|BR||SEP
+Gimnasia La Plata|AR||GELP
+CA Rosario Central|AR||CARC
+Kyokushinkai|JP|f
+Fédération mondiale de karaté||f|WKF
+Japan Karate Association|JP|f|JKA
+Smouha SC|EG
+Club Atlético Temperley|AR
+CA San Martín|AR
+Club Atlético Defensores de Belgrano|AR
+CS Dinamo București|RO
+Estudiantil Porteño|AR
+Società Ginnastica Andrea Doria|IT
+World Kickboxing Association||f|WKA
+Fédération européenne de karaté||f|EKF
+Club Atlético Douglas Haig|AR
+Club Atlético Palermo|AR
+Japan Karate Federation Wadokai
+Club Natació Terrassa|ES
+Japan Karate Federation|JP|f
+MTV Ingolstadt|DE
+Seigokan
+Shinkyokushinkai|JP|f
+VfB Friedrichshafen|DE
+ASC Göttingen von 1846|DE
+Asian Karatedo Federation||f
+Fédération panaméricaine de karaté||f
+Istanbul BB|TR
+Regatas Corrientes|AR
+TSC Berlin|DE
+VfR Garching|DE
+Black House|BR
+Freiburger Turnerschaft von 1844|DE
+International Karate Organization|JP|f
+Montevideo Rowing Club|UY
+TSC Eintracht Dortmund 48/95|DE
+TSG Weinheim|DE
+Cesar Gracie Jiu-Jitsu
+Club de Golf del Uruguay|UY
+Club Deportivo Boston College|CL
+Club Italiano|AR
+Egypt Karate Federation|EG|f
+Federazione Italiana Judo Lotta Karate Arti Marziali|IT|f
+Hämeenlinnan Tarmo|FI
+Karate Federation of Nigeria|NG|f
+Kocaeli Büyükşehir Belediyesi Kağıt Spor Kulübü|TR
+MTV Stuttgart|DE
+Regatta Club Guanabara|BR
+Renbukai|JP|f
+Sport Club do Porto|PT
+TSV Landsberg|DE
+Armenian National Karate Federation|AM|f
+Bangladesh Karate Federation|BD|f
+Bramfelder SV|DE
+Club Atlético Ayacucho|AR
+Deutscher Karate Verband|DE|f
+Dresdner SSV|DE
+FC Schüttorf 09|DE
+Federacion Argentina de Karate|AR|f
+Fédération française de karaté|FR|f
+Fédération tunisienne de karaté et disciplines associées|TN|f
+Japan Karate-Do Ryobu-Kai||f
+Karate India Organisation|IN|f
+Karate klub Ljubišnja|BA
+Kyokushin-kan|JP
+Mongolian Karate-do Federation|MN
+Pakistan Karate Federation|PK|f
+Polish Karate Federation|PL|f
+Real Federación española de karate y disciplinas asociadas|ES|f
+SC Berlin|DE
+SC Krefeld 05|DE
+SC Nürnberg 04|DE
+TSB Flensburg|DE
+TSV Schmiden|DE
+TSV Tauberbischofsheim|DE
+Turngemeinde Bornheim|DE
+Turnverein Gladbeck|DE
+VfL Stade|DE
+Wadokai Karatedo Shingitai Italia|IT|f
+World Genseiryū Karatedō Federation||f
+World So-Kyokushin|JP
+African Karate Federation||f
+Allegheny Shotokan Karate||a
+Amateur Karate Unie|SR|f
+Asociación Atlético Boxing Club|AR
+Associació Sant Martí Esport|ES
+ASV Sangerhausen|DE
+Australian Karate Federation|AU|f
+Bayerischer Karate Bund|DE|f
+Belgian Amateur Karate Federation|BE|f
+Budo Karate Oostende|BE
+Caribbean Karate Federation||f
+Český svaz karate|CZ|f
+Chinese Karate Association|CN|f
+Eintracht '93 Walldürn|DE
+Emmaboda karateklubb|SE
+Estonian Karate Federation|EE|f
+Fana Karate Club|NO
+Federation Belge de Karate|BE|f
+Fédération malienne de karaté|ML|f
+Federazione Italiana Karate
+Federazione Italiana Karate Tradizionale e discipline Affini|IT|f
+Fóti SE|HU
+Ghana Karate Do Association|GH|f
+Gui Sportsklubb|NO
+Hausbruch-Neugrabener Turnerschaft|DE
+Hellenic Karate Federation|GR|f
+Hülser Sportverein|DE
+International Karate Organization World Zen-Kyokushin|JP
+Kampfkunst Kollegium|DE|f
+Karate Association of India|IN|f
+Karate ohne Grenzen|DE
+Karlstad karateförening|SE
+Kazakhstan Karate-do Federation|KZ|f
+Kime Aalter|BE
+KK Hiryukan|NO
+Korea Karate-do Federation|KR|f
+Korson Kaiku|FI
+Kristiansand KC|NO
+Kristiansund KK|NO
+Kyokushin Kenbukai|JP
+MTV 1862 Pfaffenhofen|DE
+MTV Ludwigsburg|DE
+MTV Vorsfelde|DE
+Nepal Karate Federation|NP|f
+Norges Kampsportforbund|NO|f
+Norges tradisjonelle karateforbund|NO|f
+OSI Karate|NO
+Philippine Karatedo Federation|PH|f
+Polizei SV Bielefeld|DE
+Rana KK|NO
+Rørvik Idrettslag|NO
+Sandefjord Tradisjonelle Karateklubb|NO
+SC Alstertal-Langenhorn|DE
+SC Hemmingen-Westerfeld|DE
+Shinkyokushin Norway|NO|f
+Shotokan Karateclub Zottegem|BE
+Società Ginnastica Angiulli|IT
+Sokol Pardubice|CZ
+Sport athlétique Gazinet-Cestas|FR
+Spydeberg KK|NO
+Stavanger Karateklubb|NO
+Surinaamse Karate Associatie|SR|f
+SV Fun-Ball Dortelweil|DE
+SV Motor Mickten-Dresden|DE
+Trinidad and Tobago Karate Union||f
+Tromsø KK|NO
+TSV Deggendorf|DE
+TSV Grafing|DE
+TSV Turnerbund München|DE
+TuRa Harksheide|DE
+Turner-Club Gelsenkirchen 1874|DE
+TuS Fürstenfeldbruck|DE
+TV 1861 Ingolstadt|DE
+TV Holz|DE
+UKK Bosna|BA
+Union Belge de Karaté|BE|f
+USA National Karate-do Federation|US|f
+USC Magdeburg|DE
+USV TU Dresden|DE
+Vågsbygd KK|NO
+Viborg Karate Skole|DK
+VSC Dukla Banská Bystrica|SK
+Walddörfer SV|DE
+World Kyokushin-Kai Karate Organization|JP
+World Union of Karate Do Federations||f
+התאחדות הקראטה בישראל|IL|f
+الاتحاد السعودي للكاراتيه|SA|f
+1. FC Beilngries|DE
+1. SC Norderstedt|DE
+A.S.D. Polisportiva Olonia|IT
+AA São Mamede|PT
+CP Mijas|ES
+DJK Ingolstadt|DE
+FC Ehekirchen|DE
+FC Ergolding|DE
+FC Gerolfing|DE
+FC Tegernheim|DE
+Fédération aragonaise de karaté|ES|f
+Fédération Burkinabè de Karaté-Do|BF
+Gairinkai Karate-Do|BR|a
+İstanbul Büyükşehir Belediyespor
+Judo-Karaté Club La Chaux-de-Fonds|CH
+Karateverein Obrigheim|DE
+MBB SG Manching|DE
+MMA Shuraki|IL|a
+Sarpsborg karateklubb|NO
+SC Buch am Erlbach|DE
+Seigokan Brasil|BR
+Shinkyokushin Karate Thailand|TH|a
+Sport Club Siemensstadt Berlin|DE
+SV Adelshofen-Nassenhausen|DE
+SV Altheim 1947|DE
+SV Amerang|DE
+SV Eggmühl|DE
+SV Quitt Ankum|DE
+TG Böckingen|DE
+Tōwa-ryū International
+TSV Allershausen|DE
+TSV Bad Griesbach 1888|DE
+TSV Burgheim|DE
+TSV Großmehring|DE
+TSV Ingolstadt-Nord|DE
+TSV Kareth-Lappersdorf|DE
+TSV Neuried|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Ebersdorf|DE
+TuS Eintracht Wiesbaden|DE
+TV Freyung|DE
+TV Vohburg|DE
+Universitetets KK|NO
+Wandsbeker Turnerbund|DE

@@ -1,0 +1,290 @@
+Eintracht Francfort|DE||SGE
+Club Alianza Lima|PE
+Fnatic|GB||FNC
+Natus Vincere|UA||NAVI
+Ninjas in Pyjamas|SE||NIP
+HK Kópavogur|IS||HK
+Team Liquid|US
+Cloud9|US||C9
+Team Vitality|FR||VIT
+Astralis|DK
+G2 Esports|ES
+T1|KR||SKT
+SK Gaming|DE
+Fédération internationale d'e-sport||f
+Team Secret
+Evil Geniuses|US||EG
+FACEIT|GB
+FURIA Esports|BR||FUR
+Team Spirit|RU
+Alliance
+Klepp IL|NO
+Korean e-Sports Association|KR
+Team SoloMid|US||TSM
+Edward Gaming|CN||EDG
+Gen.G|KR||GEN
+Heroic
+Team Falcons|SA
+Complexity Gaming|US||COL
+DAMWON Gaming|KR||DK DWG
+Eintracht Duisburg 1848|DE
+HIFK|FI||HIFK
+Invictus Gaming|CN||CCM
+Made in Brazil|BR||MIBR
+Team Envy|US
+Wemade Entertainment
+Dignitas|GB||DIG
+LGD Gaming|CN||LGD
+MAD Lions|ES||MAD
+Philadelphia Fusion|KR
+Samsung Galaxy|KR||SSW SSB SSG
+Sentinels|US||SEN
+Shanghai Dragons|CN
+Gambit Esports|GB
+Hangzhou Spark|CN
+KT Rolster|KR
+London Spitfire|GB
+New York Excelsior|US
+OpTic Gaming|US
+Paris Saint-Germain Esports|FR
+Rogue|US
+Royal Never Give Up|CN
+San Francisco Shock|US
+Unicorns of Love|DE
+Bilibili Gaming|CN
+Chengdu Hunters|CN
+DRX|KR
+FunPlus Phoenix|CN
+Galaxy Racer
+Greifswalder FC|DE
+Guangzhou Charge|CN
+KOI|ES
+Kongsberg IF|NO
+Los Angeles Gladiators|US
+Los Angeles Valiant|US
+LOUD
+NewBee
+ASC Göttingen von 1846|DE
+EVOS Esports jaya|ID
+Flash Wolves|TW
+Godsent|SE
+H2k-Gaming|GB
+Immortals|US
+LDLC OL|FR
+LNG Esports|CN
+Luminosity Gaming|CA
+Misfits Gaming|GB
+OGN Entus|KR
+OMG|CN
+ONIC Esports|ID
+Origen|ES
+Paper Rex|SG
+Paris Eternal|FR
+Renegades|US
+Rex Regum Qeon|ID
+Taipei Assassins|TW
+Team WE|CN
+The MongolZ|MN
+Top Esports|CN
+Vancouver Titans|CA
+Vici Gaming|CN
+Weibo Gaming|CN
+Atlanta Reign|US
+BIG|DE
+Bren Esports|PH
+DetonatioN FocusMe|JP
+Eternal Fire
+Florida Mayhem|US
+Gjerpen IF|NO
+Houston Outlaws|US
+IF Birkebeineren|NO
+Imperial Esports|BR
+PaiN Gaming|BR
+Paris Saint-Germain|FR
+Prime (команда)
+Pro100|UA
+Russian eSports Federation|RU|f
+Saudi Esports Federation|SA|f
+SlayerS
+Splyce|CA
+Team Roccat|DE
+Toronto Defiant|CA
+U.S. Army Esports|US
+Victory Five|CN
+4Kings
+Ahq eSports Club|TW
+Anyone's Legend|CN
+BNK FearX
+Boston Uprising|US
+Burmese Ghouls|MM
+Dark Passage|TR
+DN SOOPers
+Esports Federation of Ukraine|UA|f
+FC Schalke 04 Esports|DE
+Flipside Tactics|US
+Galions|FR
+Isurus|BR
+Nova Esports
+PSG Talon
+RunAway|KR
+SCARZ|JP
+Stokke IL|NO
+Team BDS
+Team Heretics|ES
+ThunderTalk Gaming|CN
+Ultra Prime
+Vimpelin Veto|FI
+ZETA DIVISION
+A1 Esports|BD
+Åmot IF|NO
+Asian Electronic Sports Federation||f
+Beyond Gaming|TW
+Boston Breach
+Carolina Royal Ravens|GB
+Cloud9 New York
+Crazy Raccoon|JP
+DarkZero Esports|US
+Dashing Buffalo|VN
+Eldar IL|NO
+Faze Vegas|US
+Fédération tunisienne des sports électroniques|TN|f
+Flamengo eSports|BR
+Florida Mutineers|US
+G-Rex|CN
+GAM Esports|VN
+GiantX|GB
+Griffin|KR
+Guild Esports|GB
+Hong Kong Attitude|CN
+IGZIST|JP
+IL Hei|NO
+IL ROS|NO
+J Team|TW
+Los Angeles Thieves|US
+Machi Esports|TW
+MEGA Esports|TH
+Minnesota Rokkr
+National Association of Collegiate Esports|CA|f
+ONIC Philippines|PH
+OpTic Chicago|US
+Philippine Esports Organization|PH|f
+QT DIG∞|JP
+Rare Atom
+Space Soldiers
+Spacestation Gaming|US
+Stalwart Esports|IN
+SuperMassive Blaze|TR
+Talon Esports|CN
+Team 8|US
+Team Flash|SG
+Team Vulcun|US
+TNC Pro Team|PH
+Toronto Ultra|CA
+Twisted Minds|SA
+United Kingdom eSports Association|GB|f
+Vegas Falcons|FR
+XSET|US
+00NATION|NO
+Absolute|JP
+AC Monza Team eSports|IT
+AGAiN|PL
+AGO esports|PL
+Alter Ego Esports|ID|f
+Apeks|NO
+Asterisk*|SG
+ATL Academy|US
+Bacon Time
+BetBoom Team|RU
+Bigetron Esports|ID|f
+Centre Colonels|US
+Chiefs Esports Club|AU
+Club Alianza Lima e-Sports|PE
+COGnitive Gaming|US
+Columbia Cougars|US
+Confederation of African Esports||f
+DFI BLADES|KR
+Disguised
+Eintracht Spandau
+Esports Federation of Indonesia|ID|f
+Father's Back|JP
+FAV gaming|JP
+Fear Factory X-Fi|PL
+Final Boss|US
+Finnish Esports Federation|FI|f
+For Our Utopia
+Frank Esports|CN
+Fusion University|KR
+FXOpen
+Gaimin Gladiators
+Gameburg Team|PL
+Geek Fam|ID
+Gentle Mates|FR
+Giochi Elettronici Competitivi|IT
+HAVU Gaming|FI
+Herøya IF|NO
+Hokksund IL|NO
+Infamous Gaming
+Japan e-Sports Facilitate Association|JP|f
+Japan eSports Union|JP
+Jazz Gaming
+Joblife|FR
+Kanga Esports|AU
+KOVA Esports|FI
+LinGan e-Sports|CN
+LMQ|US
+Manchester City Esports
+Moist Esports
+MURASH GAMING|JP
+NAGOYA OJA|JP
+Nannestad Idrettslag|NO
+NS호서
+Old Generations
+Omega|PH
+ORDER|AU
+Palestinian Electronic Sports Federation|PS|f
+Panathinaikos eSports|GR
+Playwell Esport|NO
+RIDDLE|JP
+Rogue Warrior|CN
+Sætre IF Graabein|NO
+SBENU Korea
+SEM9|MY
+SJ Gaming|FI
+Slate Esports
+STX Soul
+Team Azubu
+Team CC|CN
+Team Coast|US
+Team SCV Life
+Tempo Storm|US
+TSV Oftersheim|DE
+Ukrainian Professional Esports Association|UA
+Winterfox|US
+XL2 Academy|US
+ZeNEX
+9Z Team|AR
+AKIHABARA ENCOUNT|JP
+All Gamers|CN
+Basilisk
+BeenoStorm|JP
+Crest Gaming|JP
+Dark Skies eSports|US
+Dragon Sector|PL
+EVA:e|JP
+FCB eSports|ES
+FRAG.GG|UZ
+Froyotech|US
+G-STAR Gaming
+Hagerman High School Esports|US
+Kviteseid Idrettslag|NO
+LeFrenchMelee|FR|f
+Opertum eSports|GR
+Pcific esports|TR
+QazaQ BRO|KZ
+Saishunkan Sol Kumamoto|JP
+SBI e-Sports|JP
+Shifters|CH
+Team IBIS|JP
+Titan Esports Club|CN
+University of Guam Tritons|US
+YOSHIMOTO Gaming

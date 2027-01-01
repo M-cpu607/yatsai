@@ -65,7 +65,7 @@ export function ChampVille({ valeur, onChange, libelle = 'Ta ville', fond = C.su
           {suggestions.map((v) => (
             <li key={`${v.nom}${v.lat}${v.lon}`} role="option" aria-selected="false">
               <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => choisir(v)}
-                className="w-full min-h-12 px-4 py-2 flex items-baseline justify-between gap-3 text-left">
+                className="w-full min-h-12 px-4 py-2 flex items-center justify-between gap-3 text-left">
                 <span className="text-[15px] font-semibold" style={{ color: C.text }}>{v.nom}</span>
                 <span className="text-[13px] text-right" style={{ color: C.textDim }}>{sousTitre(v)}</span>
               </button>

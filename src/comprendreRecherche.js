@@ -6,25 +6,14 @@
 // résultat immédiat et toujours le même. Ce qui n'est pas compris est rendu
 // dans `reste`, pour que l'écran le dise au lieu de l'ignorer en silence.
 
+import { SPORTS } from './sports.js'
+
 export const sansAccents = (t) => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 
-const SPORTS_MOTS = {
-  'football-us': ['football americain', 'foot americain', 'foot us', 'nfl'],
-  foot: ['football', 'foot', 'footballeur', 'footballeuse', 'soccer'],
-  basket: ['basketball', 'basket', 'basketteur', 'basketteuse'],
-  rugby: ['rugby', 'rugbyman', 'rugbywoman'],
-  hand: ['handball', 'hand', 'handballeur', 'handballeuse'],
-  volley: ['volleyball', 'volley', 'volleyeur', 'volleyeuse'],
-  tennis: ['tennis', 'tennisman', 'tenniswoman'],
-  baseball: ['baseball'],
-  cyclo: ['cyclisme', 'cycliste', 'velo', 'bmx', 'vtt'],
-  kite: ['kitesurf', 'kite'],
-  surf: ['surf', 'surfeur', 'surfeuse'],
-  skate: ['skateboard', 'skate', 'skateur', 'skateuse'],
-  snow: ['snowboard', 'snow', 'snowboardeur', 'snowboardeuse'],
-  ski: ['ski', 'skieur', 'skieuse'],
-  ultimate: ['ultimate', 'frisbee'],
-}
+// Le terme le plus long d'abord : « tennis de table » avant « tennis ».
+const plat = (t) => sansAccents(t).replace(/[',;.!?-]+/g, ' ').replace(/\s+/g, ' ').trim()
+const SPORTS_MOTS = SPORTS.flatMap(({ id, label, mots }) => [label, ...mots].map(t => [plat(t), id]))
+  .sort((a, b) => b[0].length - a[0].length)
 
 // Mots de tous les jours → débuts des libellés de poste du référentiel. Un mot
 // large (« un milieu ») désigne plusieurs postes : on les prend tous.
@@ -105,10 +94,8 @@ export function comprendreRecherche(phrase, { postesParSport = {} } = {}) {
   }
 
   // Sport
-  for (const [id, termes] of Object.entries(SPORTS_MOTS)) {
-    const t = termes.find(prendre)
-    if (t) { filtres.sport = id; break }
-  }
+  filtres.sport = SPORTS_MOTS.find(([terme]) => prendre(terme))?.[1]
+  if (!filtres.sport) delete filtres.sport
 
   // Niveau
   // Les situations se lisent avant (« jeune pro » contient « pro ») mais se

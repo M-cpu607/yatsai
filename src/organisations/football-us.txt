@@ -1,0 +1,2978 @@
+SE Palmeiras|BR||SEP
+Fluminense FC|BR
+Patriots de la Nouvelle-Angleterre|US
+Chiefs de Kansas City|US
+Packers de Green Bay|US||GNB
+Bears de Chicago|US
+Commanders de Washington|US
+Giants de New York|US||NYG
+Eagles de Philadelphie|US
+Falcons d'Atlanta|US
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+Seahawks de Seattle|US
+Steelers de Pittsburgh|US
+49ers de San Francisco|US
+Bengals de Cincinnati|US
+Chargers de Los Angeles|US
+Cowboys de Dallas|US
+Raiders de Las Vegas|US
+Rams de Los Angeles|US
+Broncos de Denver|US
+Colts d'Indianapolis|US
+Lions de Détroit|US
+Saints de La Nouvelle-Orléans|US
+Titans du Tennessee|US
+Vikings du Minnesota|US
+Bills de Buffalo|US
+Browns de Cleveland|US
+Buccaneers de Tampa Bay|US
+Cardinals de l'Arizona|US
+Jaguars de Jacksonville|US
+Ravens de Baltimore|US
+Texans de Houston|US
+Dolphins de Miami|US
+Jets de New York|US
+Panthers de la Caroline|US
+Francfort Universe|DE
+Fédération internationale de football américain|FR|f|IFAF
+Francfort Galaxy|DE
+Djurgårdens IF|SE||DIF
+Spartans de Michigan State|US
+Longhorns du Texas|US
+Golden Gophers du Minnesota|US
+Tar Heels de la Caroline du Nord|US
+Wolverines du Michigan|US
+Bruins d'UCLA|US
+Ducks de l'Oregon|US
+Razorbacks de l'Arkansas|US
+SV Arminia Hanovre|DE
+Wildcats du Kentucky|US
+All-Pro|US
+Braunschweig Lions|DE
+Buckeyes d'Ohio State|US
+Cornhuskers du Nebraska|US
+Crimson d'Harvard|US
+Crimson Tide de l'Alabama|US
+Hoosiers de l'Indiana|US
+Hoyas de Georgetown|US
+Jayhawks du Kansas|US
+Pioners de L'Hospitalet|ES
+Raiders du Tyrol|AT
+Trojans de l'USC|US
+Wildcats de l'Arizona|US
+Badgers du Wisconsin|US||UW
+Bears de Baylor|US
+Boilermakers de Purdue|US
+Bulldogs de la Géorgie|US
+Cardinals de Louisville|US
+Cavaliers de la Virginie|US||UVA
+Cyclones d'Iowa State|US||ISC IAC ISU
+Dracs de Badalona|ES
+Dragons de New York|US
+Fighting Irish de Notre Dame|US
+Golden Bears de Californie|US
+Hamburg Sea Devils|DE
+Huskies de Washington|US
+Huskies du Connecticut|US
+National Association of Intercollegiate Athletics|US|f|NAIA
+Nittany Lions de Penn State|US
+Orange de Syracuse|US
+Panthers Wrocław|PL
+Tigers d'Auburn|US
+Tigers de Clemson|US
+Tigers de LSU|US
+Wildcats de Northwestern|US
+Wolfpack de North Carolina State|US
+AFC Vienna Vikings|AT
+Aggies du Texas|US
+Bears de Brown|US
+Beavers de l'État de l'Oregon|US
+Berlin Adler|DE
+Big Red de Cornell|US
+Blue Devils de Duke|US
+Broncos de Western Michigan|US
+Bulldogs de Gonzaga|US
+Bulldogs de Yale|US
+Cardinal de Stanford|US
+Cougars de Houston|US||UH
+Cowboys et Cowgirls d'Oklahoma State|US||OSU
+Eagles de Boston College|US
+Firebats de Valence|ES
+Gators de la Floride|US
+Hawkeyes de l'Iowa|US
+Helsinki Roosters|FI
+Horned Frogs de TCU|US
+Hurricanes de Miami|US
+Minutemen d'UMass|US
+Mustangs de SMU|US
+Osos de Madrid|ES
+Owls de Rice|US
+Rams d'Istanbul|TR
+Redhawks de Miami|US
+Scarlet Knights de Rutgers|US
+Seamen de Milan|IT
+Seminoles de Florida State|US
+Silesia Rebels|PL
+Sooners de l'Oklahoma|US
+Sun Devils de l'État de l'Arizona|US
+Terrapins du Maryland|US
+Tigers de Memphis|US
+Volunteers du Tennessee|US
+Wildcats de Kansas State|US
+Wildcats de Villanova|US
+Asian Federation of American Football||f
+Aztecs de San Diego State|US
+Barcelona Dragons|ES
+Bearcats de Cincinnati|US
+Berlin Thunder (ELF)|DE
+Big Green de Dartmouth|US
+Black Bears du Maine|US
+Black Knights de l'Army|US
+Blue Devils d'Hambourg|DE
+Bulldogs de Fresno State|US
+Bulldogs de Mississippi State|US
+Bulls de Buffalo|US
+Carlstad Crusaders|SE
+Commodores de Vanderbilt|US
+Cowboys du Wyoming|US
+Defenders du District de Columbia|US
+Demon Deacons de Wake Forest|US
+Eagles de Varsovie|PL
+Falcons de l'Air Force|US
+Fehérvár Enthroners|HU
+Fighting Hawks du Dakota du Nord|US
+Fighting Illini de l'Illinois|US
+Green Wave de Tulane|US
+Hokies de Virginia Tech|US
+Kiel Baltic Hurricanes|DE
+Kings de Leipzig|DE
+Knights de l'UCF|US
+Lions de Bergame|IT
+Lions de Columbia|US
+Lions de Prague|CZ
+Mountaineers de la Virginie-Occidentale|US
+OSC Bremerhaven|DE
+Pan American Federation of American Football||f
+Panthers de Pittsburgh|US
+Pioneers de Denver|US
+Rebels d'Ole Miss|US
+Rebels d'UNLV|US
+Red Raiders de Texas Tech|US
+Spartans de San Jose State|US
+Tigers de Princeton|US
+Tigers du Missouri|US
+Titans de Cal State Fullerton|US
+Utes de l'Utah|US
+Yellow Jackets de Georgia Tech|US
+Aggies d'Utah State|US
+Argonautes d'Aix-en-Provence|FR
+Battlehawks de Saint-Louis|US
+Beach de Long Beach State|US
+Bears de Missouri State|US
+Belgrade Vukovi|RS
+Black Panthers de Thonon|FR
+Boğaziçi Sultans|TR
+Bratislava Monarchs|SK
+Broncos de Boise State|US
+Bulls de South Florida|US
+Catamounts du Vermont|US
+Cologne Centurions|DE
+Cougars de l'État de Washington|US
+Coyotes Santurtzi|ES
+Crush du Colorado|US
+Eagles d'Eastern Washington|US
+Eidsvoll 1814s|NO
+Falcons de Bowling Green|US
+Flames de Liberty|US
+Flash de La Courneuve|FR
+Florida Gators football|US
+Gamecocks de la Caroline du Sud|US
+Golden Eagles de Southern Miss|US
+Golden Hurricane de Tulsa|US
+Golden Panthers de Florida International|US
+Graz Giants|AT
+Huskies de Northeastern|US
+IFAF Europe|DE|f
+IMG Academy|US|a
+Jacksonville Sharks|US
+Lobos du Nouveau-Mexique|US
+London Blitz|GB
+Los Angeles Kiss|US
+Mean Green de North Texas|US
+Mean Machines de Stockholm|SE
+Midshipmen de la Navy|US
+Mountaineers d'Appalachian State|US
+Mustangs de Cal poly|US
+Panthers de Parme|IT
+Patriots de Moscou|RU
+Porvoo Butchers|FI
+Predators d'Orlando|US
+Quakers de Penn|US
+Rams de Colorado State|US
+Ravens de Munich|DE
+Renegades d'Arlington|US
+Rhein Fire|DE
+Rush de Chicago|US
+Seinäjoki Crocodiles|FI
+Shockers de Wichita State|US
+South Alabama Jaguars|US
+Storm de Tampa Bay|US
+Trojans de Troy|US
+Vikings de Vienne|AT
+Warhawks de Louisiana-Monroe|US
+Wolf Pack du Nevada|US
+Zips d'Akron|US
+49ers de Charlotte|US
+Aggies d'UC Davis|US
+Aggies de New Mexico State|US
+Arlanda Jets|SE
+Birmingham Bulls|GB
+Bison de North Dakota State|US
+Blazers de l'UAB|US
+Blue Raiders de Middle Tennessee|US
+Bobcats de l'Ohio|US
+Budapest Wolves|HU
+Buffaloes du Colorado|US
+Bulldogs de Butler|US
+Bulldogs de Louisiana Tech|US
+Calanda Broncos|CH
+Cardinals de Ball State|US
+Chanticleers de Coastal Carolina|US
+Chippewas de Central Michigan|US
+Cologne Falcons|DE
+Command de Kansas City|US
+Copenhagen Towers|DK
+Cougars de BYU|US
+Coyotes du Dakota du Sud|US
+Crusaders de Holy Cross|US
+Destroyers de Columbus|US
+Dukes de James Madison|US
+Düsseldorf Panther|DE
+Eagles d'Eastern Michigan|US
+Équipe NFL de la décennie 2000|US
+Fightin' Blue Hens du Delaware|US
+Frogs de Legnano|IT
+Futbol Club Barcelona|ES
+Georgia Southern Eagles|US
+Golden Eagles de Marquette|US
+Golden Flashes de Kent State|US
+Helsinki Wolverines|FI
+Hilltoppers de Western Kentucky|US
+Houston Christian Huskies|US
+Hurricanes de la Sarre|DE
+Huskies de Northern Illinois|US
+IFAF Africa||f
+Las Rozas Black Demons|ES
+London Olympians|GB
+Lumberjacks de Northern Arizona|US
+Madrid Bravos|ES
+Matadors de Cal State Northridge|US
+Mercenaries de Marbourg|DE
+Miners d'UTEP|US
+Musketeers de Xavier|US
+Nordic Storm|DK
+Oceania Federation of American Football|AU|f
+Oslo Vikings|NO
+Owls de Florida Atlantic|US
+Owls de Kennesaw State|US
+Owls de Temple|US
+PA Knights|GB
+Paris Musketeers|FR
+Pirates d'East Carolina|US
+Prague Panthers|CZ
+Ragin' Cajuns de Louisiana-Lafayette|US
+Raiders de Colgate|US
+Rampage de Grand Rapids|US
+Rattlers de l'Arizona|US
+Red Wolves d'Arkansas State|US
+Roadrunners d'UTSA|US
+Rockets de Toledo|US
+SaberCats de San José|US
+Saint Petersburg Griffins|RU
+Seawolves de Stony Brook|US
+Slavs (Kyiv)|UA
+Steel de Portland|US
+Sycamores d'Indiana State|US
+Taft Vantaa|FI
+Templiers d'Élancourt|FR
+Triangle Razorbacks|DK
+Tyresö Royal Crowns|SE
+Unicorns de Schwäbisch Hall|DE
+Vålerenga Trolls|NO
+Vikings de Portland State|US
+VooDoo de La Nouvelle-Orléans|US
+Waves de Pepperdine|US
+Wildcats d'Abilene Christian|US
+Wildcats de Northern Michigan|US
+Wildcats de Weber State|US
+Wildcats du New Hampshire|US
+Yankees de New York|US
+A.A.C. Eagles|US
+Aggies de North Carolina A&T|US
+Angels Toruń|PL
+Ansbach Grizzlies|DE
+Åsane Seahawks|NO
+Avengers de Los Angeles|US
+Barberà Rookies|ES
+Barcelona Búfals|ES
+Barcelona Uroloki|ES
+Bearkats de Sam Houston State|US
+Bears de Northern Colorado|US
+Belgrade Blue Dragons|RS
+Bengals d'Idaho State|US
+Berlin Rebels|DE
+Bethune–Cookman Wildcats|US
+Billikens de Saint Louis|US
+Blaze de l'Utah|US
+Blizzard de Green Bay|US
+Bobcats de Montana State|US
+Bobcats de Texas State|US
+Braves and Lady Braves d'Alcorn State|US
+Broncos de Santa Clara|US
+Brussels Black Angels|BE
+Budapest Cowbells|HU
+Bulldogs d'Alabama A&M|US
+Bulldogs de Drake|US
+Bulldogs de South Carolina State|US
+Canisius Golden Griffins|US
+Cantabria Bisons|ES
+Carrickfergus Knights|GB
+Chicago Bliss|US
+Cowboys de Munich|DE
+Crocodiles de Cologne|DE
+Crusaders de Valparaiso|US
+Danube Dragons|AT
+Diamonds de Darmstadt|DE
+Dinos de Saltillo|MX
+Dolphins de Jacksonville|US
+Donetsk Scythians|UA
+Dortmund Giants|DE
+Dragons de Drexel|US
+Drive de Détroit|US
+Dublin Rebels|IE
+Dukes de Duquesne|US
+Eintracht Hildesheim|DE
+Empire d'Albany|US
+Express de Los Angeles|US
+Fighting Camels de Campbell|US
+Flyers de Dayton|US
+Force de la Géorgie|US
+Freiburger Turnerschaft von 1844|DE
+Gaels de Saint Mary's|US
+Gamblers de Houston (2022)|US
+Gamecocks de Jacksonville State|US
+Gators de San Francisco State|US
+Gauchos de l'UC Santa Barbara|US
+Gijón Mariners|ES
+Gjerpen IF|NO
+Governors d'Austin Peay|US
+Great Danes d'Albany|US
+Hawks de Monmouth|US
+Helvetic Mercenaries|CH
+Hornets d'Alabama State|US
+Hornets de Sacramento State|US
+Invaders d'Oakland|US
+Jackrabbits de South Dakota State|US
+Kasteel Nitro's|BE
+Kragujevac Wild Boars|RS
+Kristiansand Gladiators|NO
+Kuopio Steelers|FI
+Lafayette Leopards|US
+Leathernecks de Western Illinois|US
+Limburg Shotguns|BE
+Limhamn Griffins|SE
+Lions de North Alabama|US
+Lisbon Navigators|PT
+Los Angeles Dons|US
+Los Angeles Temptation|US
+Lowlanders Białystok|PL
+Lübeck Cougars|DE
+Maribor Generals|SI
+Maroons de Chicago|US
+Minsk Zubrs|BY
+Monarchs d'Old Dominion|US
+Monarchs de Dresde|DE
+Montana Grizzlies|US
+Mountain Hawks de Lehigh|US
+National Football Foundation|US
+National Junior College Athletic Association|US|f
+Nitra Knights|SK
+Oostend Pirates|BE
+Örebro Black Knights|SE
+Oregon State Beavers football|US
+Ours de Toulouse|FR
+Panthers de Georgia State|US
+Panthers de Northern Iowa|US
+Pirates de Hampton|US
+Pittsburgh Power|US
+Pumas CU football|MX
+Racers de Murray State|US
+Rams de Fordham|US
+Rams de Rhode Island|US
+Raptors de Naucalpan|MX
+Redbirds d'Illinois State|US
+Reus Imperials|ES
+Rhinos de Milan|IT
+Sacred Heart Pioneers|US
+Salukis de Southern Illinois|US
+Scorpions de Stuttgart|DE
+Søllerød Gold Diggers|DK
+Spartiates d'Amiens|FR
+Spiders de Richmond|US
+Spokane Shock|US
+St. Thomas Tommies|US
+Stallions de Birmingham (2022)|US
+Sun Devils d'Arizona State|US
+Talons de San Antonio|US
+Terriers de Wofford|US
+Thunderbirds de Southern Utah|US
+Thundering Herd de Marshall|US
+Tigers de Towson|US
+Tigers du Pacifique|US
+Toreros de San Diego|US
+Towers Football|ES
+Tribe de William & Mary|US
+Trojans d'USC|US
+TSG Weinheim|DE
+Turku Trojans|FI
+UC Riverside Highlanders|US
+Valencia Giants|ES
+Vandals de l'Idaho|US
+Vilafranca Eagles|ES
+Violets de New York University|US
+Washington Huskies football|US
+Weinheim Longhorns|DE
+Wiesbaden Phantoms|DE
+Wildcats de Davidson|US
+Wuhan Gators
+Youngstown State Penguins|US
+Zaragoza Hurricanes|ES
+Zurich Renegades|CH
+Aarhus Tigers|DK
+Aggies de Texas A&M|US
+Alicante Sharks|ES
+All Mitsubishi Lions|JP
+Allgäu Comets|DE
+Alp Devils|SI
+Amager Demons|DK
+American Football League All-Time Team|US
+Argentona Bocs|ES
+Artilleros de Puebla|MX
+Asahi Beer Silver Star|JP
+Assindia Cardinals|DE
+Aztecas|MX
+Badener Greifs|DE
+Bandits de Tampa Bay|US
+Barbari Roma Nord|IT
+Barcelona Boxers|ES
+Battle Wings de Bossier-Shreveport|US
+Bears de Lenoir-Rhyne|US
+Beersheva Black Swarm|IL
+Beijing Lions
+Belfast Trojans|GB
+Bielawa Owls|PL
+Bison de Bucknell|US
+Bloomsburg Huskies|US
+Blue Hose de Presbyterian|US
+Blue-Stars de Marseille|FR
+Bobcats de Floride|US
+Bremerhaven Seahawks|DE
+Brigade de Baltimore|US
+Bristol Aztecs|GB
+Brooklyn Dodgers|US
+Bruisers de Chicago|US
+Brussels Bulls|BE
+Brussels Tigers|BE
+Bryant Bulldogs|US
+Buccaneers de Charleston Southern|US
+Bucharest Rebels|RO
+Bucharest Warriors|RO
+Buffalo Bills|US
+Cal State Los Angeles Golden Eagles|US
+Cardinals de Lamar|US
+Caudillos|MX
+Cedar Rapids Titans|US
+Centaures de Grenoble|FR
+Chicago Rockets|US
+Chico State Wildcats|US
+Cincinnati Swarm|US
+Cineplexx Blue Devils|AT
+Clemson Tigers football|US
+Cluj Napoca Crusaders|RO
+Colonials de Robert Morris|US
+Colorado Buffaloes football|US
+Colorado Crush (IFL)|US
+Commandos de Washington|US
+Condors de Mexico|MX
+Coritiba Crocodiles|BR
+Coslada Camioneros|ES
+Cougars de Washington State|US
+Cowboys d'Oklahoma State|US
+Coyotes du Connecticut|US
+Craigavon Cowboys|GB
+Dallas Desire|US
+Danish American Football Federation|DK|f
+Dauphins de Nice|FR
+Delhi Defenders|IN
+Delta Devils de l'université d'État de la Vallée du Mississippi|US
+Demons de Northwestern State|US
+Denver Dream|US
+Detroit Titans|US
+Dolphins de Falconara|IT
+Domžale Tigers|SI
+Duke Blue Devils football|US
+Dynamite de Denver|US
+East Kilbride Pirates|GB
+East Tennessee State Buccaneers|US
+Eastern European Super League|RU
+Elmshorn Fighting Pirates|DE
+Falcons de St. Augustine's|US
+Fire de Louisville|US
+Firebirds de l'Indiana|US
+Florida A&M Rattlers and Lady Rattlers|US
+Franken Knights|DE
+Fundidores de Monterrey|MX
+Furman Paladins|US
+Fury de Détroit|US
+Gateshead Senators|GB
+Gazi Warriors|TR
+Ghent Gators|BE
+Giants de Bolzano|IT
+Golden Lions d'Arkansas-Pine Bluff|US
+Gorilles de l’université d’État de Pittsburg|US
+Göteborg Marvels|SE
+Grambling State Tigers|US
+Granada Lions|ES
+Granollers Fénix|ES
+Grizzlys Catalans|FR
+Gunslingers de San Antonio|US
+Győr Sharks|HU
+Hacettepe Red Deers|TR
+Haifa Underdogs|IL
+Hamburg Huskies|DE
+Helvetic Guards|CH
+Herlev Rebels|DK
+Hertfordshire Cheetahs|GB
+Herzliya Hammers|IL
+Hildesheim Invaders|DE
+Hurricanes de Montpellier|FR
+Illinois Fighting Illini football|US
+Ingolstadt Dukes|DE
+Iowa Barnstormers|US
+Ipswich Cardinals|GB
+Jacksonville Breeze|US
+Jerusalem Kings|IL
+Jerusalem Lions|IL
+Judean Rebels|IL
+Kansas Jayhawks football|US
+Kats de Nashville|US
+Keydets de VMI|US
+Kiev Capitals|UA
+Kirchdorf Wildcats|DE
+Kouvola Indians|FI
+Leuven Lions|BE
+Lisboa Devils|PT
+London Warriors|GB
+LSU Tigers football|US
+Mannheim Bandits|DE
+Matsushita Denko Impulse|JP
+Mayas de Mexico|MX
+Mazkeret Batya Silverbacks|IL
+McNeese Cowboys and Cowgirls|US
+Mexicas de Mexico|MX
+Michigan Wolverines football|US
+Milwaukee Mustangs|US
+Milwaukee Panthers|US
+Missouri Tigers football|US
+Mocs de Chattanooga|US
+Molosses d'Asnières|FR
+Morehead State Eagles|US
+Moscow United|RU
+München Rangers|DE
+Murcia Cobras|ES
+Nebraska Danger|US
+Nordic Vikings|SE
+Nyíregyháza Tigers|HU
+Obic Seagulls|JP
+ONEFA|MX
+Osijek Cannons|HR
+Osos de Monterrey|MX
+Osos de Toluca|MX
+Outlaws de Las Vegas|US
+Paderborn Dolphins|DE
+Pancevo Panthers|RS
+Penn State Nittany Lions football|US
+Perm Steel Tigers|RU
+Petah Tikva Troopers|IL
+Phantoms de Toronto|US
+Phoenix d'Elon|US
+Pioneros Querétaro|MX
+Piranhas d'Anaheim|US
+Plattling Black Hawks|DE
+Podolsk Vityaz|RU
+Pori Bears|FI
+Portland State Vikings football|US
+Potsdam Royals|DE
+Rage de Charlotte|US
+Rarámuris|MX
+Ravensburg Razorbacks|DE
+Reds de la Ciudad de México|MX
+Revolutionaries de George Washington|US
+Rockers de Cincinnati|US
+Runnin' Bulldogs de Gardner–Webb|US
+San Antonio Force|US
+Sankt Petersburg North Legion|RU
+Santiago Black Ravens|ES
+Sevilla Linces|ES
+Shenyang Rhinos
+Slovak asociation of American football|SK|f
+Sofia Bears|BG
+Solna Chiefs|SE
+Sonoma State Seawolves|US
+Southeast Missouri State Redhawks|US
+Southern Oregon Raiders football|US
+Spartans de Norfolk State|US
+Split Sea Wolves|HR
+Straubing Spiders|DE
+STU Northside Bulls|SE
+Sueca Ricers|ES
+Tampa Bay Vipers|US
+Tampere Saints|FI
+Tel Aviv Pioneers|IL
+Tennessee State Tigers and Lady Tigers|US
+Tennessee Tech Golden Eagles|US
+Tennessee–Martin Skyhawks|US
+Texans de Dallas (Arena)|US
+Texans de Tarleton State|US
+Thunderbears de Houston|US
+Thunderbolts de Cleveland|US
+Tigers de Jackson State|US
+Tigers de Texas Southern|US
+Tokyo Gas Creators|JP
+Toledo Rockets football|US
+Toronto Triumph|CA
+Tychy Falcons|PL
+UL Vikings AFC|IE
+UNC Greensboro Spartans|US
+Uzhgorod Lumberjacks|UA
+Valdosta State Blazers|US
+Valor de Washington|US
+Vigilantes de Dallas|US
+Vinnytsia Wolves American football team|UA
+Virginia Tech Hokies football|US
+Wagner Seahawks|US
+Wake Forest Demon Deacons football|US
+Wayne State Warriors|US
+Waynesburg Yellow Jackets football|US
+West Florida Argonauts|US
+West Virginia Mountaineers|US
+West-Vlaanderen Tribes|BE
+Winnipeg Hockey Club|CA
+Wranglers d'Austin|US
+Wranglers de l'Oklahoma|US
+Wyoming Cowboys football|US
+Yard Dawgz d'Oklahoma City|US
+Yeditepe Eagles|TR
+Zagłębie Steelers|PL
+Zagreb Thunder|HR
+AaB 89ers|DK
+Abilene Bombers|US
+AFC Cranes|JP
+AFC Rangers|AT
+Águilas Blancas|MX
+AIK Amerikansk Fotboll|SE
+Altis Paredes Lumberjacks|PT
+American Football & Cheerleading Federation Luxembourg|LU|f
+American Football Association of Finland|FI|f
+American Football Federation of Uganda|UG|f
+American Football Israel|IL|f
+American Football Verband Deutschland|DE|f
+Amstetten Thunder|AT
+Anadolu Rangers|TR
+Andenne Bears|BE
+Ankara Cats|TR
+Antalyaspor|TR
+Appalachian State Mountaineers football|US
+Arcángeles de Puebla|MX
+Arizona Wildcats football|US
+Arkansas Razorbacks football|US
+Armada Szczecin|PL
+As One Black Eagles|JP
+Aschaffenburg Stallions|DE
+Astana Wolves|KZ
+Atlanta Phoenix|US
+Atlantes de Biarritz|FR
+Auburn Tigers football|US
+Augusta Stallions|US
+Austin Acoustic|US
+Auténticos Tigres UANL|MX
+Azov Dolphins Mariupol|UA
+Ball State Cardinals football|US
+Baltimore Charm|US
+Barcelona Pagesos|ES
+Battle for the Rag|US
+Baylor Bears football|US
+BC Angels|CA
+Bengaluru Warhawks|IN
+Bergen Storm|NO
+Berkshire Renegades|GB
+Berlin Kobra Ladies|DE
+Bern Grizzlies|CH
+Bienna Jets|CH
+Bilbao Cougars|ES
+Billings Outlaws|US
+Bison de Gallaudet|US
+Bochum Miners|DE
+Bor Golden Bears|RS
+Borås Rhinos|SE
+Borregos Salvajes – CEM|MX
+Borregos Salvajes – ITESM Campus Monterrey|MX
+Borregos Salvajes Toluca|MX
+Boston Renegades|US
+Briganti Napoli|IT
+Brno Alligators|CZ
+Brno Sigrs|CZ
+Broncos Faenza Aft|IT
+Budapest Eagles|HU
+Budapest Titans|HU
+Bulls Football Club|JP
+BYU Cougars football|US
+Čačak Angel Warriors|RS
+Cal State East Bay Pioneers|US
+California Golden Bears football|US
+Cambridgeshire Cats|GB
+Canton Legends|US
+Carinthian Lions|AT
+Carnuntum Legionaries|AT
+Carolina Rhinos|US
+Catania Elephants|IT
+Centenary Gentlemen and Ladies|US
+Central Arkansas Bears and Sugar Bears|US
+Central Connecticut Blue Devils|US
+Central State Marauders and Lady Marauders|US
+Centurions de Nîmes|FR
+Championnat du Brésil de football américain|BR|f
+Charleroi Coal Miners|BE
+Charleston Swamp Foxes|US
+Chushikoku Collegiate American Football Association|JP
+Cincinnati Bearcats football|US
+Cincinnati Jungle Kats|US
+Cleveland Crush|US
+College Football All-America Team|US
+Colombo Lions|IN
+Colonels d'Eastern Kentucky|US
+Colorado State Rams football|US
+Colorado UFL team|US
+Colorado Wildcats|US
+Columbia Lions football|US
+Columbus Aviators|US
+Columbus Bullies|US
+Cóndores UNAM|MX
+Connecticut Crushers|US
+Connecticut Huskies football|US
+Copenhagen Tomahawks|DK
+Corinthians Steamrollers|BR
+Cork Admirals|IE
+Cornell Big Red football|US
+Corsaires d'Évry|FR
+Cougars de Saint-Ouen-l'Aumône|FR
+Crescent Athletic Club|US
+Crewe Railroaders|GB
+Criciúma Miners|BR
+CSU-Pueblo ThunderWolves|US
+Cuiabá Arsenal|BR
+D.C. Divas|US
+Dakota State Trojans football|US
+Dartmouth Big Green football|US
+DEAC Gladiators|HU
+Delaware State Hornets|US
+Delta State Statesmen and Lady Statesmen|US
+Djurgårdens IF Amerikansk fotboll|SE
+Doncaster Mustangs|GB
+Dublin University American Football Club|IE
+Dubuque Spartans football|US
+Duke City Gladiators|US
+Düsseldorf Bulldozer|DE
+East Kent Mavericks|GB
+East Texas A&M Lions|US
+East Texas Baptist Tigers football|US
+Eastern Illinois Panthers|US
+Edinburgh Wolves|GB
+Eger Heroes|HU
+Egyptian Federation of American football|EG|f
+Elecom Kobe Finies|JP
+Enschede Broncos
+Erding Bulls|DE
+Fairbanks Grizzlies|US
+Fayetteville State Broncos|US
+Feather River Golden Eagles|US
+Federación Española de Fútbol Americano|ES|f
+Fédération d'Australie de football américain|AU|f
+Fédération des États-Unis de football américain|US|f
+Feldkirch Oscar Dinos|AT
+Fighting Turtles|BE
+Florida A&M Rattlers football|US
+Florida Firecats|US
+Fort Wayne Fusion|US
+Fort Worth Cavalry|US
+Four Horsemen|US
+Frederikssund Oaks|DK
+Freiburg Sacristans|DE
+Fresno Frenzy|US
+Fresno State Bulldogs football|US
+Fuengirola Potros|ES
+Fuji Film Ebina Minerva AFC|JP
+Fuji Xerox J-Stars|JP
+Fujitsu Frontiers|JP
+Furness Phantoms|GB
+Galgos de Tijuana|MX
+Gallos Negros de Querétaro|MX
+Gasteiz Gunners
+Gefle Red Devils|SE
+Geneva Seahawks|CH
+Geneva Whoppers|CH
+Georgia Southern Eagles football|US
+Gladiateurs de Rome|IT
+Gladiators beider Basel|CH
+Glasgow Tigers|GB
+Graz Black Widows|AT
+Green Bay Chill|US
+Greensboro Prowlers|US
+Grofovi Novi Kneževac|RS
+GS Demons|FI
+Guangzhou Power|CN
+Guelfi Firenze|IT
+Halmstad Eagles|SE
+Halton Spartans|GB
+Hamburg Pioneers|DE
+Hanau Hornets|DE
+Hannover Grizzlies|DE
+Hannover Stampeders|DE
+Harvard Crimson football|US
+Hawaii Rainbow Warriors football|US
+Helsinki East City Giants|FI
+Herning Hawks|DK
+Hillsdale Chargers football|US
+Holzgerlingen Twister|DE
+Horsens Stallions|DK
+Hosei Orange football|JP
+Howard Bison|US
+Hurricanes|JP
+Hyvinkää Falcons|FI
+IBM Big Blue (X-League)|JP
+Idaho Vandals football|US
+IL Kvernbit|NO
+Incarnate Word Cardinals|US
+Indiana Hoosiers football|US
+Inđija Indians|RS
+Iron Mask de Cannes|FR
+İstanbul University Bulls|TR
+ITÜ Hornets|TR
+Jacksonville Bulls|US
+Jacksonville Tomcats|US
+Jagodina Black Hornets|RS
+Jamtland Republicans|SE
+Jászberény Wolverines|HU
+Jefes de Ciudad Juárez|MX
+Johns Hopkins Blue Jays|US
+Jönköping Spartans|SE
+Juventude FA|BR
+Jyväskylän seudun Jaguaarit|FI
+Kaiserslautern Pikes|DE
+Kangourous de Pessac|FR
+Kansai Kaisers football|JP
+Kansas State Wildcats football|US
+Keio Unicorns football|JP
+Keishichou Eagles|JP
+Kent Exiles|GB
+Kent State Golden Flashes|US
+Kharkiv Atlantes|UA
+Kiev Patriots|UA
+Kikinda Mammoths|RS
+Kishinev Barbarians|RO
+Klek Knights|RS
+Knights de Nashville|US
+Kolkata Vipers|IN
+Königsbrunn Ants|DE
+Kotka Eagles|FI
+Kraków Kings|PL
+Kraljevo Royal Crowns|RS
+Kristianstad Predators|SE
+Kronborg Knights|DK
+Kwansei Gakuin Fighters football
+Lafayette Leopards football|US
+Lafayette Roughnecks|US
+Lake Forest Foresters football|US
+Lancashire Wolverines|GB
+Lappeenrannan Rajaritarit|FI
+Laredo Lobos|US
+Las Vegas Sin|US
+Lausanne University Club of American football|CH
+Lazio Marines|IT
+Leicester Falcons|GB
+Leones Anáhuac Cancún|MX
+Liberty Flames football|US
+Liège Monarchs|BE
+Lindenwood Lions|US
+Lisbon Casuals Crusaders|PT
+Lohja Crusaders|FI
+London Guard|GB
+Los Angeles Cobras|US
+Louisville Kings|US
+Louth Mavericks|IE
+Lubbock Renegades|US
+Lura IL|NO
+Luzern Lions|CH
+Lviv Lions|UA
+Macon Knights|US
+Mahoning Valley Thunder|US
+Mainz Golden Eagles|DE
+Mallorca Voltors|ES
+Manchester Titans|GB
+Mannheim Redskins|DE
+Marbella Suns|ES
+Marist Red Foxes|US
+Marshall Thundering Herd football|US
+Maryland Terrapins football|US
+Massachusetts Pirates|US
+Maximinos Warriors|PT
+Meijiyasuda PentaOcean Pirates|JP
+Memphis Xplorers|US
+Mercer Bears|US
+Merseyside Nighthawks|GB
+Météores de Fontenay|FR
+Metros de Rockford|US
+METU Falcons|TR
+Miami Caliente|US
+Miami Dolphin Honor Roll|US
+Miami RedHawks football|US
+Miami Tropics|US
+Michigan State Spartans football|US
+Middle Tennessee Blue Raiders football|US
+Mikkeli Bouncers|FI
+Milan Riders|IT
+Milano Falcons|IT
+Minnesota Fighting Pike|US
+Minnesota Golden Gophers football|US
+Minnesota Vixen|US
+Miskolc Steelers|HU
+Mississippi State Bulldogs|US
+Missouri Western State Griffons football|US
+MIT Engineers|US
+Mladenovac Forestlanders|RS
+Mons Knights|BE
+Montana Grizzlies football|US
+Monterrey Steel|MX
+Morgan State Bears and Lady Bears|US
+Moscow Black Storm|RU
+Moscow Bruins|RU
+Moscow Dragons|RU
+Moscow Spartans|RU
+Mousquetaires de Paris|FR
+Mülheim Shamrocks|DE
+Mumbai Gladiators|IN
+Murska Sobota Storks|SI
+Mykolaiv Vikings|UA
+Nahariya Northern Stars|IL
+National Football League Century Division|US
+Navy Midshipmen football|US
+NC State Wolfpack|US
+Ness Monsters AFC|GB
+New England Steamrollers|US
+New Haven Ninjas|US
+New Orleans Night|US
+New York Euphoria|US
+New York Knights|US
+New York Majesty|US
+New York Yankees|US
+New Zealand American Football Federation|NZ|f
+Nicholls Colonels|US
+Nidaros Domers|NO
+Nihon Phoenix football|JP
+Niš Imperatori|RS
+Nojima Sagamihara Rise|JP
+Norfolk Nighthawks|US
+North Carolina Central Eagles|US
+North Dakota State Bison football|US
+North Texas Mean Green football|US
+Northwest Missouri State Bearcats|US
+Norwegian Federation of American Sports|NO|f
+Norwich Devils|GB
+Nottingham Caesars|GB
+Novi Sad Wild Dogs|RS
+Omaha Beef|US
+Omaha Heart|US
+Orlando Fantasy|US
+Orlando Renegades|US
+Orlando Storm|US
+Otonari Fukuoka SUNS|JP
+Oulu Northern Lights|FI
+Oxford Saints|GB
+Pacific Warriors|US
+Pakistan Wolfpak|PK
+Pardubice Stallions|CZ
+Pearl Bowl
+Penn Quakers football|US
+Pensacola Barracudas|US
+Pesaro Angels|IT
+Petrozavodsk Karelian Gunners|RU
+Pforzheim Wilddogs|DE
+Philadelphia Passion|US
+Pilsen Patriots|CZ
+Politicians de Chicago|US
+Portsmouth Dreadnoughts|GB
+Požarevac Pastuvi|RS
+Prairie View A&M Panthers and Lady Panthers|US
+Přerov Mammoths|CZ
+Presbyterian Blue Hose football|US
+Příbram Bobcats|CZ
+Princeton Tigers football|US
+Pumas Acatlán football|MX
+Pune Marathas|IN
+Purdue Boilermakers football|US
+Qingdao Clipper
+Quad City Steamwheelers|US
+Raleigh Rebels|US
+Ravens de Carleton|CA
+Recklinghausen Chargers|DE
+Regensburg Royals|DE
+Reyes de Jalisco|MX
+Rhode Island UFL team|US
+Rice Owls football|US
+Richmond Bandits|US
+Richmond Speed|US
+Rochester Brigade|US
+Rochester Raiders|US
+Roskilde Kings|DK
+Rutgers Scarlet Knights football|US
+Ryukyus Stingrays football|JP
+Sada Cruzeiro Futebol Americano|BR
+Saint Francis Red Wolves|US
+Sakarya Tatankaları|TR
+Salt Lake Screaming Eagles|US
+Salve Regina Seahawks|US
+Salzburg Bulls|AT
+Salzburg Ducks|AT
+Samford Bulldogs|US
+San Diego Riptide|US
+Sandwell Steelers|GB
+Sankt Gallen Bears|CH
+Sankt Pölten Invaders|AT
+Santa Ana Bulldogs|CR
+Sarajevo Spartans|BA
+Savannah State Tigers and Lady Tigers|US
+Scots d'Alma College|US
+Sekisui Challengers|JP
+Shanghai Legend|CN
+Shanghai Skywalkers
+Sheffield Giants|GB
+Shepherd Rams|US
+Shinagawa CC Bullseyes|JP
+Sidewinders|JP
+Slovenska Bistrica Werewolves
+SMU Mustangs football|US
+Sombor Celtis|RS
+South Dakota State Jackrabbits football|US
+South Dublin Panthers|IE
+South Georgia Wildcats|US
+Southeastern Louisiana Lions|US
+Southern Jaguars and Lady Jaguars|US
+Southern Miss Golden Eagles football|US
+St. Gallen Vipers|CH
+St. Louis Saints|US
+Starnberg Argonauts|DE
+Steelers de Dudelange|LU
+Stephen F. Austin Lumberjacks|US
+Stetson Hatters|US
+Styrian Bears|AT
+Subotica Spartans|RS
+Sussex Thunder|GB
+SV Karlsruhe-Beiertheim|DE
+SWE3|SE|f
+Syracuse Orange football|US
+Szolnok Soldiers|HU
+Szombathely Crushers|HU
+Tainai Deers|JP
+Tampa Spartans|US
+Tamworth Phoenix|GB
+Tartu Titans|EE
+Tatabánya Mustangs|HU
+TCU Horned Frogs football|US
+Temple Owls football|US
+Tennessee Volunteers football|US
+Tequileros de Jalisco|MX
+Terrassa Reds|ES
+Texas A&M–Kingsville Javelinas|US
+Texas Tech Red Raiders football|US
+Texas Thunder|US
+The Citadel Bulldogs|US
+Thun Tigers|CH
+Titans de New York|US
+Tohoku Collegiate American Football Association|JP
+Tokai Collegiate American Football Association|JP
+Tokyo Bowl
+Tokyo Warriors football|JP
+Toledo Bullfrogs|US
+Traun Steelsharks|AT
+Tri-Cities Fever|US
+Trnava Bulldogs|SK
+Troisdorf Jets|DE
+Troy Trojans football|US
+Tufts Jumbos|US
+Tulane Green Wave football|US
+Turngemeinde Bornheim|DE
+UCD American Football|IE
+UCF Knights football|US
+UCLA Bruins football|US
+Újbuda Rebels|HU
+Újpest Bulldogs|HU
+UMass Minutemen football|US
+United States Collegiate Athletic Association|US|f
+UNLV Rebels football|US
+Uppsala 86ers|SE
+Utah State Aggies football|US
+Utah UFL team|US
+UTEP Miners football|US
+UTSA Roadrunners football|US
+Vanderbilt Commodores football|US
+Västerås Roedeers|SE
+Velenje Black Miners|SI
+Vikings de Villeneuve-d'Ascq|FR
+Virginia Cavaliers football|US
+Volzhsky Kites|RU
+Vrbas Hunters|RS
+Vysočina Gladiators|CZ
+Wapi Phoenix|BE
+Warriors de Bologne|IT
+Warsaw Mets|PL
+Warsaw Sirens|PL
+Wasa Royals|FI
+Washburn Ichabods and Lady Blues|US
+Washington & Jefferson Presidents football|US
+Washington University Bears|US
+Waterloo Warriors|BE
+West Chester Golden Rams|US
+West Dublin Rhinos|IE
+West Georgia Wolves|US
+West Texas A&M Buffaloes|US
+Western Carolina Catamounts|US
+Wheeling Ironmen|US
+Wichita Falls Nighthawks|US
+Winterthur Warriors|CH
+WKU Hilltoppers football|US
+Wyoming Cavalry|US
+Yorkshire Rams|GB
+Zagreb Patriots|HR
+Žalec Gold Diggers|SI
+Znojmo Knights|CZ
+Zvolen Patriots|SK
+1899 Homestead Library & Athletic Club football team|US
+1922 St. Xavier Saints football team|US
+1931 Creighton Bluejays football team|US
+2015 Japan college football season|JP
+2015 Pine Bowl|JP
+2016 Japan college football season|JP
+82'ers Napoli|IT
+A.S.D. Eagles Salerno|IT
+Aberdeen Roughnecks|GB
+Abilene Christian Wildcats football|US
+Acadiana Zydeco|US
+Adams State Grizzlies football|US
+Adelaide Eagles|AU
+Adrian Bulldogs football|US
+AFC Tbilisi|GE
+Águilas UACH|MX
+Akron East Ends|US
+Akron Zips football|US
+Alabama A&M Bulldogs football|US
+Alabama Airborne|US
+Alabama Hawks|US
+Alabama Slammers|US
+Alabama State Hornets football|US
+Alabama Vulcans|US
+Albany Great Danes football|US
+Albany Panthers|US
+Albany State Golden Rams football|US
+Albershausen Crusaders
+Albion Britons football|US
+Albright Lions football|US
+Alcobendas Cavaliers|ES
+Alcorn State Braves football|US
+Alessandria Centurions|IT
+Alessandria Knights|IT
+Alfieri Asti|IT
+Alfred Saxons football|US
+Alfred State Pioneers football|US
+Algarve Pirates|PT
+Algarve Sharks|PT
+All-Arena|US
+Allegheny Gators football|US
+Allen Yellow Jackets football|US
+Alma Scots football|US
+Alvernia Golden Wolves football|US
+Amarillo Venom|US
+Amay Atomics|BE
+America Red Lions|BR
+American Eagles football|US
+American Football Association in Poland|PL|f
+American Football Federation Suriname|SR|f
+American Football und Cheerleading Verband Thüringen|DE|f
+American Football Verband Baden-Württemberg|DE|f
+American Football Verband Bayern|DE|f
+American Football Verband Nordrhein-Westfalen|DE|f
+American International Yellow Jackets football|US
+American Medical football|US
+American Tackle Football Federation of the Philippines|PH|f
+Amherst Mammoths football|US
+Amino Cyborgs
+Anderson Ravens and Lady Ravens|US
+Anderson Ravens football|US
+Anderson Trojans|US
+Angelo State Rams and Rambelles|US
+Angelo State Rams football|US
+Anna Maria Amcats football|US
+Antwerp Spartans|BE
+Apuania Unicorns|IT
+Aquile Ferrara|IT
+Arctic Predators|US
+Argovia Pirates|CH
+Arizona Adrenaline|US
+Arizona Assassins|US
+Arizona Christian Firestorm football|US
+Arizona Outlaws|US
+Arizona Red Devils|US
+Arizona Western Matadors football|US
+Arkansas Attack|US
+Arkansas Diamonds|US
+Arkansas Rampage|US
+Arkansas Stars|US
+Arkansas State Red Wolves football|US
+Arkansas Tech Wonder Boys football|US
+Arkansas Wildcats|US
+Arkansas–Monticello Boll Weevils football|US
+Arkansas–Pine Bluff Golden Lions football|US
+Armia Poznań|PL
+Arminia Spartans|DE
+Ashford Raiders|GB
+Ashland Eagles football|US
+ASI Panthers|US
+Asker Lynx|NO
+Associação Nordestina de Futebol Americano|BR
+Association tunisienne de football américain|TN|f
+Assumption Greyhounds football|US
+Astros
+Atlanta Empire|US
+Atlanta Falcons draft history|US
+Atlanta Havoc|US
+Atlanta Heartbreakers|US
+Atlanta Ravens|US
+Atlanta Sharks|US
+Atlanta Vultures|US
+Atlantic City CardSharks|US
+Augsburg Auggies football|US
+Augsburg Centurions|DE
+Augusta Colts|US
+Augusta Mavericks|US
+Augustana Vikings football|US
+Austin Kangaroos football|US
+Austin Peay Governors football|US
+Austin Sound|US
+Austin Turfcats|US
+Austrian American Football Federation|AT|f
+Avedøre Monarchs|DK
+Aztecas|AR
+Backnang Wolverines|DE
+Bacone Warriors football|US
+Bærums Verk Hauger Idrettsforening|NO
+Bagé Baguals Futebol Americano|BR
+Baia Mare Miners|RO
+Bainbridge Commodores football|US
+Baker Wildcats football|US
+Baldwin Wallace Yellow Jackets football|US
+Baltimore Blackbirds|US
+Baltimore Bombers|US
+Baltimore Burn|US
+Baltimore Nighthawks|US
+Bandits de Sioux City|US
+Bando Spiders
+Banja Luka Rebels|BA
+Barcelona Pops|ES
+Barnsley Bears|GB
+Barton Bulldogs football|US
+Basel Meanmachine|CH
+Başkent Knights|TR
+Bates Bobcats football|US
+Bath Gladiators|GB
+Baton Rouge Blaze|US
+Battle for the Bell|US
+Bay Area Bandits|US
+Bay Shore Brawlers|US
+Beaumont Drillers|US
+Beer Sheva Spartans|IL
+Békéscsaba Raptors|HU
+Belaja Tserkov Hawks|UA
+Belhaven Blazers football|US
+Beloit Buccaneers football|US
+Bemidji Axemen|US
+Bemidji State Beavers football|US
+Benedict Tigers football|US
+Benedictine Eagles football|US
+Benedictine Ravens football|US
+Bengals Brescia|IT
+Bentley Falcons football|US
+Bento Gonçalves Snakes|BR
+Berlin Knights|DE
+Berry Vikings football|US
+Bethany Bison football|US
+Bethany Swedes|US
+Bethany Swedes football|US
+Bethel Royals football|US
+Bethel Wildcats football|US
+Bethune–Cookman Wildcats football|US
+Bexley Barons|GB
+Biberach Beavers|DE
+Bielefeld Bulldogs|DE
+Bilkent Judges|TR
+Billings Wolves|US
+Binghamton Tiger Cats|US
+Birmingham Lions|GB
+Birmingham Steel Magnolias|US
+Birmingham–Southern Panthers|US
+Birmingham–Southern Panthers football|US
+Bishop Tigers football|US
+Bismarck Bucks|US
+Bjelovar Greenhorns|HR
+Black Hills State Yellow Jackets football|US
+Black Knights Rho|IT
+Black Sea Pirates|BG
+Blackburn Beavers football|US
+Blagoevgrad Griffins|BG
+Blaze Futebol Americano|BR
+Bloomsburg Huskies football|US
+Blue Thunder|US
+Bluegrass Warhorses|US
+Bluffton Beavers football|US
+Boise Burn|US
+Boise Stallions|US
+Bolton Buccaneers|GB
+Bolts de Brooklyn|US
+Bolzano Jets|IT
+Bonn Gamecocks|DE
+Bordeaux Lions|FR
+Borregos Guadalajara|MX
+Boston Bears|US
+Boston Brawlers|US
+Boston Bulldogs|US
+Boston Militia|US
+Boston Shamrocks|US
+Boston Steamrollers|US
+Boston Sweepers|US
+Bowdoin Polar Bears football|US
+Bowie State Bulldogs football|US
+Bowling Green Falcons football|US
+Boyle County Rebels football team||a
+Braga Black Knights|PT
+Brandeis Judges football|US
+Brasília Templários|BR
+Breckland Bucks|GB
+Brest Sentinels|BY
+Briar Cliff Chargers football|US
+Bricktown Brawlers|US
+Bridgeport Jets|US
+Bridgeport Purple Knights football|US
+Bridgewater Eagles football|US
+Bridgewater State Bears football|US
+Brisbane Outlaws|AU
+Bristol Blackhawks|GB
+Bristol Packers|GB
+British Youth American Football Association
+Brockport Golden Eagles football|US
+Brooklyn Bulldogs|US
+Brown Bears football|US
+Bruges Broncos|BE
+Brussels Raiders|BE
+Bryant Bulldogs football|US
+Bucharest Predators|RO
+Bucharest Titans|RO
+Bucharest Wolverines|RO
+Bucknell Bison football|US
+Budapest Black Knights|HU
+Budapest Cowboys|HU
+Budweiss Hellboys|CZ
+Buena Vista Beavers football|US
+Buffalo Bulls football|US
+Buffalo Lightning|US
+Buffalo State Bengals football|US
+Bülach Giants|CH
+Bulldogs de Brooklyn|US
+Bulldogs FA|BR
+Butler Bulldogs football|US
+Bydgoszcz Raiders|PL
+Cabo Marlins|MX
+Cal Lutheran Kingsmen football|US
+Cal Poly Mustangs football|US
+Cal State Hayward Pioneers football|US
+Calgary Fillies|CA
+California Community College Athletic Association|US|f
+California Eagles|US
+California Vulcans|US
+California Vulcans football|US
+Cameron Aggies football|US
+Camp Davis Fighting AA's football|US
+Camp Grant Warriors football|US
+Campbell Fighting Camels football|US
+Camposampiero Green Machine|IT
+Canton Cougars|US
+Cape Fear Heroes|US
+Cape Fear Thunder|US
+Cardiff Mets|GB
+Cardinals Fribourg|CH
+Carinthian Cowboys|AT
+Carleton Knights football|US
+Carlshamn Oakleaves|SE
+Carnegie Mellon Tartans football|US
+Carolina Aviators|US
+Carolina Cobras|US
+Carolina Energy|US
+Carolina Force|US
+Carolina Ghostriders|US
+Carolina King Giants|US
+Carolina Phoenix|US
+Carolina Queens|US
+Carolina Raging Wolves|US
+Carolina Sandsharks|US
+Carroll Fighting Saints football|US
+Carson–Newman Eagles football|US
+Cartago Raptors|CR
+Carthage Firebirds football|US
+Cassovia Steelers|SK
+Castleton Spartans football|US
+Cataño Punishers
+Catanzaro Highlanders|IT
+Catholic University Cardinals football|US
+Cavalaria 2 de Julho Futebol Americano|BR
+Cavaliers Castelfranco Veneto|IT
+Cave Minatori|IT
+Caxcanes UAZ|MX
+Cayman Islands Flag Football Association|KY|f
+CCNY Beavers football|US
+Centenary Gentlemen football|US
+CenTex Barracudas|US
+CenTex Cavalry|US
+Central Arkansas Bears football|US
+Central Cal War Angels|US
+Central Coast Cyclones|AU
+Central Connecticut Blue Devils football|US
+Central Division|US
+Central Dutch football|US
+Central Michigan Chippewas football|US
+Central Missouri Mules and Jennies|US
+Central Missouri Mules football|US
+Central Oklahoma Bronchos|US
+Central Oklahoma Bronchos football|US
+Central PA Vipers|US
+Central State Marauders football|US
+Central Valley Coyotes|US
+Central Washington Wildcats football|US
+Centre Colonels|US
+Centre Colonels football|US
+Centuriones de Durango|MX
+Centurions
+Centurions La Côte|CH
+Cernusco Blackhawks|IT
+Cerritos Falcons football|US
+Česká asociace amerického fotbalu|CZ|f
+CFS Guardians|HU
+Chadron State Eagles|US
+Chadron State Eagles football|US
+Charleston Golden Eagles football|US
+Charleston Rockets|US
+Charleston Southern Buccaneers football|US
+Charlotte 49ers football|US
+Charlotte Speed|US
+Charnwood Beacons|GB
+Chattanooga Locomotion|US
+Chattanooga Mocs football|US
+Cheese League|US
+Chelyabinsk Scouts|RU
+Chelyabinsk Tanks|RU
+Chesapeake Tide|US
+Cheshire Bears|GB
+Chester Romans|GB
+Cheyenne Warriors|US
+Chicago Black Hawks|US
+Chicago Blitz|US
+Chicago Boosters|US
+Chicago Bulls|US
+Chicago Comets|US
+Chicago Force|US
+Chicago Owls|US
+Chicago Pythons|US
+Chicago State Cougars football|US
+Chicago Winds|US
+Chico State Wildcats football|US
+Christopher Newport Captains football|US
+Cimarrones UABC Tijuana|MX
+Cincinnati Commandos|US
+Cincinnati Sizzle|US
+City of London Capitals|GB
+Clarion Golden Eagles football|US
+Clark Atlanta Panthers football|US
+Clarksville Fox|US
+Cleveland Dragons|GB
+Cleveland Fusion|US
+Cleveland Panthers|US
+Cleveland Patriots
+Clifton Heights Orange & Black|US
+Climbers Laives|IT
+Club de fútbol americano|ES
+Club Deportivo de Football Americano Cañoneros De viña del Mar|CL
+Club Halcones de Mexicali|MX
+Club Hawkeye|JP
+Club TRIAX|JP
+Clyde Valley Blackhawks|GB
+Coast Guard Bears football|US
+Coastal Carolina Chanticleers football|US
+Coe Kohawks football|US
+Colby Mules|US
+Colby Mules football|US
+Coleman Athletic Club|US
+Colgate Raiders football|US
+Colorado Mines Orediggers|US
+Colorado Mines Orediggers football|US
+Columbia Stingers|US
+Columbus Beast|US
+Columbus Comets|US
+Columbus Lions|US
+Columbus Wagner Pirates|US
+Conas|CL
+Concordia Bulldogs football|US
+Concordia Cobbers football|US
+Condor Grosseto|IT
+Confiança Imortais|BR
+Connecticut Cyclones|US
+Cornellà Meerkats
+Cornish Sharks|GB
+Corpus Christi Fury|US
+Corpus Christi Sharks|US
+Corsarios (FAA)|AR
+Cortland Red Dragons football|US
+Corvallis Pride|US
+Cottbus Crayfish|DE
+Cox Sports Television|US
+Coyotes FAA|AR
+Coyotes UTH|MX
+Crailsheim Titans|DE
+Crawley Raiders|GB
+Creighton Bluejays football|US
+Cruzados|AR
+CSU–Pueblo ThunderWolves football|US
+Cumberland Phoenix football|US
+Cumberlands Patriots football|US
+Curry Colonels football|US
+Cyborgs Obninsk|RU
+D.C. Armor|US
+Daemons Monza e Brianza|IT
+Dakota State Trojans|US
+Dalecarlia Rebels|SE
+Dallas Rage|US
+Danville Demolition|US
+Davidson Wildcats football|US
+Davis & Elkins Senators football|US
+Dayton Diamonds|US
+Dayton Flyers football|US
+Dayton Sharks|US
+Dayton Skyhawks|US
+Dayton Wolfpack|US
+DC Presidents|GB
+Dean Bulldogs football|US
+Defiance Yellow Jackets football|US
+Delaware Fightin' Blue Hens football|US
+Delaware Panthers|US
+Delaware State Hornets football|US
+Delta State Statesmen football|US
+Denison Big Red football|US
+Dentsu Caterpillars|JP
+Denver Rush|US
+DePaul Blue Demons football|US
+DePauw Tigers football|US
+Derby Braves|GB
+Derby City Dynamite|US
+Detroit Dark Angels|US
+Detroit Thunder|US
+Diables Rouges de Villepinte|FR
+Dickinson Red Devils football|US
+Diósd Saints|HU
+Dnepr Rockets|UA
+Doane Tigers football|US
+Dockers de Nantes|FR
+Dodge City Conquistadors|US
+Dodge City Law|US
+Dolomiti Celtics|IT
+Donosti Txipis|ES
+Dragons Football Americano|CR
+Drake Bulldogs football|US
+Drammen Warriors|NO
+Dream Team
+Drogheda Lightning
+Dublin Dragons|IE
+Ducs Yverdon|CH
+Dukes Milano|IT
+Dundee Hurricanes
+Dundee Whalers|GB
+Duquesne Dukes football|US
+Düsseldorf Blades|DE
+Dzerzhinsk Koidans|BY
+Eagles LFA|MX
+Eagles United Palermo|IT
+East Carolina Pirates football|US
+East Central Tigers football|US
+East Tennessee State Buccaneers football|US
+East Texas A&M Lions football|US
+East Texas Saberkats|US
+Eastern Arizona Gila Monsters football|US
+Eastern Division|US
+Eastern Eagles football|US
+Eastern Illinois Panthers football|US
+Eastern Kentucky Colonels football|US
+Eastern Mediterranean Crows|CY
+Eastern Michigan Eagles football|US
+Eastern New Mexico Greyhounds|US
+Eastern New Mexico Greyhounds football|US
+Eastern Washington Eagles football|US
+Ebenfurth Mustangs|AT
+Edinboro Fighting Scots|US
+Edinboro Fighting Scots football|US
+Ege Dolphins|TR
+Eindhoven Valkyries|NL
+Ekaterinburg Mad Wolves|RU
+Ekaterinburg Ural Lightnings|RU
+El Camino Warriors football|US
+Elizabeth City State Vikings football|US
+Elon Phoenix football|US
+Elyria Athletics|US
+Emerald Coast Barracudas|US
+Emory and Henry Wasps football|US
+Empire State Roar|US
+Emporia State Hornets|US
+Emporia State Hornets football|US
+Endicott Gulls football|US
+Erechim Coroados|BR
+Erie Explosion|US
+Erie Express|US
+Erie Kats|US
+Erlangen Rebels|DE
+Erskine Flying Fleet football|US
+Esbjerg Hurricanes|DK
+Eskilstuna Sharks|SE
+Essex Buccaneers|GB
+Essex Spartans|GB
+Etruschi Livorno|IT
+Eugene Bombers|US
+Eureka Red Devils football|US
+Evansville Express|US
+Everett Raptors|US
+Everett Reign|US
+Évora Eagles|PT
+F-14 Tomcats|GB
+Fairmont State Fighting Falcons football|US
+Falcons de Bron-Villeurbanne|FR
+Faulkner Eagles football|US
+FCF Zappers
+Federação Gaúcha de Futebol Americano|BR|f
+Federação Paranaense de Futebol Americano|BR|f
+Federación Colombiana de Fútbol Americano|CO|f
+Federación Costarricense de Fútbol Americano|CR|f
+Federación Deportiva Nacional de Fútbol Americano de Chile|CL|f
+Federación Mexicana de Fútbol Americano|MX|f
+Federación Nacional de Football Americano y Flag Football de Honduras|HN|f
+Fédération française de football américain|FR|f
+Federazione Italiana American Football|IT|f
+Federazione Italiana di American Football|IT|f
+Federazione Italiana Football|IT|f
+Ferris State Bulldogs football|US
+Fighting Farmers Montabaur|DE
+Findlay Oilers football|US
+Firenze Red Lions|IT
+Fitchburg State Falcons football|US
+FIU Panthers football|US
+Flaglions|FI
+Flamengo Futebol Americano|BR
+Flémalle Flames|BE
+Flensburg Sealords|DE
+Flibustiers de Villeneuve-Saint-Georges|FR
+Flint Flames|US
+Flint Phantoms|US
+Florence Apaches|IT
+Florence Phantoms|US
+Florida Atlantic Owls football|US
+Florida Avengers|US
+Florida Blacktips|US
+Florida Southern Moccasins|US
+Florida Stingrays|US
+Florida Tech Panthers|US
+Folkestone Vikings|GB
+Fordham Rams football|US
+Fort Hays State Tigers|US
+Fort Hays State Tigers football|US
+Fort Myers Tarpons
+Fort Wayne Flash|US
+Fort Wayne Freedom|US
+Fort Wayne Friars|US
+Fort Worth Braves|US
+Framingham State Rams football|US
+Franken Timberwolves|DE
+Frankfurt Pirates|DE
+Frankfurt Red Cocks|DE
+Franklin & Marshall Diplomats football|US
+Franklin Athletic Club of Cleveland|US
+Franklin Grizzlies football|US
+Franklin Pierce Ravens football|US
+Fredrikstad Kings|NO
+Frisco Falcons|US
+Frisco Thunder|US
+Fulda Saints|DE
+Fullerton Hornets football|US
+Furman Paladins football|US
+Fursty Razorbacks|DE
+Galicia Black Towers|ES
+Gallarate Kings|IT
+Ganddal Giants|NO
+Garden City Bonebreakers|FI
+Gardner–Webb Runnin' Bulldogs football|US
+Gary Dawgs|US
+Gary Elks|US
+Gaulois Orbe|CH
+Géant de Souffelweyersheim|FR
+Geneva Golden Tornadoes|US
+Geneva Golden Tornadoes football|US
+Genève Warriors
+Genova Squali|IT
+George Fox Bruins football|US
+George R. Smith Deweys Football|US
+Georgetown Hoyas football|US
+Georgetown Tigers football|US
+Georgia Doom|US
+Georgia Fire|US
+Georgia Firebirds|US
+Georgia Rampage|US
+Georgia State Panthers football|US
+Giaguari Torino|IT
+Giants de Saint-Étienne|FR
+Gießen Golden Dragons
+Gilberton Cadamounts|US
+Giurgiu Gladiators|RO
+Gladiateurs de la Queue-en-Brie|FR
+Glens Falls Greenjackets|US
+Glenville State Pioneers football|US
+Gloucester Centurions|GB
+Gold Coast Kings|AU
+Gold Coast Stingrays|AU
+Golden West Rustlers football|US
+Gones de Lyon|FR
+Goodyear Silents|US
+Göteborg Giants|SE
+Göteborg Mustangs|SE
+Graceland Yellowjackets|US
+Graceland Yellowjackets football|US
+Grambling State Tigers football|US
+Grand Valley State Lakers football|US
+Grand View Vikings football|US
+Gravesend Lions|GB
+Grays Saxons|GB
+Green Bowl
+Green Cove Lions|US
+Greensboro Revolution|US
+Greensburg Athletic Association|US
+Greenville Force|US
+Greenville Panthers football|US
+Grimsby Scorpions|GB
+Grinnell Pioneers football|US
+Grodno Barbarians|BY
+Guilford Quakers football|US
+Gurabo Packers|US
+Gustavus Adolphus Golden Gusties football|US
+Gwynedd Knights|GB
+Hallein Diggers|AT
+Halton Demons|GB
+Hamar Ruins|NO
+Hamburg Amazons|DE
+Hamburg Blue Devilyns|DE
+Hamburg Grey Angels|DE
+Hamburg Maniacs|DE
+Hamline Pipers football|US
+Hammers Łaziska Górne|PL
+Hammers Monza Brianza|IT
+Hammond Heroes|US
+Hampden–Sydney Tigers football|US
+Hampton Pirates football|US
+Hanau Witches|DE
+Hanover Panthers football|US
+Hardin–Simmons Cowboys|US
+Hardin–Simmons Cowboys football|US
+Harding Bisons football|US
+Harrisburg Stampede|US
+Harrogate Hawks|GB
+Hartford Charter Oaks|US
+Hartford Knights|US
+Hartwick Hawks football|US
+Hatillo Eagles|US
+Haugesund Hurricanes|NO
+Havířov Devils|CZ
+Hawaii Hammerheads|US
+Hawaiian Islanders|US
+Heanor Hawks|GB
+Heidelberg Black Knights|DE
+Heiwadai Bowl
+Helsinki Rams|FI
+Henderson State Reddies football|US
+Hendrix Warriors|US
+Hendrix Warriors football|US
+Hertfordshire Hurricanes|GB
+Highland Wildcats
+Hilbert Hawks football|US
+Hiroshima Raccoons football|JP
+History of Atlanta Falcons head coaches|US
+History of Nebraska Cornhuskers football|US
+Hof Jokers|DE
+Hogs Reggio Emilia|IT
+Hokuriku Collegiate American Football League|JP
+Holy Cross Crusaders football|US
+Holyoke Bombers|US
+Holyoke Hurricanes|US
+Hope Flying Dutchmen|US
+Hope Flying Dutchmen football|US
+Houma Conquerors|US
+Houston Christian Huskies football|US
+Houston Energy|US
+Houston Lightning|US
+Houston Marshals|US
+Houston Power|US
+Houston Stallions|US
+Houston Wild Riders|US
+Howard Bison football|US
+Howard Payne Yellow Jackets football|US
+HSUH First Molars football|JP
+Hudson Valley Fort|US
+Hull Hornets|GB
+Humber Warhawks|GB
+Humberside Liberators|GB
+Huntingdon Hawks football|US
+Huntington Hammer|US
+Huntsville Rockets|US
+Huntsville Tigers|US
+HUS Wolves football|JP
+Husson Eagles football|US
+Hvidovre Stars|DK
+I Guerrieri Aiacciu|FR
+Iaşi Sevens|RO
+Idaho Horsemen|US
+Idaho State Bengals football|US
+Ijuí Drones|BR
+Illinois State Redbirds football|US
+Incarnate Word Cardinals football|US
+Indiana Speed|US
+Indiana State Sycamores football|US
+Indianapolis Enforcers|US
+Indianapolis Giants|US
+Indianapolis Greyhounds football|US
+Indy Crash|US
+Innsbruck Eagles|AT
+International Woman's Flag Football Association||f
+Inverclyde Goliaths|GB
+Invicta Eagles|GB
+Iowa Crush|US
+Iowa Pre-Flight Seahawks football|US
+Iowa Thunder|US
+Iowa Western Reivers football|US
+Iowa Xplosion|US
+Ironton Tanks|US
+Isparta Spartans|TR
+Istanbul Bisons|TR
+Italian Football Academy Milano|IT
+Ithaca Bombers football|US
+IUP Crimson Hawks football|US
+Ivrea Mastiffs|IT
+Izhevsk Steelworkers|RU
+İzmir Halcyons|TR
+J.P. Rooneys|US
+Jabalíes (FAA)|AR
+Jackson State Tigers football|US
+Jacksonville Dixie Blues|US
+Jacksonville State Gamecocks football|US
+Jaroslavl Rebels|RU
+Jenaer Hanfrieds|DE
+Jersey Flight|US
+Jersey Giants
+Jersey Justice|US
+Jersey Shore Wave|US
+Jersey Tigers
+João Pessoa Espectros|BR
+John Carroll Blue Streaks football|US
+Johns Hopkins Blue Jays football|US
+Johnstown Generals|US
+Johnstown Riverhawks|US
+Juiz de Fora Imperadores|BR
+Jyväskylä Rangers|FI
+Kaiserslautern Warriors|DE
+Kalamazoo Hornets football|US
+Kaliningrad Amber Hawks|RU
+Kanazawa Evergreen football|JP
+Kane County Dawgs|US
+Kansas City Force|US
+Kansas City Glory|US
+Kansas City Phantoms|US
+Kansas City Renegades|US
+Kansas City Spartans|US
+Kansas City Tribe|US
+Karlskoga Wolves|SE
+Kaunas Dukes|LT
+Keiser Seahawks football|US
+Kennesaw State Owls football|US
+Kentucky Drillers|US
+Kentucky Horsemen|US
+Kentucky Karma|US
+Kentucky State Thorobreds football|US
+Kentucky Trackers|US
+Kentucky Valkyries|US
+Kentucky Wesleyan Panthers football|US
+Kentucky Xtreme|US
+Kenya Union of American Football|KE|f
+Kenyon Owls football|US
+Kewanee Walworths|US
+Keystone Assault|US
+Keystone Giants football|US
+Kiev Knights|UA
+Kiev Stallions|UA
+KIT SC Engineers|DE
+Klub Amerikanskogo Futbola Spartak|RU
+Knoxville NightHawks|US
+Koblenz Huskies|DE
+Kogakuin Crash Machines football
+Köln Falconets|DE
+Koper Pirates|SI
+Krasnodar Bisons|RU
+Krefeld Ravens|DE
+KTH Osquars|SE
+Kushiro Golden Cranes football|JP
+Kutaisi Lions|GE
+Kutztown Golden Bears|US
+Kutztown Golden Bears football|US
+Kyoshin Poseidon
+Kyoto University Gangsters|JP
+La Chaux-de-Fonds Hornets|CH
+La Nucía Spartans|ES
+La Verne Leopards football|US
+Laajasalo Pukit|FI
+LaCrosse RiverRats|US
+Lafayette Bayou Bulls|US
+Lafayette Wildcatters|US
+Lake Erie Storm football|US
+Lakeland Muskies football|US
+Lakeland Raiders|US
+Lamar Cardinals football|US
+Lancieri Novara|IT
+Landsberg X-PRESS|DE
+Lane Dragons football|US
+Langenfeld Longhorns|DE
+Langenthal Invaders|CH
+Langston Lions football|US
+Lansing Oldsmobile
+Laredo Law|US
+Las Vegas Cowboys|US
+Las Vegas Showgirlz|US
+Las Vegas Silver Stars|US
+Latrobe Athletic Association|US
+Lazio Ducks|IT
+Leeds Bobcats|GB
+Leeds Carnegie Chargers|GB
+Lees–McRae Bobcats|US
+Lees–McRae Bobcats football|US
+Legionarios (FAA)|AR
+Legnano Steelmen|IT
+Lehigh Mountain Hawks football|US
+Lehigh Valley Storm|US
+Leigh Razorbacks|GB
+Leipzig Lions|DE
+Lenoir–Rhyne Bears football|US
+Leões de Judá|BR
+Leones Anáhuac Norte|MX
+Leones Negros UdeG|MX
+Léopards de Rouen|FR
+Lewis & Clark Pioneers football|US
+Lewis Flyers|US
+Lewis Flyers football|US
+Lidköping Lakers|SE
+Liège Red Roosters|BE
+Lilienthal Venom|DE
+Limestone Saints football|US
+Linces UVM FBA|MX
+Lincoln Blue Tigers football|US
+Lincoln Capitols|US
+Lincoln Comets|US
+Lincoln Lions football|US
+Lincoln Oaklanders football|US
+Lincolnshire Bombers|GB
+Lindenwood Lions football|US
+Linfield Wildcats football|US
+Linz Rhinos|AT
+LIU Post Pioneers football|US
+LIU Sharks football|US
+Livingstone Blue Bears football|US
+Lock Haven Bald Eagles|US
+Lock Haven Bald Eagles football|US
+Logan Wolverines|AU
+Lohja Lionesses|FI
+London Mets|GB
+Long Beach Admirals|US
+Long Beach City Vikings football|US
+Long Island Blackbirds football|US
+Long Island Bulls
+Loras Duhawks football|US
+Los Angeles Amazons|US
+Los Angeles Black Storm|US
+Los Angeles Lynx|US
+Los Angeles Wildcats|US
+Louisiana Fuel|US
+Louisiana Swashbucklers|US
+Louisiana Tech Bulldogs football|US
+Louisiana–Monroe Warhawks football|US
+Louisville Belles|US
+Loyola Greyhounds football|US
+Loyola Lions football|US
+Loyola Ramblers football|US
+Lugano Rebels|CH
+Lugi|SE
+Luleå Eskimos|SE
+Lumberjacks Fiuggi|IT
+Lunigiana Red Jackets|IT
+Lura Bulls|NO
+Luther Norse football|US
+Luverdense Overwhelming|BR
+Luxembourg Red Lions|LU
+Luzern Pikes|CH
+Lycoming Warriors football|US
+Lyon Scots football|US
+Macon Steel|US
+Mad Bulls Barletta|IT
+Madison Cougars|US
+Madrid Toros|ES
+Magdeburg Virgin Guards|DE
+Maia Mustangs|PT
+Maidstone Pumas|GB
+Maine Black Bears football|US
+Maine Lynx|US
+Maine Mammoths|US
+Maine Maritime Mariners football|US
+Maine Rebels|US
+Malone Pioneers|US
+Mamutes F.A.|BR
+Manchester Freedom|US
+Manhattan Jaspers football|US
+Mantua Virgilio|IT
+Manual Crimsons football|US|a
+Marbella Sharks|ES
+Marion Blue Racers|US
+Marion Mayhem|US
+Marist Red Foxes football|US
+Maritime Privateers football|US
+Marquette Golden Avalanche football|US
+Mary Hardin–Baylor Crusaders football|US
+Maryland Maniacs|US
+Maryland Reapers|US
+Maryville Scots football|US
+Massachusetts Maritime Buccaneers football|US
+McAllen Toros|US
+McDaniel Green Terror football|US
+McGill Redbirds football|CA
+McMurry War Hawks football|US
+McNeese Cowboys football|US
+McPherson Bulldogs football|US
+Memphis Belles|US
+Memphis Dynasty|US
+Memphis Hound Dogs|US
+Mendrisio Smugglers|CH
+Meon Valley Vikings|GB
+Mercer Bears football|US
+Merchant Marine Mariners football|US
+Mercyhurst Lakers football|US
+Merrimack Warriors football|US
+Mersin Mustangs|TR
+Mesa Thunderbirds football|US
+Mesquite Bandits|US
+Mesquite Marshals|US
+Miami Dolphins records|US
+Miami Dolphins Training Facility|US
+Miami Inferno|US
+Miami Morays|US
+Miami Sting|US
+Miami Vice Squad|US
+Michigan Arsenal|US
+Michigan Tech Huskies football|US
+Mid-Missouri Outlaws|US
+MidAmerica Nazarene Pioneers|US
+Middle Georgia Warriors football|US
+Middlebury Panthers football|US
+Midland Bouncers|CH
+Midwestern State Mustangs|US
+Midwestern State Mustangs football|US
+Mile High Menace|US
+Miles Golden Bears football|US
+Millersville Marauders football|US
+Millikin Big Blue football|US
+Millsaps Majors|US
+Millsaps Majors football|US
+Milton Keynes Pioneers|GB
+Milwaukee Chiefs|US
+Milwaukee Panthers football|US
+Minden Wolves|DE
+Minnesota Crookston Golden Eagles football|US
+Minnesota Duluth Bulldogs football|US
+Minnesota Morris Cougars football|US
+Minnesota State Mavericks football|US
+Minnesota Valkyrie|US
+Minnesota Vikings statistics|US
+Minot State Beavers football|US
+Minsk Hurricanes|BY
+Minsk Litwins|BY
+Minsk Pagans|BY
+Misaki Wolves
+Misericordia Cougars football|US
+Mississippi Fire Dogs|US
+Mississippi Hound Dogs|US
+Mississippi MudCats|US
+Mississippi Valley State Delta Devils football|US
+Missouri Baptist Spartans football|US
+Missouri Minutemen|US
+Missouri Monsters|US
+Missouri Phoenix|US
+Missouri S&T Miners football|US
+Missouri Southern Lions football|US
+Missouri Southern State Lions|US
+Missouri State Bears football|US
+Missouri Western State Griffons|US
+MIT Engineers football|US
+Mobile Bay Tarpons|US
+Mobile Seagulls|US
+Mobile Wizards|US
+Modena Falcons|IT
+Modesto Maniax|US
+Monash Warriors|AU
+Mönchengladbach Wolfpack|DE
+Mongolia American Football Association|MN|f
+Monmouth Hawks football|US
+Montana State Bobcats football|US
+Montana State–Northern Lights football|US
+Montana Tech Orediggers football|US
+Montclair State Red Hawks|US
+Monterrey Royal Eagles|MX
+Montevideo Bulldogs|UY
+Montreal Beavers|CA
+Montreal Blitz|US
+Morehead State Eagles football|US
+Morgan State Bears football|US
+Morges Bandits|CH
+Morningside Mustangs football|US
+Morrisville Mustangs football|US
+Moscow Silver Bullets|RU
+Moscow Swans|RU
+Moscow Tanks|RU
+Motor City Reapers|US
+Mount Carmel Wolverines|US
+Mount St. Mary's Mountaineers football|US
+Mount Union Purple Raiders football|US
+MTG Mannheim|DE
+Mtskheta Iberia|GE
+MTV Ludwigsburg|DE
+Muhlenberg Mules football|US
+Muli Dino Conti Trieste|IT
+Munich Spatzen|DE
+Münster Blackhawks|DE
+Mures Monsters|RO
+Murray State Racers football|US
+Muscle Shoals SmasHers|US
+Muskingum Fighting Muskies football|US
+Mustangs Płock|PL
+Myrtle Beach Freedom|US
+Nagoya Cyclones|JP
+NASA Aliens
+Nashville Dream|US
+National Intramural and Recreational Sports Association|US|f
+Nebraska Wesleyan Prairie Wolves football|US
+Nebraska–Kearney Lopers|US
+Nebraska–Kearney Lopers football|US
+Nelson Lions football|US
+Neptunes Bologna|IT
+Neuchâtel Knights|CH
+Nevada Wolf Pack football|US
+New England Intensity|US
+New England Nor'easters football|US
+New England Storm|US
+New England Surge|US
+New Hampshire Wildcats football|US
+New Haven Chargers football|US
+New Jersey Revolution|US
+New Jersey Titans|US
+New Mexico Lobos football|US
+New Mexico Menace|US
+New Mexico Stars|US
+New Mexico State Aggies football|US
+New Orleans Blaze|US
+New Orleans Thunder|US
+New York Crusaders
+New York Nemesis|US
+Newberry Wolves football|US
+Newcastle Miners|AU
+Newmarket Hornets|GB
+NFL Coaches Association|US
+NHHI|NO
+Nicholls Colonels football|US
+Nichols Bison football|US
+Nishinomiya Bruins|JP
+Nizhnij Novgorod Raiders 52|RU
+Nodai Fighting Radish football|JP
+Nor Cal Red Hawks|US
+Norfolk State Spartans football|US
+Norrköping Panthers|SE
+North Alabama Lions football|US
+North Carolina A&T Aggies football|US
+North Carolina Central Eagles football|US
+North Carolina Pre-Flight Cloudbusters football|US
+North Central 8-Player Football Conference
+North Central Cardinals football|US
+North Coast Heat|AU
+North County Cobras|US
+North Dakota Fighting Hawks football|US
+North Dublin Pirates|IE
+North Greenville Crusaders football|US
+North Greenville Trailblazers|US
+North Park Vikings football|US
+Northamptonshire Stormbringers|GB
+Northeastern Nitro|US
+Northeastern Oklahoma A&M Golden Norsemen football|US
+Northeastern State RiverHawks|US
+Northeastern State RiverHawks football|US
+Northern Arizona Lumberjacks football|US
+Northern Colorado Bears football|US
+Northern Illinois Huskies football|US
+Northern Iowa Panthers football|US
+Northern Kentucky Nightmare|US
+Northern Kentucky River Monsters|US
+Northern Michigan Wildcats football|US
+Northern State Wolves football|US
+Northumberland Vikings|GB
+Northwest Missouri State Bearcats football|US
+Northwestern Oklahoma State Rangers football|US
+Northwestern Red Raiders football|US
+Northwestern State Demons football|US
+Norwich Cadets football|US
+Nuneaton Norsemen|GB
+Nürnberg Renegades|DE
+Nyköping Baltic Beasts|SE
+Oakland Banshees|US
+Oberlin Yeomen football|US
+Occidental Tigers football|US
+Oceanside Bombers|US
+Odense Badgers|DK
+Odense Thrashers BGIF|DK
+Odessa Drillers|US
+Ogden Knights|US
+Ohio Bobcats football|US
+Ohio Dominican Panthers football|US
+Ohio Force|US
+Ohio Northern Polar Bears football|US
+Ohio Valley Greyhounds|US
+Ohio Wesleyan Battling Bishops football|US
+Oil City Athletic Club|US
+Ojo White Knights
+Oklahoma Baptist Bison football|US
+Oklahoma City Lightning|US
+Oklahoma Defenders|US
+Oklahoma Panhandle State Aggies football|US
+Oklahoma Thunder|US
+Old Dominion Monarchs football|US
+Olivet Comets football|US
+Olsztyn Lakers|PL
+Omaha Mammoths|US
+Onondaga Lazers football|US
+Orange County Ramblers|US
+Orlando Anarchy|US
+Orlando Mayhem|US
+Orlando Panthers|US
+Orlando Phantoms|US
+Orlando Starz|US
+Osnabrück Tigers|DE
+Osos Polares (FAA)|AR
+Ottawa Braves football|US
+Ouachita Baptist Tigers football|US
+Ouse Valley Eagles|GB
+Oviedo Madbulls|ES
+Owensboro Rage|US
+Pacific Boxers football|US
+Pacific Lutheran Lutes football|US
+Palermo Cardinals|IT
+Palermo Corsari|IT
+Palm Beach Punishers|US
+Palm Beach Waves|US
+Papatoetoe Wildcats|NZ
+Parrilleros de Monterrey|MX
+Parsons Wildcats football|US
+Peach State Cats|US
+Pennsylvania Keystoners|US
+Pentagramma
+Peñuelas Ravens|US
+Penza Phoenixes|RU
+Perth Blitz|AU
+Perth Broncos|AU
+Peru State Bobcats football|US
+Perugia Griffins|IT
+Pescara Lobsters|IT
+Peterborough Hustlers|GB
+Peterborough Saxons|GB
+Pharaones Milano|IT
+Philadelphia Athletics|US
+Philadelphia Bulldogs|US
+Philadelphia Phillies|US
+Philadelphia Yellow Jackets|US
+Philander Smith Panthers football|US
+Phoenix Bears football|US
+Phoenix Bologna|IT
+Phoenix Prowlers|US
+Piacenza Wolverines|IT
+Pieles Rojas de Mazatlán|MX
+Pionniers de Touraine|FR
+Pirkkala Spartans|FI
+Pitbulls Viterbo|IT
+Pitcairn Quakers|US
+Pittsburg State Gorillas football|US
+Pittsburgh Americans|US
+Pittsburgh Athletic Club|US
+Pittsburgh Force|US
+Pittsburgh Lyceum|US
+Plymouth Admirals|GB
+Plymouth State Panthers football|US
+Point Skyhawks football|US
+Politécnica Rats|BR
+Pordenone Fighters|IT
+Port Adelaide Spartans|AU
+Port Huron Patriots|US
+Port Huron Pirates|US
+Port Huron Predators|US
+Portland Fighting Fillies|US
+Portland Prowlers|US
+Portland Shockwave|US
+Portland Thunderbirds|US
+Porto Mutts|PT
+Potros ITSON|MX
+Pottstown Firebirds|US
+Prairie View A&M Panthers football|US
+Pretoriani Roma|IT
+Providence Huskies|US
+PTSV Hof|DE
+Quad City Raiders|US
+Racine College football|US
+Raiders Tirol|AT
+Rams Milano|IT
+Randers Thornder|DK
+Randolph–Macon Yellow Jackets football|US
+Reading Express|US
+Recife Mariners|BR
+Red Knights Tübingen|DE
+Redding Rage|US
+Redditch Arrows|GB
+Redditch Raiders|GB
+Redlands Bulldogs football|US
+Regensburg Phoenix|DE
+Regina Rage|CA
+Regis Rangers football|US
+Reinhardt Eagles football|US
+Reno Barons|US
+Reno Express|US
+Reșița Locomotives|RO
+Restinga Redskulls|BR
+Reykjavík Einherjar|IS
+Rhinos Cherepovets|RU
+Rhinos Monthey|CH
+Rhinos Wyszków|PL
+Rhode Island Rams football|US
+Rhodes Lynx football|US
+Ribeirão Preto Challengers|BR
+Richmond Black Widows|US
+Richmond Raiders|US
+Richmond Rebels|US
+Richmond Revolution|US
+Richmond Roadrunners|US
+Richmond Roughriders|US
+Richmond Spiders football|US
+Riga Lions|LV
+Rimini Marlins|IT
+Rio Grande RedStorm football
+Rio Grande Valley Magic|US
+Rio Grande Valley Sol|US
+Ritterhude Badgers|DE
+RiverCity Rage|US
+Riviera Saints|CH
+Rivoli Blacks|IT
+Roanoke Buckskins
+Roanoke Maroons football|US
+Roanoke Steam|US
+Robert Morris Colonials football|US
+Rochdale Cobras|GB
+Rochester Tigers|US
+Rochester Yellowjackets football|US
+Rock River Raptors|US
+Rockford Regents football|US
+Rockingham Vipers|AU
+Rollins Tars|US
+Rome Ducks|IT
+Rome Hunters|IT
+Rome Wolves|IT
+Rose City Wildcats|US
+Rosenheim Rebels|DE
+Rostock Griffins
+Rotenburg Cyclones|DE
+Rowan Profs football|US
+RPI Engineers football|US
+Rushmoor Knights|GB
+Rustavi Steelers|GE
+Saalfeld Titans|DE
+Sacramento Capitols|US
+Sacramento State Hornets football|US
+Sacred Heart Pioneers football|US
+Sado Strong Golems
+Saginaw Sting|US
+Saginaw Valley State Cardinals football|US
+Saikyoudai University
+Saint Francis Cougars football|US
+Saint Francis Red Wolves football|US
+Saint Helens Cardinals|GB
+Saint John's Johnnies football|US
+Saint Joseph's Hawks football|US
+Saint Paul's Tigers football|US
+Saints Padova|IT
+Salamandres du Havre|FR
+Saldus Warriors|LV
+Salento Dragons|IT
+Salerno Seagulls|IT
+Salina Bombers|US
+Salina Liberty|US
+Salisbury Sea Gulls football|US
+Salve Regina Seahawks football|US
+Sam Houston Bearkats football|US
+Samara Stormbringers|RU
+Samford Bulldogs football|US
+San Angelo Bandits|US
+San Angelo Stampede Express|US
+San Antonio Matadors|US
+San Diego Shockwave|US
+San Diego Sting|US
+San Diego Strike Force|US
+San Diego Surge|US
+San Diego Toreros football|US
+San Jose Apaches|US
+San Jose State Spartans football|US
+Sand Falcons|NO
+Sandnes Oilers|NO
+Sankt Petersburg MČS University Team|RU
+Santa Maria Soldiers|BR
+Santa Monica Corsairs football|US
+Santos Tsunami|BR
+São José Istepôs|BR
+São Leopoldo Mustangs FA|BR
+Sarasota Thunder|US
+Saratov Aviators|RU
+Sarpsborg Olavs Menn|NO
+Saskatoon Sirens|CA
+Savannah Sabers|US
+Savannah State Tigers football|US
+Savannah Steam|US
+Savonlinna Steamers|FI
+Scarborough Warlords|GB
+Schaffhausen Sharks|CH
+Schwaz Hammers|AT
+Scottsdale Fighting Artichokes football|US
+Scunthorpe Alphas|GB
+Sealand Seahawks|GB
+Seattle Bombers
+Seattle Majestics|US
+Seattle Rangers|US
+Seattle Seahawks draft history|US
+Seattle Thunder|US
+Seattle Warbirds|US
+Sechenov Phoenix|RU
+Seibu Wild Gunmen
+Selvazzano Cowboys|IT
+Sewanee Tigers|US
+Sewanee Tigers football|US
+Shanghai Warriors|CN
+Sharks de Valence|FR
+Sharks Palermo|IT
+Shelby Blues|US
+Shelby Tigers|US
+Shenandoah Red Jackets|US
+Shenandoah Yellow Jackets|US
+Shepherd Rams football|US
+Shinryūji Naga
+Shippensburg Raiders football|US
+Shorter Hawks|US
+Shorter Hawks football|US
+Shreveport Aftershock|US
+Shreveport Shockhers|US
+Shreveport-Bossier Bombers|US
+Shreveport-Bossier Southern Knights|US
+Shropshire Revolution|GB
+Shumen Brewers|BG
+Sierre Woodcutters|CH
+Silver State Legacy|US
+Simpson Storm football|US
+Sioux Falls Cougars|US
+Sioux Falls Cougars football|US
+Skövde Dukes|SE
+Slagelse Wolfpack|DK
+Slippery Rock football|US
+Slough Silverbacks|GB
+Snow Badgers|US
+Sofia Bulldozers|BG
+Sofia Knights|BG
+Sofia Old Dogs|BG
+Søgne Stallions|NO
+Sokhumi Warriors|GE
+Solent Thrashers|GB
+Sonoma State Cossacks football|US
+Sorriso Hornets|BR
+South Alabama Jaguars football|US
+South Carolina State Bulldogs football|US
+South City Chiefs|AU
+South Dakota Coyotes football|US
+South Dakota Mines Hardrockers football|US
+Southeast Missouri State Redhawks football|US
+Southeastern Louisiana Lions football|US
+Southeastern Oklahoma State Savage Storm football|US
+Southern Arkansas Muleriders and Lady Muleriders|US
+Southern Arkansas Muleriders football|US
+Southern California Breakers|US
+Southern Division|US
+Southern Illinois Salukis football|US
+Southern Jaguars football|US
+Southern Nazarene Crimson Storm|US
+Southern Nazarene Crimson Storm football|US
+Southern Sundevils|GB
+Southern Tier Spitfire|US
+Southern Utah Thunderbirds football|US
+Southern Virginia Knights football|US
+Southwest Baptist Bearcats football|US
+Southwest Kansas Storm|US
+Southwest Minnesota State Mustangs football|US
+Southwestern Jaguars football|US
+Southwestern Moundbuilders football|US
+Southwestern Oklahoma State Bulldogs football|US
+Southwestern Pirates football|US
+Spandau Bulldogs|DE
+Spartans Dnepr|UA
+Spartans Uruguay|UY
+Spokane Scorn|US
+Spokane Shockers|US
+Springfield Pride football|US
+Springfield WolfPack|US
+St. Ambrose Fighting Bees football|US
+St. Andrews Knights football|US
+St. Bonaventure Brown Indians football|US
+St. Cloud State Huskies football|US
+St. Lawrence Saints football|US
+St. Louis Slam|US
+St. Louis Stallions|US
+St. Louis Veterans|US
+St. Mary's Rattlers football|US
+St. Norbert Green Knights football|US
+St. Thomas Bobcats football|US
+St. Thomas Tommies football|US
+St. Viator Irish football|US
+Stade lavallois omnisports|FR
+Staffordshire Surge|GB
+Stamford Golden Bears
+Stavanger Eagles|NO
+Stavropol Stones|RU
+Steel City Renegades|US
+Stephen F. Austin Lumberjacks football|US
+Stetson Hatters football|US
+Steubenville Stampede|US
+Stillman Tigers football|US
+Stockholm City Wildcats|SE
+Stockton Wolves|US
+Stonehill Skyhawks football|US
+Stony Brook Seawolves football|US
+Storm Bombadiers|GB
+Storm Odessa|UA
+Stuttgart Silver Arrows|DE
+Styrian Panthers|AT
+Suhl Gunslingers|DE
+Sul Ross Lobos football|US
+Summit County Rumble|US
+Sundsvall Flames|SE
+Sunshine Coast Spartans|AU
+Swan City Titans|AU
+Sydney Express|AU
+Syracuse Braves|US
+Syracuse Soldiers|US
+Täby Flyers|SE
+Taiyuan Troops|CN
+Takekura Construction Babies
+Tallahassee Jewels|US
+Tallahassee Thunder|US
+Tampa 2|US
+Tampa Bay Buccaneers draft history|US
+Tampa Bay Inferno|US
+Tampa Bay Tornadoes|US
+Tamworth Trojans|GB
+Taranto Dolphins|IT
+Tarleton State Texans football|US
+Tauri Torino|IT
+Tbilisi Crusaders|GE
+Tbilisi Eagles|GE
+TCNJ Lions football|US
+Team Paris 15|FR
+Teesside Steelers|GB
+Teikoku Alexanders
+Telfs Patriots|AT
+Telge Truckers|SE
+Tennessee Rail Runners|US
+Tennessee River Sharks|US
+Tennessee State Tigers football|US
+Tennessee Tech Golden Eagles football|US
+Tennessee Train|US
+Tennessee Trojans|US
+Teutoburgium Pitbulls|HR
+Texarkana Titans|US
+Texas A&M–Kingsville Javelinas football|US
+Texas Elite Spartans|US
+Texas Hurricanes|US
+Texas Lutheran Bulldogs football|US
+Texas Outlaws|US
+Texas Southern Tigers football|US
+Texas State Bobcats football|US
+Texas Terminators|US
+Texas–Permian Basin Falcons|US
+Texas–Permian Basin Falcons football|US
+The Citadel Bulldogs football|US
+The Hague Black Scorpions|NL
+The Union Club of Columbia football team
+Thomas More Saints football|US
+Three Rivers Xplosion|US
+Tiburones|AR
+Tiburones de Cancún|MX
+Tiffin Dragons football|US
+Tiger Bay Warriors
+Tigres de Nancy|FR
+Timișoara 89ers|RO
+Toledo Reign|US
+Tonbridge Tigers|GB
+Tongan Gridiron|TO|f
+Topoľčany Kings|SK
+Toronto Rifles|US
+Towers Opole|PL
+Towson Tigers football|US
+Treiles del Bio Bío|CL
+Trent Valley Warriors|GB
+Trenton Freedom|US
+Trenton Steel|US
+Tri-Cities Fire|US
+Tri-State Bruisers|US
+Triangle Torch|US
+Třinec Sharks|CZ
+Trinity Bantams football|US
+Trinity Tigers|US
+Trinity Tigers football|US
+Truman Bulldogs football|US
+Truman State Bulldogs|US
+Tucson Monsoon|US
+Tucson Sugar Skulls|US
+Tufts Jumbos football|US
+Tulane Green Wave football statistical leaders|US
+Tulsa Threat|US
+Turgovia Lions|CH
+Turtle Fighters
+TuS Fürstenfeldbruck|DE
+Tusculum Pioneers football|US
+Tuskegee Golden Tigers football|US
+Tuzla Saltminers|BA
+TV 1861 Ingolstadt|DE
+Tyler Apaches football|US
+UAB Blazers football|US
+UC Davis Aggies football|US
+UC Santa Barbara Gauchos football|US
+Uddevalla Ravens|SE
+Uludağ Timsahlar|TR
+UMass Dartmouth Corsairs football|US
+UNC Pembroke Braves football|US
+Unicamp Eucalyptus|BR
+Union City Rams|US
+Union Commonwealth Bulldogs football|US
+Union Garnet Chargers football|US
+Union Quakers of Philadelphia|US
+Union University Bulldogs football|US
+University of Canberra Firebirds|AU
+Uppsala Universitet Snake Heads|SE
+Upsala Vikings football|US
+Upstate Dragons|US
+Ústí nad Labem Blades|CZ
+UT Martin Skyhawks football|US
+UT Rio Grande Valley Vaqueros football|US
+UT Southern FireHawks|US
+Utah Blitz|US
+Utah Falconz|US
+Utah Jynx|US
+Utah Saints|US
+Utah Tech Trailblazers football|US
+Utah Warriors|US
+Valdosta State Blazers football|US
+Valparaiso Crusaders football|US
+Varna Sharks|BG
+Venice Dogs|IT
+Ventura Black Widows|US
+Ventura Pirates football|US
+Vermont Bucks|US
+Verona Mastiffs|IT
+Verona Redskins|IT
+Verviers Mustangs|BE
+Veszprém Wildfires|HU
+Vienna Knights|AT
+Viherlaakso Gorillas|FI
+Vikings Legnano|IT
+Vila Velha Aimorés|BR
+Villanova Wildcats|US
+Vilnius Iron Wolves|LT
+Vincent City Ducks|AU
+Vipers Modena|IT
+Vipers Varese|IT
+Virginia Armada|US
+Virginia Badgers|US
+Virginia Union Panthers football|US
+Vitebsk Lynxes|BY
+Vladivostok Orcas|RU
+VMI Keydets football|US
+Voronezh Mighty Ducks|RU
+VSD Rangers|HU
+VSMU Predators|BY
+Waasland Wolves|BE
+Wabash Little Giants|US
+Wabash Little Giants football|US
+Wagner Seahawks football|US
+Wakefield District Raiders|GB
+Walter Camp Football Foundation|US
+Warsaw Dukes|PL
+Wartburg Knights football|US
+Washburn Ichabods football|US
+Washington and Lee Generals football|US
+Washington Prodigy|US
+Washington University Bears football|US
+Washington Vigilants|US
+Wataha Zielona Góra|PL
+Waterford Wolves|IE
+Watertown Red & Black|US
+Wayne State Warriors football|US
+Wayne State Wildcats|US
+Wayne State Wildcats football|US
+Weber State Wildcats football|US
+Weichafes
+Wembley Stallions|GB
+Wenatchee Valley Skyhawks|US
+Wenatchee Valley Venom|US
+Wesley Wolverines football|US
+Wesleyan Cardinals football|US
+Wessex Buccaneers|GB
+West Alabama Tigers|US
+West Alabama Tigers football|US
+West Chester Golden Rams football|US
+West Coast Phoenix|FI
+West Coast Trojans|GB
+West Coast Wolverines|AU
+West Florida Argonauts football|US
+West Georgia Wolves football|US
+West Michigan Ironmen|US
+West Michigan Mayhem|US
+West Michigan ThunderHawks|US
+West Texas A&M Buffaloes football|US
+West Texas Roughnecks|US
+West Texas Rufneks|US
+West Valley Vikings football|US
+West Virginia State Yellow Jackets|US
+West Virginia State Yellow Jackets football|US
+West Virginia Wesleyan Bobcats football|US
+West Virginia Wild|US
+West Virginia Wildfire|US
+Westerbotten Huskies|SE
+Western Bad Boys Zugdidi|GE
+Western Carolina Catamounts football|US
+Western Colorado Mountaineers football|US
+Western Connecticut Wolves football|US
+Western Division|US
+Western Illinois Leathernecks football|US
+Western Michigan Broncos football|US
+Western New England Golden Bears football|US
+Western New Mexico Mustangs|US
+Western New Mexico Mustangs football|US
+Westfield State Owls football|US
+Westmeath Minotaurs
+Westminster Blue Jays football|US
+Westminster Titans|US
+Westminster Titans football|US
+Weston Wolfpack|GB
+Westside Steelers|AU
+Weyhe Vikings|DE
+Wheaton Thunder football|US
+Wheeling Cardinals football|US
+Wheeling Wildcats|US
+White Tigers Massa|IT
+Whitman Fighting Missionaries football|US
+Whittier Poets football|US
+Whitworth Pirates football|US
+Wichita Force|US
+Wichita Stealth|US
+Wichita Wild|US
+Widener Pride football|US
+Wigan Wolverines|GB
+Wilkes-Barre Barons|US
+Wilki Łódzkie|PL
+Willamette Bearcats football|US
+William & Mary Tribe football|US
+William Jewell Cardinals football|US
+William Penn Statesmen football|US
+Williams Ephs football|US
+Wilmington Quakers football|US
+Wilmington Renegades|US
+Winona State Warriors football|US
+Winston Wildcats|US
+Winston-Salem State Rams football|US
+Wisconsin Dragons|US
+Wisconsin Football Coaches Association|US
+Wisconsin Warriors|US
+Wisconsin Wolfpack|US
+Wisconsin Wolves|US
+Wisconsin–Eau Claire Blugolds football|US
+Wisconsin–La Crosse Eagles football|US
+Wisconsin–Oshkosh Titans football|US
+Wisconsin–Platteville Pioneers football|US
+Wisconsin–River Falls Falcons football|US
+Wisconsin–Stevens Point Pointers football|US
+Wisconsin–Stout Blue Devils football|US
+Wisconsin–Superior Yellowjackets football|US
+Wisconsin–Whitewater Warhawks|US
+Wisconsin–Whitewater Warhawks football|US
+Wittenberg Tigers football|US
+Wofford Terriers football|US
+Wollongong Devils|AU
+Wolverhampton Outlaws|GB
+Wooster Fighting Scots football|US
+Worcester State Lancers football|US
+WPI Engineers football|US
+Wuhan Griffins|CN
+Wuppertal Greyhounds|DE
+Würzburg Wombats|DE
+Xavier Gold Rush football|US
+Yakima Valley Warriors|US
+Yate Thundercats|GB
+Yıldız Stallions|TR
+Yokohama Harbors|JP
+York Capitals|US
+Youngstown Hardhats|US
+Youngstown State Penguins football|US
+Ystad Rockets|SE
+Yuhi Guts
+Zagora Titans|BG
+Zanesville Mark Grays|US
+Zaprešić Saints|HR
+Zaragoza Hornets|ES
+Žilina Warriors|SK
+Zokugaku Chameleons
+Zürich Bay Bandits|CH
+Zürich Falcons|CH
+Zwolle Blue Jays|NL
+Zydeco Spice|US
+Здолбунівські Орли|UA
+Сирены
+京都サウスベアーズFC
+東海大学トライトンズ|JP
+桃山学院大学サンダーリングリージョンライオンズ
+1. VfL Fortuna Marzahn|DE
+APFA|PT
+Aragonese American Football Federation|ES|f
+Battle Creek Rainbows|US
+Benedictine Ravens football
+Blinn Buccaneers|US
+Bristol Apache|GB
+California Mustangs|US
+Caltech Beavers football|US
+Carlisle Sentinels|GB
+Carroll Pioneers football|US
+Central Methodist Eagles football|US
+Cleveland Brewers|US
+Coburger Turnerschaft 1861|DE
+Columbia Enforcers|US
+Columbus Pacesetters|US
+Concordia College (Alabama) Hornets football|US
+Condors du CÉGEP Beauce-Appalaches|CA
+Cornell Rams football|US
+Dallas-Fort Worth Shamrocks|US
+Delaware Queen Bees
+Detroit Demons|US
+DJK Eintracht Passau|DE
+Drury Panthers football|US
+Ducs de Dijon|FR
+Dumfries Hunters|GB
+East Essex Sabres|GB
+East Stroudsburg Warriors football|US
+Erris Rams|IE
+Fayetteville State Broncos football|US
+Fisk Bulldogs football|US
+Fredrikstad Eagles|NO
+Hastings Conquerors|GB
+Heidelberg Student Princes football|US
+Hiram Terriers football|US
+Homestead Library Athletic Club|US
+Hutt Valley Spartans|NZ
+Illinois College Blueboys football|US
+Johnson C. Smith Golden Bulls football|US
+Jonesboro Golden Hurricanes football team|US|a
+Juniata Eagles football|US
+Jurassic Coast Raptors|GB
+Kansas Wesleyan Coyotes football|US
+Kentucky State University Thorobreds|US
+Knottingley Raiders|GB
+Knox Prairie Fire football|US
+Lawrence Vikings football|US
+Lidingö Saints|SE
+London Blitz B|GB
+London Hornets|GB
+Malaga Corsairs|ES
+McKendree Bearcats football|US
+Midland Warriors football|US
+Morecambe Bay Storm|GB
+Morehouse Maroon Tigers football|US
+Muncie River Monsters
+New England Nightmare|US
+North Texas Knockouts|US
+Paul Quinn Tigers football|US
+Presentation Saints football|US
+Quincy Hawks football|US
+Ripon Red Hawks football|US
+Riudoms Rebels|ES
+Sacramento Rush
+Schwäbisch Hall Unicorns Women|DE
+Somerset Wyverns|GB
+Springdale Bulldogs football team|US|a
+St. Xavier Bombers football|US|a
+Sterling Warriors football|US
+Susquehanna River Hawks football|US
+Swindon Storm|GB
+Szeged Templars|HU
+Taylor Trojans football|US
+Tennessee Lightning Bolts|US
+Texas College Steers football|US
+Troyanos|MX
+Turnverein 1848 Walldürn|DE
+Valley City State Vikings football|US
+Virginia State Trojans football|US
+Washington Eagles|US
+Wexford Eagles|IE
+Wiley Wildcats football|US
+Worcestershire Black Knights|GB

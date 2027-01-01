@@ -20,7 +20,8 @@ libellé à un slug et masquait silencieusement toutes les vraies vidéos.
 
 | Table | Contenu |
 |---|---|
-| `positions` | **120 postes**, les 20 sports couverts |
+| `sports` | 61 sports, la même liste que `src/sports.js` (un test les compare) |
+| `positions` | 258 postes |
 | `age_categories` | 15 catégories, de U10 à Vétéran |
 | `seasons` | 20 saisons, 2015-2016 → 2034-2035 |
 
@@ -297,3 +298,15 @@ Les huit migrations postérieures à l'instantané
 `supabase/migrations/`, jusqu'à `20260917080959_recherche_athletes_etendue_aux_videos`
 incluse. `./scripts/db-local.sh reset` reproduit donc le schéma hébergé, et le
 front branché sur les référentiels fonctionne contre la pile locale.
+
+## Clubs, fédérations, centres de formation
+
+`src/organisations/*.txt`, un fichier par sport, fabriqués par
+`outils/organisations` à partir de Wikidata (licence CC0). Ils servent à
+proposer un nom pendant la saisie ; un nom absent s'écrit à la main. Pour les
+mettre à jour :
+
+    python3 outils/organisations/collecter.py <dossier de travail>
+    node    outils/organisations/generer.mjs  <dossier de travail>
+
+Les agences n'y sont pas : il n'en existe aucune liste ouverte.

@@ -1,0 +1,198 @@
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+FC Erzgebirge Aue|DE||FCE
+Fédération internationale des luttes associées||f|UWW FILA
+Örgryte IS|SE||ÖIS
+Kardemir Karabükspor|TR
+SV Wacker Burghausen|DE
+Olympiacos SFP|GR
+CS Dinamo București|RO
+Golden Gophers du Minnesota|US
+Kolbotn IL|NO
+Buckeyes d'Ohio State|US
+Wildcats de Northwestern|US
+Beavers de l'État de l'Oregon|US
+Blue Devils de Duke|US
+Ethnikos Athènes|GR
+Quimsa|AR
+Tigers du Missouri|US
+ASKV Francfort/Oder|DD
+Fédération de lutte d'Azerbaïdjan|AZ|f
+IMG Academy|US|a
+Midshipmen de la Navy|US
+VfB Friedrichshafen|DE
+Bison de North Dakota State|US
+Sandvikens AIK|SE
+Trojans de Little Rock|US
+Turun Toverit|FI
+Bjørnevatn IL|NO
+Gwiazda Bydgoszcz|PL
+Koovee|FI
+Les Red Leafs|CA
+National Junior College Athletic Association|US|f
+Wrestling Federation of India|IN|f
+Äänekosken Huima|FI
+American Eagles|US
+CS Universitatea Cluj-Napoca|RO
+GAS Archelaos Katerinis|GR
+IF Urædd AIL|NO
+IL Braatt|NO
+Jeunesse athlétique de Bougatfa|TN
+MKS Dąbrowa Górnicza|PL
+Oslo AK|NO
+Reds du Nouveau-Brunswick|CA
+SV Braunsbedra|DE
+A.S. Olympiakos Volou|GR
+Association sportive féminine de Kasserine|TN
+Balıkesir Büyükşehir Belediyespor|TR
+Brandkårens IK|SE
+Budapesti Spartacus SC
+Calgary Dinos|CA
+Chinese Wrestling Association|CN|f
+CSM Târgoviște|RO
+Eser Sports Club|TR
+Estonian Wrestling Federation|EE|f
+Fagersta AIK|SE
+Fédération tunisienne de lutte|TN|f
+Golden Bears et Pandas de l'Alberta|CA
+Hässelby SK|SE
+Islamic Republic of Iran wrestling Federation|IR|f
+Kemin Into|FI
+Kinder- und Jugendsportschule Luckenwalde|DD|a
+Lapuan Virkiä|FI
+Mongolian Wrestling Federation|MN|f
+Penn State Nittany Lions wrestling|US
+Peräseinäjoen Toive|FI
+Pro Patria Milano|IT
+Sagene IF|NO
+SC Nürnberg 04|DE
+Sportvg Feuerbach|DE
+SV Halle|DE
+Turun Riento|FI
+United States Collegiate Athletic Association|US|f
+VAO|GR
+AC Bavaria Goldbach|DE
+AC Lichtenfels|DE
+Agros Żary|PL
+Appalachian State Mountaineers wrestling|US
+ASV Hof|DE
+ASV Sangerhausen|DE
+Atletklubben Jyden|DK
+Binghamton Bearcats wrestling|US
+Boruta Zgierz|PL
+British Wrestling Association||f
+Brydeklubben Thor|DK
+Buffalo Bulls wrestling|US
+California Community College Athletic Association|US|f
+Campbell Fighting Camels wrestling|US
+Cardinals de Labette|US
+Central Missouri Mules and Jennies|US
+Chattanooga Mocs wrestling|US
+Clarion Golden Eagles wrestling|US
+Danmarks Brydeforbund|DK|f
+Deutscher Ringer-Bund|DE|f
+Doxa Virona|GR
+Drammens IF|NO
+Drexel Dragons wrestling|US
+Drukarz Warszawa|PL
+Duke Blue Devils wrestling|US
+E.R.E
+Eskilstuna GAK|SE
+ESV Neuaubing|DE
+Fédération japonaise de lutte|JP|f
+Gymnastics Society Ligure Christopher Columbus|IT
+Haukiputaan Heitto|FI
+Helsingin Tarmo|FI
+Huskvarna AIK|SE
+Ilmajoen Kisailijat|FI
+International Amateur Wrestling Federation
+Iowa Hawkeyes wrestling|US
+Iowa State Cyclones wrestling|US
+Kälviän Tarmo|FI
+Karihaaran Tenho|FI
+Karijoen Tappara|FI
+Kauhajoen Karhu|FI
+KS Warta Poznań|PL
+Lahden Ahkera|FI
+Lapin Veikot|FI
+Lappajärven Veikot|FI
+Lappeenrannan Työväen Urheilijat|FI
+Limingan Niittomiehet|FI
+LKS Ceramik Krotoszyn|PL
+Lüneburger SV|DE
+Mouloudia Club Oranais|DZ
+Mountain Pacific Sports Federation|US|f
+Nagyszénás SE|HU
+National Collegiate Wrestling Association|US|f
+Nebraska Cornhuskers wrestling|US
+Nokian Pyry|FI
+Norges Bryteforbund|NO|f
+Northern Illinois Huskies wrestling|US
+Northern Iowa Panthers wrestling|US
+Nurmon Jymy|FI
+O.K.A. Arkadi|GR
+Ognisko Białystok|PL
+Ohio State Buckeyes wrestling|US
+Oulun Pyrintö|FI
+Panathinaikos wrestling|GR
+Panetolikos|GR
+Piast Sieradz|PL
+Pittsburgh Panthers wrestling|US
+Polish Wrestling Association|PL|f
+RAF Clubs|US|a
+Ringclub Winterthur|CH
+RIT Tigers wrestling|US
+Rutgers Scarlet Knights wrestling|US
+SC Anger|DE
+SC Korb|DE
+Seinäjoen Paini-Miehet|FI
+Singapore wrestling|SG
+Snow Badgers|US
+Spartak Moscou|RU
+SpVgg Rommelshausen|DE
+Sundsvalls AIK|SE
+Suomen Painiliitto|FI
+Surinaamse Worstelfederatie|SR|f
+SV Warnemünde|DE
+SV Weiß-Blau Untergriesbach|DE
+The Citadel Bulldogs wrestling|US
+TSV Berchtesgaden|DE
+Uddevalla AK|SE
+Uppsala atletklubb|SE
+Urania Ruda Śląska|PL
+USV Potsdam|DE
+Vaasan Toverit|FI
+Vaasan Voima-Veikot|FI
+VfK Schifferstadt|DE
+Viipurin Voimailijat|FI
+VMI Keydets wrestling|US
+Waynesburg Yellow Jackets wrestling|US
+Wrestling Association of the Philippines|PH|f
+Wrestling Australia|AU|f
+Wrestling Federation of Belarus|BY|f
+Ylistaron Kilpa-Veljet|FI
+Żurawianka Żurawica|PL
+الاتحاد السعودي للمصارعة|SA|f
+Alania Fighting Team|RU
+Aragonese Federation of Olympic Wrestling and Associated Disciplines|ES|f
+ASKÖ Ringerclub LOR|AT
+ATSV 1871 Kelheim|DE
+Coburger Turnerschaft 1861|DE
+Federación Territorial Castilla y León de Lucha|ES|f
+Fédération française de lutte|FR|f
+HŠK Gavrilović|HR
+Kinder- und Jugendsportschule Halle|DD|a
+Kinder- und Jugendsportschule Jena|DD|a
+Kinder- und Jugendsportschule Zella-Mehlis|DD|a
+Kinder- und Jugensportschule Frankfurt (Oder)|DD|a
+Miami Hawks Wrestling|US|a
+Rising Above Wrestling|US|a
+Romanian Wrestling Federation|RO|f
+Spanish Federation of Olympic Wrestling and Associated Disciplines|ES|f
+Svaz zápasu České republiky|CZ|f
+Swiss Wrestling|CH|f
+Syracuse Orange wrestling|US
+TECS Alacranes||a
+TV 1862 Geiselhöring|DE
+Uganda Wrestling Federation|UG|f
+Wrestling federation
+Спортивная школа борьбы "Батыр", Чистополь, Татарстан|RU|a

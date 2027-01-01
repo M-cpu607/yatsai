@@ -1,0 +1,292 @@
+Clube de Regatas do Flamengo|BR
+SE Palmeiras|BR||SEP
+Fluminense FC|BR
+CA Lanús|AR
+CA Huracán|AR
+Fédération internationale de judo||f|IJF
+Kōdōkan|JP
+Dinamo Moscou|RU
+Patronato de Paraná|AR
+Smouha SC|EG
+Club Atlético Central Córdoba|AR
+Union européenne de judo||f|EJU
+CS Dinamo București|RO
+New York Athletic Club|US||NYAC
+BSV 92 Berlin|DE
+Racing Club de France|FR||RCF
+Grupo Desportivo de Sesimbra|PT
+Ethnikos Athènes|GR
+Minas Tênis Clube|BR
+Obras Sanitarias de Buenos Aires|AR
+Buxtehuder SV|DE
+Club Universitario de Buenos Aires|AR
+CSM Bucarest|RO
+GS Iraklis Thessalonique|GR
+OSC Bremerhaven|DE
+Quimsa|AR
+ASKV Francfort/Oder|DD
+Club Atlético Provincial|AR
+Club Natació Terrassa|ES
+Fédération de Norvège de judo|NO|f
+MTV Ingolstadt|DE
+TSV Bayer Dormagen|DE
+Újpesti Torna Egylet|HU
+Union africaine de judo||f
+ASC Göttingen von 1846|DE
+Chemnitzer PSV|DE
+Club Atlético Sarmiento (La Banda)|AR
+Club Banco Nación|AR
+Fédération française de judo, jujitsu, kendo et disciplines associées|FR|f
+Futbol Club Barcelona|ES
+GKS Płomień Milowice|PL
+Istanbul BB|TR
+Judo Union of Asia||f
+Oceania Judo Union||f
+Regatas Corrientes|AR
+SV Lohhof|DE
+VfR Garching|DE
+Benfica Lisbonne|PT
+British Judo Association|GB|f
+Club Gimnasia y Esgrima de Rosario|AR
+Club Náutico Hacoaj|AR
+Confédération brésilienne de judo|BR|f
+Fédération autrichienne de judo|AT|f
+Fédération japonaise de judo|JP|f
+Freiburger Turnerschaft von 1844|DE
+Montevideo Rowing Club|UY
+Pan American Judo Confederation||f
+Paris Saint-Germain|FR
+TSC Eintracht Dortmund 48/95|DE
+USC Paloma Hamburg|DE
+Bangladesh Judo Federation|BD|f
+Budapesti Honvéd SE|HU
+Club Italiano|AR
+CS Universitatea Cluj-Napoca|RO
+CSKA Kiev|UA
+Esporte Clube Futuro|BR
+Fédération Royale Marocaine de Judo et Arts Martiaux Assimilés|MA|f
+Federazione Italiana Judo Lotta Karate Arti Marziali|IT|f
+Hamburger Turnerschaft von 1816|DE
+Israel Judo Association|IL|f
+Izmir BSB SK|TR
+Kazakhstan Judo Federation|KZ|f
+Levallois Sporting Club Judo|FR
+MTV Stuttgart|DE
+Paris Saint-Germain Judo|FR
+PTSV Aachen|DE
+Regatta Club Guanabara|BR
+Sporting Athens Sports Club|GR
+Trabzonspor|TR
+TSV 1865 Dachau|DE
+VfL Wolfsburg|DE
+A.S. Olympiakos Volou|GR
+Antalyaspor|TR
+ASKÖ Reichraming|AT
+ASV Fürth|DE
+ATSV Erlangen|DE
+Balkan Judo Association||f
+Bramfelder SV|DE
+British Judo Council||f
+Chinese Judo Association|CN
+Clubul Sportiv Central Dinamo|MD
+CSM Târgoviște|RO
+Džudo Klub Partizan|RS
+ESV Lokomotive Zwickau|DE
+Fédération algérienne de judo|DZ|f
+Fédération allemande de judo|DE|f
+Fédération portugaise de judo|PT|f
+Fédération roumaine de judo|RO|f
+Fédération Suisse de Judo & Ju-Jitsu|CH|f
+Fédération tunisienne de judo|TN|f
+Galatasaray Judo|TR
+Ghana Judo Association|GH|f
+Judo Australia|AU|f
+Judo Federation of Armenia|AM|f
+Judo Federation of Ukraine|UA|f
+Kosovo Judo Federation|XK|f
+Ligue belge de judo|JP|f
+Nesbyen IL|NO
+Pakistan Judo Federation|PK|f
+PanAmerican Judo Union||f
+Philippine Judo Federation|PH
+Polish Judo Association|PL|f
+SC Berlin|DE
+SC Krefeld 05|DE
+SG Eltmann|DE
+Società Italiana di Tiro a Segno|AR
+Sportvg Feuerbach|DE
+SV Halle|DE
+Tajikistan Judo Federation|TJ|f
+TeamBath|GB
+Tokai University Judo club|JP
+TSB Flensburg|DE
+TSV Tauberbischofsheim|DE
+Turngemeinde Bornheim|DE
+TV Rottenburg|DE
+Union sportive dacquoise omnisports|FR
+Union sportive des transports de Sfax|TN
+Union sportive Orléans Loiret judo|FR
+United States Judo Federation|US|f
+Universitäts Judo- und Kampfsportclub Potsdam|DE
+VfB Hellerau-Klotzsche|DE
+VfL Stade|DE
+WAT Stadlau|AT
+Alingsås Judoklubb|SE
+AON Argiroupolis|GR
+ASV Sangerhausen|DE
+Bergen JK|NO
+Brandenburgischer Judo Verband|DE|f
+Budo-Club Randori Berlin|DE
+Budosør JC|NO
+Chikara|FI
+Club Natació Tàrraco|ES
+Czarni Bytom|PL
+Czech Judo Federation|CZ|f
+Dojo Club Wasquehal|FR
+Dojo nantais|FR
+Espérance sportive de Tunis|TN
+Estonian Judo Association|EE|f
+Federação Gaúcha de Judo|BR|f
+Fédération Croate de Judo|HR|f
+Fédération malienne de judo|ML|f
+Fóti SE|HU
+Galaxy Judo Tigers|AT
+Górnik Pszów|PL
+Hamar JK|NO
+Hamburger Judo-Verband|DE|f
+Haukiputaan Veikot|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Hellenic Judo Federation|GR|f
+Helsingin Tarmo|FI
+Hungarian Judo Association|HU|f
+JC Vienna Samurai|AT
+Judo Canada|CA|f
+Judo Club Basel|CH
+Judo Club Uster|CH
+Judo Club Wetzikon|CH
+Judo Club Wiesbaden 1922|DE
+Judo Club Wimpassing|AT
+Judo Crocodiles Osnabrück|DE
+Judo Federation of India|IN|f
+Judo LZ Wels|AT
+Judo New Zealand|NZ
+Judo Preneste - G.Castello|IT
+Judo South Africa|ZA|f
+Judo Union Raiffeisen Flachgau
+Judo Vita Club|CD
+Judo-Karate-Klub Nippon Berlin|DE
+Judoclub Ettlingen|DE
+Judoclub Leipzig|DE
+Judoschool Zottegem|BE
+JudoScotland|GB|f
+Judoteam Shiai-Do Union Thermenregion|AT
+JV Ippon Rodewisch|DE
+Karijoen Tappara|FI
+Kaustisen Pohjan-Veikot|FI
+KS Budowlani Sosnowiec|PL
+Lempäälän Kisa|FI
+Masutaro Otani Society of Judo||f
+Meldal SK|NO
+Mitani|DK
+Mjøndalen IF|NO
+Mongolian Judo Association|MN|f
+MTV 1862 Pfaffenhofen|DE
+MTV Ludwigsburg|DE
+MTV Vorsfelde|DE
+Nepal Judo Association||f
+Olympique de Marseille Judo|FR
+Oulun Yliopiston Urheiluseura|FI
+Polizei SV Bielefeld|DE
+PSV Neustrelitz|DE
+PSV Salzburg|AT
+PTSV Hof|DE
+Racing Club de Montluel|FR
+Riihimäen judoseura|FI
+Royal Spanish Judo Federation|ES|f
+Sande SK|NO
+SC Alstertal-Langenhorn|DE
+SC Hemmingen-Westerfeld|DE
+SG Motor Gohlis-Nord|DE
+Società Ginnastica Angiulli|IT
+Sport athlétique Gazinet-Cestas|FR
+Sportfreunde Kladow|DE
+Surinaamse Judo Federatie|SR|f
+SV Fun-Ball Dortelweil|DE
+SV Motor Mickten-Dresden|DE
+SV Ulmerfeld-Hausmening|AT
+Swedish Judo Federation|SE|f
+TSC Münster-Gievenbeck|DE
+TSV Abensberg|DE
+TSV Berchtesgaden|DE
+TSV Deggendorf|DE
+TSV Grafing|DE
+TuRa Harksheide|DE
+Türkiye Judo Federasyonu|TR|f
+Turngemeinde Hochheim am Main 1845|DE
+Turun Judoseura|FI
+TuS Fürstenfeldbruck|DE
+TV 1846 Mosbach|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+UJZ Mühlviertel|AT
+ULZ Hohenems Judo Vorarlberg|AT
+Union St. Pölten|AT
+United States Judo Association|US|f
+USA Judo|US|f
+USC Magdeburg|DE
+USV TU Dresden|DE
+VSC Dukla Banská Bystrica|SK
+VSK Technika Brno|CZ
+Walddörfer SV|DE
+Welsh Judo Association|GB|f
+Yawara-Neva|RU
+Федерация дзюдо России|RU|f
+الاتحاد السعودي للجودو والجوجيتسو|SA|f
+المشعل الرياضي السلاوي|MA
+1. SC Norderstedt|DE
+Academia de Judo|PT|a
+AS Douanes Dakar|SN
+Association neuchâteloise de judo|CH
+Budapest Regional Judo Association|HU|f
+Central Hungary Regional Judo Association|HU|f
+COS Judo|FR
+CP Mijas|ES
+Debreceni Sportiskola|HU
+DJK Ingolstadt|DE
+DJK Sonnen|DE
+FC Eberspoint|DE
+FC Schweitenkirchen|DE
+Federación aragonesa de Judo y deportes asociados|ES|f
+Habo JK|SE
+Judo klub Impol|SI
+Judo Montagnes|CH
+Judo und Ju-Jitsu Club Winterthur|CH
+Judo-Karaté Club La Chaux-de-Fonds|CH
+Judoclub Bujin Wilrijk vzw|BE
+Judoclub Wetteren-Serskamp|BE
+Kinder- und Jugensportschule Frankfurt (Oder)|DD|a
+North Eastern Hungary Regional Judo Association|HU|f
+Northern Transdanubia Regional Judo Association|HU|f
+Polizeisportverein Senftenberg|DE
+PSV Meiningen|DE
+Somogyszobi Judo Club|HU
+Southern Hungary Regional Judo Association|HU|f
+Sporting Athens (judo)|GR
+SSV Wichern-Schule|DE
+SV Anzing|DE
+TB Osterfeld|DE
+TSV 1862 Bad Reichenhall|DE
+TSV Altomünster|DE
+TSV Gaimersheim|DE
+TSV Gangkofen|DE
+TSV Kareth-Lappersdorf|DE
+TSV Tittmoning|DE
+TuS 1860 Pfarrkirchen|DE
+TuS Bad Aibling|DE
+TuS Harsefeld|DE
+TuS Prien|DE
+Tuspo Weende|DE
+TV 1885 Eggenfelden|DE
+ULB Owls|BE
+World Judo Federation||f
+Федерация дзюдо Кыргызстана|KG|f

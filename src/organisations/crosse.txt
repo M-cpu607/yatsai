@@ -1,0 +1,361 @@
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+World Lacrosse||f
+New York Athletic Club|US||NYAC
+Wolverines du Michigan|US
+Buckeyes d'Ohio State|US
+SCC Berlin|DE||SCC
+Trojans de l'USC|US
+Golden Bears de Californie|US
+Mammoth du Colorado|US
+Wildcats de Northwestern|US
+Blue Devils de Duke|US
+Gators de la Floride|US
+Rock de Toronto|CA
+Terrapins du Maryland|US
+Bearcats de Cincinnati|US
+Roughnecks de Calgary|CA
+Rush d'Edmonton|CA
+IMG Academy|US|a
+Bayhawks de Chesapeake|US
+Bobcats de Quinnipiac|US
+Buffaloes du Colorado|US
+Detroit Turbos|US
+Harvestehuder THC|DE
+Lizards de Long Island|US
+Rattlers de Dallas|US
+Thunder de Baltimore|US
+Turun Toverit|FI
+Fédération européenne de crosse||f
+Golden Knights de Clarkson|US
+Hounds de Charlotte|US
+Knights de Fairleigh Dickinson|US
+Machine de l'Ohio|US
+National Junior College Athletic Association|US|f
+Nationals de Hamilton|CA
+New Jersey Saints|US
+Raiders de l'Ontario|CA
+Ravens de Vancouver|CA
+Red Storm de Saint John|US
+Retrievers d'UMBC|US
+Stealth de San José|US
+Stealth du Washington|US
+Storm d'Anaheim|US
+TSC Eintracht Dortmund 48/95|DE
+Warriors de Vancouver|CA
+Attack d'Albany|US
+Barrage de Philadelphie|US
+Black Wolves de la Nouvelle-Angleterre|US
+Blazers de Boston|US
+CrosseFire de Pittsburgh|US
+Fédération de Suède de baseball|SE|f
+International Federation of Women’s Lacrosse Associations
+Landsharks de Columbus|US
+LumberJax de Portland|US
+Montreal Lacrosse Club|CA
+Power de Washington|US
+Rush de la Saskatchewan|CA
+Shamrox de Chicago|US
+Smash de Syracuse|US
+Sting de l'Arizona|US
+Storm du New Jersey|US
+Titans de New York|US
+Adelaide University Lacrosse Club|AU
+Army Black Knights women's lacrosse|US
+Asia Pacific Lacrosse Union||f
+ATV Leipzig 1845|DE
+Blaze d'Atlanta|US
+Budapest Blax Lacrosse|HU
+Caribous de Québec|CA
+Cobras de Charlotte|US
+Crescent Athletic Club|US
+Crosse Canada|CA|f
+Czech Lacrosse Union|CZ|f
+Deutscher Lacrosse Verband|DE|f
+Dragons de San Francisco|US
+Durham TurfDogs|CA
+Grom Warszawa|PL
+Hong Kong, China Lacrosse Association|CN|f
+Howard Bison|US
+HSG Universität Greifswald|DE
+Israel Lacrosse|IL|f
+Langley Thunder|CA
+Launch de Floride|US
+Loyola Greyhounds|US
+Machine de Chicago|US
+Mohawk Lacrosse Club|US
+New England Blazers|US
+New York Saints|US
+Norwegian Federation of American Sports|NO|f
+Ohsweken Demons|CA
+Pittsburgh Bulls|US
+Redbirds|CA
+Riptide de Los Angeles|US
+RIT Tigers men's lacrosse|US
+Saint Michael's Purple Knights|US
+Salve Regina Seahawks|US
+SouthWest Cyclops|CA
+Spanish Lacrosse Association|ES|f
+SWE3|SE|f
+Syracuse Orange men's lacrosse|US
+Tampa Spartans|US
+Türkiye Lacrosse|TR|f
+Virginia Cavaliers women's lacrosse|US
+Warsaw Mets|PL
+Washington Wave|US
+Adelphi Panthers men's lacrosse|US
+Aeltere Casseler Turngemeinde|DE
+Air Force Falcons men's lacrosse|US
+Albany FireWolves|US
+Albany Great Danes men's lacrosse|US
+Army Black Knights men's lacrosse|US
+Australian Lacrosse Association|AU|f
+Baldwin Wallace Yellow Jackets|US
+Baltimore Bombers|US
+Baltimore Ride|US
+Baltimore Tribe|US
+Barrie Blizzard|CA
+Bellarmine Knights men's lacrosse|US
+Bermuda Lacrosse Association|BM|f
+Binghamton Bearcats men's lacrosse|US
+BIS Lacrosse|NO
+Boston Bolts|US
+Boston College Eagles women's lacrosse|US
+Boston Rockhoppers|US
+Boston Storm|US
+Boston University Terriers men's lacrosse|US
+British Columbia Lacrosse Association||f
+Brno Ravens LC|CZ
+Brown Bears men's lacrosse|US
+Bryant Bulldogs men's lacrosse|US
+Bryn Mawr Owls|US
+Bucknell Bison men's lacrosse|US
+Burnaby Lakers|CA
+Butler Bulldogs men's lacrosse|US
+California Redwoods|US
+Canisius Golden Griffins men's lacrosse|US
+Carolina Chaos|US
+Centre Colonels|US
+Charlotte Copperheads|US
+Cheadle Lacrosse Club|GB
+Chicago Outlaws|US
+Christiania Lacrosse|NO
+Clemson Tigers women's lacrosse|US
+Club Deportivo Unihockey Gijón|ES
+Colby Mules|US
+Colgate Raiders men's lacrosse|US
+Colorado Buffaloes women's lacrosse|US
+Columbia Cougars|US
+Concordia Golden Eagles|US
+Coquitlam Adanacs|CA
+Cornell Big Red men's lacrosse|US
+Cortland Red Dragons men's lacrosse|US
+Dartmouth Big Green women's lacrosse|US
+Davidson Wildcats women's lacrosse|US
+Delaware Fightin' Blue Hens men's lacrosse|US
+Denver Outlaws|US
+Denver Pioneers men's lacrosse|US
+Denver Pioneers women's lacrosse|US
+Detroit Mercy Titans men's lacrosse|US
+Drexel Dragons men's lacrosse|US
+Duke Blue Devils men's lacrosse|US
+Duke Blue Devils women's lacrosse|US
+Durham University Men’s Lacrosse Club|GB
+Emmanuel Lions|US
+English Lacrosse Association|GB|f
+Fairfield Stags men's lacrosse|US
+Fairfield Stags women's lacrosse|US
+Federación Mexicana de Lacrosse|MX
+Fédération de crosse du Québec|CA|f
+Federazione Italiana Giuoco Lacrosse|IT|f
+First Nations Lacrosse Association|US|f
+Florida Gators women's lacrosse|US
+Florida Southern Moccasins|US
+Geneva Golden Tornadoes|US
+George Washington Revolutionaries women's lacrosse|US
+Georgetown Hoyas men's lacrosse|US
+Georgetown Hoyas women's lacrosse|US
+Gettysburg Bullets men's lacrosse|US
+Grand Rapids Dragonfish|US
+GSI|NO
+GSI Grizzlies Lacrosse|NO
+Hampton Pirates men's lacrosse|US
+Hartford Hawks men's lacrosse|US
+Harvard Crimson men's lacrosse|US
+Heist Hunters|BE
+Hendrix Warriors|US
+High Point Panthers men's lacrosse|US
+High Point Panthers women's lacrosse|US
+Hobart Statesmen men's lacrosse|US
+Hofstra Pride men's lacrosse|US
+Holy Cross Crusaders men's lacrosse|US
+Hope Flying Dutchmen|US
+Iroquois Ironmen|CA
+Jacksonville Bullies|US
+Jacksonville Dolphins men's lacrosse|US
+Jacksonville Dolphins women's lacrosse|US
+James Madison Dukes women's lacrosse|US
+Johns Hopkins Blue Jays men's lacrosse|US
+Johns Hopkins Blue Jays women's lacrosse|US
+Kentucky Stickhorses|US
+Knighthawks de Rochester|US
+La Spezia Black Eagles|IT
+Lacrosse Scotland|GB|f
+Lafayette Leopards men's lacrosse
+Lancaster Bible Chargers|US
+LC Custodes Radotín|CZ
+Lee Flames|US
+Lees–McRae Bobcats|US
+Lehigh Mountain Hawks men's lacrosse|US
+Lewis Flyers|US
+Lille Lacrosse|FR
+Linderud IL|NO
+Long Island Sound|US
+Loyola Greyhounds men's lacrosse|US
+Loyola Greyhounds women's lacrosse|US
+Manhattan Jaspers men's lacrosse|US
+Maple Ridge Burrards|CA
+Marist Red Foxes men's lacrosse|US
+Marquette Golden Eagles men's lacrosse|US
+Maryland Terrapins men's lacrosse|US
+Maryland Terrapins women's lacrosse|US
+Maryland Whipsnakes|US
+McGill Redbirds lacrosse|CA
+Melbourne University Lacrosse Club|AU
+Men's Collegiate Lacrosse Association|CA|f
+Mercer Bears men's lacrosse|US
+Mercer Bears women's lacrosse|US
+Mercy Mavericks|US
+Merrimack Warriors lacrosse|US
+Michigan State Spartans men's lacrosse|US
+Michigan Wolverines men's lacrosse|US
+Michigan Wolverines women's lacrosse|US
+Monmouth Hawks men's lacrosse|US
+Morgan State Bears lacrosse|US
+Mount St. Mary's Mountaineers men's lacrosse|US
+Mount Washington Lacrosse Club|US
+Nanaimo Timbermen|CA
+Native Sons|US
+Navy Midshipmen men's lacrosse|US
+Navy Midshipmen women's lacrosse|US
+NC State Wolfpack men's lacrosse|US
+New Hampshire Wildcats men's lacrosse|US
+New Westminster Salmonbellies|CA
+New York Atlas|US
+New York Riptide|US
+NHHI|NO
+Niagara Lock Monsters|CA
+NJIT Highlanders men's lacrosse|US
+North Carolina Tar Heels men's lacrosse|US
+North Carolina Tar Heels women's lacrosse|US
+Northwestern Wildcats women's lacrosse|US
+Notre Dame Fighting Irish men's lacrosse|US
+Notre Dame Fighting Irish women's lacrosse|US
+Ohio State Buckeyes men's lacrosse|US
+Ohio Wesleyan Battling Bishops men's lacrosse|US
+Onondaga Redhawks|US
+Ontario Lacrosse Association|CA|f
+Oslo Lacrosse|NO
+Oslo Lacrosse Pandas|NO
+OsloMet Lacrosse|NO
+Panther City Lacrosse Club|US
+Pellicani Bocconi Lacrosse|TR
+Penn Quakers men's lacrosse|US
+Penn Quakers women's lacrosse|US
+Penn State Nittany Lions men's lacrosse|US
+Penn State Nittany Lions women's lacrosse|US
+Pennsylvania Haymakers|US
+Pennsylvania Shamrocks|US
+Philadelphia Force|US
+Philadelphia Waterdogs|US
+Philippines Lacrosse Association|PH|f
+Princeton Tigers men's lacrosse|US
+Princeton Tigers women's lacrosse|US
+Providence Friars men's lacrosse|US
+Quinnipiac Bobcats men's lacrosse|US
+Reading Rockets|US
+Rhode Island Kingfish|US
+Richmond Spiders men's lacrosse|US
+Richmond Spiders women's lacrosse|US
+Rivier Raiders|US
+Roanoke Maroons men's lacrosse|US
+Robert Morris Colonials men's lacrosse|US
+Rutgers Scarlet Knights men's lacrosse|US
+Sacred Heart Pioneers men's lacrosse|US
+Saint Joseph's Hawks men's lacrosse|US
+Saint Leo Lions|US
+Salisbury Sea Gulls men's lacrosse|US
+San Diego State Aztecs women's lacrosse|US
+Siena Saints men's lacrosse|US
+Singapore Lacrosse Association|SG|f
+SIS Storm Smíchov|CZ
+SK Lacrosse Jižní Město|CZ
+South Florida Bulls women's lacrosse|US
+Southampton Tridents Lacrosse Club|GB
+St. Bonaventure Bonnies men's lacrosse|US
+St. John's Red Storm men's lacrosse|US
+St. Lawrence Saints men's lacrosse|US
+Stanford Cardinal women's lacrosse|US
+Stockport Lacrosse Club|GB
+Stony Brook Seawolves men's lacrosse|US
+Stony Brook Seawolves women's lacrosse|US
+Syracuse Orange women's lacrosse|US
+Temple Owls women's lacrosse|US
+Tennessee Scholastic Lacrosse Association|US
+Thailand Lacrosse Association|TH|f
+TJ Malešice|CZ
+Toronto Shooting Stars|CA
+Towson Tigers men's lacrosse|US
+Towson Tigers women's lacrosse|US
+TSG Kaiserslautern|DE
+TSG Tübingen|DE
+UiA Lacrosse|NO
+UiSI|NO
+UMass Lowell River Hawks men's lacrosse|US
+UMass Minutemen lacrosse|US
+UMass Minutewomen lacrosse|US
+UMBC Retrievers men's lacrosse|US
+United States Intercollegiate Lacrosse Association|US|f
+US Lacrosse|US|f
+US Lacrosse Intercollegiate Associates|US
+USC Trojans women's lacrosse|US
+USV TU Dresden|DE
+Utah Archers|US
+Utah Utes men's lacrosse|US
+VCU Rams women's lacrosse|US
+Vermont Catamounts men's lacrosse|US
+VfB Ulm|DE
+Victoria Shamrocks|CA
+Villanova Wildcats men's lacrosse|US
+Virginia Cavaliers men's lacrosse|US
+Washington and Lee Generals men's lacrosse|US
+Welsh Lacrosse Association|GB|f
+Wesleyan Cardinals men's lacrosse|US
+Westminster Titans|US
+Woodville Lacrosse Club|AU
+Yale Bulldogs men's lacrosse|US
+Bay-Valley Lacrosse Association|US
+Big D Lacrosse Club
+Boston College Eagles men's lacrosse|US
+Boston University Terriers women's lacrosse|US
+Bowdoin Polar Bears men's lacrosse|US
+Brown Bears women's lacrosse|US
+Cincinnati Bearcats women's lacrosse|US
+Colby Mules men's lacrosse|US
+Dublin Bay Prawns Lacrosse Club|IE
+George Mason Patriots women's lacrosse|US
+Hope Flying Dutchmen men's lacrosse|US
+Lehigh Mountain Hawks women's lacrosse|US
+Lynchburg Hornets men's lacrosse|US
+McDaniel Green Terror men's lacrosse|US
+Nazareth Golden Flyers men's lacrosse|US
+New Hampshire Wildcats women's lacrosse|US
+NYU Violets men's lacrosse|US
+Oxford University Lacrosse Club
+Sacred Heart Pioneers women's lacrosse|US
+Springfield Pride men's lacrosse|US
+St. Xavier Bombers lacrosse|US|a
+TSV Ingolstadt-Nord|DE
+West Chester Golden Rams women's lacrosse|US
+Whittier Poets men's lacrosse|US
+William & Mary Tribe men's lacrosse|US
+Williams Ephs men's lacrosse|US

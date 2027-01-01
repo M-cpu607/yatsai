@@ -1,0 +1,1403 @@
+Eintracht Francfort|DE||SGE
+Club Atlético River Plate|AR||CARP
+Hambourg SV|DE||HSV
+Fluminense FC|BR
+Gimnasia La Plata|AR||GELP
+Hanovre 96|DE||H96
+Association of Tennis Professionals|GB||ATP
+CA Independiente|AR||CAI
+WTA|US||WTA
+CA San Lorenzo|AR||CASLA
+Grasshopper Zurich|CH||GC
+Fédération internationale de tennis|GB|f|ITF WT FIT
+Argentinos Juniors|AR||AAAJ
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+CA Lanús|AR
+CA Banfield|AR
+CD Godoy Cruz|AR
+FC Winterthour|CH||FCW
+Quilmes AC|AR
+All England Lawn Tennis and Croquet Club|GB||AELTC
+Kjøbenhavns Boldklub|DK||KB
+Club Atlético Platense|AR
+Smouha SC|EG
+Club Atlético Almirante Brown|AR
+Club Atlético Temperley|AR
+Fédération de tennis des États-Unis|US|f|USTA USLTA
+CA San Martín|AR
+Club Atlético Talleres (Remedios de Escalada)|AR
+Club Atlético Los Andes|AR
+Quatre Mousquetaires|FR
+Athens Lawn Tennis Club|GR
+SSV Ulm 1846|DE
+Hellerup IK|DK
+Standard Athletic Club|FR
+CS Dinamo București|RO
+Estudiantil Porteño|AR
+Kolding IF|DK
+Wolverines du Michigan|US
+Club Atlético San Isidro|AR
+Club Comunicaciones|AR
+Fédération australienne de tennis|AU|f|TA
+Fédération française de tennis|FR|f|FFT
+Lawn Tennis Association|GB|f|LTA
+Queen's Club|GB
+Wildcats du Kentucky|US
+Alvarado de Mar del Plata|AR
+BSV 92 Berlin|DE
+Buckeyes d'Ohio State|US
+Club de Gimnasia y Tiro|AR
+Estudiantes de Río Cuarto|AR
+Football Club de Lyon|FR
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+Racing Club de France|FR||RCF
+SCC Berlin|DE||SCC
+Società Ginnastica Andrea Doria|IT
+Stade français|FR
+Trojans de l'USC|US
+TSV Schwaben Augsburg|DE
+Atlético del Rosario|AR
+Bears de Baylor|US
+Eintracht Duisburg 1848|DE
+Golden Bears de Californie|US
+Grorud IL|NO
+Huskies de Washington|US
+Tennis Europe|CH|f|TE AET
+Wildcats de Northwestern|US
+Atlètic Terrassa HC|ES
+Blue Devils de Duke|US
+Buenos Aires Lawn Tennis Club|AR
+Bulldogs de Gonzaga|US
+Club de Campo Villa de Madrid|ES
+Cricket Club of India|IN||CCI
+Fédération allemande de tennis|DE|f|DTB DLTB
+Gators de la Floride|US
+IF Saab|SE
+Minas Tênis Clube|BR
+Obras Sanitarias de Buenos Aires|AR
+Seminoles de Florida State|US
+SoIK Hellas|SE
+Terrapins du Maryland|US
+Bearcats de Cincinnati|US
+Bulldogs de Mississippi State|US
+Circolo Canottieri Napoli|IT
+Club Egara|ES
+Club Universitario de Buenos Aires|AR
+CSM Bucarest|RO
+Fédération espagnole de tennis|ES|f
+Fighting Hawks du Dakota du Nord|US
+Lima Cricket and Football Club|PE
+Montevideo Cricket Club|UY
+Real Club de Polo de Barcelona|ES
+Real Club de Tenis Barcelona|ES
+Reinickendorfer Füchse|DE
+Tigers du Missouri|US
+VfB Auerbach|DE
+Yellow Jackets de Georgia Tech|US
+BFC Alemannia 90 Wacker|DE
+Club Atlético Provincial|AR
+Club Natació Sant Andreu|ES
+Club San Albano|AR
+Club San Martín de Corrientes|AR
+Confédération africaine de tennis||f
+Falcons de Bowling Green|US
+Hindú Club|AR
+I. ČLTK Prague|CZ
+IMG Academy|US|a
+IS Gota|SE
+Loma Negra de Olavarría|AR
+Mean Green de North Texas|US
+Midshipmen de la Navy|US
+MTV Ingolstadt|DE
+NTNUI|NO
+South Alabama Jaguars|US
+Uhlenhorster Hockey-Club|DE
+VfB Friedrichshafen|DE
+1. FCA 04 Darmstadt|DE
+Central American & Caribbean Tennis Confederation||f
+Club Banco Nación|AR
+Club Regatas de Bella Vista|AR
+Cougars de BYU|US
+Der Club an der Alster|DE
+Fédération italienne de tennis et de padel|IT|f
+Fédération russe de tennis|RU|f
+Furuset Idrettsforening|NO
+Futbol Club Barcelona|ES
+Harvestehuder THC|DE
+International Tennis Integrity Agency
+Israel Tennis & Education Centers|IL
+Jockey Club Rosario|AR
+Lagos Lawn Tennis Club|NG
+Liceo Naval|AR
+LTTC "Rot-Weiß" Berlin|DE
+Old Boys & Old Girls Club|UY
+Pilots de Portland|US
+R. Beerschot HC|BE
+Racing de Olavarría|AR
+Royal Léopold Club|BE
+South America Tennis Confederation||f
+SV Henstedt-Ulzburg|DE
+SV Lohhof|DE
+Vale do Lobo|PT
+Waves de Pepperdine|US
+Académie de tennis Mouratoglou|FR|a
+Aggies de North Carolina A&T|US
+AZS Poznań|PL
+Bøler IF|NO
+Broncos de Santa Clara|US
+Bulldogs de South Carolina State|US
+Cercle athlétique de Montrouge|FR
+Circolo Canottieri Aniene|IT
+Circolo Nautico Posillipo|IT
+Club Atlético Ferrocarril General San Martín|AR
+Club Ciclista Olímpico|AR
+Club Ciudad de Buenos Aires|AR
+Club Gimnasia y Esgrima de Rosario|AR
+Club La Tablada|AR
+Club Náutico Hacoaj|AR
+Club Newman|AR
+Club Sol de Mayo|AR
+Croatian Tennis Association|HR|f
+Crusaders de Valparaiso|US
+Cyprus Tennis Federation|CY|f
+Eintracht Hildesheim|DE
+ESV Ingolstadt|DE
+Fédération brésilienne de tennis|BR|f
+Fédération chilienne de tennis|CL|f
+Fédération japonaise de Tennis|JP|f
+Fédération royale belge de tennis|BE|f
+Freiburger Turnerschaft von 1844|DE
+Hamar IL|NO
+HTC Uhlenhorst Mülheim|DE
+Hurlingham Club|AR
+Hurlingham Club|GB
+IF Birkebeineren|NO
+IL Heming|NO
+Irakleio B.C.|GR
+Lions de Loyola Marymount|US
+Mannheimer HC|DE
+Merion Cricket Club|US
+Montevideo Rowing Club|UY
+National Junior College Athletic Association|US|f
+Pajulahti Sports Institute|FI|a
+Real Club Jolaseta|ES
+Red Storm de Saint John|US
+Rot-Weiss Köln|DE
+Roter Stern Leipzig|DE
+Ski IL|NO
+Spårvägens GoIF|SE
+St. Thomas Tommies|US
+Swiss Tennis|CH|f
+Székesfehérvári MÁV Előre SC|HU
+Tala Rugby Club|AR
+Tennis Canada|CA|f
+Tennis Federation of Kosovo|XK|f
+TK Sparta Prague|CZ
+TSV Ampfing|DE
+Aces de Saint-Louis|US
+Apollon Kalamarias|GR
+Asian Tennis Federation||f
+Atlanta Athletic Club|US
+Bowie State Bulldogs|US
+Budapesti Honvéd SE|HU
+Buenos Aires Rowing Club|AR
+Burundi Billie Jean King Cup team|BI
+Capitals de Sacramento|US
+Centro Naval|AR
+Chinese Tennis Association|CN|f
+Club Atlético Banco de la Provincia de Buenos Aires|AR
+Club Canottieri Italiani|AR
+Club de Golf del Uruguay|UY
+Club de Tenis Puente Romano|ES
+Club Italiano|AR
+Club Mercedes|AR
+Club Tennis de la Salut|ES
+CS Universitatea Cluj-Napoca|RO
+East Tennessee State Buccaneers|US
+Estonian Tennis Association|EE|f
+Estudiantes de Paraná|AR
+Federația Română de Tenis|RO|f
+Fédération de tennis du Qatar|QA|f
+Fédération monégasque de tennis|MC|f
+Fédération royale marocaine de tennis|MA|f
+Fédération serbe de tennis|RS|f
+Fédération tunisienne de tennis|TN|f
+Freedoms de Philadelphie|US
+Habo IF|SE
+Hamburger Polo Club|DE
+HG Nuremberg|DE
+HTC Stuttgarter Kickers|DE
+IL Sverre|NO
+Indonesian Tennis Association|ID|f
+Intercollegiate Tennis Association|US
+Ionikos Nikaias|GR
+Israel Tennis Association|IL|f
+Japan at the Hopman Cup|JP
+Jordan Tennis Federation|JO|f
+Junsele IF|SE
+Kansas City Roos|US
+Kareby IS|SE
+Kazakhstan Tennis Federation|KZ|f
+Krejčíková–Siniaková doubles team|CZ
+La Gantoise Hockey Club|BE
+Lagardère Paris Racing|FR
+Lasers de Springfield|US
+Lobsters de Boston|US
+Luxembourg Tennis Federation|LU|f
+Matfors IF|SE
+McNeese Cowboys and Cowgirls|US
+MTV Stuttgart|DE
+National Christian College Athletic Association|US|f
+Oceania Tennis Federation||f
+Portuguese Tennis Federation|PT|f
+PTSV Aachen|DE
+Råde IL|NO
+Real Sociedad de Tenis de La Magdalena|ES
+Rochusclub|DE
+Royal Racing Club de Bruxelles|BE
+San Isidro de San Francisco|AR
+SK Njård|NO
+Sport Club Cañadense|AR
+Sport Club do Porto|PT
+Sportfreunde Eintracht Freiburg|DE
+Sportimes de New York|US
+Stokke IL|NO
+Swedish Tennis Association|SE|f
+Teniski savez Republike Srpske|RS|f
+Tennis club de Paris|FR
+Tennis Federation of Armenia|AM
+Texans de Tarleton State|US
+TJ Bohemians Praha|CZ
+TK Agrofert Prostějov|CZ
+TK Crvena Zvezda|RS
+Toronto Cricket, Skating and Curling Club|CA
+TSV 1865 Dachau|DE
+Tucumán Lawn Tennis Club|AR
+UAE Royals|AE
+Umedalens IF|SE
+UNC Greensboro Spartans|US
+Upsala Studenters IF|SE
+Uzbekistan Tennis Federation|UZ|f
+Vestfossen IF|NO
+Viby IF|DK
+Aces de Chicago|US
+All India Tennis Association|IN|f
+Alstermo IF|SE
+Antranik Youth Association|LB
+AONS Milon|GR
+ASV Hagsfeld|DE
+ATSV Erlangen|DE
+ATV Leipzig 1845|DE
+Bangladesh Fed Cup team|BD
+Bangladesh Tennis Federation|BD|f
+Bayerischer Tennis-Verband|DE|f
+Botswana Tennis Association|BW|f
+Bramfelder SV|DE
+Brandeis Judges|US
+Breakers de Newport Beach|US
+Buzz de New York|US
+Calcutta South Club|IN
+Campana Boat Club|AR
+Cannstatter Tennisclub|DE
+Canottieri Mincio|IT
+Carabins de l'Université de Montréal|CA
+Cardiff Athletic Club|GB
+Carrasco Lawn Tennis|UY
+Centro Natación Helios|ES
+Circolo Canottieri Roma|IT
+Clemensnäs IF|SE
+Club Atlético Montemar|ES
+Club Daom|AR
+Club de Regatas L'Aviron|AR
+Club de Regatas Rosario|AR
+Club de Tenis de Gijón|ES
+Club Esportiu Hispano Francès|ES
+Club Harrods Gath & Chaves|AR
+Club Lawn Tennis de la Exposición|PE
+Club Natació Reus Ploms|ES
+Club Palermo Bajo|AR
+Club Universitario de Córdoba|AR
+Club Universitario de La Plata|AR
+Club y Biblioteca Mariano Moreno|AR
+Córdoba Athletic Club|AR
+Cottesloe Tennis Club|AU
+Cromarty Tennis Club|CA
+CSM Târgoviște|RO
+CUS Bologna|IT
+Czech Tennis Association|CZ|f
+David Lloyd Club Turó|ES
+Deutscher Sportklub Düsseldorf|DE
+Deutscher Turn- und Sportverein|NA
+DJK Abenberg|DE
+Dürener Turnverein 1847|DE
+Egyptian Tennis Federation|EG|f
+Explorers de Kansas City|US
+Fagersta AIK|SE
+Federación Dominicana de Tenis|DO|f
+Fédération algérienne de tennis|DZ|f
+Fédération argentine de tennis|AR|f
+Fédération bolivienne de tennis|BO|f
+Fédération catalane de tennis|ES|f
+Fédération colombienne de tennis|CO|f
+Fédération d'Autriche de tennis|AT|f
+Fédération péruvienne de tennis|PE|f
+Fédération polonaise de tennis|PL|f
+Fédération ukrainienne de tennis|UA|f
+Federazione Sammarinese Tennis|SM|f
+Ferrero Tennis Academy|ES|a
+Fitzwilliam Lawn Tennis Club|IE
+G.N.O. Aris Nikaias|GR
+Gagnefs IF|SE
+Gentofte Tennisklub|DK
+Golden Bears et Pandas de l'Alberta|CA
+HSG Universität Greifswald|DE
+HTC Schwarz-Weiss Bonn|DE
+Hurling Club|AR
+IF Stjernen|DK
+IL ROS|NO
+Independiente de Tandil|AR
+ITC-Beersheba|IL
+Junior Futbol Club|ES
+Karlsruher Turnverein 1846|DE
+KFUM Borås|SE
+Kungälvs tennisklubb|SE
+Lenhovda IF|SE
+Lisvane Tennis Club|GB
+Louisiana Christian Wildcats and Lady Wildcats|US
+Mälarhöjdens IK|SE
+Manila Mavericks|TH
+Mississippi College Choctaws|US
+MTTC Iphitos|DE
+North Carolina Tar Heels women's tennis|US
+Norwegian Tennis Federation|NO|f
+Nøtterøy IF|NO
+Odda IL|NO
+Ørje Idrettslag|NO
+OSC Berlin|DE
+Otta IL|NO
+Oviedo Royal Tennis Club|ES
+Pakistan Tennis Federation|PK|f
+Paleo Faliro B.C.|GR
+Palestinian Tennis Association|PS|f
+Papagou|GR
+Park Tennis Club|IT
+Petrópole Tênis Clube, Porto Alegre, Brasil|BR
+Philippine Columbian Association|PH
+Philippine Tennis Association|PH|f
+Pitt Greensburg Bobcats|US
+Preußen Duisburg|DE
+Rjukan IL|NO
+Roehampton Club|GB
+Royal Orée Club|BE
+Royal Wellington Tennis & Hockey Club|BE
+Sagene IF|NO
+Saint Michael's Purple Knights|US
+Salve Regina Seahawks|US
+SC Krefeld 05|DE
+Sicoris Club|ES
+Singapore Slammers|SG
+SK Iron|SE
+Smash du Delaware|US
+Spånga IS|SE
+Spartakos Glyfadas|GR
+Spentrup IF|DK
+Stade Français, Chile|CL
+SV Halle|DE
+SV Karlsruhe-Beiertheim|DE
+Tarup-Paarup IF|DK
+TC Amberg am Schanzl|DE
+TC Blau-Weiß Dresden-Blasewitz|DE
+TC Rot-Weiß Worms|DE
+TeamBath|GB
+Tenis Klub Split|HR
+Teniski klub Vinkovci|HR
+Tennis Association of Bosnia and Herzegovina|BA|f
+Tennis Club de Mégrine|TN
+Tennis Club Juventus|IT
+Tennis Club Odense|DK
+Tennis Club Weissenhof|DE
+Tennis New Zealand|NZ|f
+Tennis South Africa|ZA|f
+Tennis Wales|GB|f
+Tennisklub Grün-Weiss Mannheim|DE
+TK Kurhaus Aachen|DE
+Trump National Golf Club Westchester|US
+TSV 1896 Rintheim|DE
+TSV Schmiden|DE
+TSV Tauberbischofsheim|DE
+Türkiye Tennis|TR|f
+Turngemeinde Bornheim|DE
+Union sportive dacquoise omnisports|FR
+Upsala IF|SE
+Valbo AIF|SE
+Vegas Rollers|US
+Vestli IL|NO
+Voss Idrottslag|NO
+VTC Pezinok|SK
+Washington Kastles|US
+Western Carolina Catamounts|US
+Wiener Park Club|AT
+Wranglers de Houston|US
+Yacht Club de Rio de Janeiro|BR
+Yokneam Tennis Center|IL
+Yoruba Tennis Club|NG
+A.E. Psychikou|GR
+A.E.K. Tripoli|GR
+A.O. Alexandroupoleos|GR
+Aalborg Østre Tennisklub|DK
+Agrabad Officer's Tennis Club|BD
+Alabama Crimson Tide men's tennis|US
+Alabama Crimson Tide women's tennis|US
+Albanischer Tennisverband|AL|f
+Alexander Park Tennis Club|AU
+Amackassin Club Tennis|US
+American Tennis Association|US|f
+Anderson Ravens and Lady Ravens|US
+Ano Liosia Basketball Club
+Arbejdernes Tennis Club|DK
+Arizona State Sun Devils men's tennis|US
+Arizona State Sun Devils women's tennis|US
+Arizona Wildcats men's tennis|US
+Arizona Wildcats women's tennis|US
+Arkansas Razorbacks men's tennis|US
+Arkansas Razorbacks women's tennis|US
+Army Black Knights men's tennis|US
+Ås Tennisklubb|NO
+ASKÖ Oedt|AT
+Asociación Uruguaya de Tenis|UY|f
+Atlanta Lawn Tennis Association|US
+Auburn Montgomery Warhawks women's tennis|US
+Auburn Tigers men's tennis|US
+Auburn Tigers women's tennis|US
+Austin Aces|US
+Azerbaijan Tennis Federation|AZ|f
+Badischer Tennisverband|DE|f
+Bahamas Lawn Tennis Association|BS|f
+Ball State Cardinals men's tennis|US
+Baltimore Banners|US
+Bardsey Tennis Club|GB
+Barry Buccaneers women's tennis|US
+Baylor Bears tennis|US
+Belarus Tennis Federation|BY|f
+Bengaluru Raptors|IN
+Beynost Tennis|FR
+Bielefelder TTC|DE
+Bishopton Tennis Club|GB
+Blommenholm og Sandvika Tennisklubb|NO
+Bodø Tennisklubb|NO
+Boise State Broncos men's tennis|US
+Boise State Broncos tennis|US
+Boise State Broncos women's tennis|US
+Bonaire Lawn Tennis Association||f
+Bonner THV|DE
+Boo KFUM|SE
+Boston College Eagles women's tennis|US
+Boston Lobsters|US
+Boston Spa Lawn Tennis Club|GB
+Boston University Terriers women's tennis|US
+Bremer HC|DE
+Bremer Ruderverein von 1882|DE
+Bremerhavener TV 1905|DE
+Bristol and Bath Tennis Club
+Brown Bears men's tennis|US
+Bryn Mawr Owls|US
+BTTC Grün-Weiß Berlin|DE
+BYU Cougars men's tennis|US
+BYU Cougars women's tennis|US
+Cal State Fullerton Titans tennis|US
+California Community College Athletic Association|US|f
+California Dream|US
+California Golden Bears men's tennis|US
+California Golden Bears women's tennis|US
+Can Mèlich Club|ES
+Canottieri Ticino Pavia|IT
+Centre Colonels|US
+Chicago Smash|US
+Chinese Taipei Tennis Association|TW|f
+Christiania Footballclub|NO
+Cincinnati Bearcats men's tennis|US
+Clemson Tigers men's tennis|US
+Clemson Tigers women's tennis|US
+Cleveland State Vikings men's tennis|US
+Club Atletico Faenza Tennis|IT
+Club de Tenis Albacete|ES
+Club de Tennis Horta|ES
+Club Fluvial de Lugo|ES
+Club Los Cedros|AR
+Club Raffelberg|DE
+Club Tennis Barcino|ES
+Club Tennis Lleida|ES
+Club Tennis Olot|ES
+Club Tennis Vilafranca|ES
+Coastal Carolina Chanticleers women's tennis|US
+Colby Mules|US
+Colorado Buffaloes women's tennis|US
+Columbia Lions men's tennis|US
+Columbia Lions women's tennis|US
+Columbine Country Club|US
+Comité Français de Courte-Paume|FR|f
+Concordia Golden Eagles|US
+Cornell Big Red men's tennis|US
+Country Club Aixois|FR
+Dabang Delhi TTC
+Dabrowski-Stefani tennis partnership
+Danish Tennis Federation|DK|f
+Dansk Tennis Club|DK
+Delhi Dreams|IN
+DePaul Blue Demons men's tennis|US
+Deutscher Tennis Verein Hannover|DE
+DHC Hannover|DE
+Donau-Ruder-Club Ingolstadt von 1889|DE
+Downshire Lawn Tennis Club|GB
+Drøbak Tennisklubb|NO
+Duke Blue Devils men's tennis|US
+Duke Blue Devils women's tennis|US
+Eastern Florida Titans|US
+Egen Ungdoms- & Idrætsforening|DK
+Elizabeth Town & Country Club|US
+Ellingsrud IL|NO
+Enebybergs IF|SE
+Erfurter TC Rot-Weiß|DE
+Escuela de tenis Alcalá|ES
+Eslövs Tennisklubb|SE
+ESV Dresden|DE
+ETuF Essen|DE
+Evert Tennis Academy|US|a
+Fair Play TK|SE
+Falkenbergs TK|SE
+Falkland Palace Royal Tennis Club|GB
+FC Blau-Weiß Schloßau e.V.|DE
+FC Neureut|DE
+Federação Angolana de Ténis|AO|f
+Federação Paranaense de Tênis|BR|f
+Federación Ecuatoriana de Tenis|EC|f
+Federación Venezolana de Tenis|VE|f
+Fédération mexicaine de tennis|MX|f
+Fédération monténégrine du tennis|ME|f
+FIU Panthers women's tennis|US
+Florida Flamingos|US
+Florida Gators men's tennis|US
+Florida Gators women's tennis|US
+Florida State Seminoles men's tennis|US
+Florida State Seminoles women's tennis|US
+Fóti SE|HU
+Frankfurter Sportclub Sachsenhausen Forsthausstraße|DE
+Frankfurter TC Palmengarten|DE
+Fresno State Bulldogs men's tennis|US
+Fresno State Bulldogs women's tennis|US
+FT09 Starnberg|DE
+Geneva Golden Tornadoes|US
+Georgia Bulldogs men's tennis|US
+Georgia Bulldogs women's tennis|US
+Georgia State Panthers women's tennis|US
+Georgia Tech Yellow Jackets men's tennis|US
+Georgia Tech Yellow Jackets women's tennis|US
+Germany at the United Cup
+Gimnasia y Esgrima de Ituzaingó|AR
+Gjøvik Tennisklubb|NO
+Glen Eden Tennis Club|NZ
+GLTK|SE
+Golia Tennisklubb|NO
+Górnik Bytom (tenis)|PL
+Grand Canyon Antelopes women's tennis|US
+Gransholms IF|SE
+Hägglunds IoFK|SE
+Halden Tennisklubb|NO
+Hamburger Tennis-Verband|DE|f
+Harvard Crimson men's tennis|US
+Harvard Crimson women's tennis|US
+Haugerud IF|NO
+Hausbruch-Neugrabener Turnerschaft|DE
+HC Ludwigsburg|DE
+HC Wacker München|DE
+Heidelberger TC|DE
+Helgerød IL|NO
+Hellerup Idræts Klub|DK
+Helsingborgs tennisklubb|SE
+Helsingør Tennis Club|DK
+Het Zeen|BE
+HIK Tennis|DK
+Hjorthagens TK|SE
+Hockey-Club Hannover|DE
+Höllvikens TK|SE
+Holmenkollen TK|NO
+Hong Kong Tennis Association|CN|f
+Hørsholm Rungsted Tennisklub|DK
+Houston Cougars men's tennis|US
+Houston E-Z Riders|US
+HTC Blau-Weiß Krefeld|DE
+HTC Würzburg|DE
+Hülser Sportverein|DE
+Hurdal Idrettslag|NO
+HVS-Tennis|FI
+Hyderabad Aces|IN
+Idaho Sneakers|US
+If Eiker Kvikk|NO
+IFK Borgholm|SE
+IFK Mockfjärd|SE
+IFK Uleåborg|FI
+Illinois Fighting Illini men's tennis|US
+Illinois State Redbirds women's tennis|US
+Indian Aces|IN
+Indiana Hoosiers men's tennis|US
+Indiana Hoosiers women's tennis|US
+Indiana Loves|US
+Indo-Pak Express
+Jockey Club Tucumán|AR
+John McEnroe Tennis Academy|US|a
+Jörns IF|SE
+Kadima Timișoara|RO
+Kahlenberger HTC|DE
+Kansas Jayhawks women's tennis|US
+Karjalan Tennis|FI
+Karlskrona tennisklubb|SE
+Karlstads TK|SE
+Katarische Billie-Jean-King-Cup-Mannschaft|QA
+KB Tennis|DK
+Kentucky Wildcats men's tennis|US
+Kentucky Wildcats women's tennis|US
+Kløfta Idrettslag|NO
+Kløvermarkens Tennis Klub|DK
+Kölner Hockey- und Tennisclub Blau-Weiß 1930|DE
+Köpingebro IF|SE
+Korea Tennis Association|KR|f
+Kristiansand TK|NO
+KTC Brugge|BE
+Kungliga Lawn tennis klubben|SE
+Lagunda AIK|SE
+Lahden Tenniskerho|FI
+Lamar Cardinals men's tennis|US
+Lamar Lady Cardinals tennis|US
+Lancaster Bible Chargers|US
+Langeskov Idrætsforening|DK
+Latvian Tennis Union|LV
+Lawn Tennis Association of Malaysia|MY|f
+Lawn Tennis Association of Thailand|TH|f
+Lawn Tennis Club
+Lee Flames|US
+Lees–McRae Bobcats|US
+Lidköpings TK|SE
+Ligue d'Auvergne de Tennis|FR
+Ligue de Guyenne|FR|f
+Lillehammer lawn tennisklubb|NO
+Lillesand IL|NO
+Linköpings Tennisklubb|SE
+Lintorfer Tennisclub|DE
+Lixouri Nautical Sports Cultural Club|GR
+Łódzki Klub Lawntenisowy 1913|PL
+Longwood Cricket Club|US
+Los Angeles Strings|US
+Louisiana Ragin' Cajuns men's tennis|US
+LTC Winterthur|CH
+Lübzer SV|DE
+Lugi|SE
+Lyngby Tennis Klub|DK
+Lynn Fighting Knights men's tennis|US
+Lynn Fighting Knights women's tennis|US
+Mainzer Turnverein von 1817|DE
+Manchester Athletic Club|US
+Mariehamn Lawn-tennis Klubb
+Marienburger SC|DE
+Marienthaler THC|DE
+Maryland Terrapins women's tennis|US
+Memphis Tigers men's tennis|US
+Men's International Professional Tennis Council||f
+Miami Hurricanes men's tennis|US
+Miami Hurricanes women's tennis|US
+Michigan State Spartans women's tennis|US
+Michigan Wolverines men's tennis|US
+Michigan Wolverines women's tennis|US
+Middle Tennessee Blue Raiders men's tennis|US
+Middle Tennessee Blue Raiders women's tennis|US
+Milon Alexandrias|GR
+Minnesota Buckskins|US
+Minnesota Golden Gophers men's tennis|US
+Missouri Tigers women's tennis|US
+Mölndals TK|SE
+Mozambique Tennis Federation|MZ|f
+MSU Denver Roadrunners|US
+MTG Mannheim|DE
+MTV 1862 Pfaffenhofen|DE
+MTV 48 Hildesheim5|DE
+MTV Ludwigsburg|DE
+MTV Vorsfelde|DE
+Mumbai Tennis Masters|IN
+Murray State Racers men's tennis|US
+Myrskylän Myrsky|FI
+Nagpur Orangers|IN
+Namibia Tennis Association|NA|f
+National Intramural and Recreational Sports Association|US|f
+Navy Midshipmen men's tennis|US
+NC State Wolfpack men's tennis|US
+NC State Wolfpack women's tennis|US
+Nebraska Cornhuskers men's tennis|US
+Nebraska Cornhuskers women's tennis|US
+Nepal Tennis Association||f
+Nesodden Tennisklubb|NO
+Netherlands Antilles Tennis Federation|AN|f
+New Orleans Sun Belt Nets|US
+New York Apples|US
+New York Empire|US
+Newport Beach Tennis Club|US
+NHHI|NO
+Nicholls State Colonels men's tennis|US
+Nittedal Idrettslag|NO
+Norrahammars GIS|SE
+Norrmjöle Tennisklubb|SE
+North Carolina Tar Heels men's tennis|US
+Northwestern Wildcats men's tennis|US
+Notre Dame Fighting Irish men's tennis|US
+Nova Southeastern Sharks women's tennis|US
+Nürnberger HTC|DE
+Ohio State Buckeyes men's tennis|US
+Ohio State Buckeyes women's tennis|US
+Oklahoma Christian Eagles men's tennis|US
+Oklahoma City Stars men's tennis|US
+Oklahoma Sooners men's tennis|US
+Oklahoma Sooners women's tennis|US
+Oklahoma State Cowboys tennis|US
+Oklahoma State Cowgirls tennis|US
+Old Dominion Monarchs men's tennis|US
+Ole Miss Rebels men's tennis|US
+Ole Miss Rebels tennis|US
+Ole Miss Rebels women's tennis|US
+Omagh Tennis Club|GB
+Omonoia Nafpaktou|GR
+Oporto Cricket and Lawn Tennis Club|PT
+Orange Lawn Tennis Club|US
+Oratory Tennis Club
+Oregon Ducks women's tennis|US
+Orlando Storm|US
+Oskarshamns TK|SE
+Oslo Tennisklub|NO
+Pacific Tigers women's tennis|US
+Palisades Tennis Center|US
+Palisades Tennis Club|US
+Paradis Tennisklubb|NO
+Paris Jean-Bouin|FR
+Patras Tennis Club|GR
+Påvelunds TBK|SE
+Penn Quakers men's tennis|US
+Penn Quakers women's tennis|US
+Pepperdine Waves men's tennis|US
+Pepperdine Waves women's tennis|US
+Philadelphia Freedoms|US
+Philippine Tennis Academy|PH|a
+Phoenix Racquets|US
+Piatti Tennis Center|IT|a
+Pittsburgh Panthers women's tennis|US
+Pittsburgh Triangles|US
+Polizeisportvereinigung Wien|AT
+Presbyterian Blue Hose men's tennis|US
+Princeton Tigers men's tennis|US
+Princeton Tigers women's tennis|US
+Pune Marathas|IN
+Punjab Marshalls|IN
+Purdue Boilermakers men's tennis|US
+Purdue Boilermakers women's tennis|US
+Racing Club de Montluel|FR
+Racing Tennis|BE
+Raipur Rangers|IN
+Ratinger TC Grün-Weiß|DE
+RC Herpersdorf|DE
+Real Club de Tenis de Avilés|ES
+Real Club Marítimo y Tenis de Punta Umbría|ES
+Real Club Recreativo de Tenis de Huelva|ES
+Real Madrid Tennis|ES
+Reial Societat de Tennis Pompeia|ES
+Rice Owls men's tennis|US
+Rice Owls women's tennis|US
+Riihimäen Verkkopalloseura|FI
+RIT Tigers men's tennis|US
+RIT Tigers women's tennis|US
+Rollins Tars women's tennis|US
+Royal Baudouin THC|BE
+Royal Daring Tennis Hockey Club Molenbeek|BE
+Royal Football Club liégeois|BE
+Royal Glenora Club|CA
+RSV Borken 22|DE
+Ruder- und Tennisgesellschaft Wesel|DE
+Ruder-Club Saar 1885|DE
+Saarländischer Tennisbund|DE|f
+Saint-Maurice Tennis|FR
+San Diego Aviators|US
+San Diego Buds|US
+San Diego Friars|US
+San Diego State Aztecs men's tennis|US
+San Diego State Aztecs women's tennis|US
+San Diego Toreros men's tennis|US
+San Diego Toreros women's tennis|US
+San Francisco Dons men's tennis|US
+San Francisco Golden Gaters|US
+San Jose State Spartans men's tennis|US
+San Jose State Spartans women's tennis|US
+Sande SK|NO
+Santiago Lawn Tennis Club|AR
+Sawgrass Country Club|US
+SC Alstertal-Langenhorn|DE
+SC Anger|DE
+SC Freising|DE
+SC Freital|DE
+Schenefelder TC|DE
+Schwarz-Weiß Köln|DE
+Schwarz-Weiß Neuss|DE
+Seattle Cascades|US
+Seccio Esportiva Universitat D'Alacant|ES
+SF Aligse|DE
+SG Empor Pankow|DE
+SG LVB Leipzig|DE
+Sierra Leone Lawn Tennis Association|SL|f
+Sinsen Tennisklubb|NO
+Sioux Falls Cougars|US
+SIU Edwardsville Cougars men's tennis|US
+SK Gränsen|SE
+SK Rapid Praha|CZ
+Skanör-Falsterbo tennisklubb|SE
+SKG Frankfurt|DE
+Slovak Tennis Association|SK|f
+Smash-Tennis|FI
+SMU Mustangs men's tennis|US
+SMU Mustangs women's tennis|US
+Società Ginnastica Angiulli|IT
+Società Ginnastica Milanese Forza e Coraggio|IT
+South Carolina Gamecocks men's tennis|US
+South Carolina Gamecocks women's tennis|US
+South Florida Bulls tennis|US
+Spartak Moscou|RU
+Sportfreunde Kladow|DE
+Športski teniski klub Zlatar|HR
+Sri Lanka Tennis Association|LK|f
+St. Bonaventure Bonnies men's tennis|US
+St. John's Red Storm men's tennis|US
+Stade lavallois omnisports|FR
+Stal Sanok
+Stanford Cardinal men's tennis|US
+Stanford Cardinal women's tennis|US
+Stjernen Tennis (Odense)|DK
+Stockholms Allmänna Lawntennis Klubb|SE
+Sundby Tennisklub|DK
+Sundsvalls TK|SE
+Surinaamse Tennis Bond|SR|f
+SV 1927 e.V. Seckach|DE
+SV Donaustauf|DE
+SV Eintracht Dolberg|DE
+SV Groitzsch 1861|DE
+SV Hellern|DE
+SV Hoffeld|DE
+SV Mitterteich|DE
+SV Union Velbert|DE
+SV Weiß-Blau Untergriesbach|DE
+Syracuse Orange women's tennis|US
+Syro-lebanese Club of Buenos Aires|AR
+Tabergs SK|SE
+Taçspor|TR
+Tähtvere Tennis School|EE|a
+Tarcoola Tennis Club|AU
+Tåsen Idrettslag|NO
+TBC Reykjavík|IS
+TBV|IS
+TC 1899 Blau-Weiss Berlin|DE
+TC 1960 e.V. Hardheim|DE
+TC Altenstadt|AT
+TC an der Sieg|DE
+TC Augsburg|DE
+TC Blau-Weiß Altheim|DE
+TC Blau-Weiss Bocholt|DE
+TC Blau-Weiss Halle|DE
+TC Blau-Weiß Leimen|DE
+TC Blau-Weiß Neufahrn|DE
+TC Blau-Weiss Neuss|DE
+TC Blau-Weiß Wesel-Flüren|DE
+TC Bruckmühl-Feldkirchen|DE
+TC Großhesselohe|DE
+TC Grün-Weiß 50 Buchen e. V.|DE
+TC Grün-Weiss Luitpoldpark München|DE
+TC Grünsfeld|DE
+TC Ohligs|DE
+TC Rheinbach|DE
+TC Rot-Blau Regensburg|DE
+TC Rot-Weiß Neu-Isenburg|DE
+TC Rot-Weiß Osterburken e.V.|DE
+TC Rüppurr Karlsruhe 1929|DE
+TC Schießgraben Augsburg|DE
+TC Schützenwiese|CH
+TC Weimar 1912|DE
+TC Weiss Blau Wittighausen|DE
+TC Wolfsberg Pforzheim|DE
+TC ZWS Moers 08|DE
+TCU Horned Frogs men's tennis|US
+TCU Horned Frogs women's tennis|US
+TEC Waldau Stuttgart|DE
+Ténis Clube de Lamego|PT
+Tenis Eskrim Dağcılık SK|TR
+Tenisový klub Slavia Plzeň|CZ
+Tennessee Volunteers men's tennis|US
+Tennessee Volunteers women's tennis|US
+Tennis & Padel TC Zottegem|BE
+Tennis and Rackets Association|GB|f
+Tennis Club Albaro|IT
+Tennis Club da Figueira da Foz|PT
+Tennis Club Marfisa|IT
+Tennis Club Municipal de Denain|FR
+Tennis Club Vomero
+Tennis Dittwar|DE
+Tennis Gold Coast||f
+Tennis Ireland|GB|f
+Tennis Øst|DK|f
+Tennis Padel Club Italia|IT
+Tennis Scotland|GB|f
+Tennis Team Fyn|DK
+Tennis Unterbalbach|DE
+Tennis Werbach|DE
+Tennis-Club 1. FC Nürnberg|DE
+Tennis-Club Rot-Weiss 1925 Walldürn|DE
+Tennis-Club SCC|DE
+Tennis-Verband Niederrhein|DE|f
+Tennisclub Hof|DE
+Tennisclub im TSV Tauberbischofsheim|DE
+Tennisclub Orange-Weiß Friedrichshagen|DE
+Tennisclub Tübingen|DE
+Tennisfélag Hafnarfjarðar
+Tennispark Versmold|DE
+Tennisverband Niedersachsen-Bremen|DE|f
+Texas A&M Aggies men's tennis|US
+Texas A&M Aggies women's tennis|US
+Texas A&M–Corpus Christi Islanders men's tennis|US
+Texas Longhorns men's tennis|US
+Texas Longhorns women's tennis|US
+Texas Tech Red Raiders women's tennis|US
+Texas Wild|US
+THC Rot-Weiß Bergisch Gladbach|DE
+The Citadel Bulldogs men's tennis|US
+The Dyvours Club|GB
+The Islamic Cultural Center in Copenhagen|IS
+The West Hants Club|GB
+Titirangi Rackets Club|NZ
+TK Blau-Weiss Aachen|DE
+TK Bosna Sarajevo|BA
+TK Hobby|SE
+Toronto-Buffalo Royals|US
+Torres Tennis Sassari|IT
+Torrevieja Tennis Club|ES
+Touquet Tennis Club|FR
+Towcestrians Sports Club|GB
+Trondhjems Tennisklubb|NO
+Troy Trojans men's tennis|US
+Troy Trojans women's tennis|US
+Truman State Bulldogs|US
+TS Steinheim|DE
+TSC Münster-Gievenbeck|DE
+TSG Kaiserslautern|DE
+TSG Tübingen|DE
+TSV Abensberg|DE
+TSV Dittwar|DE
+TSV Eintracht Immenbeck|DE
+TSV Frankonia Höpfingen|DE
+TSV Hof 1861|DE
+TSV IFA Chemnitz|DE
+TSV Niederviehbach|DE
+TSV Scharnhausen|DE
+TSV Zschopau|DE
+Tulane Green Wave men's tennis|US
+Tulane Green Wave women's tennis|US
+Tulsa Golden Hurricane men's tennis|US
+Turkmenistan Tennis Federation|TM|f
+TuS Eisbergen|DE
+TuS Sennelager|DE
+TuS Wunstorf|DE
+Tuse Idrætsforening|DK
+TV 1861 Ingolstadt|DE
+TV 1864 Altötting|DE
+TV Altdorf|DE
+TV Espelkamp-Mittwald|DE
+TV Fischbek|DE
+UC Irvine Anteaters men's tennis|US
+UC Santa Barbara Gauchos men's tennis|US
+UC Santa Barbara Gauchos women's tennis|US
+UCF Knights men's tennis|US
+UCLA Bruins men's tennis|US
+UCLA Bruins women's tennis|US
+Uganda Tennis Association|UG|f
+UiSI|NO
+Ullevi Tennisklubb|SE
+Undret i Varberg|SE
+United Hospitals Lawn Tennis Club|GB
+Uppåkra IF|SE
+Upsala Tennisklubb|SE
+USC Magdeburg|DE
+USC Trojans men's tennis|US
+USC Trojans women's tennis|US
+USV Potsdam|DE
+USV TU Dresden|DE
+UT Southern FireHawks|US
+Utah Utes women's tennis|US
+V Chennai Warriors|IN
+Vaaler IF|NO
+Vadstena GIF|SE
+Vancouver Lawn Tennis and Badminton Club|CA
+Vanderbilt Commodores men's tennis|US
+Vanderbilt Commodores women's tennis|US
+Växjö TS|SE
+VCU Rams men's tennis|US
+VCU Rams women's tennis|US
+Vellinge tennisklubb|SE
+Vestre Bærum Tennisklubb|NO
+VfB Ulm|DE
+VfK 1901 Berlin|DE
+VfL Gladbeck 1921|DE
+VfL Lintorf|DE
+VfL Sankt Augustin|DE
+Villa Primrose|FR
+Villa Reale Tennis Club|IT
+Viña del Mar Lawn Tennis Club|CL
+Virginia Cavaliers men's tennis|US
+Virginia Cavaliers women's tennis|US
+Vorarlberger Tennisverband|AT
+VSK Technika Brno|CZ
+Wake Forest Demon Deacons men's tennis|US
+Wake Forest Demon Deacons women's tennis|US
+Walddörfer SV|DE
+Warta Poznań (tenis ziemny)|PL
+Washington Huskies men's tennis|US
+Washington State Cougars women's tennis|US
+Weber State Tennis|US
+Western Province Cricket Club|ZA
+Westminster Titans|US
+Wichita State Shockers men's tennis|US
+Wichita State Shockers women's tennis|US
+William & Mary Tribe men's tennis|US
+William & Mary Tribe women's tennis|US
+Wisconsin Badgers men's tennis|US
+X.A.N. Athens|GR
+Yale Bulldogs men's tennis|US
+Yale Bulldogs women's tennis|US
+Yugoslav Tennis Association|YU|f
+Zehlendorfer Wespen|DE
+Α.Ο. Ίκαρος Νέας Σμύρνης
+Α.Ο. Τερψιθέα Γλυφάδας|GR
+Γ.Σ. Ιτέας
+Ολυμπιακός Σ.Φ.Π.|GR
+Όμιλος Αντισφαίρισης Χανίων
+Българска федерация по тенис|BG|f
+الاتحاد السعودي للتنس|SA|f
+الاتحاد العربي للتنس||f
+日本バウンドテニス協会|JP|f
+日本パドルテニス協会|JP
+Alnwick Tennis Club|GB
+Amherst Mammoths men's tennis|US
+Andorranischer Tennisverband|AD|f
+Ankara Tennis Club|TR
+Antigua and Barbuda Tennis Association|AG|f
+Aruba Lawn Tennis Bond|AW|f
+ASAK Protathlites Pefkon|GR
+ASKÖ Blaue Elf Linz|AT
+ASKÖ Villach|AT
+Asociación Paraguaya de Tenis|PY|f
+ASV Au|DE
+ATSV 1871 Kelheim|DE
+Australasian Lawn Tennis Association||f
+Barbados Lawn Tennis Association|BB|f
+BASF TC Ludwigshafen|DE
+BC Attaching|DE
+Belize Tennis Association|BZ|f
+Belmont Park Racquets Club|NZ
+Bến Tre Sports Team|VN
+Berg Tennisklubb|NO
+Bermuda Lawn Tennis Association|BM|f
+Bowling Green Falcons women's tennis|US
+BSV Neuburg|DE
+Cal State Fullerton Titans men's tennis|US
+Chattanooga Mocs women's tennis|US
+Chicago Maroons men's tennis|US
+Cincinnati Bearcats women's tennis|US
+Circolo Equitazione Reggio Emilia|IT
+Club de Tenis Andrés Gimeno|ES
+Club Esportiu CT La Bisbal|ES
+Coburger Turnerschaft 1861|DE
+Coqs Rouges|FR
+Cornell Big Red women's tennis|US
+CP Mijas|ES
+Dayton Flyers women's tennis|US
+Delaware Fightin' Blue Hens men's tennis|US
+Denison Big Red men's tennis|US
+DJK Ingolstadt|DE
+DJK Kammer|DE
+DJK SV Winden am Aign|DE
+DJK Tura 05 Dümpten|DE
+DJK-SV Furth|DE
+Don Bosco Sports Nantes|FR
+Donau-Ruder-Club Ingolstadt|DE
+Drexel Dragons women's tennis|US
+Eastern Suburbs Hardcourt Tennis Association|AU|f
+EPIC Casino del Comerç|ES
+Eritrean Tennis Federation|ER|f
+Ethiopian Tennis Federation|ET|f
+Famagusta tennis club|CY
+FC Aham|DE
+FC Arnsberg|DE
+FC Eberspoint|DE
+FC Ergolding|DE
+FC Gerolfing|DE
+FC Sandersdorf|DE
+FC Schweitenkirchen|DE
+FC Tegernheim|DE
+Federação Cabo-verdiana de Ténis|CV|f
+Federação de Ténis da Guiné-Bissau|GW|f
+Federación Aragonesa de Tenis|ES|f
+Federación Costarricense de Tenis|CR|f
+Federacion Cubana de Tenis de Campo|CU|f
+Federación Hondureña de Tenis|HN|f
+Federación Nacional de Tenis de Guatemala|GT|f
+Federacion Nicaraguense de Tenis|NI|f
+Federación Panamena de Tenis|PA|f
+Fédération béninoise de Lawn Tennis|BJ|f
+Fédération Burkinabé de Tennis|BF|f
+Fédération Camerounaise de Tennis|CM|f
+Fédération Centrafricaine de Tennis|CF|f
+Fédération Congolaise de Lawn Tennis|CG|f
+Fédération Congolaise Démocratique de Lawn Tennis|CD|f
+Fédération de Tennis du Burundi|BI|f
+Fédération Djiboutienne de Tennis|DJ|f
+Federation Ecuatuaguineana de Tenis|GQ|f
+Fédération Gabonaise de Tennis|GA|f
+Fédération Guineenne de Tennis|GN|f
+Fédération Haitienne de Tennis|HT|f
+Fédération Ivoirienne de Tennis|CI|f
+Fédération Malgache de Tennis|MG|f
+Fédération Malienne de Tennis|ML|f
+Fédération Mauritanienne de Tennis|MR|f
+Fédération Nigérienne de Tennis|NE|f
+Federation of East Africa Secondary Schools Sports Association||f
+Fédération Rwandaise de Tennis|RW|f
+Fédération Senegalaise de Tennis|SN|f
+Fédération Togolaise de Tennis|TG|f
+Fjerritslev Tennisklub|DK
+Fordham Rams men's tennis|US
+Gambia Lawn Tennis Association|GM|f
+Georgetown Hoyas men's tennis|US
+Ghana Tennis Association|GH|f
+Grand Canyon Antelopes men's tennis|US
+Grenada Tennis Association|GD|f
+Guam National Tennis Federation||f
+Gustavus Adolphus Golden Gusties men's tennis|US
+Hellenic Tennis Federation|GR|f
+Houston Cougars women's tennis|US
+HSV Rottenegg|DE
+Hungarian Tennis Association|HU|f
+Hunters Hill Lawn Tennis Club|AU
+Illinois State Redbirds men's tennis|US
+Iowa Hawkeyes men's tennis|US
+Kalamazoo Hornets men's tennis|US
+Kavaklıdere Tennis Club|TR
+KAVD Tennis|BE
+Kenya Lawn Tennis Association|KE|f
+La Raqueta|ES
+Lawn Tennis Association of Malawi|MW|f
+Lesotho Lawn Tennis Association|LS|f
+Liberia Tennis Association|LR|f
+Libyan Arab Tennis & Squash Federation|LY|f
+Lindsey Wilson Blue Raiders women's tennis|US
+Long Beach State Beach men's tennis|US
+Long Beach State Beach women's tennis|US
+Louisiana Ragin' Cajuns women's tennis|US
+Louisiana–Monroe Warhawks men's tennis|US
+Match Ball Firenze Country Club|IT
+Mauritius Tennis Federation|MU|f
+MBB SG Manching|DE
+Miami RedHawks men's tennis|US
+Nicholls State Colonels women's tennis|US
+Nigeria Tennis Federation|NG|f
+Northwestern Wildcats women's tennis|US
+Oksefjorden TK|NO
+Oxford University Lawn Tennis Club
+Papua New Guinea Lawn Tennis Association|PG|f
+Penn State Nittany Lions women's tennis|US
+Pirates Club|ZA
+Pittsburgh Panthers men's tennis|US
+Point Loma Nazarene Sea Lions men's tennis|US
+Polizei SV Eichstätt|DE
+Puerto Rico Tennis Association|US|f
+Racing Wetteren Tennis & Padel|BE
+Real Eyes Sport|IT
+Real Zaragoza Club de Tenis|ES
+Redlands Bulldogs men's tennis|US
+Rick Macci Tennis Academy|US|a
+Ripon Red Hawks men's tennis|US
+Riverside Badminton and Tennis Club|CA
+Salvadoran Tennis Federation|SV|f
+San Francisco Dons women's tennis|US
+Santa Ponsa Tennis Club|ES
+SC Baierbrunn|DE
+SC Bodenkirchen|DE
+SC Bruckberg|DE
+SC Buch am Erlbach|DE
+SC Holweide 68|DE
+SC Irgertsheim|DE
+Seattle Redhawks men's tennis|US
+Seychelles Tennis Association|SC|f
+SG Auerbach e.V.|DE
+Sint Maarten Tennis Federation|SX|f
+ŠKO Miloslavov|SK
+SNUC Tennis|FR
+Somali Tennis Association|SO|f
+South End Tennis Club|CA
+Sport Club Siemensstadt Berlin|DE
+Sporting Vichy-Bellerive Tennis|FR
+SpVgg Altenerding|DE
+SpVgg Attenkirchen|DE
+SpVgg Erdweg|DE
+SpVgg Steinkirchen|DE
+SpVgg Wellheim/Konstein|DE
+St Heliers Tennis Club|NZ
+St Lucia Lawn Tennis Association|LC|f
+St. John's Red Storm women's tennis|US
+St. Vincent & The Grenadines Tennis Association|VC|f
+St. Xavier Bombers tennis|US|a
+Stavanger TK|NO
+Sudan Lawn Tennis Association|SD|f
+SV Adelshofen-Nassenhausen|DE
+SV Altheim 1947|DE
+SV Amerang|DE
+SV Ampermoching|DE
+SV Apfeldorf|DE
+SV Ascha|DE
+SV Aschau|DE
+SV Ascholding|DE
+SV Bad Heilbrunn|DE
+SV Bischofsmais|DE
+SV Bonbruck|DE
+SV Buxheim|DE
+SV Eggmühl|DE
+SV Eitensheim|DE
+SV Essenbach|DE
+SV Unterferrieden|DE
+SV Zuchering|DE
+Swaziland National Tennis Union|SZ|f
+Tanzania Tennis Association|TZ|f
+TB Osterfeld|DE
+TC BW Haßmersheim e. V.|DE
+TC Fahrenbach e.V.|DE
+TC Grün-Weiß Hüffenhardt e.V. 80|DE
+TC Hainstadt e.V.|DE
+TC Neckar e.V. Zwingenberg|DE
+TC Pfarrkirchen|DE
+TC Pfarrkirchen Herren 30|DE
+TC Rot Weiß Jülich|DE
+TC Rot-Gold Sulzbach e.V.|DE
+TC Rot-Weiß Mudau e. V.|DE
+TC Schlierstadt 1979 e.V.|DE
+TC Schwarz-Gold Obrigheim|DE
+TC Schwarz-Weiß Rittersbach|DE
+TC Würmsee Feldafing
+TC Würmsee Feldafing|DE
+Tenis Club Neuquén|AR
+Tenisový klub|CZ
+Tenisquash Sports Centre|ES
+Tennis Assamstadt|DE
+Tennis Club de Chavril|FR
+Tennis Club de la Pierre Rouge|FR
+Tennis Club Saint-Louis de Poissy|FR
+Tennis Coaches Australia - Victoria|AU
+Tennis Creglingen|DE
+Tennis en Padel Vlaanderen|BE|f
+Tennis Federation Curaçao|CW|f
+Tennis Federation of Belgrade|RS|f
+Tennis Federation of Myanmar|MM|f
+Tennis Igersheim|DE
+Tennis Jamaica|JM|f
+Tennis Königshofen|DE
+Tennis Löffelstelzen|DE
+Tennis Markelsheim|DE
+Tennis Neunkirchen|DE
+Tennis Niederstetten|DE
+Tennis Oberbalbach|DE
+Tennis Rot|DE
+Tennis Stuppach|DE
+Tennis TT|TT|f
+Tennis Urphar/Lindelbach|DE
+Tennis Wachbach|DE
+Tennis Weikersheim|DE
+Tennis Zimbabwe|ZW|f
+Tennis-Club "Rot-Weiß 72" Aglasterhausen e.V.|DE
+Tennis-club du Menthon|FR
+Tennis-Club Großeicholzheim e.V.|DE
+Tennis-Club Großrinderfeld|DE
+Tennisclub Beckstein|DE
+Tennisclub Blau-Gelb Schwarzach|DE
+Tennisclub Dallau|DE
+Tennisclub Freudenberg|DE
+Tennisclub Gelb-Blau Wertheim|DE
+Tennisclub Gemmingen e.V.|DE
+Tennisclub Gerlachsheim|DE
+Tennisclub Götzingen e.V.|DE
+Tennisclub Grün Weiß Rot Mosbach e. V.|DE
+Tennisclub Königheim|DE
+Tennisclub Merksemse|BE
+Tennisclub Neckarelz e.V.|DE
+Tennisclub Neunkirchen|DE
+Tennisclub Pajottenland|BE
+Tennisclub Reinhardsachsen 1978 e.V.|DE
+Tennisclub Rot-Weiß Bad Mergentheim|DE
+Tennisclub Rot-Weiß Lauda|DE
+Tennisclub Schwarz-Gelb Neckarzimmern e.V.|DE
+Tennisclub Schwarz-Gold Berlin e.V.|DE
+Tennisclub Schwarz-Weiß Adelsheim e.V.|DE
+Tennisclub Sennfeld e.V.|DE
+Tennisclub Umpfertal Schweigern|DE
+Tennisclub Waldstadt e.V.|DE
+Tennisklub Blau-Weiß Asbach e.V.|DE
+Tennisklubben Julianehaab|DK
+Tennisverein Blau-Weiß '79 Reichenbuch e.V.|DE
+TJ Jiskra Třeboň|CZ
+Trinity Tigers men's tennis|US
+Trinity Tigers women's tennis|US
+TSG Stadtbergen 1892|DE
+TSV 07 Grettstadt|DE
+TSV 08 Massing|DE
+TSV 1862 Bad Reichenhall|DE
+TSV 1891 Kassel-Oberzwehren|DE
+TSV Allershausen|DE
+TSV Altenmarkt|DE
+TSV Altenstadt|DE
+TSV Altfraunhofen|DE
+TSV Arnbach|DE
+TSV Assamstadt|DE
+TSV Bad Abbach|DE
+TSV Bayerbach 1946|DE
+TSV Bergkirchen|DE
+TSV Eintracht Karlsfeld|DE
+TSV Etting|DE
+TSV Gaimersheim|DE
+TSV Gangkofen|DE
+TSV Großmehring|DE
+TSV Grub|DE
+TSV Haar|DE
+TSV Indersdorf|DE
+TSV Ingolstadt-Nord|DE
+TSV Ingolstadt-Unsernherrn|DE
+TSV Kareth-Lappersdorf|DE
+TSV Pförring|DE
+TSV Pfuhl|DE
+TSV Tittmoning|DE
+TSV Wegscheid|DE
+TSV Wolnzach|DE
+TuS Eintracht Wiesbaden|DE
+TuS Harsefeld|DE
+TuS Untereschbach|DE
+Tuspo Weende|DE
+TV 1879 Hilpoltstein|DE
+TV 1924 Geisenhausen|DE
+TV Geisenfeld|DE
+TV Königsberg 1862 e.V.|DE
+ULB Owls|BE
+Unione Sportiva San Vittore Olona 1906|IT
+VfB Friedrichshofen|DE
+VfB Pörnbach|DE
+Virgin Islands Tennis Association||f
+VSK Adony|HU
+Washington & Jefferson Presidents men's tennis|US
+Washington University Bears men's tennis|US
+Waynesburg Yellow Jackets men's tennis|US
+Wesleyan Cardinals men's tennis|US
+West Chester Golden Rams women's tennis|US
+Zambia Lawn Tennis Association|ZM|f

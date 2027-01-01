@@ -1,0 +1,1568 @@
+FC Winterthour|CH||FCW
+Kolkata Knight Riders|IN||KKR
+Delhi Capitals|IN
+Kjøbenhavns Boldklub|DK||KB
+Mumbai Indians|IN||MI
+Kings XI Punjab|IN||PK KXIP
+Chennai Super Kings|IN||CSK
+BK Frem|DK
+Marylebone Cricket Club|GB||MCC
+Royal Challengers Bangaluru|IN||RCB
+Rajasthan Royals|IN||RR
+Board of Control for Cricket in India|IN|f|BCCI
+Sunrisers Hyderabad|IN||SRH
+Gujarat Titans|IN||GT
+Pakistan Cricket Board|PK|f|PCB
+Asian Cricket Council||f|ACC
+Deccan Chargers|IN
+Mohammedan SC|BD
+European Cricket Council|GB|f|ECC
+Strømmen IF|NO
+Americas Cricket Association||f
+Belgrano Athletic Club|AR
+England and Wales Cricket Board|GB|f|ECB
+Gujarat Lions|IN
+Kochi Tuskers Kerala|IN
+Lucknow Super Giants|IN||LSG
+SSV Ulm 1846|DE
+Afghanistan Cricket Board|AF|f|ACB
+Bangladesh Cricket Board|BD|f|BCB
+Lancashire County Cricket Club|GB
+Lomas Athletic Club|AR
+Standard Athletic Club|FR
+African Cricket Association||f
+Brisbane Heat|AU
+Central Uruguay Railway Cricket Club|UY||CURCC
+Cricket Association of Nepal|NP|f|CAN
+Cricket Australia|AU|f|ACB CA
+Derbyshire County Cricket Club|GB
+Karnataka cricket team|IN
+Perth Scorchers|AU
+Sri Lanka Cricket|LK|f|SLC
+Sydney Sixers|AU
+West Indies Cricket Board||f
+Yorkshire County Cricket Club|GB
+Delhi cricket team|IN
+Glamorgan County Cricket Club|GB
+Karachi Kings|PK
+Melbourne Stars|AU
+Middlesex County Cricket Club|GB
+Multan Sultans|PK
+Mumbai cricket team|IN
+Surrey County Cricket Club|GB
+Sydney Thunder|AU
+Assam cricket team|IN
+BSV 92 Berlin|DE
+Comilla Victorians|BD
+Hobart Hurricanes|AU
+Islamabad United|PK
+Jharkhand cricket team|IN
+Lahore Qalandars|PK
+Melbourne Renegades|AU
+New Zealand Cricket|NZ|f|NZC
+Nottinghamshire County Cricket Club|GB
+Odisha cricket team|IN
+Peshawar Zalmi|PK
+Pune Warriors India|IN||PWI
+Quetta Gladiators|PK
+Rising Pune Supergiant|IN||RPS
+Saurashtra cricket team|IN
+Atlético del Rosario|AR
+Baroda cricket team|IN
+Bengal cricket team|IN
+Cambridge University Cricket Club|GB
+Cricket South Africa|ZA|f|CSA
+Dambulla Sixers|LK
+Durham County Cricket Club|GB
+Essex County Cricket Club|GB
+Gloucestershire County Cricket Club|GB
+Kent County Cricket Club|GB
+Oxford University Cricket Club|GB||OUCC
+Sussex County Cricket Club|GB
+Uganda Cricket Association|UG|f|UCA
+Warwickshire County Cricket Club|GB
+Wellington cricket team|NZ
+Worcestershire County Cricket Club|GB
+Andhra Pradesh cricket team|IN
+Buenos Aires Cricket & Rugby Club|AR||BACRC
+Cape Cobras|ZA
+Colombo Strikers|LK
+Cricket Club of India|IN||CCI
+Cricket Hong Kong||f|CHK
+Cricket Ireland|IE|f
+Cricket Scotland|GB|f
+Dhaka Capitals|BD
+Dolphins cricket team|ZA
+Emirates Cricket Board|AE|f|ECB
+Galle Marvels|LK
+Hampshire County Cricket Club|GB
+Jaffna Kings|LK
+Jammu and Kashmir cricket team|IN
+Kandy Falcons|LK
+Kerala cricket team|IN
+Leicestershire County Cricket Club|GB
+Maharashtra cricket team|IN
+Northamptonshire County Cricket Club|GB
+Northern Districts cricket team|NZ
+Onze du premier ministre|AU
+Railways cricket team|IN
+Rajasthan cricket team|IN
+Rangpur Riders|BD
+Somerset County Cricket Club|GB
+Sylhet Titans|BD
+Tamil Nadu cricket team|IN
+Tamil Union Cricket and Athletic Club|LK
+Vidarbha cricket team|IN
+Zimbabwe Cricket|ZW|f|ZC
+Athletica Vaticana|VA|f
+Auckland cricket team|NZ
+Central Districts cricket team|NZ
+Chittagong Kings|BD
+Cricket Association of Bengal|IN|f
+Cricket Association of Thailand|TH|f
+Cricket Namibia||f
+Deutscher Cricket Bund|DE|f
+Federazione Cricket Italiana|IT|f
+Goa cricket team|IN
+Gujarat cricket team|IN
+Highveld Lions cricket team|ZA
+Himachal Pradesh cricket team|IN
+Hyderabad cricket team|IN
+Karnataka State Cricket Association|IN|f
+Khulna Tigers|BD
+Knights|ZA
+Lausanne Football and Cricket Club|CH
+Lima Cricket and Football Club|PE
+Melbourne Cricket Club|AU
+Nigeria Cricket Association|NG|f
+Oman Cricket Board|OM|f
+Papua New Guinea Cricket Board||f
+Pondicherry cricket team|IN
+Reinickendorfer Füchse|DE
+Services cricket team|IN
+Titans cricket team|ZA
+Trinbago Knight Riders|TT
+Tripura cricket team|IN
+USA Cricket|US|f
+Uttar Pradesh cricket team|IN
+Warriors|ZA
+Western Province cricket team|ZA
+Arunachal Pradesh cricket team|IN
+Bangladesh A cricket team|BD
+Barbados Tridents|BB
+Bermuda Cricket Board|BM|f
+Boland cricket team|ZA
+Border cricket team|ZA
+Chhattisgarh cricket team|IN
+Club San Albano|AR
+Cricket Australia XI|AU
+Cricket Canada|CA|f
+Cricket Kenya|KE|f
+Dansk Cricket Forbund|DK|f
+Dhaka Division cricket team|BD
+East and Central Africa cricket team|MW
+Eastern Province|ZA
+Easterns cricket team|ZA
+Faisalabad cricket team|PK
+Free State cricket team|ZA
+Guyana Amazon Warriors|GY
+Haryana cricket team|IN
+Jamaica Tallawahs|JM
+Japan Cricket Association|JP|f
+KwaZulu-Natal cricket team|ZA
+Madhya Pradesh cricket team|IN
+Malaysian Cricket Association|MY|f
+Mexico Cricket Association|MX
+MI Cape Town|ZA
+Mizoram cricket team|IN
+Mumbai Cricket Association|IN|f
+New Zealand Māori cricket team|NZ
+North West Warriors cricket team|IE
+North Zone cricket team|IN
+Punjab cricket team|IN
+Railways Sports Promotion Board|IN|f
+Rawalpindi cricket team|PK
+Sikkim cricket team|IN
+Sindh cricket team|PK
+Takashinga Cricket Club|ZW
+Tamil Nadu Cricket Association|IN|f
+VfB Friedrichshafen|DE
+Welsh Fire|GB
+West Africa cricket team
+West Indian cricket team in England in 2020|GB
+West Zone cricket team|IN
+1. FCA 04 Darmstadt|DE
+Abbottabad Falcons|PK
+Afghan Cheetahs|PK
+Antigua Hawksbills
+Bahrain Cricket Association|BH|f
+Balochistan cricket team|PK
+Barisal Division cricket team|BD
+Birmingham Phoenix|GB
+Board President's XI|IN
+Botswana Cricket Association|BW|f
+Brazilian Cricket Association|BR|f
+Bulawayo Athletic Club
+Cambridgeshire County Cricket Club|GB
+Central Punjab cricket team|PK
+Central Zone cricket team|IN
+Chandigarh cricket team
+Chittagong Division cricket team|BD
+Czech Republic Cricket Union|CZ
+Delhi women's cricket team|IN
+Dindigul Dragons|IN
+East Zone cricket team|IN
+Faisalabad Wolves|PK
+Fiji Cricket Association|FJ|f
+Fortune Barishal|BD
+Gambia Cricket Association|GM|f
+Ghana Cricket Association|GH|f
+Habib Bank Limited cricket team|PK
+Hindus cricket team|IN
+Hyderabad Hawks|PK
+Islamabad Leopards|PK
+Jharkhand State Cricket Association|IN|f
+Joburg Super Kings|ZA
+Kabul Eagles|AF
+Karachi Dolphins|PK
+Karachi Zebras|PK
+Khyber Pakhtunkhwa cricket team|PK
+Kuwait Cricket Association|KW|f
+Lahore cricket teams|PK
+Lahore Eagles|PK
+Lahore Lions|PK
+Leinster Lightning cricket team|IE
+Maasai Cricket Warriors|KE
+Manipur cricket team|IN
+Mashonaland Eagles|ZW
+Meghalaya cricket team|IN
+Monmouth Cricket Club|GB
+Multan Tigers|PK
+Munster Reds|IE
+Nagaland cricket team|IN
+North West cricket team|ZA
+North Zone cricket team|BD
+Northern Cape cricket team|ZA
+Northern cricket team|PK
+Northern India cricket team|IN
+Northern Knights cricket team|IE
+Northerns cricket team|ZA
+Parsees cricket team|IN
+Peshawar cricket team|PK
+Peshawar Panthers|PK
+Pretoria Capitals|ZA
+Qatar Cricket Association|QA|f
+Quetta Bears|PK
+Rajshahi Division cricket team|BD
+Rawalpindi Rams|PK
+Rest of India cricket team|IN
+Rwanda Cricket Association||f
+Saint Lucia Kings|LC
+Salem Spartans|IN
+Saudi Cricket Centre|SA|f
+Saurashtra Cricket Association|IN|f
+Scottish cricket team in the Netherlands in 2021
+Services Sports Control Board|IN
+Sialkot Stallions|PK
+South Western Districts cricket team|ZA
+South Zone cricket team|IN
+Southern Punjab cricket team|IN
+Southern Punjab cricket team|PK
+Southern Rocks|ZW
+Speen Ghar Region cricket team|AF
+St Kitts & Nevis Patriots|KN
+Sui Northern Gas Pipelines Limited cricket team|PK
+Sunrisers Eastern Cape|ZA
+Surinaamse Cricket Bond|SR|f
+Tanzania Cricket Association|TZ|f
+United Bank Limited cricket team|PK
+Uttar Pradesh women's cricket team|IN
+Uttarakhand cricket team|IN
+Vatican Cricket Team|VA
+West Indies women's cricket team in England in 2019|GB
+West Indies women's cricket team in England in 2020|GB
+Abahani Limited cricket team|BD
+Abbottabad cricket team|PK
+ACT Comets|AU
+All-England Eleven|GB
+Amo Region cricket team|AF
+Andhra Pradesh Cricket Association|IN|f
+Argentine Cricket Association|AR|f
+Asociación Chilena de Cricket|CL
+Assam Cricket Association|IN|f
+Bagh Stallions|PK
+Bahawalpur Stags|PK
+Balkh Legends|AF
+Band-e-Amir Region cricket team|AF
+Bengal women's cricket team|IN
+Bhutan Cricket Council Board|BT|f
+Boost Region cricket team|AF
+Bulgaria Cricket Federation|BG|f
+Cape Town Blitz|ZA
+Central Zone cricket team|BD
+Chandigarh Cricket Association|IN|f
+Chepauk Super Gillies|IN
+Chinese Cricket Association|CN|f
+Club Atlético Ferrocarril General San Martín|AR
+Club Pucará|AR
+Combined Campuses and Colleges cricket team
+Cricket Association of Pondicherry|IN|f
+Cricket Control Board of Maldives||f
+Cricket España|ES|f
+Cricket Federation of Uzbekistan|UZ|f
+Cricket Samoa|WS|f
+Croatian Cricket Federation|HR|f
+Cyprus Cricket Association|CY|f
+Delhi District Cricket Association|IN|f
+Dera Murad Jamali Ibexes|PK
+Desert Vipers
+Dhaka Metropolis cricket team|BD
+Dubai Capitals
+Durban Heat|ZA
+East and Central Africa Cricket Conference||f
+East Pakistan first-class cricket teams|BD
+East Zone cricket team|BD
+Eastern Punjab cricket team|IN
+Estonia Cricket Association|EE|f
+FATA Cheetas|PK
+Federal Areas cricket team|PK
+Federally Administered Tribal Areas cricket team|PK
+Fédération camerounaise de cricket|CM|f
+Fédération Malienne de Cricket|ML|f
+Finnish Cricket Association|FI|f
+France Cricket|FR|f
+Gazi Group Cricketers|BD
+Germantown Cricket Club|US
+Goa Cricket Association|IN|f
+Gujarat Cricket Association|IN|f
+Gulf Giants
+Hellenic Cricket Federation|GR|f
+Herefordshire County Cricket Club|GB
+Hurlingham Club|GB
+Hyderabad Cricket Association|IN|f
+ICC Associates and Affiliates Umpire Panel
+Impalas cricket team|ZA
+Indian Universities cricket team|IN
+Indonesia Cricket Foundation|ID|f
+Islamabad cricket team|PK
+Jammu and Kashmir Cricket Association|IN|f
+Jammu Janbaz|PK
+Jersey Cricket Board||f
+Kabul Zwanan|AF
+Kerala women's cricket team|IN
+Khan Research Laboratories cricket team|PK
+Khulna Division cricket team|BD
+Korea Cricket Association|KR|f
+Koshi Province cricket team
+Kotli Lions|PK
+KwaZulu-Natal Inland cricket team|ZA
+Larkana Bulls|PK
+Leeds/Bradford MCC Universities|GB
+Lesotho Cricket Association|LS|f
+London Spirit|GB
+Los Angeles Knight Riders
+Loughborough MCC University|GB
+Luxembourg Cricket Federation|LU|f
+Maharashtra Cricket Association|IN|f
+Malawi Cricket Association|MW|f
+Malta Cricket Association|MT|f
+Manchester Originals|GB
+Matabeleland Tuskers|ZW
+Meghalaya Cricket Association|IN|f
+Merion Cricket Club|US
+MI London|GB
+MI New York
+Mid West Rhinos
+Middlesex county cricket teams|GB
+Mirpur Royals|PK
+Mis Ainak Region cricket team|AF
+Mohammedan SC cricket team|BD
+Mountaineers cricket team
+Multan cricket team|PK
+Mumbai women's cricket team|IN
+Muzaffarabad Tigers|PK
+Myanmar Cricket Federation|MM|f
+Nagenahira Nagas|LK
+Nangarhar Leopards|AF
+National Counties of English and Welsh cricket|GB
+Nelson Mandela Bay Giants|ZA
+New South Wales Breakers|AU
+New South Wales Cricket Association|AU|f
+North East Zone cricket team
+Northern Punjab cricket team|IN
+Overseas Warriors|PK
+Pakistan International Airlines cricket team|PK
+Pakistan Television cricket team|PK
+Panama Cricket Association|PA|f
+Paris Université Club|FR
+Patiala cricket team
+PCB Blasters
+PCB Challengers
+PCB Dynamites
+PCB Strikers
+Peru Cricket Association|PE
+Phoenix Cricket Club|IE
+Prime Doleshwar Sporting Club|BD
+Railways women's cricket team|IN
+Rajasthan Cricket Association|IN|f
+Rangpur Division cricket team|BD
+Rawalakot Hawks|PK
+Royal Brussels Cricket Club|BE
+Rugby and Cricket Federation of the Islamic Republic of Iran|IR|f
+Ruhuna Royals|LK
+San Francisco Unicorns|US
+Sargodha cricket team|PK
+Seattle Orcas|US
+Serbian Cricket Federation|RS|f
+Sheikh Jamal Dhanmondi Club|BD
+Shinepukur Cricket Club|BD
+Sialkot cricket team|PK
+Sierra Leone Cricket Association|SL|f
+Sikkim Cricket Association|IN|f
+Singapore Cricket Association|SG|f
+South Zone cricket team|BD
+State Bank of Pakistan cricket team|PK
+Sui Southern Gas Company cricket team|PK
+Sukkur cricket team|PK
+Swedish Cricket Federation|SE|f
+Swiss Cricket Association|CH|f
+Sylhet Division cricket team|BD
+Trent Rockets|GB
+United States of America Cricket Association|US|f
+Uthura Rudras|LK
+Uttar Pradesh Cricket Association|IN|f
+Vanuatu Cricket Association||f
+Victoria Sporting Club|BD
+Victorian Spirit|AU
+Vidarbha Cricket Association|IN|f
+Water and Power Development Authority cricket team|PK
+Wayamba United|LK
+West Africa Cricket Council||f
+Western India cricket team|IN
+Wiltshire County Cricket Club|GB
+Young England women's cricket team|GB
+Zarai Taraqiati Bank Ltd cricket team|PK
+Aberdeenshire Cricket Club|GB
+Abu Dhabi Knight Riders|AE
+ACC Asia XI cricket team
+ACT Meteors|AU
+Agrani Bank Cricket Club|BD
+Allied Bank Limited cricket team|PK
+Andhra women's cricket team|IN
+Antigua & Barbuda Falcons|AG
+Arunachal Pradesh Cricket Association|IN|f
+Assam women's cricket team|IN
+Associated Cement Company cricket team|IN
+Association de cricket de l'île de Man|IM|f
+Association of Cricket Statisticians and Historians
+Attock Group cricket team|PK
+Australian Cricket Academy|AU|a
+Australian cricket team in England in 2019|GB
+Australian Services|AU
+Austrian Cricket Association|AT|f
+Bahamas Cricket Association|BS|f
+Bahawalpur cricket team|PK
+Balochistan women's cricket team
+Bangladesh Krira Shikkha Protishtan cricket team|BD
+Barisal Bulls|BD
+Baroda Cricket Association|IN|f
+Basnahira Cricket Dundee|LK
+Bedfordshire County Cricket Club|GB
+Belgian Cricket Federation|BE|f
+Belize National Cricket Association|BZ|f
+Berkshire County Cricket Club|GB
+Bexley Cricket Club|GB
+Bihar Cricket Association|IN|f
+Bihar Women's cricket team|IN
+Blackpool Cricket Club|GB
+Bready Cricket Club|IE
+British Army cricket team|GB
+British Universities cricket team|GB
+Brothers Union cricket team|BD
+Buckinghamshire County Cricket Club|GB
+Canterbury Country cricket team
+Cardiff MCC University|GB
+Cayman Islands Cricket Association||f
+Central Provinces and Berar cricket team
+Central Zone cricket team|PK
+CFX Academy cricket team
+Chandigarh women's cricket team|IN
+Chennai Superstars|IN
+Cheshire Women cricket team|GB
+Chhattisgarh Cricket Association|IN|f
+Civil Service North of Ireland Cricket Club|IE
+Clontarf Cricket Club|IE
+Clydesdale Cricket Club|GB
+Combined Services (Pakistan) cricket team|PK
+Cook Islands Cricket Association|NZ|f
+Costa Rica Cricket Federation|CR|f
+Cricket Board of Wales||f
+Cricket Coaching School|BD
+Dadu cricket team|PK
+Dawood Industries cricket team
+Defence Housing Authority cricket team|PK
+Delhi Giants|IN
+Demerara cricket team
+Denbighshire County Cricket Club|GB
+Dera Ismail Khan cricket team|PK
+Durban's Super Giants|ZA
+Durham MCC University|GB
+East Zone women's cricket team
+Essex Cricket Board|GB
+Europeans cricket team (Ceylon)
+Falkland Cricket Association||f
+Federation of International Cricketers' Associations
+Gandaki Province cricket team
+Gazi Tyres Cricket Academy
+GB Markhors
+Ghani Glass cricket team
+Guernsey Cricket Association||f
+Gujranwala cricket team|PK
+Hambledon Club|GB
+Hamilton cricket team
+Haryana Cricket Association|IN|f
+Haryana women's cricket team|IN
+Hawke's Bay cricket team|NZ
+Hazara cricket team|PK
+Hertfordshire County Cricket Club|GB
+Himachal Pradesh Cricket Association|IN|f
+Himachal Pradesh women's cricket team|IN
+House Building Finance Corporation cricket team|PK
+Hungarian Cricket Association|HU|f
+Hyderabad (Pakistan) cricket team|PK
+Hyderabad Heroes|IN
+Hyderabad women's cricket team|IN
+I Zingari|GB
+Income Tax Department cricket team|PK
+Indian Starlets|IN
+Industrial Development Bank of Pakistan cricket team|PK
+International XI women's cricket team|NZ
+IPL Supernovas
+IPL Trailblazers
+IPL Velocity
+Islamabad women's cricket team
+Israel Cricket Association|IL|f
+Jammu and Kashmir women's cricket team|IN
+Jozi Stars|ZA
+Kala Bagan Krira Chakra|BD
+Kalabagan Cricket Academy|BD
+Kalat cricket team|PK
+Kandahar Knights|AF
+Kandurata Warriors|LK
+Kandy cricket team
+Kandy Customs Cricket Club|LK
+Karachi Education Board cricket team|PK
+Karachi Port Trust cricket team|PK
+Karachi University cricket team|PK
+Karachi women's cricket team
+Karnali Province cricket team
+Karnataka women's cricket team|IN
+Kerala Cricket Association|IN|f
+Khairpur cricket team|PK
+Khelaghar Samaj Kallyan Samity|BD
+Koshi Province women's cricket team
+Lahore Education Board cricket team|PK
+Lahore women's cricket team
+Legends of Rupganj|BD
+Leicestershire Cricket Board|GB
+Limpopo cricket team|ZA
+Lincolnshire County Cricket Club|GB
+Lumbini Province cricket team
+Madhya Pradesh Cricket Association|IN|f
+Madhya Pradesh women's cricket team|IN
+Maharashtra women's cricket team|IN
+Manicaland cricket team|ZW
+Manipur Cricket Association|IN|f
+Mashonaland cricket team|ZW
+Matabeleland cricket team|ZW
+MI Emirates
+Mid Canterbury cricket team
+Mizoram Cricket Association|IN|f
+Mozambican Cricket Association||f
+Muslim Commercial Bank cricket team|PK
+Nagaland Cricket Association|IN|f
+Negombo Cricket Club|LK
+Nelson cricket team|NZ
+Noakhali Express|BD
+North Zone women's cricket team
+Northamptonshire Women cricket team|GB
+Northern Districts Spirit|NZ
+Northern Superchargers|GB
+Norwegian Cricket Board|NO|f
+Odisha Cricket Association|IN|f
+Odisha women's cricket team|IN
+Old DOHS Sports Club|BD
+Otago Country cricket team
+Otago Sparks|NZ
+Paarl Rocks|ZA
+Paarl Royals|ZA
+Pakistan Air Force cricket team|PK
+Pakistan Automobiles Corporation cricket team|PK
+Pakistan Customs cricket team|PK
+Pakistan Railways cricket team|PK
+Pakistan Security Printing Corporation cricket team|PK
+Pakistan Steel cricket team|PK
+Pakistan Telecommunication Company Limited cricket team|PK
+Pakistan Universities cricket team|PK
+Pakistan Universities women's cricket team
+Pakistan University Grants Commission cricket team|PK
+Paktia Panthers|AF
+Partex Sporting Club|BD
+Penang Sports Club|MY
+Philippine Cricket Association|PH|f
+Port Qasim Authority cricket team|PK
+Portuguese Cricket Federation|PT|f
+Preston Nomads Cricket Club|GB
+Prime Bank Cricket Club|BD
+Public Works Department cricket team|PK
+Punjab Cricket Association|IN|f
+Punjab cricket team|PK
+Punjab University cricket team|PK
+Punjab women's cricket team
+Queensland Cricket|AU|f
+Queensland Fire|AU
+Quetta cricket team|PK
+Rangoon Gymkhana cricket team
+Rawalpindiz|PK
+Redco Pakistan Limited cricket team|PK
+Rising Stars cricket team|ZW
+Service Industries cricket team|PK
+Seychelles Cricket Association||f
+Shanghai Cricket Club
+Sharjah Warriors
+Sheikhupura cricket team|PK
+Shropshire County Cricket Club|GB
+Sialkot women's cricket team
+Slovenian Cricket Association|SI|f
+South Canterbury cricket team|NZ
+South of England cricket team|GB
+South Zone women's cricket team|IN
+Southern Brave|GB
+Southgate Cricket Club|GB
+Southland cricket team|NZ
+Sri Lanka Cricket Combined XI|LK
+Staffordshire Women cricket team|GB
+State Bank of India cricket team|IN
+Suffolk County Cricket Club|GB
+Surrey Stars|GB
+Sussex Women cricket team|GB
+Swaziland Cricket Association|SZ|f
+Sydney Uni Sport and Fitness|AU|f
+Tajikistan Cricket Federation|TJ|f
+Tamil Nadu women's cricket team|IN
+Tasmanian Roar|AU
+TEJ|NP
+Telangana Cricket Association|IN|f
+Texas Super Kings|US
+The Rest cricket team|IN
+Toronto Cricket, Skating and Curling Club|CA
+Travancore-Cochin cricket team|IN
+Tripura Cricket Association|IN|f
+Tripura women's cricket team|IN
+Tshwane Spartans|ZA
+Turks and Caicos Cricket Association||f
+Unicorns|GB
+United South of England Eleven|GB
+Uttara Sporting Club|BD
+Uttarakhand Cricket Association|IN|f
+Uttarakhand women's cricket team
+Uva Next|LK
+Vazir Sultan Tobacco cricket teams|IN
+Vidarbha women's cricket team|IN
+Vishal Warriors|NP
+Wales Minor Counties Cricket Club|GB
+Warwickshire Women cricket team|GB
+Washington Freedom|US
+West Midlands Women cricket team
+West Zone women's cricket team|IN
+Western Australia women's cricket team|AU
+Western Storm|GB
+Women's Cricket Association|GB|f
+Worcestershire Women cricket team|GB
+World Series Cricket Australia XI|AU
+Yokohama Country & Athletic Club|JP
+Zarai Taraqiati Bank Limited women's cricket team
+Abbottabad women's cricket team
+Adelaide Strikers|AU
+Adelaide University Cricket Club|AU
+Albion Cricket Club|NZ
+Allahakbarries|GB
+Amo Region
+APF cricket team
+Army and Navy cricket team|GB
+Arunachal Pradesh women's cricket team
+Arundel Cricket Club|GB
+Association of Cricket Officials||f
+Auckland Hearts|NZ
+Australia A cricket team in England in 2019|GB
+Authors Cricket Club|GB
+Bagmati Province cricket team
+Bagmati Province women's cricket team|NP
+Band-e-Amir Region
+Bangladesh Cricket Board XI|BD
+Barbados Cricket Association|BB
+Barbados Royals
+Baroda women's cricket team|IN
+Basnahira cricket team|LK
+Bath Cricket Club|GB
+Bay Blazers|US
+Bay of Plenty cricket team
+Bedfordshire Women cricket team
+Beenleigh Logan Cutters|AU
+Berbice cricket team
+Berkshire county cricket teams
+Berkshire Women cricket team|GB
+Bhairahawa Gladiators
+Biman Bangladesh Airlines cricket team|BD
+Biratnagar Kings
+Boland women's cricket team|ZA
+Boost Region
+Bracebridge Heath Cricket Club|GB
+Brighton Cricket Club|GB
+Bromley Cricket Club|GB
+Bromsgrove Cricket Club|GB
+Buckinghamshire Women cricket team|GB
+Buller cricket team
+Burghley Park Cricket Club|GB
+C.I.Y.M.S. Cricket Club|IE
+Cambridgeshire and Huntingdonshire Women cricket team|GB
+Cambridgeshire Women cricket team
+Cardiff Athletic Club|GB
+Cardiff Cricket Club|GB
+Carlton Cricket Club|AU
+Carmarthenshire County Cricket Club|GB
+Carrickfergus Cricket Club|GB
+Central Districts Hinds|NZ
+Central Gauteng women's cricket team|ZA
+Central Sparks|GB
+Central Zone women's cricket team|IN
+Centrals cricket team
+Chandigarh Lions|IN
+Chertsey Cricket Club|GB
+Chesham Cricket Club|GB
+Cheshire County Cricket Club|GB
+Chester Boughton Hall Cricket Club|GB
+Chhattisgarh women's cricket team|IN
+Chicago Blasters|US
+Chicago Catchers|US
+Chicago Tigers|US
+Chitwan Tigers|NP
+Civil Service Cricket Club|IE
+Cliftonville Cricket Club|GB
+Colne Cricket Club|GB
+Colors X-Factors|NP
+Combined Services cricket team|GB
+Compton Cricket Club|US
+Cork Harlequins|IE
+Cornwall County Cricket Club|GB
+Cornwall Women cricket team|GB
+Coulsdon Cricket Club|GB
+Counties Manukau cricket team|NZ
+Country Cricket New South Wales|AU|f
+Coventry and North Warwickshire Cricket Club|GB
+Cricket and Football Club of Madrid|ES
+Cricket Association Andaman Nicobar||f
+Cricket Russia|RU|f
+Croydon Cricket Club|GB
+Cumberland County Cricket Club|GB
+Cumbria Women cricket team|GB
+Dadra and Nagar Haveli Cricket Association|IN|f
+Daman and Diu Cricket Association|IN|f
+Darebin Falcons|AU
+Dartford Cricket Club|GB
+DC Hawks
+Derbyshire Cricket Board|GB
+Derbyshire Women cricket team|GB
+Devon County Cricket Club|GB
+Devon Women cricket team|GB
+Devonport Cricket Club|AU
+Dhaka Leopards
+Dhaka Warriors|IN
+Dolphins cricket team
+Dorset County Cricket Club|GB
+Dorset Women cricket team|GB
+Dragons
+Dublin Guardians
+Dublin University Cricket Club|IE
+Durham Women cricket team|GB
+Eagles women's cricket team|ZW
+East and West Kent cricket teams
+East Anglia Women cricket team
+East Bengal Club (cricket)
+East Midlands Women cricket team
+East of England cricket team
+East Trinidad cricket team
+Eastern Province women's cricket team|ZA
+Easterns cricket team
+Easterns women's cricket team|ZA
+Easts-Redlands District Cricket Club|AU
+Edinburgh Castle Rockers|GB
+Ellerslie cricket club|NZ
+Emerging Ireland cricket team
+Epsom Cricket Club|GB
+Eser Sports Club|TR
+Essex county cricket teams|GB
+Essex Women cricket team|GB
+Flowery Field Cricket Club|GB
+Fox Lodge Cricket Club|IE
+Freelooters cricket team|IN
+Galle Guardians|LK
+Gandaki Province women's cricket team
+Gazi Tank Cricketers|BD
+Geelong Cricket Club|AU
+Gentlemen of Ireland
+Glamorgan women's cricket team
+Glasgow Cosmic|GB
+Glastonbury Cricket Club|GB
+Gloucestershire Women cricket team|GB
+Goa women's cricket team|IN
+Godalming Cricket Club|GB
+Gold Coast District Cricket Club|AU
+Golden State Grizzlies|US
+Grafton United Cricket Club|NZ
+Guyana Amazon Warriors
+Hadlow Cricket Club|GB
+Halesowen Cricket Club|GB
+Hambantota Troopers|LK
+Hampshire Cricket Board|GB|f
+Hampshire Women cricket team|GB
+Hampstead Cricket Club|GB
+Hampton Cricket Club|GB
+Hellingly Cricket Club|GB
+Hertfordshire Women cricket team|GB
+Heywood Cricket Club|GB
+Higher Education Commission cricket team
+Hollywood Master Blasters|US
+Holywood Cricket Club|IE
+Homerton Cricket Club|GB
+Hornchurch Cricket Club|GB
+Houston Hurricanes|US
+Howick Pakūranga Cricket Club|NZ
+HSG Universität Greifswald|DE
+Huntingdonshire County Cricket Club|GB
+Huntingdonshire Women cricket team
+Hutt Valley cricket team|NZ
+Hyderabad Kingsmen|PK
+Hyderabad women's cricket team
+India B cricket team
+Indians cricket team|IN
+International Cavaliers
+Ipswich Logan Hornets|AU
+Jaffna Kings in 2022|LK
+Jagdamba Giants|NP
+Jamaica Kingsmen|JM
+Jharkhand women's cricket team|IN
+Kandurata Maroons
+Kandy Crusaders|LK
+Karachi City Cricket Association|PK|f
+Karnali Yaks|NP
+Kathmandu Kings XI
+Kent Cricket Board|GB
+Kent Women cricket team|GB
+Knowle and Dorridge Cricket Club|GB
+Kurunegala Warriors|LK
+KwaZulu-Natal Coastal women's cricket team
+Lalitpur Patriots|NP
+Lancashire and Cheshire Women cricket team
+Lancashire Thunder|GB
+Lancashire Women cricket team|GB
+Lancaster Cricket Club|GB
+Larkana cricket team|PK
+Lashings World XI|GB
+Launceston Cricket Club|AU
+Leeward Islands women's cricket team
+Leicestershire Women cricket team|GB
+Leinster Cricket Club|IE
+Lewes Priory Cricket Club|GB
+Limavady Cricket Club|GB
+Limpopo women's cricket team
+Lincolnshire Women cricket team
+Lions cricket team
+Lisburn Cricket Club|IE
+London Counties cricket team|GB
+London Cricket Club|GB
+Lone Star Athletics|US
+Loughborough Lightning|GB
+Madhesh Province women's cricket team
+Magicians de Canterbury|NZ
+Maidenhead and Bray Cricket Club
+Malahide Cricket Club|IE
+Manawatu cricket team
+Manchester Cricket Club|GB
+Manipur women's cricket team|IN
+Markhor IT Solutions cricket team|PK
+Markhors
+Mashonaland A cricket team
+Mashonaland Country Districts cricket team
+Masvingo cricket team|ZW
+Masvingo Sports Club|ZW
+Meghalaya women's cricket team
+Merrion Cricket Club|IE
+Middlesex Cricket Board|GB
+Middlesex Women cricket team|GB
+Middleton Cricket Club|GB
+Midland Counties cricket team|GB
+Midlands cricket team|ZW
+Millpark Cricket Club|IE
+Minor Associations cricket team|NZ
+Mis Ainak Region
+Mitcham Cricket Club|GB
+Mizoram women's cricket team
+Mohun Bagan AC (cricket)|IN
+Montpelier Cricket Club|GB
+Moroccan Cricket Association||f
+Mosman Cricket Club|AU
+Mpumalanga cricket team|ZA
+Mpumalanga women's cricket team
+Muckamore Cricket Club|IE
+Multan women's cricket team
+Mutare Sports Club|ZW
+Mymensingh Division cricket team
+Nagaland women's cricket team
+Nelson Cricket Club|GB
+New England Eagles
+New Jersey Stallions
+Norfolk County Cricket Club|GB
+Norfolk county cricket teams
+Norfolk Women cricket team|GB
+North and East Trinidad cricket team
+North County Cricket Club|IE
+North Down Cricket Club|IE
+North East Warriors
+North East Zone women's cricket team
+North Harbour women's cricket team
+North Hobart Cricket Club|AU
+North Island cricket team|NZ
+North Melbourne Cricket Club|AU
+North Otago Cricket|NZ
+North Shore women's cricket team
+North Sydney Cricket Club|AU
+North Trinidad cricket team
+North West Thunder|GB
+Northern Conference cricket team|NZ
+Northern Diamonds|GB
+Northern Suburbs District Cricket Club|AU
+Northerns cricket team
+Northerns women's cricket team
+Northland cricket team
+Northumberland County Cricket Club|GB
+Northumberland Women cricket team|GB
+Nottinghamshire Women cricket team|GB
+Nugegoda Sports and Welfare Club
+Old Belvedere Cricket Club
+Old Geelong|AU
+Omar Associates women's cricket team
+Optimists Cricket Club
+Oxford and Cambridge Universities cricket team|GB
+Oxfordshire County Cricket Club|GB
+Oxfordshire Women cricket team|GB
+Pakistan Blind Cricket Council|PK|f
+Pakistan Eaglets cricket team|PK
+Panthers
+Pembroke Cricket Club|IE
+Pickwick Cricket Club|BB
+Players cricket team|GB
+Pokhara Rhinos
+Pondicherry women's cricket team
+Poverty Bay cricket team
+Proposed Welsh cricket team|GB
+Pudsey St Lawrence Cricket Club|GB
+Queen's Park Cricket Club|TT
+R. K. Mody's XI|IN
+Rajasthan women's cricket team|IN
+Rangers cricket team
+Rangitikei cricket team
+Rashid Latif Cricket Academy||f
+Retrievers cricket team|IN
+Richmond Cricket Club|GB
+Rickmansworth Cricket Club|GB
+Rishton Cricket Club|GB
+Roma Capannelle Cricket Club|IT
+Royal Air Force cricket team|GB
+Royal Bengal Tigers|IN
+Royal Navy Cricket Club|GB
+Rush Cricket Club|IE
+Sagarmatha Legends|NP
+Sahir Associates cricket team|PK
+Saif Sports Saga women's cricket team
+San Diego Surf Riders|US
+Sandgate-Redcliffe Gators|AU
+Saurashtra women's cricket team
+SC Krefeld 05|DE
+Scorchers
+Seattle Thunderbolts|US
+Sefton Park Cricket Club|GB
+Sheffield Cricket Club|GB
+Shropshire Women cricket team|GB
+Sialkot Stallionz|PK
+Sikkim women's cricket team
+Silicon Valley Strikers
+Sindh women's cricket team
+Slindon Cricket Club|GB
+SoCal Lashings|US
+Somerset Cricket Board||f
+Somerset Women cricket team|GB
+South African Cricket Board of Control|ZA|f
+South African Fezela XI|ZA
+South African Universities cricket team|ZA
+South Australia women's cricket team|AU
+South Australian Cricket Association|AU|f
+South Brisbane District Cricket Club|AU
+South East Stars|GB
+South Island cricket team|NZ
+South Northumberland Cricket Club|GB
+South Trinidad cricket team
+South Western Districts women's cricket team
+Southern Conference cricket team|NZ
+Southern Districts women's cricket team
+Southern Express T20|LK
+Southern Vipers|GB
+Southerns cricket team|ZW
+Spondon Cricket Club
+Sri Lanka Air Force Sports Club||f
+Sri Lanka Schools XI cricket team|LK
+St George Cricket Club|AU
+St George's Cricket Club|US
+St Kilda Cricket Club|AU
+Stallions
+State Bank of Pakistan women's cricket team
+Sudurpaschim Royals|NP
+Suffolk county cricket teams|GB
+Suffolk Women cricket team|GB
+Sunbury Cricket Club|GB
+Sunrisers|GB
+Sunshine Coast Scorchers|AU
+Surrey CCC Women|GB
+Surrey county cricket teams|GB
+Sussex Cricket Board
+T. N. Pearce's XI
+Taranaki cricket team|NZ
+Test and County Cricket Board|GB|f
+Thames Valley Women cricket team
+The Blaze|GB
+The Bs|GB
+The Hills Cricket Club|IE
+The Wednesday Cricket Club|GB
+Tonga Cricket Association||f
+Toombul District Cricket Club|AU
+Tribhuwan Army Club cricket team
+Trinbago Knight Riders
+Tunbridge Wells Cricket Club
+Twickenham Cricket Club|GB
+Typhoons
+U-Foam cricket team|IN
+United All-England Eleven|GB
+United North of England Eleven|GB
+University of Melbourne Cricket Club|AU
+University of Queensland Cricket Club|AU
+Uxbridge Cricket Club|GB
+Valley District Cricket Club|AU
+Vietnam Cricket Association|VN|f
+Wairarapa cricket team
+Waitakere Cricket Club|NZ
+Waringstown Cricket Club|IE
+Warwickshire Cricket Board|GB
+Wellington Blaze|NZ
+West Bromwich Dartmouth Cricket Club|GB
+West Coast cricket team|NZ
+West Indies B cricket team
+West Indies High Performance Centre||a
+West of England cricket team|GB
+West of Scotland Cricket Club|GB
+West Torrens Cricket Club|AU
+West Women cricket team
+Western Australia Combined XI cricket team|AU
+Western Province City cricket team|LK
+Western Province cricket team
+Western Province Suburbs cricket team|LK
+Western Province women's cricket team
+Western Suburbs Bulldogs|AU
+Western Suburbs District Cricket Club|AU
+Westerns cricket team|ZW
+Weston-super-Mare Cricket Club|GB
+White Conduit Club
+Wiltshire Women's cricket team|GB
+Windward Islands women's cricket team
+Woodvale Cricket Club|IE
+Woolwich Cricket Club|GB
+World Series Cricket Cavaliers XI
+World Series Cricket West Indies XI
+World Series Cricket World XI
+Wynnum Manly District Cricket Club|AU
+Yaal Blazers|LK
+YMCA Cricket Club|IE
+York Cricket Club|GB
+Yorkshire Diamonds|GB
+Yorkshire Women cricket team|GB
+Zambia Cricket Union||f
+Accrington Cricket Club|GB
+Adelaide Cricket Club|AU
+Afghan Women's XI|AU
+Ahmedabad Rockets|IN
+Ainsdale Cricket Club|GB
+Alderley Edge Cricket Club|GB
+Alexandra and Eastern Hills Cricket Association||f
+All Stars Dallas|US
+Alstonville & District Cricket Club|AU
+Andover Cricket Club|GB
+Arcadians CC|BE
+Ardmore Cricket Club|IE
+Armagh Cricket Club|IE
+Ashtead Cricket Club
+Ashton Ladysmith Cricket Club|GB
+Association of Bihar Cricket|IN|f
+Athy Cricket Club|IE
+Attenborough Cricket Club|GB
+Australian Cricket Society
+Bacup Cricket Club|GB
+Bagmati Province football team
+Bahawalpur women's cricket team|PK
+Ballina Bears Cricket Club|AU
+Ballymena Cricket Club|GB
+Bangalore Brigadiers|IN
+Bangladesh High Performance XI|BD
+Bangor Cricket Club|IE
+Bankstown District Cricket Club|AU
+Barcelona Cricket Club|ES
+Barnsley Cricket Club|GB
+Barnt Green Cricket Club|GB
+Bashley Cricket Club|GB
+Bellary Tuskers|IN
+Benoni Zalmi
+Berlin Cricket Club|DE
+Birkenhead Park Cricket Club|GB
+Birmingham Bears T20 Cricket Club
+Bjørndal IF|NO
+Blacktown Grade Cricket Club|AU
+Bologna Cricket Club|IT
+Bourne Cricket Club|GB
+Bowdon Cricket Club|GB
+Boxmoor Cricket Club|GB
+Boys' Town Cricket Club
+Brampton Excelsiors|CA
+Brentford Cricket Club|GB
+Brigade Cricket Club|IE
+Brighton and Hove Cricket Club|GB
+Bristol & District Cricket Association||f
+Brunswick Cricket Club|AU
+Burma cricket team
+Burnie/Yeoman Cricket Club|AU
+Burnley Cricket Club|GB
+Burnside West Christchurch University Cricket Club|NZ
+Bury Cricket Club|GB
+Calicut Globstars|IN
+Camberwell Magpies Cricket Club|AU
+Campbelltown-Camden District Cricket Club|AU
+Carlton Cricket Club|BB
+Carmel & District Cricket Club|GB
+Carnforth Cricket Club|GB
+Casey-South Melbourne Cricket Club|AU
+Catalunya Tigers Cricket Club|ES
+Caterham Cricket Club|GB
+Caythorpe Cricket Club|GB
+Central Trinidad cricket team
+Channel Islands cricket team|GB
+Chatham Cricket Club|GB
+Chatsworth Cricket Club|GB
+Cheltenham Cricket Club|GB
+Chesterfield Cricket Club|GB
+Chicago Tornadoes|US
+Chislehurst Cricket Club|GB
+Chitwan Rhinos|NP
+Chorley Cricket Club|GB
+Church and Oswaldtwistle Cricket Club|GB
+Civil Service cricket team|GB
+Clarence District Cricket Club|AU
+Clevedon Cricket Club|GB
+Clitheroe cricket club|GB
+Coal Aston Cricket Club|GB
+Coast Cricket Association||f
+Cockermouth Cricket Club
+Coleraine Cricket Club|GB
+Colombo Commandos|LK
+Connacht Cricket Union|IE|f
+Cork County Cricket Club|IE
+County Cricket Council
+Cowdrey Cricket Club|GB
+Cregagh Cricket Club|IE
+Cricket ACT|AU|f
+Cricket Association for the Blind in India|IN
+Cricket Club, Aligarh Muslim University
+Cricket Reporting Agency
+Cricket Victoria|AU|f
+Cricket Writers' Club|GB
+Cricketklubben Soranerne|DK
+Crompton Cricket Club|GB
+Crusaders Australia|AU
+Dandenong Cricket Club|AU
+Darley Abbey Cricket Club|GB
+Darwen Cricket Club
+Demobilised Officers cricket team|GB
+Derriaghy Cricket Club|IE
+Derwent Cricket Club|AU
+Dhaka Gladiators
+Diamonds
+Dickoya Maskeliya Cricket Club|LK
+Dimbula Athletic & Cricket Club|LK
+Djurgårdens IF Cricketförening|SE
+Donaghcloney Cricket Club|IE
+Donemana Cricket Club|IE
+Downpatrick Cricket Club|GB
+Duke of Norfolk's XI|GB
+Dundrum Cricket Club|IE
+Dunstall Cricket Club|GB
+Durban Qalandars
+Ealing Cricket Club|GB
+East Grinstead Cricket Club|GB
+East Lancashire Cricket Club|GB
+East Molesey Cricket Club|GB
+East of Scotland Cricket Association|GB|f
+East Preston Cricket Club|GB
+Eastern Knights|GB
+Eastern Suburbs Cricket Club|AU
+Eglinton Cricket Club|IE
+Emeralds
+Empire Cricket Club|BB
+Enfield Cricket Club|GB
+England cricket team record by opponent
+Essendon Cricket Club|AU
+Essequibo cricket team
+Euratom Cricket Club|IT
+Fairfield Liverpool Cricket Club|AU
+Fairfield-Liverpool Grade Cricket Club|AU
+Faisalabad women's cricket team
+Falcons
+Federal Capital women's cricket team
+Fitzroy Doncaster Cricket Club|AU
+Flinders Park Football Club|AU
+Footscray-Edgewater Cricket Club|AU
+Frankston Peninsula Cricket Club|AU
+Fremantle District Cricket Club|AU
+Gallicano Cricket Club|IT
+Geelong Cricket Association||f
+Georgetown Cricket Club|AU
+Glendermott Cricket Club|IE
+Glenelg Cricket Club|AU
+Glenorchy Cricket Club|AU
+Glostrup Cricket Club|DK
+Gloucester City Winget Cricket Club|GB
+Gordon District Cricket Club|AU
+Gravesend Cricket Club|GB
+Greater Northern Raiders
+Greenwich Cricket Club|GB
+Gumley Cricket Club|GB
+Guyana Cricket Board|GY|f
+Hackenthorpe Cricket Club|GB
+Ham and Petersham Cricket Club|GB
+Hanoi Cricket Club|VN
+Harlequins Cricket Club
+Haslingden Cricket Club|GB
+Hastings and St Leonards Priory Cricket Club|GB
+Haugerud IF|NO
+Havant Cricket Club|GB
+Hawkesbury Cricket Club|AU
+Hawthorn-Monash University Cricket Club|AU
+Hertford Cricket Club|GB
+Higher Education Commission women's cricket team
+Himachal Pradesh Rural Cricket League|IN|f
+Himley Cricket Club|GB
+Hollywood Cricket Club|US
+Home Counties cricket team|GB
+Hoppers Crossing cricket club|AU
+Horowhenua-Kapiti cricket team
+Horsforth Hall Park Cricket Club
+Horspath cricket club|GB
+HSG Uni Rostock|DE
+Hubli Tigers|IN
+Ilkeston Rutland Cricket Club
+India Blue women's cricket team
+India Green women's cricket team
+India Red Women
+Jamaica Empress
+Kantipur Gurkhas|NP
+Karaikudi Kaalai|IN
+Kathmandu Gorkhas|NP
+Kei cricket team|ZA
+Kensington Cricket Club|AU
+Kenya Kongonis Cricket Club|KE
+Kenya Select
+Keswick Cricket Club|GB
+Khulna Royal Bengals
+Khyber Pakhtunkhwa women's cricket team
+Kidderminster Victoria Cricket Club|GB
+Kimberley Institute Cricket Club|GB
+Kingborough Cricket Club|AU
+Kingsgrove Cricket Club|IT
+Kingston Cricket Club|GB
+Kingstonian Cricket Club|GB
+Kiveton Park Colliery Cricket Club|GB
+L.C. Stevens' XI|GB
+Lahore Badshahs|IN
+Lansdown Cricket Club|GB
+Latrobe Cricket Club|AU
+Le Forfarshire Cricket Club
+Leeward Islands Cricket Association|KN|f
+Leinster Cricket Union|IE|f
+Lennox Football Club|GB
+Leuven Cricket Club|BE
+Lichfield Cricket Club|GB
+LIME Sports Club
+Limerick Cricket Club|IE
+Linden Park Cricket Club|GB
+Lindisfarne Cricket Club|AU
+Lingfield Cricket Club|GB
+Liphook and Ripsley Cricket Club|GB
+Littleborough Cricket Club|GB
+Littlehampton, Clapham and Patching Cricket Club|GB
+Littleton Cricket Club|US
+London New Zealand Cricket Club|GB
+Longwood Cricket Club|US
+Lowerhouse Cricket Club|GB
+Lucas Cricket Club
+Lumbini Lions|NP
+Lurgan Cricket Club|IE
+Lyca Kovai Kings|IN
+Madhesh Province cricket team
+Madhesh Province football team
+Malnad Gladiators|IN
+Manchester and District Cricket Association||f
+Mangalore United|IN
+Manly Warringah District Cricket Club|AU
+Mansfield Hosiery Mills|GB
+Maple Club|BB
+Maremma Cricket Club|IT
+Market Harborough Cricket Club|GB
+Marlborough cricket team
+Mashonaland Under-24s cricket team
+Meigle Cricket Club|GB
+Melbourne Cricket Club|JM
+Middlesbrough Cricket Club|GB
+Midland-Guildford Cricket Club|AU
+Mildenhall Cricket Club|GB
+Milnrow Cricket Club|GB
+Monton & Weaste Cricket Club|GB
+Morecambe Cricket Club|GB
+Moseley Cricket Club|GB
+Mount Lawley District Cricket Club|AU
+Mowbray Cricket Club|AU
+MTV Ludwigsburg|DE
+Mumbai Champs|IN
+Mumbai Heroes
+Munster Cricket Union|IE|f
+Mysuru Warriors|IN
+Nairobi Province Cricket Association||f
+Namma Shivamogga|IN
+Nantwich Cricket Club
+Napa Valley Cricket Club|US
+Nepal Police Club cricket team
+Netherton Cricket Club|GB
+New Norcia Cricket Team|AU
+New Town Cricket Club|AU
+Newquay Cricket Club|GB
+Norden Cricket Club|GB
+Norges Cricketforbund|NO|f
+North Enfield Cricket Club|GB
+North Middlesex Cricket Club
+North of Ireland Cricket Club|IE
+North West of Ireland Cricket Union|IE|f
+Northcote Cricket Club|AU
+Northern|GB
+Northern Cricket Club
+Northern Cricket Union of Ireland|IE|f
+Northern District Cricket Club|AU
+Northern Districts Cricket Club|AU
+Nykøbing Cricket Club|DK
+Old Etonians cricket team|GB
+Old Hill Cricket Club|GB
+Old Leightonians Cricket Club|GB
+Old Malvernians Cricket Club|GB
+Old Wykehamists cricket team|GB
+Oldham Cricket Club|GB
+Oriental Cricket Club
+Orleans Club
+Otley Cricket Club
+Oxton Cricket Club|GB
+Pakistan Education Board women's cricket team
+Parramatta District Cricket Club|AU
+Penrith District Cricket Club|AU
+Perth Cricket Club|AU
+Peshawar women's cricket team
+Peterborough Town Cricket Club
+Petworth Cricket Club|GB
+Pianoro Cricket Club|IT
+Plymouth Cricket Club|GB
+Plympton Football Club|AU
+Poloc Cricket Club|GB
+Port Adelaide Cricket Club|AU
+Port Mourant Cricket Club|GY
+Power Winterthur CC|CH
+Prahran Cricket Club|AU
+Prospect Cricket Club|AU
+Queanbeyan District Cricket Club|AU
+Queen's University Cricket Club|IE
+Queensland Cricketer’s Club|AU
+Quetta women's cricket team
+R. Leigh's XI cricket team|GB
+Radcliffe Cricket Club|GB
+Railway Union Cricket Club
+Ramsbottom Cricket Club|GB
+Randwick Petersham Cricket Club|AU
+Rangpur Riders in 2016|BD
+Rangpur Riders in 2017|BD
+Rawalpindi women's cricket team
+Rawtenstall Cricket Club|GB
+Richmond Cricket Club|AU
+Ringwood Cricket Club|AU
+Ripon Cricket Club|GB
+Riverside Cricket Club|AU
+Rochdale Cricket Club|GB
+Roffey Cricket Club|GB
+Romanian Cricket Federation|RO|f
+Romolo Murri Catania|IT
+Royal Household Cricket Club|GB
+Royton Cricket Club|GB
+Rubies
+Ruby Trichy Warriors|IN
+Rupandehi Challengers|NP
+S.S. Lazio Cricket|IT
+Saintfield Cricket Club|IE
+Sandiacre Town Cricket Club|GB
+Sandyford Cricket Club|IE
+Sant Andreu Cricket Club|ES
+Sapphires
+Sawbridgeworth Cricket Club|GB
+Scarborough Cricket Club|AU
+Scarborough Cricket Club|GB
+SG Findorff|DE
+Shanghai cricket team
+Shapoorji Pallonji Cricket Ireland Academy||a
+Sheffield Cricket Club|AU
+Sheffield United Cricket Club|GB
+Shrewsbury Cricket Club|GB
+Sibton Park Cricket Club|GB
+Sigtuna Cricket Club
+Sion Mills Cricket Club|IE
+Slough Cricket Club
+Smethwick Cricket Club|GB
+Sofia Cricket Club
+South Africa African XI
+South Africa Army cricket team|GB
+South African Defence Force cricket team|ZA
+South and Central Trinidad cricket team
+South Coast Sapphires
+South Hobart/Sandy Bay Cricket Club|AU
+South Launceston Cricket Club|AU
+South Wales cricket team
+South Wilts Cricket Club|GB
+Southern Districts Cricket Club|AU
+Southerners Sports Club|TH
+Spartan Cricket Club|BB
+St Asaph Cricket Club|GB
+St Catherine Sport and Social Club
+St Johnston Cricket Club|IE
+Stand Cricket Club|GB
+Stockholm Cricket Club
+Stockport Cricket Club|GB
+Stockton Cricket Club|GB
+Stoneleigh Cricket Club
+Stourbridge Cricket Club|GB
+Strabane Cricket Club|GB
+Strathmore & Perthshire Cricket Union||f
+Sturt Cricket Club|AU
+Subiaco-Floreat Cricket Club|AU
+Sultans of Sylhet
+Sutherland District Cricket Club|AU
+Svanholm Cricketklub|DK
+Swarkestone Cricket Club|GB
+Sydney Cricket Club|AU
+Sydney University Cricket Club|AU
+Sylhet Super Stars
+Takapuna District Cricket Club|NZ
+Team Chauraha Dhangadhi|NP
+Templepatrick Cricket Club|GB
+Terenure Cricket Club|IE
+Test and County Cricket Board Under-25s XI cricket team|GB
+Test and County Cricket Board XI cricket team|GB
+The Cricket Society|GB
+Ticknall Cricket Club|GB
+Tintenbar-East Ballina Cricket Club|AU
+Tioga Cricket Club|US
+Tobago cricket team
+Todmorden Cricket Club|GB
+Toft Cricket Club|GB
+Towcestrians Sports Club|GB
+Trowbridge Cricket Club|GB
+Tynemouth Cricket Club|GB
+Ulster Cricket Club|IE
+Ulverstone Cricket Club|AU
+Umzinto Cricket Club
+United Services Recreation Club
+University of NSW Cricket Club|AU
+University of Tasmania Cricket Club|AU
+University of the West Indies cricket team
+Unnamed Melbourne BBL franchise|AU
+Unsworth Cricket Club|GB
+Urbanrisers Hyderabad
+USC Magdeburg|DE
+Victoria Cricket Club|UY
+Waikato Valley cricket team
+Wallasey Cricket Club|GB
+Walsall Cricket Club|GB
+Walsden Cricket Club|GB
+Wanderers Cricket Club|BB
+Warrandyte Cricket Club|AU
+Wellington Cricket Club|GB
+Welsh Cricket Association||f
+Wembley Park Cricket Club|GB
+Werneth Cricket Club|GB
+Westbury Cricket Club|AU
+Western Province Cricket Association|ZA|f
+Western Province Cricket Club|ZA
+White Heather Club
+Wildey Sports and Cultural Club|BB
+Wimbledon Cricket Club|GB
+Winchmore Hill Cricket Club|GB
+Windward Islands Cricket Board of Control|LC|f
+Winterthur Cricket Club|CH
+Woburn Cricket Club|GB
+Wold Newton Cricket Club|GB
+Women's Central Zone cricket team|BD
+Women's East Zone cricket team|BD
+Women's North Zone cricket team|BD
+Women's South Zone cricket team|BD
+Woodbrook Cricket Club
+Worthing Cricket Club|GB
+Wynyard Cricket Club|AU
+Wyverns Cricket Club|JP
+YMPC Cricket Club|BB
+Young America Cricket Club|US
+Young Zoroastrian Club
+Athens Cricket Academy|GR
+Atlas Sports Club|GR
+Bagmati Province Cricket Association||f
+Biratnagar Kings|NP
+Boolaroo Club|AU
+Byron Cricket Club|GR
+Decathlon Cricket Club|GR
+Delhi Dragons|IN
+Durdanto Dhaka|BD
+Gentlemen|GB
+Gentlemen of England|GB
+Gujarat Giants|IN
+Gymnastics Union Thinalion|GR
+Illingworth St Mary's Cricket Club|GB
+Kallithea Sixers Cricket Club|GR
+Kerkyra Cricket Renaissance 2021|GR
+Koshi Province Cricket Association||f
+Leontes Cricket Club|GR
+Loughborough MCC University
+Madhesh Province Cricket Association||f
+Monomachoi Koropiou|GR
+Nausika Sports and Cultural Club|GR
+Royal Classics|SG
+Servotech Siliguri Strikers|IN
+Soroti Cricket Academy|UG|a
+Sparc Cricket Academy|US|a
+TSV 1862 Bad Reichenhall|DE
+TSV Tittmoning|DE
+Warlingham Rugby Football Club|GB

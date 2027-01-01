@@ -1,0 +1,161 @@
+Eintracht Francfort|DE||SGE
+Hambourg SV|DE||HSV
+Hanovre 96|DE||H96
+World Triathlon||f|ITU
+SSV Ulm 1846|DE
+Club de natation de Barcelone|ES
+New York Athletic Club|US||NYAC
+Randers Sportsklub Freja|DK
+Røa AIL|NO
+Stade français|FR
+Centre Natació Mataró|ES
+Circolo Canottieri Napoli|IT
+Club Natació Terrassa|ES
+Olympic Nice Natation|FR
+TSV Bayer Dormagen|DE
+ASC Göttingen von 1846|DE
+Europe Triathlon||f
+IKHP Huskvarna|SE
+TSC Berlin|DE
+Benfica Lisbonne|PT
+Circolo Nautico Posillipo|IT
+Fédération française de triathlon|FR|f
+Roter Stern Leipzig|DE
+SC Neubrandenburg|DE
+TSG Weinheim|DE
+Turun Urheiluliitto|FI
+Asia Triathlon||f
+Club Natació Banyoles|ES
+Fossum IF|NO
+MTV Stuttgart|DE
+Neckarsulmer SU|DE
+Oceania Triathlon||f
+Organisation professionnelle des triathlètes|GB|f
+PTSV Aachen|DE
+Russian Triathlon Federation|RU|f
+USA Triathlon|US|f
+Africa Triathlon||f
+Americas Triathlon||f
+Bramfelder SV|DE
+British Triathlon Federation|GB|f
+Club Natació Reus Ploms|ES
+Club Natació Rubí|ES
+CUS Vérone|IT
+Deutsche Triathlon Union|DE|f
+Espérance cycliste Sartrouville Triathlon|FR
+Federazione Italiana Triathlon|IT|f
+G.S. Niki Volou|GR
+HSG Universität Greifswald|DE
+Pakistan Triathlon Federation|PK|f
+Poissy Triathlon|FR
+SC Krefeld 05|DE
+SK Ceres|NO
+Spanish Triathlon Federation|ES|f
+SV Halle|DE
+Swiss Triathlon|CH|f
+TeamBath|GB
+TG Rüsselsheim|DE
+TSB Flensburg|DE
+TSV Schmiden|DE
+Türkiye Triatlon Federasyonu|TR|f
+TuS Griesheim|DE
+TV Rheinbach|DE
+Väsby SS|SE
+AD Fogar da Xuventude|ES
+Aeltere Casseler Turngemeinde|DE
+ASV Sangerhausen|DE
+Austrian Triathlon Federation|AT|f
+Bergens Svømme Club|NO
+Berliner Triathlon Union|DE|f
+Canottieri Ticino Pavia|IT
+Club Deportivo Universidad Católica (triatlón)|CL
+Club des Nageurs de Paris|FR
+Club Fluvial de Lugo|ES
+Club Hércules Termaria|ES
+Club Natació Tàrraco|ES
+Club Natació Tortosa|ES
+Club Natación Boiro|ES
+Club Natación Pabellón Ourense|ES
+Dansk Triathlon Forbund|DK|f
+Eskilstuna IK|SE
+Estonian Triathlon Union|EE|f
+Fédération luxembourgeoise de triathlon||f
+Fédération tunisienne de triathlon et paratriathlon|TN|f
+Greek Triathlon Federation|GR|f
+Haugesund Triatlon Klubb|NO
+Haukiputaan Heitto|FI
+Hausbruch-Neugrabener Turnerschaft|DE
+Hungarian Triathlon Union|HU|f
+IK Myran|FI
+Interessengemeinschaft für Langstreckenlauf Hof e.V.|DE
+Issy Triathlon|FR
+Iveland Idrettslag|NO
+Japan Triathlon Union|JP|f
+Kristianstads Triathlon Klubb|SE
+Les Sables Vendée Triathlon
+MTG Mannheim|DE
+MTV 1862 Pfaffenhofen|DE
+Norges Triathlonforbund|NO|f
+Pan American Triathlon Confederation||f
+Porin Tarmo|FI
+Pro Patria A.R.C. Busto Arsizio|IT
+PV-Triathlon Witten|DE
+Saarländische Triathlon Union|DE|f
+Saint-Jean-de-Monts Vendée Triathlon Athlétisme
+SC Anger|DE
+SC Riesa|DE
+SK Granan|SE
+Sport athlétique Gazinet-Cestas|FR
+Sports school "Ekran" (Saint Petersburg)|RU|a
+SSV Fortschritt Lichtenstein|DE
+Stradivari Triathlon Team|IT
+Surinaamse Triathlon Unie|SR|f
+SV Fun-Ball Dortelweil|DE
+SV Lokomotive Aschersleben|DE
+Tri Finish Münster|DE
+Triathlon Association of the Philippines|PH|f
+Triathlon Australia|AU|f
+Triathlon England|GB|f
+Triathlon Ireland|IE|f
+Triathlon South Africa|ZA|f
+Triatlon klub TNT|HR
+TSG Kaiserslautern|DE
+TSV 1863 Buchen|DE
+TSV Hof 1861|DE
+TSV Solingen-Aufderhöhe|DE
+TuS Fürstenfeldbruck|DE
+TV Altdorf|DE
+Ullensaker Cykleklub|NO
+Uplace-BMC Pro Triathlon Team|BE
+USC Magdeburg|DE
+Walddörfer SV|DE
+Welsh Triathlon|GB|f
+1. FC Beilngries|DE
+AA São Mamede|PT
+Ægir3|IS
+Alusigma Peñota Dental Triathlon|ES
+AS Monaco Triathlon|MC
+Česká triatlonová asociace|CZ|f
+Club Natació Vic - Estadi Torras i Bages
+Coburger Turnerschaft 1861|DE
+CP Mijas|ES
+Debreceni Sportiskola|HU
+FC Fürstenzell|DE
+Federación Aragonesa de Triatlón|ES|f
+Fredericia Triathlon Team|DK
+Israeli Triathlon Association|IL|f
+Københavns Triathlonklub af 1986|DK
+LAZ Mosbach|DE
+Nuova Atletica Samverga|IT
+RKV Solidarität Dachau|DE
+Schwimmverein Neptun Waldbrunn|DE
+SG Adelsberg|DE
+Tønsberg Triathlonklubb|NO
+Triterra|AZ
+TSV 1862 Bad Reichenhall|DE
+TSV Eintracht Karlsfeld|DE
+TSV Jahn Freising|DE
+TV 1879 Hilpoltstein|DE
+TV 1885 Eggenfelden|DE
+TV Geisenfeld|DE
+WSV Ilmenau|DE

@@ -1,0 +1,4523 @@
+Eintracht Francfort|DE||SGE
+Hambourg SV|DE||HSV
+Grasshopper Zurich|CH||GC
+Canadiens de Montréal|CA
+Canucks de Vancouver|CA
+Fédération internationale de hockey sur glace|CH|f|IIHF FIHG LIHG
+Flyers de Philadelphie|US
+Ducks d'Anaheim|US
+Maple Leafs de Toronto|CA
+Rangers de New York|US||NYR
+Red Wings de Détroit|US
+Bruins de Boston|US
+Capitals de Washington|US
+Flames de Calgary|CA
+Lightning de Tampa Bay|US
+Hurricanes de la Caroline|US
+Oilers d'Edmonton|CA
+Penguins de Pittsburgh|US
+Blue Jackets de Columbus|US
+Coyotes de l'Arizona|US
+Devils du New Jersey|US
+Kings de Los Angeles|US
+Panthers de la Floride|US
+Sabres de Buffalo|US
+Sénateurs d'Ottawa|CA
+Blackhawks de Chicago|US
+Islanders de New York|US||NYI
+Sharks de San José|US
+Wild du Minnesota|US
+Avalanche du Colorado|US
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+Blues de Saint-Louis|US
+Predators de Nashville|US
+Stars de Dallas|US
+Jets de Winnipeg|CA
+Fédération suédoise de football|SE|f
+Vegas Golden Knights|US
+Lokomotiv Iaroslavl|RU
+HK CSKA Moscou|RU
+Kraken de Seattle|US
+Dinamo Minsk|BY
+HC Košice|SK
+HK Dinamo Moscou|RU
+SKA Saint-Pétersbourg|RU
+Ak Bars Kazan|RU
+Avangard Omsk|RU
+Salavat Ioulaïev Oufa|RU
+Jokerit|FI
+Metallourg Magnitogorsk|RU
+Barys Astana|KZ
+Dinamo Riga|LV
+GIF Sundsvall|SE
+HC Slovan Bratislava|SK
+HK Spartak Moscou|RU
+Mammoth de l'Utah|US
+CSKA Moscou|RU||CSKA
+Färjestads BK|SE||FBK
+Frölunda HC|SE||VFH VFHC
+HC Red Star Kunlun|CN
+Sibir Novossibirsk|RU
+Avtomobilist Iekaterinbourg|RU
+HV 71|SE||HV HV71
+Traktor Tcheliabinsk|RU
+Brynäs IF|SE||BIF
+Jönköpings Södra IF|SE
+Luleå HF|SE||LHF
+Malmö Redhawks|SE||MIF
+MODO Hockey|SE||MODO
+Neftekhimik Nijnekamsk|RU
+Admiral Vladivostok|RU
+Amour Khabarovsk|RU
+Djurgården Hockey|SE||DIF
+HC Kometa Brno|CZ
+KHL Medveščak|HR
+Lada Togliatti|RU
+Leksands IF|SE||LIF
+Mora IK|SE||MIK
+Severstal Tcherepovets|RU
+Torpedo Nijni Novgorod|RU
+AIK IF|SE||AIK
+Linköping HC|SE||LHC
+Rögle BK|SE||RBK
+Skellefteå AIK|SE||SAIK
+Timrå IK|SE||TIK
+Växjö Lakers HC|SE
+Vitiaz Tchekhov|RU
+Adler Mannheim|DE||MERC
+Capitals de Vienne|AT
+Eisbären Berlin|DE
+FC Barcelone|ES
+Kärpät Oulu|FI
+Södertälje SK|SE||SSK
+Sotchinskie Leopardy|RU
+Iougra Khanty-Mansiïsk|RU
+Metallourg Novokouznetsk|RU
+Tappara|FI
+TPS|FI||TPS
+Ässät|FI
+Dinamo Moscou|RU
+Donbass Donetsk|UA
+EC Red Bull Salzbourg|AT
+EHC Munich|DE
+Hämeenlinnan Pallokerho|FI||HPK
+IF Björklöven|SE||IFB
+JYP Jyväskylä|FI||JYP
+Kölner Haie|DE
+Lukko|FI
+Vålerenga Ishockey|NO
+Bruins de Providence|US
+DEG Metro Stars|DE||DEG
+EC Klagenfurt AC|AT
+HIFK|FI||HIFK
+Hockey Club Davos|CH||HCD
+Örebro HK|SE||ÖHK
+Roosters d'Iserlohn|DE
+Stavanger Ishockeyklubb|NO
+CP Berne|CH||SCB
+ERC Ingolstadt|DE
+Genève-Servette Hockey Club|CH||GSHC
+Graz 99ers|HU
+HC Sparta Prague|CZ
+HC Vítkovice|CZ
+HK Iounost Minsk|BY
+Hockey Club Fribourg-Gottéron|CH||HCFG
+Ice Tigers de Nuremberg|DE||NIT
+Kalevan Pallo|FI
+Marlies de Toronto|CA
+Pelicans Lahti|FI
+Pinguine de Krefeld|DE
+REV Bremerhaven|DE
+Sport Vaasa|FI
+Alba Volán Székesfehérvár|HU
+Bears de Hershey|US
+EHC Wolfsburg Grizzly Adams|DE
+HC Plzeň 1929|CZ
+Ilves|FI
+Panther d'Augsbourg|DE
+Schwenninger Wild Wings|DE
+Straubing Tigers|DE
+Zürcher Schlittschuh Club Lions|CH||ZSC
+Americans de Rochester|US
+Club Hielo Jaca|ES
+Eissportverein Zoug|CH||EVZ
+HC Kladno|CZ
+HC Oceláři Třinec|CZ
+HC Pardubice|CZ
+Herning Blue Fox|DK
+HK Sokil Kiev|UA
+HKm Zvolen|SK
+Jukurit Mikkeli|FI
+Khimik Voskressensk|RU
+Monsters de Cleveland|US
+Moose du Manitoba|CA
+Penguins de Wilkes-Barre/Scranton|US
+SaiPa|FI
+Whale du Connecticut|US
+Wolves de Chicago|US
+Aalborg Pirates|DK
+Admirals de Milwaukee|US
+Belfast Giants|GB
+Crunch de Syracuse|US
+Diables rouges de Briançon|FR
+Djurgårdens IF|SE||DIF
+Dukla Trenčín|SK
+EHC Linz|HU
+Giants de Vancouver|CA
+Griffins de Grand Rapids|US
+HC BENZINA Litvínov|CZ
+HC Bílí Tygři Liberec|CZ
+HC Energie Karlovy Vary|CZ
+HC Slavia Prague|CZ
+Hockey Club Ambrì-Piotta|CH||HCAP
+Hockey Club Bolzano|IT||HCB
+Hockey Club Lugano|CH
+IceHogs de Rockford|US
+IK Oskarshamn|SE||IKO
+Lillehammer IK|NO
+Lørenskog IK|NO
+Schlittschuh Club Rapperswil-Jona Lakers|CH||SCRJ
+SønderjyskE|DK
+Sound Tigers de Bridgeport|US
+Stars du Texas|US
+Storhamar Hockey|NO
+Västra Frölunda IF|SE
+AaB Ålborg|DK
+CG Puigcerdà|ES
+CH Txuri Urdin|ES
+Comets d'Utica|US
+EC Villacher SV|AT
+EHC Kloten|CH
+Fédération d'Azerbaïdjan de hockey sur glace|AZ|f
+Fédération de Russie de hockey sur glace|RU|f
+Frisk Asker|NO
+HK Homiel|BY
+HK Nioman Hrodna|BY
+HK Nitra|SK
+HK Partizan Belgrade|RS
+Hockey Club Bienne|CH||EHCB
+Kazzinc-Torpedo Oust-Kamenogorsk|KZ
+KooKoo Kouvola|FI
+Krylia Sovetov|RU
+Lausanne Hockey Club|CH
+Manglerud Star Ishockey|NO
+Sary Arka Karaganda|KZ
+Schlittschuh Club Langnau Tigers|CH||SCL
+SønderjyskE Ishockey|DK
+Sparta Warriors|NO
+Stjernen Hockey|NO
+Toros Neftekamsk|RU
+Wild de l'Iowa|US
+Attack d'Owen Sound|CA
+BK Mladá Boleslav|CZ
+Cardiff Devils|GB
+Charlotte Checkers|US
+Fédération finlandaise de hockey sur glace|FI|f
+Grenoble Métropole Hockey 38|FR
+Grizzlies de l'Utah|US
+HC ’05 Banská Bystrica|SK
+HC Ajoie|CH
+HC Olomouc|CZ
+HC Zlín|CZ
+HK Chakhtsior Salihorsk|BY
+HK ŠKP Poprad|SK
+Mountfield HK|CZ
+Nottingham Panthers|GB
+Oji Eagles|JP
+Orli Znojmo|CZ
+Reign d'Ontario|US
+Remparts de Québec|CA
+Rosenborg IHK|NO
+Rouen Hockey Élite 76|FR
+VIFK|FI||VIFK
+Almtuna IS|SE
+Americans de Tri-City|US
+Anyang Halla|KR
+Barracuda de San José|US
+Blazers de Kamloops|CA
+Blueshirts de Toronto|CA
+Colts de Barrie|CA
+Condors de Bakersfield|US
+Dornbirner EC|AT
+Étoile rouge de Belgrade|SI
+Fédération de Belgique de hockey sur glace|BE|f|RBIHF FRBHG
+Fédération de Slovaquie de hockey sur glace|SK|f
+Fédération de Suède de hockey sur glace|SE|f
+Fédération norvégienne de hockey sur glace|NO|f|NIHF
+Furuset Ishockey|NO
+GKS Tychy|PL
+Gladiators d'Atlanta|US
+Golden Gophers du Minnesota|US
+HC České Budějovice|CZ
+HD HS Olimpija|SI
+Hitmen de Calgary|CA
+HK VMF Saint-Pétersbourg|RU
+Hockey Canada|CA|f
+Huskies de Cassel|DE
+Karlskrona HK|SE||KHK
+Komets de Fort Wayne|US
+Löwen Frankfurt|DE
+Metallourg Jlobine|BY
+MHk 32 Liptovský Mikuláš|SK
+Mooseheads de Halifax|CA
+Odense Ishockey Klub|DK
+Oil Kings d'Edmonton|CA
+Oilers de Tulsa|US
+Olympiques de Gatineau|CA
+Otters d'Érié|US
+Phantoms de Lehigh Valley|US
+Podhale Nowy Targ|PL
+Rocket de Laval|US
+Rødovre Mighty Bulls|DK||RMB
+Royals de Victoria|CA
+Senators de Belleville|CA
+Sheffield Steelers|GB
+Silvertips d'Everett|US
+Solar Bears d'Orlando|US
+Storm de Guelph|CA
+Thunderbirds de Seattle|US
+Thunderbirds de Springfield|US
+USA Hockey|CA|f
+VHK Vsetín|SK
+Wildcats de Moncton|CA
+Winterhawks de Portland|US
+Wolverines du Michigan|US
+67 d'Ottawa|CA
+Americans d'Allen|US
+Beïbarys Atyraou|KZ
+Bratislava Capitals|SK
+Broncos de Swift Current|CA
+Cataractes de Shawinigan|CA
+Cougars de Prince George|CA
+Cyclones de Cincinnati|US
+Eagles du Colorado|US
+Everblades de la Floride|US
+Federação Polonesa de Hóquei no Gelo|PL|f|PZHL
+Fédération d'Allemagne de hockey sur glace|DE|f|DEB
+Fédération danoise de hockey sur glace|DK|f|DIU
+Fédération de Biélorussie de hockey sur glace|BY|f
+Fédération italienne des sports de glace|IT|f|FISG
+Flyers de Fife|GB
+Foreurs de Val-d'Or|CA
+Fuel d'Indy|US
+Glasgow Clan|GB
+Gulls de San Diego|US
+HC Dukla Jihlava|CZ
+HC Fassa|IT
+HC Pustertal-Val Pusteria|IT
+HC TWK Innsbruck|AT
+Herlev Hornets|DK
+HK 36 Skalica|SK
+HK Brest|BY
+HK Dinamo Saint-Pétersbourg|RU
+HK Dukla Michalovce|SK
+HK Khimvolokno Mahiliow|BY
+HK Vitebsk|BY
+Huskies de Rouyn-Noranda|CA
+Ice Hockey Federation of Slovenia|SI|f|HZS
+IceDogs de Niagara|CA
+Ijstal Ijevsk|RU
+Ioujny Oural Orsk|RU
+Japan Ice Hockey Federation|JP|f
+Khimik-SKA Novapolatsk|BY
+KHL Mladost Zagreb|HR
+Kiekko-Espoo|FI
+Majadahonda HC|ES
+Mariners du Maine|US
+Mavericks de Kansas City|US
+MHC Martin|SK
+MsHK Žilina|SK
+Nailers de Wheeling|US
+Neftianik Almetievsk|RU
+Nikko Kobe IceBucks|JP
+Nippon Paper Cranes|JP
+Océanic de Rimouski|CA
+Phœnix de Sherbrooke|CA
+PSK Sakhalin|RU
+Raiders de Prince Albert|CA
+Rangers de Kitchener|CA
+Rebels de Red Deer|CA
+Royals de Reading|US
+Rush de Rapid City|US
+Saguenéens de Chicoutimi|CA
+SC Bietigheim-Bissingen|DE
+Skautafélag Reykjavíkur|IS
+Sportivi Ghiaccio Cortina|IT
+Steelheads de l'Idaho|US
+Stingrays de la Caroline du Sud|US
+Swamp Rabbits de Greenville|US
+Tchelmet Tcheliabinsk|RU
+Thunder de l'Adirondack|US
+Thunder de Wichita|US
+Tigres de Victoriaville|CA
+VEU Feldkirch|AT
+VIK Västerås HK|SE
+Voltigeurs de Drummondville|CA
+Walleye de Toledo|US
+Warriors de Moose Jaw|CA
+Admirals de Norfolk|US
+Ariada-Akpars Voljsk|RU
+Armada de Blainville-Boisbriand|CA
+AS Renon|IT
+Associazione Sportiva Asiago Hockey|IT
+Battalion de North Bay|CA
+BK Derby|SE
+Blades de Saskatoon|CA
+Buckeyes d'Ohio State|US
+Chiefs de Spokane|US
+Copenhagen Hockey|DK
+Crimson d'Harvard|US
+Croatian Ice Hockey Federation|HR|f
+CSA Steaua Bucarest|RO
+Drakkar de Baie-Comeau|CA
+Dresdner Eislöwen|DE
+Dunaújvárosi Acélbikák|HU
+Esbjerg fB Ishockey|DK
+EV Duisbourg|DE
+EV Ravensburg|DE
+Fédération d'Australie de hockey sur glace|AU|f
+Fédération du Royaume-Uni de hockey sur glace|GB|f|IHUK
+Fédération estonienne de hockey sur glace|EE|f
+Fédération irlandaise de hockey sur glace|IE|f|IIHA
+Fédération luxembourgeoise de hockey sur glace|LU|f|FLHG
+Fédération roumaine de hockey sur glace|RO|f|FRHG
+Fédération tchèque de hockey sur glace|CZ|f
+Frederikshavn White Hawks|DK
+Frontenacs de Kingston|CA
+Gap Hockey Club|FR
+Generals d'Oshawa|CA
+HC 07 Prešov|SK
+HC Vita Hästen|SE
+HDK Maribor|SI
+High1|KR
+HK Almaty|KZ
+HK CSKA Sofia|BG
+HK Ertis Pavlodar|KZ
+HK Riazan|RU
+HK Slavija|SI
+HK Spišská Nová Ves|SK
+Hockey Club La Chaux-de-Fonds|CH
+Hockey Club Viège|CH
+HSC Miercurea-Ciuc|RO
+Hurricanes de Lethbridge|CA
+Ice Hockey Federation of Ukraine|UA|f
+IceMen de Jacksonville|US
+Jokipojat Joensuu|FI
+KHL Zagreb|HR
+Klub Sportowy Cracovia|PL
+Knights de London|CA
+Kristall Saratov|RU
+Latvian Ice Hockey Federation|LV|f
+Miskolci JJSE|HU
+Molot Prikamie Perm|RU
+Pats de Regina|CA
+Petes de Peterborough|CA
+Railers de Worcester|US
+Roadrunners de Tucson|US
+Rockets de Kelowna|CA
+Roubine Tioumen|RU
+Rungsted Ishockey|DK
+SC Energija|LT
+SC Riessersee|DE
+SCC Berlin|DE||SCC
+Sea Dogs de Saint-Jean|CA
+Sokol Krasnoïarsk|RU
+Spirit de Saginaw|US
+Spitfires de Windsor|CA
+Starbulls Rosenheim|DE
+Stars de Budapest|HU
+Stars de Dundee|GB
+Sting de Sarnia|CA
+TH Unia Oświęcim|PL
+Tigers de Medicine Hat|CA
+Västerviks IK|SE
+Wheat Kings de Brandon|CA
+Wings de Kalamazoo|US
+Zaouralye Kourgan|RU
+Aeros de Houston|US
+Berliner Schlittschuhclub|DE
+BIK Karlskoga|SE
+Bulldogs de Hamilton|CA
+Canucks d'Abbotsford|CA
+Chinese Ice Hockey Association|CN|f|CIHA
+Coventry Blaze|GB
+Creamery Kings de Renfrew|CA
+CSK VVS Samara|RU
+DHK Latgale|LV
+Dizel Penza|RU
+EC Kitzbühel|AT
+Édimbourg Capitals|GB
+ETC Crimmitschau|DE
+EV Füssen|DE
+EV Landshut|DE
+Fédération andorrane des sports de glace|AD|f|FAEG
+Fédération d'Afrique du Sud de hockey sur glace|ZA|f|SAIHF
+Fédération de Bulgarie de hockey sur glace|BG|f
+Fédération française de hockey sur glace|FR|f|FFH FFHG
+Fédération israélienne de hockey sur glace|IL|f
+Fédération suisse de hockey sur glace|CH|f|SEHV FSHG SIHF
+Firebirds de Flint|US
+Ghost Pirates de Savannah|US
+GKS Jastrzębie|PL
+GKS Katowice|PL
+Grasshopper Club Küsnacht Lions|CH
+Greyhounds de Sault-Sainte-Marie|CA
+Guildford Flames|GB
+HC 07 Detva|SK
+HC Mikron Nové Zámky|SK
+HDD Jesenice|SI||HDDJ
+HK Arystan Temirtaou|KZ
+HK Lida|BY
+HK MK Bled|SI
+HK Triglav|SI
+HK Vojvodina Novi Sad|RS
+HK Zemgale/LLU|LV
+Hockey Club Arosa|CH
+Hockey Club Bâle|CH
+Hockey Club Gherdeina|IT
+Hockey Club Olten|CH||EHCO
+Hockey Club Thurgovie|CH
+Humo Tachkent|UZ
+Hungarian Ice Hockey Federation|HU|f|MJSZ
+Huskies du Connecticut|US
+HYC Herentals|BE
+Iermak Angarsk|RU
+IF Troja-Ljungby|SE
+Kazakhmys Satpaïev|KZ
+KH Zagłębie Sosnowiec|PL
+KLH Chomutov|CZ
+Kongsvinger Knights|NO
+Kristianstads IK|SE
+Lausitzer Füchse|DE
+Lions de Trois-Rivières|CA
+Narvik IK|NO
+Nationals d'Ottawa|CA
+Orange de Syracuse|US
+Racers d'Indianapolis|US
+Real Federación Española de Deportes de Hielo|ES|f|FEDH RFEDH
+Rocket de l'Île-du-Prince-Édouard|CA
+Rote Teufel Bad Nauheim|DE
+Schlittschuh Club Langenthal|CH
+Shanghai Dragons|CN
+ŠHK 37 Piešťany|SK
+Skautafelag Akureyrar|IS
+Tingsryds AIF|SE||TAIF
+Tōhoku Free Blades|JP
+Tønsberg Vikings|NO
+Wolves de Sudbury|CA
+Zvezda Tchekhov|RU
+Arlan Kökchetaou|KZ
+Asplöven HC|SE
+Bergen IK|NO
+Bilyï Bars Brovary|UA
+Borås HC|SE
+Boxers de Bordeaux|FR
+Dinamo Balachikha|RU
+Ducs d'Angers|FR
+Eagles du Cap-Breton|CA
+EC Bad Tölz|DE
+EHC Freiburg|DE
+Épinal Hockey Club|FR
+ESV Kaufbeuren|DE
+Falcons de Winnipeg|CA
+Fédération arménienne de hockey sur glace|AM|f
+Fédération de Bosnie-Herzégovine de hockey sur glace|BA|f
+Ferencváros TC|HU
+Firebirds de Coachella Valley|US
+Fleet de Boston|US
+Frost du Minnesota|US
+Golden Amour|RU
+Gorniak Roudny|KZ
+Gorniak-UGMK|RU
+HC Slovan Ústí nad Labem|CZ
+HC Valpellice|IT
+Heartlanders de l'Iowa|US
+Heilbronner Falken|DE
+HK Astana|KZ
+HK INA Sisak|HR
+HK Kompanion Kiev|UA
+HK Kouban|RU
+HK Krementchouk|UA
+HK Mogo|LV
+Hockey Club Red Ice Martigny-Verbier-Entremont|CH
+Hockey Milano Rossoblu|IT
+Huddinge IK|SE
+Ice Hockey Association of India|IN|f|IHAI
+Ísknattleiksfélagio Björninn|IS
+Kapitan Stoupino|RU
+Kazakhstan Ice Hockey Federation|KZ|f|QHF
+KH Sanok|PL
+Koovee Tampere|FI
+KS Toruń|PL
+MAC Újbuda|HU
+Manchester Storm|GB
+Mexico Ice Hockey Federation|MX|f
+Millionnaires de Vancouver|CA
+MTV München 1879|DE
+Nomad Astana|KZ
+Nybro Vikings IF|SE
+Ringerike Panthers|NO
+Roadrunners de Phoenix|US
+SC Dynamo Berlin|DD
+SCM Brașov|RO
+Serbian Ice Hockey Association|RS|f
+Shamrocks de Montréal|CA
+Sharks de Los Angeles|US
+Silver Knights de Henderson|US
+Sirens de New York|US
+Spartak Subotica|RS
+Spoutnik Nijni Taguil|RU
+Stoczniowiec Gdańsk|PL
+Titan Kline|RU
+Toros de Toronto|CA
+Turun Palloseura|FI||TPS
+TuTo Turku|FI
+Újpesti TE|HU||UTE
+Väsby IK HK|SE
+Victorias de Montréal|CA
+Wranglers de Calgary|CA
+Altaï Barnaoul|RU
+Anglet Hormadi Élite|FR
+As de Québec|CA
+Association pour le développement du hockey mulhousien|FR
+BK Forward|SE
+Bouran Voronej|RU
+Bulldogs de Minnesota-Duluth|US
+Büyükşehir Belediyesi Ankara S K|TR
+CD Hielo Bipolo|ES
+Charge d'Ottawa|CA
+Civics d'Ottawa|CA
+Club de hockey de Haileybury|CA
+Club des Patineurs et Hockeyeurs Dijonnais|FR
+Cool FM 103,5 de Saint-Georges|CA
+Crusaders de Cleveland|US
+CS Progym Gheorghieni|RO
+CSM Dunărea Galați|RO
+Draci Pars Šumperk|CZ
+EC Hannover Indians|DE
+EHC Bregenzerwald|AT
+EHC Lustenau|AT
+Eishockey Club Winterthour|CH
+EK Zell am See|AT
+ESC Moskitos Essen|DE
+Fédération d'Autriche de hockey sur glace|AT|f
+Fédération islandaise de hockey sur glace|IS|f
+Fédération turque de hockey sur glace|TR|f
+Fighting Hawks du Dakota du Nord|US
+FPS Forssa|FI
+Gävle Godtemplares IK|SE
+Georgian Ice Hockey National Federation|GE|f
+Gjøvik Hockey|NO
+Granites de Toronto|CA
+Grankulla IFK|FI
+Havoc de Huntsville|US
+HC 19 Humenné|SK
+HC Bat Jam|IL
+HC Dukla Senica|SK
+HC Havířov|CZ
+HC Panter|EE
+HC Topoľčany|SK
+HDD Bled|SI
+Hellenic Winter Sports Federation|GR|f
+Hermes Kokkola|FI
+HK 95 Považská Bystrica|SK
+HK Berkout Kiev|UA
+HK Binokor Tachkent|UZ
+HK Celje|SI
+HK Gazprom-OSU|RU
+HK Kurbads|LV
+HK Liepāja|LV
+HK Lipetsk|RU
+HK Orange 20|SK
+HK Prizma|LV
+HK Sarov|RU
+HK Slavia Sofia|BG
+HK Tambov|RU
+HK Trnava|SK
+HK Tver|RU
+HK АТEК Kiev|UA
+Hockey Club Amiens Somme|FR
+Hockey Club Coire|CH
+Hockey Club Merano|IT
+Hockey Club Sierre|CH
+Hockey East|US
+Hokki Kajaani|FI
+Hong Kong Ice Hockey Association|HK|f
+Ice Hockey Association of Thailand|TH|f
+IF Sundsvall Hockey|SE
+IHC Louvain|BE
+IL Manglerud Star|NO
+Imatran Ketterä|FI
+Isothermic de Thetford Mines|CA
+Kalmar HC|SE
+Keuruun Pallo Hockey Team|FI
+Kiekko-Vantaa|FI
+KLM Line
+Kohtla-Järve Viru Sputnik|EE
+Kristall Elektrostal|RU
+KTH Krynica|PL
+Legia Varsovie|PL
+Lempäälän Kisa|FI
+Ligue de hockey junior canadienne|CA|f
+Lions de Washington|US
+Lithuanian Ice Hockey Federation|LT|f
+Macedonian Ice Hockey Federation|MK|f
+Mariners de San Diego|US
+MHC Bars|RU
+MHK Dinamo Kharkiv|UA
+MHK Dubnica nad Váhom|SK
+MHK Kežmarok|SK
+Montreal Hockey Club|CA
+Naprzód Janów|PL
+New York Golden Blades|US
+Nidaros Hockey|NO
+Olympia Heist op den Berg|BE
+Östersunds IK|SE
+Oxford University Ice Hockey Club|GB
+Progress Glazov|RU
+Rovaniemen Kiekko-79|FI
+Royals de New Westminster|CA
+SaPKo|FI
+Silver Kings de Cobalt|CA
+Stars de Syracuse|US
+SКА-1946|RU
+Thistles de Kenora|CA
+TMH Polonia Bytom|PL
+Torrent de Seattle|US
+U Sports|CA|f
+Victoire de Montréal|CA
+Viking Hockey|NO
+Visby Roma Hockey|SE
+White Caps Turnhout|BE
+1. EV Weiden|DE
+228e bataillon de Toronto|CA
+3L de Rivière-du-Loup|CA
+Aisulu Almaty|KZ
+Akademiya SKA|RU
+AKM Toula|RU
+Ankara Üniversitesi S.K.|TR
+Argentine Association of Ice and In-Line Hockey|AR|f
+Başkent Yıldızları Spor Kulübü|TR
+Black Hawks de Waterloo|US
+Bodens HF|SE
+CH Valladolid|ES
+Chill de Saint Charles|US
+Clippers de Baltimore|US
+Club de hockey professionnel de Toronto
+Danville Dashers|US
+Denver Spurs|US
+Devils de Rishon|IL
+EHC Bayreuth|DE
+Eissportverein Zoug Academy|CH
+Éperviers de Sorel-Tracy|CA
+Eurolanche
+EV Regensburg|DE
+Fédération de Corée du Nord de hockey sur glace|KP|f
+Fédération de Corée du Sud de hockey sur glace|KR|f
+Fédération de Mongolie de Hockey sur Glace|MN|f
+Fighting Saints de Dubuque|US
+Flyers de Saint-Louis|US
+Hamilton Hammers|CA
+Hasle-Løren IL|NO
+Haukat Järvenpää|FI
+HC 46 Bardejov|SK
+HC Berounští Medvědi|SK
+HC Keski-Uusimaa|FI
+HC Levy|UA
+HC Litoměřice|CZ
+HC RT Torax Poruba
+HC Salamat Kirkkonummi|FI
+HC Slezan Opava|CZ
+HD Mladi Jesenice|SI
+Heinolan Peliitat|FI
+HK Belgorod|RU
+HK Dinamo Juniors|LV
+HK Dmitrov|RU
+HK Novi Sad|RS
+HK Rīga|LV
+HK Rostov|RU
+HK Rys|RU
+HK SKIF|RU
+HK Tchelny|RU
+HK Trebišov|SK
+Hockey Club Alleghe|IT
+Hockey Club Appiano|IT
+Hockey Club Biasca Ticino Rockets|CH
+Hockey Club Devils Milan|IT
+Hockey Club Saint-Moritz|CH
+Hockey Club Villars|CH
+Huskies de Northeastern|US
+I. ČLTK Prague|CZ
+IC Gentofte|DK
+Ice Bears de Knoxville|US
+Ice Flyers de Pensacola|US
+IFK Arboga|SE
+Iisalmen Peli-Karhut|FI
+Kalix HC|SE
+Kiekko-Laser|FI
+Knights d'Omaha|US
+Kocaeli Büyükşehir Belediyesi Kağıt Spor Kulübü|TR
+Kongsberg IF|NO
+Kongsvinger IL|NO
+Kotkan Titaanit|FI
+KSF Kopenhagen|DK
+Lyon Hockey Club|FR
+Marksmen de Fayetteville|US
+Marquis de Jonquière|CA
+Michigan Stags|US
+Milton Keynes Lightning|GB
+Mohawks de Cincinnati|US
+Neftianik Leninogorsk|RU
+New Zealand Ice Hockey Federation|NZ|f
+Newcastle Vipers|GB
+Nogaro Bilbao|ES
+Olimpia Kirovo-Tchepetsk|RU
+Orlik Opole|PL
+Phantoms de Youngstown|US
+Phantoms Deurne|BE
+Pioneers Vorarlberg|AT
+Piteå Hockey|SE
+Princes Ice Hockey Club|GB
+Professional Women's Hockey Players Association|US
+Regina Capitals|CA
+Robins de Richmond|US
+RoughRiders de Cedar Rapids|US
+Sheiks de Saskatoon|CA
+Spartak Saint-Pétersbourg|RU
+Sport Ghiaccio Pontebba|IT
+Steel de Chicago|US
+Steelheads de Brampton|CA
+Storhamar IL|NO
+Sundogs de l'Arizona|US
+Swords de Cincinnati|US
+TaPa|FI
+Tartu Kalev-Välk|EE
+Team Europe
+Tecumsehs de Toronto|CA
+Toronto St. Patricks|CA
+Tsen Tou Jilin|CN
+Újpesti Torna Egylet|HU
+Victorias de Winnipeg|CA
+Vimmerby HC|SE
+Watertown Wolves|US
+Wings de la Virginie|US
+Winter Sports Federation of Portugal|PT|f
+Amager Ishockey Club|DK
+Americans d'Akron|US
+ATSE Graz|AT
+Auto Club de Détroit|US
+Barons de Marion|US
+Bears de Penrith|AU
+Beauts de Buffalo|US
+Birmingham Bulls|US
+Bisons de Buffalo|US
+Black Hawks de Dallas|US
+Black Hawks de Galt|CA
+Blades de Toledo|US
+Bobcats de l'Ohio|US
+Bobcats de Quinnipiac|US
+Bombers de Flin Flon|CA
+Borlänge HF|SE
+Bracknell Bees|GB
+Brest Albatros Hockey|FR
+Bruins d'Estevan|CA
+Buccaneers de Des Moines|US
+Bulldogs de Brantford|CA
+Bulldogs de Ferris State|US
+Bulldogs de Liège|BE
+Canadien junior de Montréal|CA
+Canadiennes de Montréal|CA
+Cercle des Patineurs Liégeois|BE
+CH Barcelona-Catalunya|ES
+Chamonix Morzine Hockey Club|FR
+Chinese Taipei Ice Hockey Federation|TW|f
+Colorado Flames|US
+Confederação Brasileira de Desportos no Gelo|BR|f
+CSM Corona Brașov|RO
+Cutthroats de Denver|US
+Deggendorfer SC|DE
+Diavoli Hockey Club Milan|IT
+Dnipro Kherson|UA
+Eagles de New Haven|US
+Eagles de Syracuse|US
+EK Engelmann|AT
+Ekspres Lviv|UA
+Étoile Noire de Strasbourg|FR
+Fédération française des sports de glace|FR|f
+Fédération royale marocaine de hockey sur glace|MA|f
+Force de Fargo|US
+Fort Worth Texans|US
+Futbol Club Barcelona|ES
+Gamblers de Green Bay|US
+Gargoyles de Greensboro|US
+Gorillas d'Amarillo|US
+Grums IK|SE
+Grüner Ishockey|NO
+Gulls de Hampton|US
+Haifa Hawks|IL
+Hallstahammars SK|SE
+Halmstad Hockey|SE
+Haugesund Seagulls|NO
+HC Benátky nad Jizerou|CZ
+HC Berkut|UA
+HC Big Diamonds Tartu|EE
+HC Everest|EE
+HC Frýdek-Místek|CZ
+HC Generals Kyiv|UA
+HC Levski Sofia|BG
+HC Rebel Havlíčkův Brod|CZ
+HC Viking Tallinn|EE
+HC Vrchlabí|CZ
+HC ZUBR Přerov|SK
+Helsingborg HC|SE
+Helsingfors Skridskoklubb|FI
+HK Beostar|RS
+HK Boudivelnyk Kiev|UA
+HK Dinaburga|LV
+HK Dynama-Maladetchna|BY
+HK Jestřábi Prostějov|SK
+HK Kharkiv|UA
+HK Krivbass|UA
+HK Lakamativ Orcha|BY
+HK Norilsk|RU
+HK Qulager|KZ
+HK Vityaz Kharkiv|UA
+Hockey Club de Caen|FR
+Hockey Club de Cergy-Pontoise|FR
+Hockey Club Diavoli Rossoneri Milano|IT
+Hockey Club Egna|IT
+Hockey Club Morzine-Avoriaz|FR
+Hockey Club Neuilly-sur-Marne 93|FR
+Hockey Europe||f
+Hockey Unterland Cavaliers|IT
+Hudiksvalls HC|SE
+Huskies de Michigan Tech|US
+Ice Bats d'Austin|US
+Ice Dogs de Western Sydney|AU
+Ice Hockey Federation of the Kyrgyz Republic|KG|f
+IceRays de Corpus Christi|US
+IK Göta|SE
+IK Nyköpings Hockey|SE
+Jackalopes d'Odessa|US
+Kapfenberg Bulls|AT
+Kedr Novoouralsk|RU
+Kiruna AIF|SE
+Kiruna IF|SE
+Knight Monsters de Tahoe|US
+Krijani Vovki|UA
+Kristall Berdsk|RU
+KRS Heilongjiang|CN
+Kumla Hockey|SE
+Lakers de Lake Superior State|US
+Lancers d'Omaha|US
+Liechtenstein Ice Hockey Federation|LI|f
+Lumberjacks de Muskegon (USHL)|US
+Macau Ice Sports Federation|MO|f
+Maine Nordiques|US
+Malaysia Ice Hockey Federation|MY|f
+Manchester Phoenix|GB
+Mariestad BoIS HC|SE
+Mercurys de Toledo|US
+Metallourg Serov|RU
+Mont-Blanc Hockey Club|FR
+Mörrums GoIS IK|SE
+Motor Barnaoul|RU
+MŠHK Prievidza|SK
+National Ice Hockey Federation of the Republic of Moldova|MD|f
+New Mexico Goatheads|US
+Nice Hockey Côte d'Azur|FR
+Nokian Pyry|FI
+Nordic Vikings|KR
+North Stars de Newcastle|AU
+OHK Dinamo
+Ontario Hockey Association|CA|f
+Örnsköldsvik Hockey|SE
+Ours de Villard-de-Lans|FR
+Oval X-Treme de Calgary|CA
+Professionnels de Galt|CA
+Raiders de Colgate|US
+Ramblers de Philadelphie|US
+Rapid București|RO
+Reymersholms IK|SE
+Rivermen de Peoria|US
+Saints de St. Lawrence|US
+Sceptres de Toronto|CA
+Schlittschuh-Club Herisau|CH
+Senators d'Ottawa|CA
+Six-Guns d'Albuquerque|US
+SK Horácká Slavia Třebíč|CZ
+SK LSPA/Riga|LV
+Skövde IK|SE
+Slavoutitch Smolensk|RU
+South Stars de Birmingham|US
+Sports universitaires de l'Ontario|CA|f
+SSI Vipiteno Broncos|IT
+Stampede de Sioux Falls|US
+Stars d'Oklahoma City|US
+Surahammars IF|SE
+SV Caldaro|IT
+Swarm de Botany|AU
+Thunder de Dunedin|NZ
+Tigers de Calgary|CA
+Tigers de Colorado College|US
+TMU Bold|CA
+Tornado Luxembourg|LU
+Toronto Arenas|CA
+Torpedo-Gorki|RU
+Turun Toverit|FI
+Vännäs HC|SE
+Whale du Connecticut (LNHF)|US
+Windsor Swastikas|CA
+Wings de Cincinnati|US
+Wranglers d'Amarillo|US
+Zephyrs de Muskegon|US
+ABBA Spor Kulübü|TR
+Aberdeen Wings|US
+Admirals d'Auckland-Ouest|NZ
+Adrenaline d'Adélaïde|AU
+Agidel Ufa|RU
+Ahmat Hyvinkää|FI
+AIK Hockey|SE
+Akademischer EHC Zürich|CH
+Alaska Nanooks|US
+Athletic Club de Boulogne-Billancourt|FR
+Austin Bruins|US
+Basingstoke Bison|GB
+Bearcats de Port Arthur|CA
+BK Ume-Trixa|SE
+Blades de Louisville|US
+Blazers d'Oklahoma City|US
+Blazers de Syracuse|US
+Bleu-Blanc-Rouge de Montréal|CA
+Blue Tongues de Gold Coast|AU
+Botkyrka HC|SE
+Braves de Saint-Louis|US
+Bright's Goodyears de Détroit|US
+Broncos de Humboldt|CA
+Brown Bears de Kenai River|US
+Brussels Royal IHSC|BE
+Buzzards d'El Paso|US
+Cambridge University Ice Hockey Club|GB
+Canadians de Galt|CA
+Canucks de Kitchener|CA
+Capitols de Des Moines|US
+Castors de Québec|CA
+Centennials de Calgary|CA
+CH Las Palmas|ES
+Checkers de Columbus|US
+Chiefs d'Indianapolis|CA
+Chiefs de Kamloops|CA
+Chiefs de Milwaukee|US
+Cincinnati Tigers|US
+Clarks de Milwaukee|US
+Club des Patineurs de Paris|FR
+Comets de Mohawk Valley|US
+Cougars de Long Island|US
+CS Sportul Studențesc Bucarest|RO
+Cubs du cap Cod|US
+DEC Salzburg Eagles|AT
+Dinamo București|RO
+Dinamo-Raubichi Minsk|BY
+Dundalk Bulls|IE
+Dutchmen d'Union|US
+ECDC Memmingen|DE
+Eishockey Club Bülach|CH
+Energuia Kemerovo|RU
+Engineers de Rensselaer|US
+Esbjerg IK|DK
+Esja UMFK Reykjavík|IS
+Espoo United|FI
+Fairbanks Ice Dogs|US
+Falcons de Milwaukee|US
+Falu IF|SE
+Fincups de Hamilton|CA
+Fire de Fort Worth|US
+Flyers de Muncie|US
+Force de Fayetteville|US
+Force de Montréal|CA
+Forward Morges Hockey Club|CH
+Frostbite de l'Adirondack|US
+Furies de Toronto|CA
+Galkan HC|TM
+Generals de Greensboro|US
+Golden Knights de Clarkson|US
+Golden Seals de Columbus|US
+Gotfredsons de Windsor|CA
+Greenshirts de Kitchener|CA
+Grüner IL|NO
+Hammarby IF Ishockeyförening|SE
+HC Chrudim|CZ
+HC CSKA Moscow|RU
+HC Dalen|SE
+HC Donbass-2|RU
+HC Falcons Bressanone|IT
+HC Loco|RU
+HC Ma'alot|IL
+HC Metulla|IL
+HC Tábor|CZ
+HC Temirtau|KZ
+HC Vipers Tallinn|EE
+HC Žalgiris|LT
+Hedemora SK|SE
+Hettche de Détroit|US
+HJK Hockey|FI
+HK Dneprovskie Volki Dnepropetrovsk|UA
+HK Kryzynka Kiev|UA
+HK Levice|SK
+HK Púchov|SK
+HK Slovan Gelnica|SK
+HK Sokol Novotcheboksarsk|RU
+HK Tornado|RU
+Hockey Club de Reims|FR
+Hockey Club La Villa Lausanne|CH
+Hockey Club Lions Courmaosta|IT
+Hockey Club Martigny|CH
+Hockey Club Milan Inter|IT
+Hockey Club Milano Saima|IT
+Hockey Club Valais-Chablais|CH
+Hockey Club Varèse|IT
+Hockey Club Wikov Hronov|CZ
+Hockey Punks Vilnius|LV
+Hockey sur glace Dunkerque|FR
+Holmen Hockey|NO
+Hornets de Huntington|US
+Houston Apollos|US
+HS Riga|LV
+Ice de l'Indiana|US
+IF Tunabro|SE
+IF Vesta|NO
+IFK Trollhättan|SE
+Iguanas de San Antonio|US
+IHC Písek|SK
+IK Huge|SE
+IL Sparta Sarpsborg|NO
+Iourmaty Salavat|RU
+Järfälla Hockey Club|SE
+Jaros de la Beauce|CA
+Jets de Johnstown|US
+Juniors Riga|LV
+JYP Naiset|FI
+Kallinge-Ronneby IF|SE
+Karhu-Kissat|FI
+Kiekko-Espoo féminine|FI
+KLH Vajgar Jindřichův Hradec|CZ
+KMH Budapest|HU
+Koovee|FI
+Kovlands IF|SE
+Krasnaya Armiya|RU
+Kristiansand Ishockeyklubb|NO
+Kroehlers de Stratford|CA
+KS Pomorzanin Toruń|PL
+Kungälvs IK|SE
+Kuwait Ice Hockey Association|KW|f
+Lakers de Mercyhurst|US
+Lancers de Lansing|US
+Laredo Bucks|US
+Late night Hockey League|RU
+Lindlövens IF|SE
+Lions de Brantford|CA
+Lloyds de Hamilton|CA
+London Lions ice hockey team|GB
+Macon Mayhem|US
+Mälarhöjen/Bredäng Hockey|SE
+Maple Leafs de Winnipeg|CA
+Marlboros de Sault Ste. Marie|CA
+Maroons de Chatham|CA
+Mavericks de Minnesota State|US
+Melbourne Ice|AU
+Memphis Wings|US
+Metal Mouldings de Détroit|US
+Metropolitan Riveters|US
+MHC Spartak|RU
+MHK Dolný Kubín|SK
+Minot Minotauros|US
+Mjölby Hockey|SE
+Molodaya Gvardia|RU
+Musketeers de Sioux City|US
+Nacka HK|SE
+Nacka SK|SE
+Nashville South Stars|US
+National de Montréal|CA
+Nats de Vancouver|CA
+Nes IK|NO
+Newcastle Jesters|GB
+Njurunda SK|SE
+Norsemen de Buffalo|US
+Norsjö IF|SE
+Nuggets de Dawson City|CA
+Oak Leafs de Des Moines|US
+Oktan Perm|RU
+Olimp Riga|LV
+Olofströms IK|SE
+Olympics de Détroit|US
+Ottawa RCAF Flyers|CA
+Owls de Columbus|US
+Paisley Pirates|GB
+Patriot Budapest|HU
+Peterborough Phantoms|GB
+Piteå IF|SE
+Pomeranian Hockey Club 2014|PL
+Port Huron Prowlers|US
+Portage Lakes Hockey Club|US
+Pride de Boston|US
+Qatar Winter Sports Committee|QA|f
+Quakers de Saskatoon|CA
+Rangers de Saint Paul|US
+Real Torino Hockey Club|IT
+Rebels de Louisville|US
+Red Devils de Canterbury|NZ
+Red Wings de Galt|CA
+Red Wings de Weyburn|CA
+Régiment de Terre-Neuve|CA
+Rockets de Galt|CA
+Rockets de Grand Rapids|US
+Rocky Mountain Rage|US
+Royals de Guelph|CA
+Sailors de Sarnia|CA
+Saints de Saint Paul|US
+Scorpions du Nouveau-Mexique|US
+Seawolves d'Alaska Anchorage|US
+SFK Trygg|NO
+Shooting Stars de Louisville|US
+Singapore Ice Hockey Association|SG|f
+Six de Toronto|CA
+SKA — Silver Lions|RU
+Skåre BK|SE
+Skippers de Houston|US
+Snezhnye Barsy|RU
+Sollefteå HK|SE
+Southern Stampede|NZ
+Sparta Prague|CZ
+St. Thomas Tommies|US
+Stalnye Lisy|RU
+Stars de Lincoln|US
+SteelHounds de Youngstown|US
+Storm de Tri-City|US
+Team Kuortane|FI
+Team North America
+Team Zagreb|HR
+Tiger Cubs de Hamilton|CA
+Tolpar Ufa|RU
+Tornado du Texas|US
+Toronto Ontarios|CA
+Uzbekistan Ice Hockey Federation|UZ|f
+Valbo HC|SE
+Vallentuna Hockey|SE
+Victorias d'Ottawa|CA
+Vinnytski Haidamaky|UA
+Viry-Châtillon Essonne Hockey|FR
+Vorony Sumy|UA
+Wild de Wenatchee|US
+Wings HC Arlanda|SE
+Winnipeg Monarchs|CA
+WSFUAE|AE|f
+Yokohama GRITS|JP
+Akademija Michajłowa|RU
+Americans de Great Falls|US
+Ankaj s.k|TR
+Arctic Blast du Minnesota|US
+Aris Thessaloniki Ice Hockey Club|GR
+Arrows de Philadelphie|US
+Asnières Hockey Club|FR
+Association canadienne de hockey amateur|CA
+Astor Ishockeyklubb|NO
+Avalanche d'Adélaïde|AU
+Avalanche du Québec|CA
+Avtomobilist Karaganda|KZ
+Axion de Montréal|CA
+AZS AWF Katowice|PL
+AZS Warszawa|PL
+Bandits de Border City|US
+Bâtisseurs de Montcalm
+Beavers de Kitchener-Waterloo|CA
+Belye Medvedi|RU
+Belye Medveditsy|RU
+Bemidji State Beavers|US
+Berlin Dutchmen|CA
+Besançon Hockey Club|FR
+Biriusa Krasnoiarsk|RU
+Bismarck Bobcats|US
+BKE Budapest|HU
+BKS Bydgoszcz|PL
+Black Hawks de Saint Catharines|CA
+Blades de Boston|US
+Blades de Los Angeles|US
+Blades de Oakville|CA
+British Columbia Amateur Hockey Association|CA|f
+British Ice Hockey Association|GB
+Broncos de Lethbridge|CA
+Brookings Blizzard|US
+Brunflo IK|SE
+Brynäs IF Dam|SE
+Calgary Broncos|CA
+Canadiens de Hull-Ottawa|CA
+Canucks de Calgary|CA
+Capitals d'Ottawa|CA
+Capitols de Madison|US
+Carolina Thunderbirds|US
+CH Sevilla|ES
+Chakhtior Prokopievsk|RU
+Chargers d'Alabama-Huntsville|US
+Chervena Zvezda Sofia
+Chicago Shamrocks|US
+Chiefs de Laval
+Chiefs de Mississauga|CA
+Chilean Ice and Inline Hockey Federation|CL|f
+Clippers de Nanaimo|CA
+Club des patineurs lyonnais|FR
+Club des Sports de Megève|FR
+Club olympique Courbevoie|FR
+Clutch de Détroit|US
+Cotton Kings de Lubbock|US
+Coulee Region Chill|US
+CPM Croix|FR
+Crystals de Montréal|CA
+Dallas Freeze|US
+Danbury Trashers|US
+Debreceni HK|HU
+Debreceni Hoki Klub|HU
+Delaware Federals|US
+Dinamo Sofia|BG
+Djurgården Hockey Dam|SE
+Druzhba-78|UA
+Dublin Rams|IE
+Dubuque Fighting Saints|US
+Dukes de Wellington|CA
+Dundee Rockets|GB
+Eagles de Surrey|CA
+East Hokkaido Cranes|JP
+EC Bergkamener Bären|DE
+EC Peiting|DE
+EHC Klostersee|DE
+EHC Neuwied|DE
+EHC Team Wien|AT
+EHF Passau|DE
+Enköpings SK HK|SE
+ESC Halle 04|DE
+Espoon Palloseura|FI
+Etelä-Vantaan Urheilijat|FI
+EV Aicall Zeltweg|AT
+Evansville Thunderbolts|US
+Express de Coquitlam|CA
+Fernie Swastikas|CA
+Filipstads IF|SE
+Flyers d'Edmonton|CA
+Flyers de Barrie|CA
+Français volants de Paris|FR
+Gislaveds SK|SE
+Gladsaxe SF|DK
+Grästorps IK|SE
+Grimsås IF|SE
+Gwardia Wrocław|PL
+Hamburg Crocodiles|DE
+Hämeenlinnan Tarmo|FI
+Hamilton Red Wings|CA
+Hamilton Szabos|CA
+Hamilton Whizzers|CA
+Harringay Racers|GB
+Havoc de Hamilton|CA
+HC 21 Prešov|SK
+HC All Stars Piemonte|IT
+HC Bagtyýarlyk
+HC Baník Sokolov|CZ
+HC Kazzinc-Torpedo-2|KZ
+HC TEBS Bratislava|SK
+HC Vlci Jablonec|SK
+HIFK féminin|FI
+HK Alfa|BA
+HK Aqtóbe|KZ
+HK Bardejov|SK
+HK Bosna|BA
+HK Brezno|SK
+HK Briansk|RU
+HK Dünamo Tallinn|EE
+HK Magnitka|RU
+HK Mordovia Saransk|RU
+HK NS Stars|RS
+HK Omskije Krylja|RU
+HK Ozolnieki/Monarhs|LV
+HK Pinskie Iastreby|BY
+HK Rapid Kiev|UA
+HK Ružinov|SK
+HK Rybinsk|RU
+HK Sabinov|SK
+HK Stari Grad|BA
+HK Vitez|RS
+HK Zelenograd|RU
+HKM Rimavská Sobota|SK
+Hockey Club Château-d'Oex|CH
+Hockey Club de Mulhouse|FR
+Hockey Eastern Ontario||f
+Hockey Nouvelle-Écosse|CA|f
+Hockey Québec|CA|f
+Hollywood Wolves|US
+Hounds de Chicago|US
+Houston Huskies|US
+HPK Kiekkonaiset|FI
+Hull Seahawks|GB
+Iantar Seversk|RU
+Ice Pirates de Lake Charles|US
+IceCaps de Saint-Jean|CA
+Icehawks de Milton|CA
+IF Frisk Asker|NO
+IF Linnéa|SE
+IFK Ore|SE
+IFK Umeå|SE
+IK Århus|DK
+IK Göta Ishockey|SE
+IK Mode|SE
+IL Braatt|NO
+Ilves Naiset|FI
+Indians de Guelph|CA
+Invaders de Denver|US
+Iowa Stars|US
+Istanbul Paten Kulübü|TR
+Izmir BSB SK|TR
+Jamaican Olympic Ice Hockey Federation|JM|f
+Janesville Jets|US
+Jar Hockey|NO
+Junior Belfast Giants|IE
+Jupiter|UA
+KalPa féminine|FI
+Kansas City Blues|US
+Kansas City Red Wings|US
+KH Gdańsk|PL
+Killer Bees de la vallée du Rio Grande|US
+Kings de Dauphin|CA
+Kodiaks de Camrose|CA
+Kuznetskie Medvedi|RU
+Kyiv Capitals|UA
+LB/Prizma Riga|LV
+Lechia 06 Mysłowice|PL
+Ledenite Dyavoli Sofia
+Leksands IF Dam|SE
+Linköping HC Dam|SE
+Ljusdals IF|SE
+ŁKS Łódź|PL
+Los Angeles Monarchs|US
+Luleå HF/MSSK|SE
+Maccabi Metulla|IL
+Macon Whoopees|US
+Malmbergets AIF|SE
+Mamonty Yugry|RU
+Maple Leafs du Manitoba|CA
+Massilia Hockey Club|FR
+MCH MVD|RU
+Mechanics de Motor City|US
+Mechelen Golden Sharks|BE
+Melbourne Mustangs|AU
+Memphis South Stars|US
+Merrimack Warriors|US
+Metallourg Mednogorsk|RU
+Metallurg Pernik|BG
+MHC Avto|RU
+MHK Dinamo Sankt Petersburg|RU
+Miami Screaming Eagles|US
+Minnesota Wilderness|US
+Moose Jaw Maroons|CA
+Moselle Amnéville Hockey Club|FR
+Moss Hockey|NO
+Münchener Eislauf-Verein|DE
+Mustangs de Phoenix|US
+Nagoya Orques|JP
+Nantes Atlantique Hockey Glace|FR
+Neuchâtel Hockey Academy
+Nittorps IK|SE
+Nordic Vikings Madrid|ES
+Norfolk IceCats|CA
+Oklahoma City Blazers|US
+Olympics de Boston|US
+Omskije Jastreby|RU
+Ontario Hockey Federation|CA|f
+Oulun Kärpät féminine|FI
+Owls de Grand Rapids|US
+Oxford Canadians|GB
+Panelian Raikas|FI
+Patriot Vinnytsia|UA
+Penticton Vees|CA
+Phantoms de Pittsburgh|US
+Pla-Mors de Kansas City|US
+Platers d'Owen Sound|CA
+Platina Chișinău
+Politekhnik Kyiv|UA
+Polizei SV Berlin|DE
+Poutrelles Delta de Sainte-Marie|CA
+Prancers de Peoria|US
+Primorie Oussouriisk|RU
+Quaker City Hockey Club|US
+Raiders de Georgetown|CA
+Rapid Bucarest|RO
+Råslätts SK|SE
+Reaktor|RU
+Reds du Nouveau-Brunswick|CA
+Reims Champagne Hockey|FR
+Rhinos de la Côte Centrale|AU
+RiverDogs de Richmond|US
+Roanoke Rail Yard Dawgs|US
+Roanoke Valley Rebels|US
+Romford Raiders|GB
+Rostocker EC|DE
+Roussitch Podolsk|RU
+Rovaniemen Kiekko Naiset|FI
+Rulav Odd Charków|UA
+Salo HT|FI
+San Francisco Shamrocks|US
+Sandslåns SK|SE
+ScareCrows de Topeka|US
+SDE Hockey|SE
+SDYuSShOR-Misto Kharkiv|UA
+Sea Lions de San José|US
+Seals de San Francisco|US
+Seibu Princess Rabbits|JP
+Seinäjoen Hockey Team|FI
+Sheffield Steeldogs|GB
+Shiga Blue Rise IHC|JP
+Sibirskie Snaypery|RU
+SK Forward|NO
+SK Gjøa/Hard|NO
+SK Lejon|SE
+Skå IK|SE
+Skärblacka IF|SE
+Skellefteå AIK Dam|SE
+Skien IK|NO
+Skyhawks de Wichita|US
+Slough Jets|GB
+Smoke d'Asheville|US
+SMS Sosnowiec|PL
+Sporting Club de Lyon|FR
+Sporting Hockey Club de Saint Gervais|FR
+Sportovní klub ledního hokeje Žďár nad Sázavou|CZ
+St. Catharines Falcons|CA
+St. Cloud State Huskies|US
+Stampeders de Calgary|CA
+Stavanger Hockey|NO
+Steelers de Selkirk|CA
+Stratford Midgets|CA
+Summum-Chiefs de Saint-Jean-sur-Richelieu|CA
+Suncoast Suns|US
+Swindon Wildcats|GB
+Sydney Millionaires|CA
+Talleks|EE
+Tammerfors Bollklubb|FI
+Tarantulas de Topeka|US
+Tecumsehs de London|CA
+Teepees de Saint Catharines|CA
+Telford Tigers|GB
+Terriers de Portage|CA
+TEV Miesbach|DE
+Thunder de Markham|CA
+Thunderbirds de la UCB|CA
+Tidewater Sharks|US
+Tierps HK|SE
+Tigers d'Aurora|CA
+Tigers du Bronx|US
+TJ Bohemians Praha|CZ
+TKK Tallinn|EE
+Tokyo Wilds|JP
+Töölön Vesa|FI
+Toronto Aura Lee|CA
+Toronto Knob Hill Farms|CA
+Toronto Lions|CA
+Toronto Native Sons|CA
+Toronto Neil McNeil Maroons|CA
+Toronto Ravinas|CA
+Toronto Varsity Blues men's ice hockey|CA
+Toronto Young Rangers|CA
+Toros Monterrey|MX
+Torpedo Sofia
+Tranås AIF|SE
+Trenton Ironhawks|US
+Trinity Western Spartans|CA
+Tromsø Hockey|NO
+Tucson Gila Monsters|US
+Tucson Mavericks|US
+Turkmenistan Ice Hockey Federation|TM|f
+Turun Palloseura Naiset|FI
+Tyringe SoSS|SE
+Ulricehamns IF|SE
+Unionville Seaforths|CA
+UoIF Matteuspojkarna|SE
+US Métro|FR
+Vaasan Sport féminine|FI
+Valenciennes Hainaut Hockey Club|FR
+Vanguards de Vegas|US
+Vanke Rays|CA
+Varsity Blues de Toronto|CA
+Väsby IK|SE
+Vatra Ivano-Frankivsk|UA
+Warriors de Winnipeg|CA
+Waterloo Hurricanes|CA
+West Toronto Nationals|CA
+Western Capitals de Summerside|CA
+Wheels de Chatham|CA
+Whoopee de Macon|US
+Wichita Wind|US
+Wightlink Raiders|GB
+Wildcats de London|CA
+Wildcats de Richmond|US
+Windsor Bulldogs|CA
+Windsor Spitfires|CA
+Winston-Salem Polar Twins|US
+Wisła Tczew|PL
+Yenbek Almaty|KZ
+Yükseliş Sports Club|TR
+Yunost Kharkiv|UA
+Zeytinburnu Belediyespor|TR
+Zvezda-VDV|RU
+Динамо-Нева|RU
+1928 KTH|PL
+A.S.D. Hockey Pergine|IT
+Abilene Aviators|US
+AC Milanese DG|IT
+ACSHC Fenestela 68|RO
+AH Côme|IT
+AHC Toblach - Dobbiaco|IT
+AIK Hockey Härnösand|SE
+Åker/Strängnäs HC|SE
+Alabama Slammers|US
+Alavuden Peli-Veikot|FI
+Alberta Golden Bears ice hockey
+Alexandria Warthogs|US
+Alliston Hornets|CA
+Ałmaz Czerepowiec|RU
+Amarillo Bulls|US
+Amarillo Wranglers|US
+Americans de Kansas City|US
+Amherst Ramblers|CA
+Amurskije Tigry Chabarowsk|RU
+Ancaster Avalanche|CA
+Anchorage Wolverines|US
+Ånge IK|SE
+Arabian jääkiekkoliitto||f
+Arkansas GlacierCats|US
+Arvika HC|SE
+Asker Hockey|NO
+ASPTT Limoges hockey sur glace|FR
+Association Algérienne de Hockey sur Glace et Inline|DZ|f
+Association tunisienne de hockey sur glace|TN|f
+Aston Rebels|US
+Atlanty Mytishchi|RU
+Austin Mavericks|US
+Avangard Charkiv
+Avangard-Iougra Kogalym|RU
+Avesta BK|SE
+Aylmer Spitfires|CA
+Ayr Bruins|GB
+Ayr Centennials|CA
+AZS Zakopane|PL
+Aztec Eagle Warriors
+Bålsta HC|SE
+Baltimore Clippers Sr. A|CA
+Bataillon de Saint-Hyacinthe|CA
+Battle Creek Revolution|US
+Battle Creek Rumble Bees|US
+Battle of Alberta|CA
+Berkut Browary|UA
+Berkut Karagandy|KZ
+Biltmore Mad Hatters de Guelph|CA
+Bismarck Bulls
+Bisons du Manitoba|CA
+Black Dragons Erfurt|DE
+Blades de New Haven|US
+Blenheim Blades|CA
+Blizzard de l'Opaskwayak Cree Nation|CA
+Bloomington Thunder|US
+Blue Lions Leipzig|DE
+Blues de Bramalea|CA
+Bonnyville Pontiacs|CA
+Bowling Green Falcons men's ice hockey|US
+Braatt Hockey|NO
+Bracknell Hornets|GB
+Brandkårens IK|SE
+Brantford Indians|CA
+Brantford Titans|CA
+Braves de Brockville|CA
+Brisbane Lightning|AU
+Brock Badgers men's ice hockey|CA
+Brock Badgers women's ice hockey|CA
+Brooklyn Aces|US
+Brooklyn Crescents|US
+Brooks Bandits|CA
+BTH Bydgoszcz|PL
+Buffalo Jr. Sabres|US
+Burlington Cougars|CA
+Buz Korsanlari Istanbul|TR
+Caledon Admirals|CA
+Caledon Golden Hawks|CA
+Caledonia Corvairs|CA
+Calgary Dinos|CA
+Calgary Rad'z|CA
+Calumet Miners|US
+Cambridge Redhawks|CA
+Canadiens juniors de Toronto|CA
+Canmore Eagles|CA
+Cape Cod Buccaneers|US
+Capitals de Brampton|CA
+Carabins de l'Université de Montréal|CA
+Cardiff Huskies|GB
+Caribous de Seine-et-Marne|FR
+Carleton Ravens men's ice hockey|CA
+Carleton Ravens women's ice hockey|CA
+CBR Brave|AU
+Central Texas Stampede|US
+CH Collado Villalba|ES
+Chaika|RU
+Chambéry hockey 73|FR
+Championnat ACHA de hockey sur glace féminin|US|f
+Charleroi Red Roosters|BE
+Charlottenbergs HC|SE
+Chatham Maroons|CA
+Chelmsford Chieftains|GB
+Chi-Town Shooters|US
+Chicago Blaze|US
+Chicago Bluesmen|US
+Chicago Cheetahs|US
+Chiefs de Langley|CA
+Chilliwack Chiefs|CA
+Clarington Eagles|CA
+Clemensnäs HC|SE
+Clemensnäs IF|SE
+Cleveland Falcons|US
+Club Hielo Huarte|ES
+Cobourg Cougars|CA
+Cobras de Terrebonne|CA
+Collingwood Blues|CA
+Colorado Gold Kings|US
+Colorado Grit|US
+Colts de Cornwall|CA
+Columbus Stars|US
+Connecticut Cougars|US
+Copenhagen Lions|DK
+Copper City Chiefs|US
+Crescent Athletic Club|US
+Dallas Stallions|US
+Dallas Texans|US
+Danbury Jr. Hat Tricks|US
+Danbury Mad Hatters|US
+Danville Wings|US
+Dayton Ice Bandits|US
+Dayton Owls|US
+Daytona Beach Breakers|US
+Denver Daredevils|US
+Denver Falcons|US
+Denver Mavericks|US
+Denver Pioneers men's ice hockey|US
+Derbys de Streetsville|CA
+Detroit Dragons|US
+Detroit Greyhounds|US
+Detroit Jr. Red Wings|US
+Detroit Motor City Mustangs|US
+Diskos|FI
+Dorchester Dolphins|CA
+Dresden Jr. Kings|CA
+Ducks de Long Island|US
+Dundas Blues|CA
+Dundas Real McCoys|CA
+Dundee Comets|GB
+Dunnville Jr. Mudcats|CA
+Durham Thundercats|CA
+Durham West Jr. Lightning|CA
+EC Bergisch Land|DE
+EC Wilhelmshaven|DE
+Echipa de hochei Rădăuți|RO
+Edinburgh Capitals (SNL)|GB
+Edinburgh Eagles|GB
+Eeklo Yeti Bears|BE
+Eisbären Juniors Berlin|DE
+Eishockey Club Thun|CH
+El Paso Rhinos|US
+Elmira Aviators|US
+Elmira Sugar Kings|CA
+Elora Rocks|CA
+Empire State Cobras|US
+English Ice Hockey Association|GB|f
+Enköpings SK|SE
+Erie Golden Blades|US
+Erin Outlaws|CA
+Erzurum Büyükşehir Belediyesi GSK|TR
+Erzurum Gençlik SK|TR
+ESC Darmstadt Dukes|DE
+ESC Planegg|DE
+ESC Wedemark Scorpions|DE
+Espoon Kiekkoseura|FI
+Essex 73's|CA
+ESSM Energija Elektrėnai|LT
+EV Bozen 84|IT
+EV Landsberg|DE
+EVB Eagles Südtirol|IT
+Exeter Hawks|CA
+Fagersta AIK|SE
+Falu BS|SE
+Fargo-Moorhead Bears|US
+Fargo-Moorhead Jets|US
+Federación Colombiana de Patinaje|CO|f
+Fédération de patinage de la République islamique d'Iran|IR|f
+Fédération des Patineurs de Belgique|BE
+Fergus Whalers|CA
+Fieniks Kazań
+Findlay Freedom|US
+Fitchburg Trappers|US
+Flint Bulldogs|US
+Flintshire Freeze|GB
+Flyers de Winkler|CA
+Flyers IHC
+Flying Fathers|CA
+Fort Worth Rangers|US
+Freeway Face-Off|US
+Frozen Frontier|US
+Gaiters|CA
+Georgina Ice|CA
+Germantas Telsiai|LT
+GKS Stoczniowiec Gdańsk|PL
+Glanbrook Rangers|CA
+Glinik Gorlice|PL
+Gnesta IK|SE
+Goderich Flyers|CA
+Golden Bears et Pandas de l'Alberta|CA
+Göteborg HC|SE
+Göteborgs IK|SE
+Green Bay Ice
+Grey Highlands Bravehearts|CA
+Griffoens Geel|BE
+Grimsby Peach Kings|CA
+Grizzlies de Denver
+Guelph Gryphons men's ice hockey|CA
+Guelph Gryphons women's ice hockey|CA
+Gullegem Jets|BE
+Hafslund Idrettsforening|NO
+Hagalunds IS|SE
+Hagersville Hawks|CA
+Halifax Crescents|CA
+Halmstad Hammers HC|SE
+Halton Ravens|CA
+Hamilton Majors|CA
+Hammarö HC|SE
+Hampton Roads Gulls|US
+Hanhals IF|SE
+Haninge Anchors HC|SE
+Haninge HF|SE
+Hannover Scorpions|DE
+Hanover Barons|CA
+Harjavallan Kuparikiekko|FI
+Haskey Hasselt|BE
+Haukiputaan Ahmat|FI
+Hawks de Hawkesbury|CA
+HC Agordo|IT
+HC Ambrì-Piotta Girls|CH
+HC Babrujsk|BY
+HC Baník Příbram|CZ
+HC Bohumín|CZ
+HC Etro 92 Veliko Tarnovo|BG
+HC Frýdlant|CZ
+HC Holon|IL
+HC Hvězda Praha|CZ
+HC Lakers|IT
+HC Lední Medvědi Pelhřimov|CZ
+HC Litomyšl|CZ
+HC Lutsk|UA
+HC Maccabi Amos Lod|IL
+HC Odesa|UA
+HC Orli Orlová 1930|CZ
+HC Porto|PT
+HC Steelers Kapfenberg|AT
+HC Storm|UA
+HC Ukrainochka|UA
+Hedesunda IF|SE
+Herlev Ishockey Klub|DK
+Hespeler Shamrocks|CA
+History of the International Ice Hockey Federation||f
+History of the Montreal Canadiens|CA
+HK Czeboksary|RU
+HK Dynamo Moskowskaja Oblast|RU
+HK Esmark Košice|SK
+HK FTC Nové Zámky|SK
+HK Iounisson-Moscou
+HK Junison-Moskva
+HK Kijów|UA
+HK Kramatorsk|UA
+HK Lido Nafta Riga|LV
+HK Mariupol|UA
+HK Pantera Minsk|BY
+HK Sāga Ķekava Riga|LV
+HK Taš|RS
+HK Vladimir|RU
+HKm Detva|SK
+Hładiator Lwów|UA
+Hockey Alberta||f
+Hockey Clermont Communauté Auvergne|FR
+Hockey Club Bobři Valašské Meziříčí|CZ
+Hockey Club Choletais|FR
+Hockey Club Fiemme|IT
+Hockey Club ISMM Kopřivnice|CZ
+Hockey Club Klatovy|CZ
+Hockey Club Les Aigles du Mont-Blanc|IT
+Hockey Club Milano 24|IT
+Hockey Club Stadion Cheb|CZ
+Hockey Day Minnesota|US
+Hockey Manitoba||f
+Hockey New Brunswick|CA|f
+Hockey Newfoundland and Labrador|CA|f
+Hockey North|CA|f
+Hockey Northwestern Ontario||f
+Hockey PEI|CA|f
+Hokej Vyškov
+Hokejový klub Nový Jičín|CZ
+Hokkaido GRUS|JP
+Horácký hokejový klub Velké Meziříčí|CZ
+Hornets de Toledo|US
+Houston Bulls|US
+Hudson Valley Bears|US
+Huntsville Otters|CA
+Huskies de Sainte-Marie|CA
+Husqvarna IF|SE
+Huttwil Falcons|CH
+HV71 Dam|SE
+Iceberg Sofia|BG
+Idrettslaget Leik|NO
+IF Kraft|FI
+IF Sankt Erik|SE
+IFK Kiruna|SE
+IFK Lepplax|FI
+IFK Munkfors|SE
+IFK Strömsund|SE
+IFK Tumba Hockey|SE
+IHC Beaufort
+IK Hermes|SE
+IK Kronan|FI
+IK Sture|SE
+IK Waxholm|SE
+Ilves Naiset Akatemia
+Indiana Blizzard|US
+Indiana Ice Miners|US
+Indonesia Ice Hockey Federation|ID|f
+Iptamenoi Pagodromoi Athinai|GR
+Irbis Kazań|RU
+Irbis-Skate Sofia|BG
+İzmir Büyükşehir Belediyesi GSK|TR
+Jamestown Titans|US
+Jamestown Vikings|US
+Järva IS|SE
+Johnstown Tomahawks|US
+Jonstorps IF|SE
+Jordal Idrettsforening|NO
+Jordal Ishockeyklubb|NO
+Junior Kurgan|RU
+Kållered SK|SE
+Kaunas Hockey|LT
+KB 65|SE
+KeKi|FI
+Kensington Valley Pounders|US
+KHL Karlovac|HR
+KHL Varaždin|HR
+Kiekko-67 Turku|FI
+Kimberley Dynamiters|CA
+Kincardine Bulldogs|CA
+Kingsville Kings|CA
+Kirkenes Puckers|NO
+KJT Haukat|FI
+KJT Hockey|FI
+Klippers de Kindersley|CA
+Knights of Meaford|CA
+Knoxville Speed|US
+KoMu HT|FI
+Kongsberg Ishockey|NO
+Konovalenko Sports Palace|RU
+Köping HC|SE
+Kotkan Kiri|FI
+Krasnojarskie Rysi Krasnojarsk|RU
+KSV Ice Tigers|AT
+Kuusamon Pallo-Karhut|FI
+La Ronge Ice Wolves|CA
+Ładja Togliatti|RU
+Laitilan Jyske|FI
+Lakefield Chiefs|CA
+Lakehead Thunderwolves men's ice hockey|CA
+Lakeland Prowlers|US
+Lakeshore Canadiens|CA
+Lalm ishockeyklubb|NO
+Lapeer Loggers|US
+Lapuan Virkiä|FI
+Las Vegas Coyotes|US
+Las Vegas Flash|US
+Latvian Hawks|IE
+Laurier Golden Hawks men's ice hockey|CA
+Laurier Golden Hawks women's ice hockey|CA
+Lidingö IF|SE
+Lidingö Vikings HC|SE
+Lieksan Hurtat|FI
+Linden Hockey|SE
+Listowel Cyclones|CA
+Little Britain Merchants|CA
+LL -89|FI
+LN91|SE
+London Racers|GB
+Lone Star Brahmas|US
+Long Island Jawz|US
+Los Angeles Blades|US
+Ludvika FFI|SE
+Luleå Rebels HC|SE
+Lumber Kings de Pembroke|CA
+Lycksele SK|SE
+Madison Kodiaks|US
+Madison Monsters|US
+Markham Royals|CA
+Martlets de McGill|CA
+Maryland Black Bears|US
+McGill Redbirds ice hockey|CA
+Medicine Hat Cubs|CA
+Melville Millionaires|CA
+Mentor Ice Breakers|US
+Meudon Hockey Club|FR
+MHK Humenné|SK
+MHK Martin|SK
+Miami Manatees|US
+Michigan Soo Indians|US
+Midland Flyers|CA
+Milano HC|IT
+Milenyum Paten SK|TR
+Milton Menace|CA
+Milverton Four Wheel Drives|CA
+Milwaukee Sea Gulls
+Minnesota Blue Ox|US
+Minnesota Golden Gophers men's ice hockey|US
+Minnesota Magicians|US
+Minnesota Mallards|US
+Minto 81's|CA
+Miramichi Timberwolves|CA
+Mississauga Chargers|CA
+Mississauga Jr. Chiefs|CA
+Missouri River Otters|US
+Mitchell Hawks|CA
+Modo Hockey Dam|SE
+Mohawk Valley Comets|US
+Mohawk Valley Prowlers|US
+Mon Valley Thunder|US
+Moncton Aigles Bleus men's ice hockey|CA
+Monroe Moccasins|US
+Montreal Montagnards|CA
+Mooretown Flags|CA
+Moray Tornadoes|GB
+Morgårdshammars IF|SE
+Mostečtí lvi|CZ
+Mount Brydges Bulldogs|CA
+Mount Forest Patriots|CA
+Muik Hockey|FI
+Näldens IF|SE
+Narmanspor|TR
+Nashville Ice Flyers|US
+Nationals de London|CA
+Nemunas Rokiškis|LT
+New England Stars|US
+New England Stingers|US
+New Hamburg Firebirds|CA
+New Haven Knights|US
+New Jersey Junior Titans|US
+New Mexico Mustangs|US
+Niagara Falls Cataracts
+Niagara Whalers|CA
+Nipissing Lakers women's ice hockey|CA
+Nordsjælland Cobras|DK
+North Bay Trappers|CA
+North Dakota Fighting Hawks men's ice hockey|US
+North Iowa Huskies|US
+North Middlesex Stars|CA
+North York Rangers|CA
+Northeast Generals|US
+Norwich Merchants|CA
+Notre Dame Fighting Irish men's ice hockey|US
+Oakland Skates|US
+Oakville Hornets|CA
+Oklahoma Warriors|US
+Okotoks Oilers|CA
+Olds Grizzlys|CA
+Olimpiya Kalush|UA
+Omaha Knights|US
+Ontario Tech Ridgebacks men's ice hockey|CA
+Oppdal Idrettslag|NO
+ORG-Peking
+Orillia Terriers|CA
+Orlando Jackals|US
+Ormsta HC|SE
+Örnsköldsviks SK|SE
+OSC Berlin|DE
+Oslo Hockey|NO
+Östersund/Brunflo IF|SE
+Ottawa Gee Gees women's ice hockey|CA
+Ottawa Senators|CA
+Ottawa Wheels|CA
+Oulunkylän Kiekko-Kerho|FI
+Owen Sound Greys|CA
+Panthers de Saint-Jérôme|CA
+Paris Titans|CA
+Paris Université Club|FR
+Patriotes du Canada Supérieurs|CA
+Pelicans Naiset|FI
+Penetang Kings|CA
+Perth Thunder|AU
+Peterborough Pirates|GB
+Petrolia Flyers|CA
+Phénix de Québec|CA
+Phoenix Cobras|US
+Phoenix Roadrunners|US
+Piast Cieszyn|PL
+Pickering Panthers|CA
+Picton Pirates|CA
+Pictou County Crushers|CA
+Pilot Butte Storm|CA
+Pinebridge Bucks|US
+Pitäjänmäen Tarmo|FI
+Polonia Bydgoszcz|PL
+Port Arthur Marrs|CA
+Port Colborne Recreationists|CA
+Port Dover Sailors|CA
+Port Hope Panthers|CA
+Port Huron Beacons|US
+Port Huron Flags|US
+Port Perry Lumberjacks|CA
+PTH Poznań|PL
+Quad City Storm|US
+Queen City Storm|US
+Queen's Golden Gaels men's ice hockey|CA
+Queen's Golden Gaels women's ice hockey|CA
+Raahe-Kiekko|FI
+Raiders de Nepean|CA
+Raision Nuorisokiekko|FI
+Redbirds|CA
+Regina Cougars women's ice hockey|CA
+Reims Métropole Hockey|FR
+Remparts de Tours|FR
+Reno Renegades|US
+Richmond Flyers|GB
+Rio Grande Valley Killer Bees|US
+Rivulettes de Preston|CA
+RMC Paladins men's ice hockey|CA
+Roanoke Valley Vipers|US
+Rochester Mustangs|US
+Rogue Valley Royals|US
+Rosenhoff Idrettslag|NO
+Rovers de New York|US
+Russkije Witiazi Czechow|RU
+SA Suns|AU
+Sachalinskije Akuły Jużnosachalińsk|RU
+Saginaw Gears|US
+Saint Mary's Huskies men's ice hockey|CA
+Saint Michael's Purple Knights|US
+Saints de Winnipeg|CA
+Salem Raiders|US
+Salmon Arm Silverbacks|CA
+Salve Regina Seahawks|US
+San Angelo Outlaws|US
+San Diego Barracudas|US
+San Diego Skyhawks|US
+Sandviks IK|SE
+SAOS Montpellier Vipers|FR
+Sarmaty Orenburzhya|RU
+Sarnia Legionnaires|CA
+Saskatchewan Hockey Association|CA|f
+Saskatoon/St. Paul Regals|US
+Saugeen Shores Winterhawks|CA
+Sault Thunderbirds|CA
+SC Hohenems|AT
+SC Kolín|CZ
+SC Reinach|CH
+SC Weinfelden|CH
+Schenectady Chiefs|US
+Schlittschuh Club Lyss|CH
+Schomberg Cougars|CA
+Scottish Ice Hockey||f
+Seattle Totems|US
+Sheffield Lancers|GB
+Sheffield Scimitars|GB
+Shelburne Red Wings|CA
+Sherwood Park Crusaders|CA
+Shreveport Mudbugs|US
+Sickla IF|SE
+SK Iron|SE
+SK Viktorie 1935 Nové Strašecí|CZ
+SKA Kujbyszew
+SKA Nowosybirsk
+Skating Saints de St. Lawrence|US
+Skedsmo Ishockeyklubb|NO
+Skedvi/Säter IF|SE
+Skellefteå IF|SE
+SKN Sabres St. Pölten|AT
+ŠKP Bratislava|SK
+Sockeyes de Richmond|CA
+Solihull Barons|GB
+Sortavalan Palloseura|FI
+South Blues de Winnipeg|CA
+Southampton Vikings|GB
+Spånga IS|SE
+Sparta Złotów|PL
+Spartak-Merkouri Iekaterinbourg|RU
+Sporto Centras Elektrėnai|LT
+Sports de Glace Annecy|FR
+Springfield Jr. Blues|US
+Spruce Grove Saints|CA
+Sputnik Almietjewsk|RU
+St. Boniface Seals|CA
+St. Michael's Buzzers|CA
+St. Nicholas Hockey Club|US
+St. Paul Fighting Saints|US
+St. Pete/Winston-Salem Parrots|US
+St. Thomas Wildcats|CA
+Stal Stalowa Wola|PL
+Stallions de Kanata|CA
+Star Forward
+Stars Kobe|JP
+Stayner Siskins|CA
+Steppe Monsters|MN
+Stingers de Concordia|CA
+Stingers de l'Université Concordia|CA
+Stoney Creek Generals|CA
+Stoney Creek Tigers|CA
+Storfors AIK|SE
+Stratford Warriors|CA
+Strathroy Rockets|CA
+Sunne IK|SE
+Swedish Hockey League All star team|SE
+Syracuse Orange women's ice hockey|US
+Tajfun Władywostok|RU
+Tampa Bay Tritons|US
+Tavistock Braves|CA
+Team Gävle HF|SE
+Team Trans|US
+Teotihuacan Priests|MX
+Thamesford Trojans|CA
+Tillsonburg Thunder|CA
+TMU Bold men's ice hockey|CA
+Toronto Aeros|CA
+Toronto CCMs|CA
+Toronto Jr. Aeros|CA
+Toronto National Sea Fleas|CA
+Toronto Predators|CA
+Toronto Varsity Blues women's ice hockey|CA
+Toronto Wellingtons|CA
+Toulouse Blagnac Hockey Club|FR
+Traffic de Joliette|CA
+Trail Smoke Eaters|CA
+Trenton Golden Hawks|CA
+Trenton Warriors|US
+Troy Bruins|US
+Troy Slapshots|US
+Truro Bearcats|CA
+Truva Paten Spor Kulübü|TR
+TSV Haunstetten|DE
+Tucson Rustlers|US
+Tulsa Oilers
+Tupelo T-Rex|US
+TuusKi|FI
+TuusKiekko|FI
+Tyumen Legion|RU
+UBC Thunderbirds men's ice hockey|CA
+UBC Thunderbirds women's ice hockey|CA
+UKH Dębica|PL
+Unibet Stars Gentofte|DK
+Uppsala Hockey|SE
+UQTR Patriotes men's ice hockey|CA
+USSR Ice Hockey Federation|SU|f
+Utica Blizzard|US
+Uudenkaupungin Jää-Kotkat|FI
+Uxbridge Bruins|CA
+Valley Wildcats|CA
+Vancouver Amazons|CA
+Vancouver Voodoo|CA
+Varberg Vipers|SE
+Värmdö HC|SE
+Växjö HC|SE
+Vees de Penticton|CA
+Vermilion County Bobcats|US
+Vert & Or de Sherbrooke|CA
+Victorian Ice Hockey Association|AU|f
+Viltis Elektrėnai|LT
+Waasa Red Ducks|FI
+Waco Wizards|US
+Walpole Island Wild|CA
+Warriors de Whitley|GB
+Warroad Lakers|US
+WAT Stadlau|AT
+Waterloo Colts|CA
+Waterloo Siskins|CA
+Waterloo Warriors men's ice hockey|CA
+Waterloo Warriors women's ice hockey|CA
+Watertown Shamrocks|US
+Wellesley Applejacks|CA
+Wembley Lions|GB
+Wembley Monarchs|GB
+West Lorne Lakers|CA
+West Palm Beach Barracudas|US
+Western Mustangs men's ice hockey|CA
+Western Mustangs women's ice hockey|CA
+Wheatley Sharks|CA
+Wichita Falls Wildcats|US
+Wiener Eislöwen Verein|AT
+Wilkes-Barre/Scranton Knights|US
+Windsor Lancers men's ice hockey|CA
+Windsor Lancers women's ice hockey|CA
+Wingham Ironmen|CA
+Winnipeg 61st Battalion
+Winston-Salem IceHawks|US
+Winston-Salem Mammoths|US
+Winston-Salem T-Birds|US
+Wisła Kraków|PL
+Wisła Zakopane|PL
+WKS Zakopane|PL
+Woodstock Navy-Vets|CA
+Wooster Korn Kings|US
+Yarmouth Mariners|CA
+Yavir Yavoriv|UA
+Ylöjärven Ilves|FI
+Zaporiźki Morżi Zaporoże|UA
+Zapotec Totems|MX
+Акулы
+Алтай
+Барс
+Батыр|RU
+Белые медведи
+Джерузалем Беэрз|IL
+Динамо
+Динамо|SU
+Драгонс Нес-Циона
+Семург
+Спартак|SU
+Ташкент
+Тризуб|UA
+Хорсез
+1. LHC Kralovice 1991|CZ
+100 Mile House Wranglers|CA
+2013 KHL expansion draft|SK
+7.62|RU
+Abbotsford Flyers|CA
+Abbotsford Pilots|CA
+Aberdeen Lynx|GB
+Abitibi Eskimos|CA
+Acadia Axemen ice hockey|CA
+Adelaide Adrenaline|AU
+Adelaide Generals|AU
+Adendorfer EC|DE
+Adrian Bulldogs women's ice hockey|US
+Aguasabon River Rats|CA
+AHC Vinschgau-Val Venosta|IT
+Air Force Falcons men's ice hockey|US
+Airdrie Thunder|CA
+Ajax Merchants|CA
+Akademici Plzeň|CZ
+Akhmat-Granit Grozny|RU
+Akwesasne Wolves|CA
+Alabama–Huntsville Chargers men's ice hockey|US
+Alaska Allstars Hockey Association|US
+Alaska Anchorage Seawolves men's ice hockey|US
+Alaska Gold Kings|US
+Alaska Nanooks men's ice hockey|US
+Alberni Valley Bulldogs|CA
+Albert Lea Thunder|US
+Alberta Pandas ice hockey|CA
+Aldergrove Kodiaks|CA
+Alexandria Blizzard|US
+Alexandria Glens|CA
+Alfta Hockey|SE
+Algoma Avalanche|CA
+Alingsås Hockey|SE
+All-Montreal Hockey Club|CA
+Alleghe Hockey Girls|IT
+Alliston Coyotes|CA
+Almonte Jr. Sharpshooters|CA
+Almonte Thunder|CA
+Alpena Thunder|US
+Altajir Drużkiwka
+Älvdalen HC|SE
+Alvesta SK|SE
+Amager Ishockey|DK
+Åmåls SK|SE
+America West Hockey League|US
+American Hockey Coaches Association|US
+American International College Yellow Jackets men's ice hockey|US
+Amherst Mammoths men's ice hockey|US
+Amherstview Jets|CA
+Anjalankosken Kiekko|FI
+Arborg Ice Dawgs|CA
+Århus Ishockey Klub|DK
+Arizona RedHawks|US
+Arizona State Sun Devils men's ice hockey|US
+Arizona State Sun Devils women's ice hockey|US
+Army Black Knights men's ice hockey|US
+Arnprior Packers|CA
+Årsta AIK|SE
+Arthur Tigers|CA
+ASC Hokkaido|JP
+ASM Belfort Hockey|FR
+Asociace profesionálních klubů ledního hokeje|CZ
+Assiniboia Southern Rebels|CA
+Associació Sant Martí Esport|ES
+Association of Ice Hockey Journalists (Sweden)|SE
+Assumption Greyhounds women's ice hockey|US
+Athens Aeros|CA
+Atlanta Madhatters|US
+Augsburg Auggies men's ice hockey|US
+Augusta Pro Hockey Club|US
+Augustana Vikings men's ice hockey|US
+Australian Capital Territory Ice Hockey Association|AU|f
+Auta a Auta Cheb|CZ
+Avon River Rats|CA
+Bäcken HC|SE
+Badgerland Hockey Conference
+Bakersfield Jr. Condors|US
+Bakersfield Oilers|US
+Baltimore Orioles|US
+Banff Academy Bears|CA
+Barrie Flyers|CA
+Barrington Ice Dogs|CA
+Basingstoke Buffalo|GB
+Baton Rouge Kingfish|US
+Battle Creek Jr. Revolution|US
+Battle for Pikes Peak|US
+Battle for the Gold Pan|US
+Battlefords North Stars|CA
+Bay Ducks|CA
+Bay State Breakers|US
+Bayerischer Eissport-Verband|DE|f
+Bear and the Gang|US
+Beausejour Comets|CA
+Beaver Valley Nitehawks|CA
+Beaverlodge Blades|CA
+Beijing Lions|CN
+Bele Barkarby IF|SE
+Belfast City Bruins|IE
+Belfast Sabres|CA
+Belfast SNL Giants|IE
+Bell Capital Cup|CA
+Bell Island Blues|CA
+Belleville Bobcats|CA
+Belleville McFarlands|CA
+Bellevue IK|SE
+Bellingham Blazers|US
+Bemidji State Beavers men's ice hockey|US
+Bemidji State Beavers women's ice hockey|US
+Bentley Falcons men's ice hockey|US
+Bentley Generals|CA
+Besançon Doubs Hockey Club|FR
+Besançon Skating Club|FR
+Bewe Sport|FI
+Bielefelder RSC|DE
+Billingham Stars|GB
+Billings Blazers
+Billings Bulls|US
+Billings Marlboros|US
+Binghamton Bearcats men's ice hockey|US
+Binghamton Black Bears|US
+Birmingham Lions Ice Hockey club|GB
+Bishop's Gaiters men's ice hockey|CA
+Bishop's Gaiters women's ice hockey|CA
+Björbo IF|SE
+BK Remo|SE
+BK Zubři Bystřice nad Pernštejnem|CZ
+Black Dogs Budweis|CZ
+Blackburn Buccaneers|GB
+Blackburn Hawks|GB
+Blackfalds Wranglers|CA
+Blackpool Seagulls|GB
+Blades d'Érié
+Blind River Beavers|CA
+Blue Ridge Bobcats|US
+BO OSTRAVA Vítkovice Steel|CZ
+Bobcaygeon Bucks|CA
+Bodø Hockey|NO
+Bold City Battalion|US
+Bollnäs IS|SE
+Bonäs IK|SE
+Boo HC|SE
+Bordeaux Gironde hockey club|FR
+Bordeaux hockey club|FR
+Borg Ishockeyklubb|NO
+Boro/Vetlanda HC|SE
+Boruta Zgierz|PL
+Boston Advantage|US
+Boston Arenas
+Boston Bulldogs|US
+Boston College Eagles men's ice hockey|US
+Boston College Eagles women's ice hockey|US
+Boston Dogs|US
+Boston Dukes|US
+Boston Jr. Shamrocks|US
+Boston Junior Blackhawks|US
+Boston Junior Bruins|US
+Boston Junior Eagles|US
+Boston Junior Rangers|US
+Boston University Terriers men's ice hockey|US
+Boston University Terriers women's ice hockey|US
+Boulder Junior Bison|US
+Bowdoin Polar Bears men's ice hockey|US
+Bozeman Icedogs|US
+Brabo IHC|BE
+Bracebridge Phantoms|CA
+Bräcke Polar Bears|SE
+Bracknell Queen Bees|GB
+Bracknell Wasps|GB
+Bradford Bulldogs|GB
+Bradford Bulls|CA
+Bradford Rattlers|CA
+Brandon Travellers|CA
+Brandon Wheat Cities|CA
+Brantford Blast|CA
+Brantford Eagles|CA
+Brantford Motts Clamatos|CA
+Breezy Point North Stars|US
+Bremerton Sockeyes|US
+Brighton Tigers|GB
+Brisbane Blitz|AU
+Brisbane Goannas|AU
+Bristol Pitbulls|GB
+British Columbia Breakers|CA
+Brive Hockey Club|FR
+Brockville Tikis|CA
+Brooklyn Crescents
+Brooklyn Skating Club|US
+Brooklyn Tigers HC|SE
+Brown Bears men's ice hockey|US
+Brown Bears women's ice hockey|US
+Brownstown Bombers|US
+Bruins d'Estevan
+Budapesti VSC jégkorong szakosztály|HU
+Buffalo Sabres Alumni Hockey Team|US
+Bulat Temirtau|KZ
+Butte Roughriders|US
+Buzadam GSK|TR
+Byske FF|SE
+BYU Cougars men's ice hockey|US
+Cajun Catahoulas|US
+Caledon Canadians|CA
+Calgary Bronks|CA
+Calgary Buffaloes|CA
+Calgary Canadians|CA
+Calgary Chinooks|CA
+Calgary Dinos men's ice hockey|CA
+Calgary Dinos women's ice hockey|CA
+Calgary Jr. A Mountaineers|CA
+Calgary Mustangs|CA
+Calgary Regents|CA
+Calgary Spurs|CA
+Calgary Stampeders|CA
+California Golden Bears men's ice hockey|US
+California Seals|US
+Calumet-Houghton Chiefs|US
+Cambridge Bears|CA
+Cambridge Hornets|CA
+Campbell River Storm|CA
+Campbellford Rebels|CA
+Campbellton Tigers|CA
+Canberra Labor Club Strikers|AU
+Canberra Lakers|AU
+Canisius Golden Griffins men's ice hockey|US
+Cape Breton Crush|CA
+Cape Cod Cubs|US
+Cape Cod Freedoms|US
+Cape Cod Islanders|US
+Capital District Selects|US
+Capreol Hawks|CA
+Carabins de Montréal|CA
+Cardiff Rage|GB
+Carleton Place Canadians|CA
+Caron & Guay de Charlesbourg
+Caron & Guay de Pont-Rouge
+Castlegar Apollos|CA
+Castlegar Rebels|CA
+Castlereagh Knights|IE
+Catamounts du Vermont|US
+CBU Capers men's ice hockey|CA
+CE Wien|AT
+Centennials de Merritt|CA
+Centers|FI
+Cercle des Patineurs Anversoise|BE
+Česká asociace inline hokeje
+Char-Lan Rebels|CA
+Charleswood Hawks|CA
+Charlottetown Abbies|CA
+Charlottetown Royals|CA
+Chase Chiefs|CA
+Chase Heat|CA
+Chester Clippers|CA
+Chicago Freeze|US
+Chicago Hitmen|US
+Chicago Jr. Bulldogs
+Chilliwack Bruins|CA
+Cincinnati Swords|US
+Clarence Beavers|CA
+Clarence Castors|CA
+Clarenville Caribous|CA
+Clarkson Golden Knights men's ice hockey|US
+Clarkson Golden Knights women's ice hockey|US
+Cleveland Jr. Barons|US
+Cleveland Jr. Lumberjacks|US
+Clinton Comets|US
+Clinton Radars|CA
+Clippers de Baltimore
+Cloverdale Junior Hockey Club|CA
+Club des Hockeyeurs Roannais|FR
+Club des sports de glace de Champigny|FR
+Club des sports sur glace Strasbourg-Alsace|FR
+Coaldale Copperheads|CA
+Cobourg Galaxy|CA
+Cochrane Generals|CA
+Colby Mules|US
+Colby Mules men's ice hockey|US
+Colby Mules women's ice hockey|US
+Cold Lake Ice|CA
+Colgate Raiders men's ice hockey|US
+Colgate Raiders women's ice hockey|US
+Collège Français de Longueuil|CA
+Colorado College Tigers men's ice hockey|US
+Colorado Fighting Elk|US
+Columbia Lions men's ice hockey|US
+Columbia Valley Rockies|CA
+Columbus River Dragons|US
+Comets d'Utica
+Comox Valley Glacier Kings|CA
+Conception Bay North Cee Bee Stars|CA
+Concordia Stingers men's ice hockey|CA
+Connecticut C-Dogs|US
+Connecticut Jr. Rangers|US
+Connecticut Jr. Wolfpack|US
+Connecticut RoughRiders|US
+Cornell Big Red men's ice hockey|US
+Cornell Big Red women's ice hockey|US
+Cottonmouths de Columbus|US
+Couchiching Terriers|CA
+County Aces|CA
+Coventry Phoenix|GB
+Cowichan Valley Capitals|CA
+Cranbrook Colts|CA
+Cranbrook Royals|CA
+Creemore Coyotes|CA
+Creston Clippers|CA
+Creston Valley Thunder Cats|CA
+Cross Lake Islanders|CA
+Crushers d'Orangeville|CA
+Cumberland Bandits|CA
+Cumberland County Blues|CA
+Cumberland Grads|CA
+ČVUT Engineers Prague|CZ
+Cypress Cyclones|CA
+Czarni Lwów|PL
+ČZU Farmers Prague|CZ
+D-Kiekko|FI
+Daishin Ice Hockey Club|JP
+Dakota College at Bottineau Lumberjacks men's ice hockey|US
+Danbury Hat Tricks|US
+Danbury Jr. Hat Tricks
+Darkhan Burhant Bulls|MN
+Dartmouth Big Green men's ice hockey|US
+Dartmouth Big Green women's ice hockey|US
+Dartmouth Destroyers|CA
+Dawson College Blues women's ice hockey|CA
+Dawson Creek Jr. Canucks|CA
+Dawson Creek Kodiaks|CA
+Dawson Creek Rage|CA
+Debreceni Egyetem Atlétikai Club
+Deer Lake Red Wings|CA
+Deeside Dragons|GB
+DEHC Biel|CH
+Delaware Fightin' Blue Hens women's ice hockey|US
+Delaware Thunder|US
+Delhi Flames|CA
+Delta Ice Hawks|CA
+Deseronto Bulldogs|CA
+Detroit Compuware Ambassadors
+Deutscher Eislauf-Verband|DD|f
+Devon Xtreme|CA
+DHC Lyss|CH
+Dieppe Commandos|CA
+Dinamo Krasnogorsk|RU
+Dinamo-576|RU
+Dinamo-Karelia|RU
+Dinslakener Kobras|DE
+Diö GoIF|SE
+Dixie Beehives|CA
+DK Peregrine|JP
+Dover Seawolves|US
+Drammen River Rats|NO
+Drayton Icemen|CA
+Drayton Valley Thunder|CA
+Dresdner Eislöwen Sledge|DE
+Drumheller Dragons|CA
+Drumheller Falcons|CA
+Drumheller Miners|CA
+Dryden Ice Dogs|CA
+DSC Oberthurgau|CH
+Dublin Wolves
+Dubuque Thunderbirds|US
+Duluth Clydesdales|CA
+Duluth Hardware Kellys|US
+Dumfries Vikings|GB
+Dundee Tigers|GB
+Dunfermline Vikings|GB
+Dunnville Aeros|CA
+Duquesne Dukes men's ice hockey|US
+Durham City Wasps|GB
+Durham Huskies|CA
+Duvbo IK|SE
+DYNAMITERS Blansko HK|CZ
+Dynamo-Altay|RU
+EAC Bad Reichenhall|DE
+Earls Court Rangers|GB
+East Coast Wizards|US
+East Hants Penguins|CA
+East Kootenay Rams|CA
+East York Lyndhursts|CA
+Eastern Charlotte Kingfishers|CA
+Eastern Kodiaks|US
+Eastern Shores Hockey Conference
+EC Dillingen|DE
+EC Graz Huskies|AT
+EC Hannover Indians
+EC Innsbruck Pradl|AT
+EC Köln "Die Haie"|DE
+EC Oberstdorf|DE
+EC Oilers Salzburg|AT
+EC Panthers Frohnleiten|AT
+EC Wels|AT
+EC-KAC|AT
+Edina Lakers|US
+Edmonton Chimos|CA
+Edmonton Hockey Club|CA
+Edmonton Monarchs|CA
+Edmonton Rustlers|CA
+EHC 80 Nürnberg|DE
+EHC Bad Aibling|DE
+EHC Grindelwald
+EHC Illnau-Effretikon|CH
+EHC Münster|DE
+EHC Schaffhausen
+EHC Stiftland Mitterteich|DE
+EHC Timmendorfer Strand 06|DE
+EHC Uzwil
+EHC Waldkraiburg|DE
+EHL Wolves|CH
+Eiksmarka Ishockeyklubb|NO
+Eishockey Club Adelboden
+Eishockey Club Seewen
+Eishockey Club Wiki-Münsingen
+Eishockey Club Wil|CH
+Eishockey Club Zuchwil Regio|CH
+Eishockey in Hamm|DE
+Eishockey Jugend Kassel|DE
+Eishockeyverband Nordrhein-Westfalen|DE|f
+Eissport-Verband Baden-Württemberg|DE|f
+EKU Mannheim Käfertal|DE
+El Paso Raiders|US
+Elk Valley Blazers|CA
+Elliot Lake Bobcats|CA
+Elliot Lake Vikings|CA
+Elliot Lake Wildcats|CA
+Elmira Enforcers|US
+Elmira Impact|US
+Elmira Mammoth|US
+Elmvale Harvesters|CA
+Elmwood Millionaires|CA
+ELV Tornado Niesky|DE
+Elverum Ishockey|NO
+Embrun Panthers|CA
+Empire Sports Network|US
+English River Miners|CA
+Equipo de hockey del presidente de Bielorrusia|BY
+ERC Freiburg|DE
+ERC Lechbruck|DE
+ERC Ludwigshafen|DE
+ERC Regen|DE
+ERC Sonthofen|DE
+ERC Waldbronn|DE
+Eric Lindros trade|US
+Erie Blizzard|US
+Erie Kats|US
+ERSC Amberg|DE
+ESC Ahaus|DE
+ESC Dresden|DE
+ESC Eagles Essen-West|DE
+ESC Haßfurt|DE
+ESC Holzkirchen|DE
+ESC Vilshofen|DE
+ESG Esslingen|DE
+Espanola Eagles|CA
+Espanola Express|CA
+Espanola Kings|CA
+Espanola Rivermen|CA
+Essa Stallions|CA
+ESV Buchloe|DE
+ESV Burgau|DE
+ESV Dresden|DE
+ESV Herrsching|DE
+ESV Hügelsheim|DE
+Etoile du Nord Brüssel|BE
+Eugene Generals|US
+Euless Junior Stars|US
+EV Bad Wörishofen|DE
+EV Berchtesgaden
+EV Bomo Thun|CH
+EV Dingolfing|DE
+EV Fürstenfeldbruck|DE
+EV Landshut/Saisonübersichten|DE
+EV Lindau|DE
+EV Mittenwald|DE
+EV Pegnitz|DE
+EV Pfronten|DE
+EV Wörthersee|AT
+Exeter Mohawks|CA
+Fairfield Stags men's ice hockey|US
+Fairview Flyers|CA
+Falchi Hockey Bosco Chiesanuova|IT
+Falcons
+Falkirk Lions|GB
+Fargo–Moorhead Express
+Färjestad BK Dam|SE
+Fédération colombienne de hockey sur glace|CO|f
+Fédération de Nouvelle-Zélande de hockey sur glace||f
+Fédération libanaise de hockey sur glace|LB|f
+Federation of Ice Hockey League|PH|f
+Fernie Ghostriders|CA
+Ferris State Bulldogs men's ice hockey|US
+Findlay Grrrowl|US
+Findlay Oilers men's ice hockey|US
+Findlay Warriors
+Finlandia Lions men's ice hockey|US
+Finnish Ice Hockey Players’ Association|FI|f
+Fisher River Hawks|CA
+Flemingsbergs IK|SE
+Flens IF|SE
+Flyers Cup|US
+Flyers de Niagara Falls
+Foam Lake Flyers|CA
+FoC Farsta|SE
+Fort Frances Borderland Thunder|CA
+Fort Frances Canadians|CA
+Fort Frances Lakers|CA
+Fort Frances Royals|CA
+Fort Frances Thunderhawks|CA
+Fort Garry/Fort Rouge Twins|CA
+Fort McMurray Oil Barons|CA
+Fort Saskatchewan Chiefs|CA
+Fort Saskatchewan Traders|CA
+Fort St. John Flyers|CA
+Fort St. John Huskies|CA
+Fort Wayne Scouts
+Fort William Canadians|CA
+Fortuna Wyry|PL
+Fous du Bitume de Villeneuve-la-Garenne|FR
+Fox Cities Forge|US
+Fox Valley Flyers
+Franklin Pierce Ravens women's ice hockey|US
+Frederikshavn Ishockey Klub|DK
+French River Rapids|CA
+Fresno Falcons|US
+Fresno Monsters|US
+Fribourg-Gottéron Ladies|CH
+Frog Lake T-Birds|CA
+Furukawa Electric ice hockey team|JP
+Fylde Flyers|GB
+GAIS|SE
+Gais HK|SE
+Gamle Oslo Ishockeyklubb|NO
+Gananoque Islanders|CA
+Gander Flyers|CA
+Garsų Pasaulis Vilnius|LT
+Gatineau Express|CA
+Gatineau Mustangs|CA
+Gaylord Grizzlies|US
+Georgetown Hoyas men's ice hockey|US
+Georgetown Raiders Sr. A|CA
+German Canadians|DE
+Girondins de Bordeaux hockey club|FR
+Glace Bay Jr. Miners|CA
+Gladiators Trenčín|SK
+Gladsaxe Ishockey|DK
+Glimma Hockey|SE
+Goderich Pirates|CA
+Godtemplarnas IF|SE
+Golden Rockets|CA
+Goplania Inowrocław|PL
+Górnik Janów|PL
+Górnik Pszów|PL
+Górnik Wojkowice|PL
+Governor's Cup|US
+Granby Inouk|CA
+Grand Falls Andcos|CA
+Grand Falls Rapids|CA
+Grand Falls-Windsor Cataracts|CA
+Grand Forks Border Bruins|CA
+Grand Rapids Grizzlies
+Grande Prairie Athletics|CA
+Grande Prairie Kings|CA
+Grande Prairie Storm|CA
+Grandview Steelers|CA
+Granite City Lumberjacks|US
+Granö IF|SE
+Great Falls Americans|US
+Green Mountain Glades|US
+Grenoble-Villard Hockey-club|FR
+Grey Highlands Hawks|CA
+GrIFK Hockey|FI
+Grizzlies de Victoria|CA
+GSC Moers|DE
+Guards Athletic Association|CA
+Guelph Hurricanes|CA
+Guildford Phoenix|GB
+Guldsmedshytte SK|SE
+Gulf Coast Swords|US
+Gümüş Patenler SC|TR
+Gwardia Katowice|PL
+Haapaveden Urheilijat|FI
+Hachinohe Reds|JP
+Hackettstown Harleys|US
+Hafrsfjord Kings|NO
+Hagaströms SK|SE
+Halifax Wanderers|CA
+Halifax Wolverines|CA
+Hamilton Steelhawks|CA
+Hammond Cardinals
+Hanhals BK|SE
+Haringey Greyhounds|GB
+Haringey Huskies|GB
+Harjun Kiekko|FI
+Harringay Greyhounds|GB
+Harrington College Icebergs|CA
+Harsefeld Tigers|DE
+Harvard Crimson men's ice hockey|US
+Harvard Crimson women's ice hockey|US
+Havre Athletic Club Hockey|FR
+Hawkesbury Knights|CA
+HC 2001 Kladno|CZ
+HC Baroni Opočno|CZ
+HC Berounské Lvice|CZ
+HC Bohemians Praha|CZ
+HC Brumov-Bylnice|CZ
+HC Buldoci Neratovice|CZ
+HC Buldoci Stříbro|CZ
+HC Česká Lípa|CZ
+HC Českobudějovičtí lvi|CZ
+HC Čestice|CZ
+HC Chotíkov|CZ
+HC Cramosina|CH
+HC Cvočkaři Hořovice|CZ
+HC DAG Rokycany|CZ
+HC Davos Ladies|CH
+HC Dinamo Yerevan|AM
+HC Draci Bílina|CZ
+HC DTJ Klabava|CZ
+HC Dukla KAV Hurban Senica
+HC Falcons Sokol Karviná|CZ
+HC Farmáři Trstěnice|CZ
+HC Flyers|SE
+HC Hlinsko|CZ
+HC Holýšov|CZ
+HC JAM Plzeň|CZ
+HC Jaroměř|CZ
+HC Jičín|CZ
+HC Junior Mělník|CZ
+HC Klášterec nad Ohří|CZ
+HC Klaus Timber Plzeň|CZ
+HC Ladies Lugano|CH
+HC Lány|CZ
+HC Ledeč nad Sázavou|CZ
+HC Lomnice nad Popelkou|CZ
+HC Lovosice|CZ
+HC Lvi Břeclav|CZ
+HC Lvi Chotěboř|CZ
+HC Mariánské Lázně|CZ
+HC Masaryk University|CZ
+HC Město Touškov|CZ
+HC Milevsko 2010|CZ
+HC Náchod|CZ
+HC North Wings|CZ
+HC NSA Sofia
+HC OMEGA Trans Plzeň|CZ
+HC Örnen|SE
+HC OSY Spišská Nová Ves|SK
+HC Panasonic Plzeň|CZ
+HC Pilsen Wolves|CZ
+HC Poděbrady|CZ
+HC PSK 96 Cheb|CZ
+HC Pubec Plzeň|CZ
+HC Pyunik|AM
+HC Radobyčice|CZ
+HC Rebel město Nejdek|CZ
+HC Rebel Ostrov|CZ
+HC Rhode Island|US
+HC Roudnice nad Labem|CZ
+HC Rožnov pod Radhoštěm|CZ
+HC Rytíři TJ Spartak Vlašim|CZ
+HC S.O.S. Žízeň Chotěšov|CZ
+HC Salzburg|AT
+HC Sfântu Gheorghe|RO
+HC SKP Rapid Plzeň|CZ
+HC Skuteč|CZ
+HC Slavoj Český Krumlov|CZ
+HC Slavoj Liberec|CZ
+HC Slavoj Velké Popovice|CZ
+HC Slavoj Zbraslav|CZ
+HC Slovan Louny|CZ
+HC Slovan Moravská Třebová|CZ
+HC Sokol Díly|CZ
+HC Sokol Katovice|CZ
+HC Sokol Vejprnice|CZ
+HC Spartak Choceň|CZ
+HC Spartak Polička|CZ
+HC Spartak Velká Bíteš|CZ
+HC SPLH Hamrníky|CZ
+HC Štika Rosice|CZ
+HC Strakonice|CZ
+HC Strašice|CZ
+HC Stříbro 06|CZ
+HC Studénka|CZ
+HC Světlá nad Sázavou|CZ
+HC Tachov|CZ
+HC Tambor Dvůr Králové nad Labem|CZ
+HC Tempo Staňkov|CZ
+HC TJ Šternberk|CZ
+HC Torino Bulls 2011|IT
+HC Trutnov|CZ
+HC Turnov 1931|CZ
+HC Uherské Hradiště|CZ
+HC Uherský Brod|CZ
+HC Uničov|CZ
+HC Univerzita Palackého v Olomouci|CZ
+HC UNIZA|SK
+HC ValpEagle|IT
+HC Vantaa|FI
+HC Verva Litvínov|CZ
+HC Veverská Bítýška|CZ
+HC Vimperk|CZ
+HC Vodní Lvi Benešov|CZ
+HC Währing|AT
+HC Žabonosy|CZ
+HC Zastávka|CZ
+HC Zlonice|CZ
+HCM Warrior Brno|CZ
+HCOP Meteor Třemošná|CZ
+Hearst Elans|CA
+Helena Bighorns|US
+Helsingin Kojootit|FI
+Hemsta IF|SE
+Herforder EV|DE
+Herner EV|DE
+Hershey Cubs|US
+High River Flyers|CA
+History of Barys Astana|RU
+History of the Anaheim Ducks|US
+History of the Los Angeles Kings|US
+History of the New Jersey Devils|US
+History of the New York Islanders|US
+History of the Nottingham Panthers|GB
+History of the Toronto Maple Leafs|US
+HK ASK Rīga|LV
+HK Bratislava|SK
+HK Jahorina|BA
+HK Kings|SE
+HK Kralupy nad Vltavou|CZ
+HK Krnov|CZ
+HK Kroměříž|CZ
+HK LEV Slaný|CZ
+HK Medokýš Turčianske Teplice|SK
+HK Příbram 99|CZ
+HK PSRŽ Bratislava|SK
+HK Šampion|BA
+HK Soyuz|RU
+HLC Bulldogs Brno|CZ
+Hobbema Hawks|CA
+Höchstadter EC|DE
+Hockey Club Albertville|FR
+Hockey Club Ascona|CH
+Hockey Club Auronzo|IT
+Hockey club châlonnais
+Hockey Club Chiavenna|IT
+Hockey Club compiégnois|FR
+Hockey Club de Colmar|FR
+Hockey Club de l'Aire Toulonnaise|FR
+Hockey Club Děčín|CZ
+Hockey Club Font-Romeu|FR
+Hockey Club Franches-Montagnes
+Hockey Club Garges-lès-Gonesse|FR
+Hockey Club Kobra Praha|CZ
+Hockey Club Latemar|IT
+Hockey Club Le Mans|FR
+Hockey Club Letci Letňany|CZ
+Hockey Club Limoges|FR
+Hockey Club Lucerne|CH
+Hockey club Orcières 1850|FR
+Hockey Club Phocéen|FR
+Hockey Club Řisuty|CZ
+Hockey Club Settequerce|IT
+Hockey Club Sion-Nendaz 4 Vallées
+Hockey Club Val Vanoise|FR
+Hockey Huttwil
+Hockey Nunavut||f
+Hockey su ghiaccio Juventus|IT
+Hockeyclub „Die 48er“|AT
+Hofer Eishärnla|DE
+Hofors HC|SE
+Hofors IK|SE
+HOGLY Hockey Club Yonnais|FR
+Hokej Uherský Ostroh|CZ
+Hokkaido Wilds|JP
+Holy Cross Crusaders men's ice hockey|US
+Holy Cross Crusaders women's ice hockey|US
+Holy War on Ice|US
+Hommelvik Ishockeyklubb|NO
+Hornets de Pittsburgh
+Horse Lake Thunder|CA
+Hudson Crusaders|US
+Hull Jets|GB
+Hull Thunder|GB
+Hülser Sportverein|DE
+Hultsfreds AIK|SE
+Humberside Seahawks|GB
+Husum HK|SE
+Husums IF|SE
+Ice Cats Kassel|DE
+Ice Devils Sofia
+Ice Force Helsinki|FI
+Ice Hockey Club Draghi Turin|IT
+Ice Hockey Federation of Lviv Oblast|UA|f
+Ice Hockey Federation of Yugoslavia|YU|f
+Ice hockey in Bad Kissingen|DE
+Ice hockey in Königsbrunn|DE
+Ice hockey in Limburg an der Lahn and Diez|DE
+Ice hockey in Schönheide|DE
+Ice hockey in Zweibrücken
+Ice Hockey Queensland|AU|f
+Ice Hockey Tasmania|AU|f
+Ice Wings Yaroslavl
+IceCats Linz AG|AT
+IceHawks de l'Adirondack|US
+Idaho Jr. Steelheads|US
+Idda Ishockeyklubb|NO
+IF Aros|SE
+IF Cobran|SE
+IF Karlsvik|SE
+IF Lejonet|SE
+IF Noretpojkarna|SE
+IF Olympia|SE
+IF Sundsvall/Timrå Hockey|SE
+IF Sundsvall/Timrå IK|SE
+IFK Bofors|SE
+IFK Hallsberg|SE
+IFK Malmö Ishockey|SE
+IFK Mariehamn|FI
+IFK Norrköping|SE
+IFK Nyland|SE
+IHC Slavia Praha|CZ
+IHL All-Star Team
+IHT Brimstones Cheb|CZ
+IK Oskarshamn Herr|SE
+IK Pantern
+IK Stefa|SE
+IK Tälje|SE
+IK Westmannia|SE
+Ikaalisten Urheilijat|FI
+Île-des-Chênes North Stars|CA
+Illinois Fighting Illini men's ice hockey|US
+Independent High School Hockey League
+Indiana Drillers|US
+Indianapolis Capitols|US
+Indianapolis Inferno|US
+Innisfail Eagles|CA
+Innisfil Lakers|CA
+Innsbrucker Eislaufverein|AT
+Invicta Dynamics|GB
+Invicta Dynamos|GB
+Iona Gaels men's ice hockey|US
+Iron County Yeti|US
+Iron Range Yellow Jackets|US
+Ironwood Lumberjacks|US
+ISL All-Star Team
+Islanders Hockey Club
+Isle of Wight Wildcats|GB
+Izjevskaja stal|RU
+İzmıt Şirintepe Spor Kulübü
+Jacksonville Rockets|US
+Jakarnir Vestmannaeyjum|IS
+Jamestown Ironmen|US
+Jamestown Jets|US
+Janesville Jets
+Japans kvinnelandslag i ishockey
+Järpens IF|SE
+Järveds IF|SE
+Jászberényi Lehel HC|HU
+Jersey Devils|US
+Jersey Hitmen|US
+Jersey Larks|US
+Jersey Shore Wildcats|US
+Jersey/Hampton Aces|US
+JKS Jarosław|PL
+Johnstown Blue Birds|US
+Johnstown Red Wings|US
+Jokerien tilastot|FI
+Jörns IF|SE
+Junior Graz 99ers|AT
+Jutland Vikings|DK
+Jyvässeudun Kiekko|FI
+Kågedalens AIF|SE
+Kahnawake Condors|CA
+Kalamazoo Jr. K-Wings|US
+Kalamazoo Jr. Wings|US
+Kalix HF|SE
+Kalmar Knights|SE
+Kaluga|RU
+Kaluzhskiye Rakety|RU
+Kam River Fighting Walleye|CA
+Kamloops Rockets|CA
+Kamloops Storm|CA
+Kansas City Royals
+Karihaaran Tenho|FI
+Kashubian Griffins|CA
+Kaukasten Voima|FI
+Kaunas Baltų Ainiai|LT
+Kelowna Buckaroos|CA
+Kelowna Chiefs|CA
+Kelowna Packers|CA
+Kemin Lämärit|FI
+Kemptville 73's|CA
+Kenora Muskies|CA
+Kenora Thistles intermediate|CA
+Kenora Thistles seniors|CA
+Kensington Vipers|CA
+Kent State Golden Flashes men's ice hockey|US
+Kerry Park Islanders|CA
+KeuPa HT Naiset|FI
+Kharkiv Panthers|UA
+KHL Grič|HR
+KHL Meteor Třemošná|CZ
+Kiekko-Ahma|FI
+Kiekko-Ahma Naiset|FI
+Kiekko-Nikkarit|FI
+Kiekko-Oulu|FI
+Kiimingin Kiekko-Pojat|FI
+Kildonan North Stars|CA
+Killam Wheat Kings|CA
+Kilmarnock Storm|GB
+Kilmarnock Thunder|GB
+Kings de Powell River|CA
+Kingston Voyageurs|CA
+Kingston Wranglers|CA
+Kinistino Tigers|CA
+Kirkcaldy Kestrels|GB
+Kirkland Lake Gold Miners|CA
+KKS Kolejarz Gliwice|PL
+Knoxville Knights|US
+Kokemäen Kova-Väki|FI
+Komoka Classics|CA
+Königsborner JEC|DE
+Kontinental Hockey League team changes|SK
+Koovee Naiset|FI
+Královští Lvi|CZ
+Krasnaya Mashina-Yunior|RU
+Kristall|RU
+KS Cracovia|PL
+Kungsbacka HC|SE
+Kurikan Ryhti|FI
+Kushiro Bears|JP
+Küssnachter SC|CH
+L'Entente Deuil-Garges|FR
+La Peche Predators|CA
+La Tuque Wolves|CA
+Lachine Maroons|CA
+Laconia Leafs|US
+LaCrosse Freeze|US
+Ladies Ontario Hockey Association|CA|f
+Lafayette Leopards men's ice hockey|US
+Laitaatsillan Pallo|FI
+Lake Placid Roamers|US
+Lake Superior State Lakers men's ice hockey|US
+Lake Tahoe Lakers|US
+Lakeland Jets
+Lakeland Loggerheads
+Lakers Kärnten|AT
+Lakeshore Winterhawks|CA
+Lambeth Lancers|CA
+Lancashire Raptors|GB
+Landes-Eissport-Verband Schleswig-Holstein|DE|f
+Langley Trappers|CA
+Laredo Bucks (USACHL)|US
+Las Vegas Thunderbirds|US
+Laurentian Voyageurs men's ice hockey|CA
+Laurentian Voyageurs women's ice hockey|CA
+Lauttakylän Luja|FI
+Laval Le Mistral|CA
+Laval Rouge et Or men's ice hockey|CA
+Le Junior de Montreal|CA
+Le National de Joliette|CA
+Leangen Ishockeyklubb|NO
+Lebret Eagles|CA
+Lee Valley Lions|GB
+Leeds Knights|GB
+Legion Simferopol|UA
+Lehigh Mountain Hawks men's ice hockey|US
+Lehion Kałusz|UA
+Leksands IF Herr|SE
+Leningradets|RU
+Lerums BK|SE
+Les Canadiens|CA
+Les Chevaliers de Saint-Jean|CA
+Les Dragons de Saint-Hyacinthe|CA
+Lethbridge Longhorns|CA
+Lethbridge Maple Leafs|CA
+Lethbridge Pronghorns men's ice hockey|CA
+Lethbridge Sugar Kings|CA
+Lillehammer 2/NTG|NO
+Limhamn Hockey|SE
+Lindefallets SK|SE
+Lindenwood Lady Lions ice hockey|US
+Lindenwood Lions men's ice hockey|US
+Lindenwood–Belleville Lynx women's ice hockey|US
+Lindsay Muskies|CA
+Linz EHC|AT
+Lions de Washington
+Lions de Wasquehal Lille Métropole|FR
+Listowel Jets|CA
+LIU Sharks men's ice hockey|US
+LIU Sharks women's ice hockey|US
+Liverpool Leopards|GB
+ŁKH Łódź|PL
+Lloydminster Bandits|CA
+Lloydminster Bobcats|CA
+Lloydminster Border Kings|CA
+Lohjan Kisa-Veikot|FI
+Loimaan Rockets|FI
+Lokomotiv Fana|NO
+London Admirals|CA
+London Canadians|GB
+Long Beach Bombers|US
+Long Beach Sharks
+Los Angeles Canadiens
+Los Angeles Ramblers|US
+Louisville Cardinals ice hockey|US
+Lucan Irish|CA
+Lucknow Lancers|CA
+Ludvika HC|SE
+Ludvika Hockey|SE
+Lund Giants HC|SE
+Lundar Falcons|CA
+Lycée Jaccard hockey sur glace|CH
+Lyderhorn Gladiators|NO
+Lynx du cégep Édouard-Montpetit hockey féminin|CA
+Macdonald Clansmen ice hockey|CA
+MacEwan Griffins men's ice hockey|CA
+Mad Dogs Mannheim Frauen|DE
+Mad Dogs Sopot|PL
+Madison Blues
+Magnitka Temirtau|KZ
+Maine Black Bears men's ice hockey|US
+Maine Black Bears women's ice hockey|US
+Maine Moose|US
+Mälarhöjden/Västertorp IK|SE
+Malax IF Naiset|FI
+Malektronic Rocketman|CA
+Malungs IF|SE
+Manitoba Bisons men's ice hockey|CA
+Manitoba Bisons women's ice hockey|CA
+Marathon Renegades|US
+Mariebo IK|SE
+Markham Waxers|CA
+Marmora Lakers|CA
+Maroons de Vancouver
+Marquette Golden Eagles men's ice hockey|US
+Marquette Iron Rangers|US
+Maryville Saints men's ice hockey|US
+Mason City Toros|US
+Mattawa Voyageurs|CA
+MBK Vyškov|CZ
+McMaster Marauders men's ice hockey|CA
+Medway Bears|GB
+Melbourne Blackhawks|AU
+Melbourne Red Wings|AU
+Melfort Mustangs|CA
+Melvindale Blades
+Mercer Chiefs|US
+Mercyhurst Lakers men's ice hockey|US
+Mercyhurst Lakers women's ice hockey|US
+Merrimack Warriors men's ice hockey|US
+Merrimack Warriors women's ice hockey|US
+Metallurg Cherepovets|RU
+Metcalfe Jets|CA
+Metro Jets|US
+Metz Hockey Club|FR
+Miami RedHawks men's ice hockey|US
+Michigan Moose|US
+Michigan Stars|US
+Michigan State Spartans men's ice hockey|US
+Michigan Tech Huskies men's ice hockey|US
+Michigan Warriors|US
+Michigan Wolverines men's ice hockey|US
+Michigan Wolverines women's ice hockey|US
+Middlebury Panthers men's ice hockey|US
+Middlebury Panthers women's ice hockey|US
+Mildmay Monarchs|CA
+Milton Keynes Kings|GB
+Milwaukee Power
+Mimico Monarchs|CA
+Minden Riverkings|CA
+Minnesota Flying Aces|US
+Minnesota Golden Gophers women's ice hockey|US
+Minnesota Iron Rangers
+Minnesota Northern Lights|US
+Minnesota Owls|US
+Minnesota State Mavericks men's ice hockey|US
+Minnesota State Mavericks women's ice hockey|US
+Minnesota Wildcats|US
+Minot Maple Leafs
+Mirabito Outdoor Classic|US
+Mission City Outlaws|CA
+Mission de Saint-Jean|CA
+Missoula Maulers|US
+Missouri State Ice Bears|US
+MIT Engineers men's ice hockey|US
+Mitchell Mohawks|CA
+Modo Hockey Herr|SE
+Mohawk Mountaineers men's ice hockey|CA
+Mölndal Hockey|SE
+Moncton Aigles Bleues|CA
+Monkton Wildcats|CA
+Montreal Black Vees|CA
+Montreal Jofa Titan|CA
+Montreal Pats|CA
+Montreal Westmount|CA
+Moravskobudějovický HOKEJ|CZ
+Morinville Jets|CA
+Morrisburg Lions|CA
+Motala AIF Hockey|SE
+Motor City Chiefs|US
+Motor City Rockers|US
+Mount Allison Mounties men's ice hockey|CA
+Mount Allison Mounties women's ice hockey|CA
+Mount Pearl Blades
+Mount Pearl Jr. Blades|CA
+Mount Pearl Samurai|CA
+Mount Royal College Cougars|CA
+Mount Royal Cougars men's ice hockey|CA
+Mount Royal Cougars women's ice hockey|CA
+Mountainview Colts|CA
+MTK Budapest|HU
+Murrayfield Racers|GB
+Muskoka Wild|CA
+Nanaimo Buccaneers|CA
+Napanee Comets|CA
+Napanee Raiders|CA
+Nashville Dixie Flyers|US
+Nashville Junior Predators|US
+Nässjö HC|SE
+NCAA Division I independent schools|US
+NED Hockey Nymburk|CZ
+Neepawa Natives|CA
+Nelson Cubs|CA
+Nelson Leafs|CA
+Nelson Maple Leafs|CA
+Nepean Wildcats|CA
+Nesøya Idrettslag|NO
+Neuberg Highlanders|AT
+New England Junior Huskies|US
+New Glasgow Cubs|CA
+New Hampshire Avalanche|US
+New Hampshire Fighting Spirit|US
+New Hampshire Jr. Mountain Kings
+New Hampshire Junior Monarchs|US
+New Hampshire Wildcats men's ice hockey|US
+New Hampshire Wildcats women's ice hockey|US
+New Jersey Hitmen|US
+New Jersey Rockets|US
+New Mexico Renegades|US
+New South Wales Ice Hockey Association|AU|f
+New York Apple Core|US
+New York Bobcats|US
+New York Hockey Club|US
+New York Raiders|US
+New York Slapshots
+New York Wanderers|US
+Newcastle Wildcats|GB
+Newmarket Hurricanes|CA
+Niagara Fury|CA
+Niagara Ice Hockey Club|GB
+Niagara Purple Eagles men's ice hockey|US
+Niagara Purple Eagles women's ice hockey|US
+Niagara Riverhawks|CA
+Nickel Centre Native Sons|CA
+Niedersächsischer Eissport-Verband|DE|f
+Niort Hockey Club|FR
+Nipawin Hawks|CA
+Nipigon Elks|CA
+Nipissing Alouettes|CA
+Nipissing Lakers men's ice hockey|CA
+Nipissing Lakers Nordic Team|CA
+Nivala Cowboys|FI
+Niverville Clippers
+Nor IK|SE
+NORD|UA
+Nord Cotentin Hockey Plus|FR
+Norrahammars GIS|SE
+Norrköpings AIS|SE
+Norrtälje IK|SE
+Norsborgs IF|SE
+North Ayr Wild|GB
+North Carolina Trailblazers|US
+North Central Hockey Conference
+North Dakota Fighting Hawks women's ice hockey|US
+North Dundas Rockets|CA
+North Edmonton Red Wings|CA
+North Okanagan Knights|CA
+North Peace Navigators|CA
+North Vancouver Wolf Pack|CA
+North Winnipeg Satelites|CA
+North York Renegades|CA
+Northeast Eagles|CA
+Northeast Generals
+Northeastern Huskies men's ice hockey|US
+Northeastern Huskies women's ice hockey|US
+Northern Arizona Lumberjacks men's ice hockey|US
+Northern Cyclones|US
+Northern Maine Pioneers|US
+Northern Michigan Predators|US
+Northern Michigan Wildcats men's ice hockey|US
+Northern Ontario Hockey Association|CA|f
+Northwest Hockey Conference
+Norway House North Stars|CA
+Norwich Cadets men's ice hockey|US
+Norwich Cadets women's ice hockey|US
+Norwood Vipers|CA
+Nottawasaga River Rats|CA
+Nottingham Lions|GB
+NT Pearls|AU
+Nynäshamns IF HC|SE
+O'Leary Eagles|CA
+Oakland Oaks|US
+Oakville Titans|CA
+Oceanside Generals|CA
+Ockelbo IF|SE
+OCN Storm|CA
+Odra Opole|PL
+Ogden Mustangs|US
+Ogres "Essamika"|LV
+Ohio Bobcats men's ice hockey|US
+Ohio State Buckeyes men's ice hockey|US
+Ohio State Buckeyes women's ice hockey|US
+Oil Capitals de Virden|CA
+Oilogosphere|CA
+Okotoks Bisons|CA
+Okotoks Drillers|CA
+OLH Spartak Soběslav|CZ
+Olivia Gdańsk|PL
+Olmec Stone Heads|MX
+Omaha Mavericks men's ice hockey|US
+Oman Ice Sports Committee|OM|f
+Onaping Falls Huskies|CA
+Onesto Tigers Bayreuth|DE
+Onion Lake Border Chiefs|CA
+Ontario Jr. Reign|US
+Ontario Minor Hockey Association||f
+Ontario Tech Ridgebacks women's ice hockey|CA
+Ontario Women's Hockey Association|CA|f
+Orangeville Americans|CA
+Örebro HK Herr|SE
+Oregon Ducks men's ice hockey|US
+Orillia Tundras|CA
+Orléans Loiret Hockey sur Glace|FR
+Örnsköldsviks SK Hockeyklubb|SE
+Oro-Medonte 77's|CA
+Orsa IK|SE
+Osby IK|SE
+Osoyoos Coyotes|CA
+Österreichischer Wintersportclub|AT
+Ottawa Aberdeens|CA
+Ottawa Cliffsides|CA
+Ottawa Gee-Gees men's ice hockey|CA
+Ottawa Jr. Canadians|CA
+Ottawa Jr. Senators|CA
+Ottawa New Edinburghs|CA
+Ottawa West Golden Knights|CA
+OUFK Kharkiv|UA
+Oulun Yliopiston Urheiluseura|FI
+Owen Sound Mercurys|CA
+Owen Sound North Stars|CA
+Owen Sound NorthStars|CA
+Oxford Blades|GB
+Oxford City Stars|GB
+Oxford Shooting Stars
+P.A.L. Jr. Islanders|US
+Pahalampi|FI
+Paimion Haka|FI
+Palm Beach Hawks|US
+Palm Beach Typhoon|US
+Palm Beach Typhoons|US
+Papineauville Vikings|CA
+Para-Eishockey Club Berlin|DE
+Parry Sound Shamrocks|CA
+Partille HK|SE
+Pasadena Maple Leafs|US
+Peaux-Rouges d'Évry|FR
+Pee Dee IceCats|US
+Peguis Juniors|CA
+Pembina Valley Twisters|CA
+Pembroke Royals|CA
+Peninsula Panthers|CA
+Penn Quakers men's ice hockey|US
+Penn State Nittany Lions men's ice hockey|US
+Penn State Nittany Lions women's ice hockey|US
+Penn State women's ice hockey club|US
+Pennsylvania Huntsmen|US
+Penticton Lakers|CA
+Peoria Mustangs|US
+PEPO Hockey|FI
+Per Ols BK|SE
+Perth Blue Wings|CA
+Perth Inferno|AU
+Perth Panthers|GB
+Perth Pelicans|AU
+Perth Sharks|AU
+Peterborough Stars|CA
+Petrolia Squires|CA
+Pétroliers du Nord
+Philadelphia Flyers Junior Hockey Club|US
+Philadelphia Hockey Club|US
+Philadelphia Jr. Jackals|US
+Philadelphia Junior Flyers|US
+Philadelphia Little Flyers|US
+Philadelphia Ramblers|US
+Philadelphia Revolution|US
+Philosophers Nitra|SK
+Phoenix de Montréal|CA
+Phoenix Knights|US
+Phoenix Polar Bears|US
+Piemont Rebelles|IT
+Pincher Creek Panthers|CA
+Pittsburgh Cougars|US
+Pittsburgh Forge|US
+Pittsburgh Jr. Penguins|US
+Pittsburgh Panthers men's ice hockey|US
+Pogoń Lwów|PL
+Pogoń Siedlce|PL
+Ponoka Stampeders|CA
+Port Dover Pirates|CA
+Port Huron Fighting Falcons|US
+Port Moody Panthers|CA
+Port Stanley Sailors|CA
+Portland Jr. Pirates|US
+Post Eagles women's ice hockey|US
+Powassan Eagles|CA
+Powassan Voodoos|CA
+Powell River Regals|CA
+Prince Albert Mintos|CA
+Princeton Posse|CA
+Princeton Tigers men's ice hockey|US
+Princeton Tigers women's ice hockey|US
+Princeville Titans|CA
+Prinsdalen Wheels|NO
+Progym Gyergyószentmiklós|RO
+Providence Friars men's ice hockey|US
+Providence Friars women's ice hockey|US
+Prydniprowśk Dniepropetrowsk|UA
+Pueblo Bulls|US
+Puerto Rico Ice Hockey Association|US|f
+Puget Sound Tomahawks|US
+Purha|FI
+Pyhäselän Urheilijat|FI
+Quad City Jr. Flames|US
+Queen's Golden Gaels|CA
+Queensland Scorchers|AU
+Queenstown Ice Hockey Club|NZ
+Quesnel Kangaroos|CA
+Quinnipiac Bobcats men's ice hockey|US
+Quinnipiac Bobcats women's ice hockey|US
+Raiders IHC 2|GB
+Rama Aces|CA
+Rasta Ishockeyklubb|NO
+Rat trick|US
+Ratinger Ice Aliens|DE
+Rayside-Balfour Sabrecats|CA
+Red Angels Innsbruck|AT
+Red Bank Generals|US
+Red Deer Rustlers|CA
+Red Deer Vipers|CA
+Red River Spartans|US
+Regina Cougars men's ice hockey|CA
+Regina Victorias|CA
+Renfrew Timberwolves|CA
+Renfrew Wolves|CA
+Rennes Cormorans Hockey Club|FR
+Revelstoke Grizzlies|CA
+Rhode Island Eagles|US
+Rhode Island Rams men's ice hockey|US
+Rhode Island Rams women's ice hockey|US
+Rhode Island Storm|US
+Richibucto Bears|CA
+Richmond Hill Rams|CA
+Richmond Rifles|US
+Rideau Hall Rebels|CA
+Riders Univerzita Pardubice|CZ
+Ridge Meadows Flames|CA
+Ridgetown Rebels|CA
+Rigas US|LV
+Rio Grande Valley Killer Bees (USACHL)|US
+Ripley Wolves|CA
+RIT Tigers men's ice hockey|US
+RIT Tigers women's ice hockey|US
+River City Jaguars|US
+River East Royal Knights|CA
+River Vale Skeeters
+Rivier Raiders|US
+RMCSJ Remparts men's ice hockey|CA
+Road Warriors de Greenville|US
+Robert Morris Colonials men's ice hockey|US
+Robert Morris Colonials women's ice hockey|US
+Rochester Grizzlies|US
+Rochester Jr. Americans|US
+Rock Springs Miners|US
+Rockets Hockey Club|US
+Rockland Nationals|CA
+Rødovre SIK|DK
+Roosevelt Lakers women's ice hockey|US
+Rosenhoff Hockey|NO
+Rossland Miners|CA
+Rossland Warriors|CA
+Rouge et Or de l'Université Laval|CA
+Rouyn-Noranda Capitales|CA
+Royal York Royals|CA
+RPI Engineers men's ice hockey|US
+RPI Engineers women's ice hockey|US
+Rum River Mallards|US
+Rusich-Eksima|RU
+Rydaholms SK|SE
+Saanich Braves|CA
+Sächsische Eissport Verband|DE|f
+Sackville Blazers|CA
+Sacred Heart Pioneers men's ice hockey|US
+Sacred Heart Pioneers women's ice hockey|US
+Saddle Lake Warriors|CA
+Säffle HC|SE
+Sagkeeng Hawks|CA
+Saint Anselm Hawks women's ice hockey|US
+Saint John Mohawks|CA
+Saint John Scorpions|CA
+Saint Louis Billikens men's ice hockey|US
+Saint Mary's Huskies women's ice hockey|CA
+Saint Michael's Purple Knights women's ice hockey|US
+Saint-Félicien Multiconcessionnaire|CA
+Saint-Hyacinthe Lauréats|CA
+Saint-Isidore Eagles|CA
+Saint-Leonard Arctic|CA
+Saint-Sauveur IHC|BE
+Sainte-Agathe Montagnards|CA
+SaiPa Naiset|FI
+Sakhalin Yuzhno-Sakhalinsk|RU
+Sala HK|SE
+Salamandra Kharkiv|UA
+Salem Ice Dogs|US
+Saltsjöbadens IF|SE
+San Angelo Saints|US
+San Diego Hawks|US
+San Diego Sabers|US
+Sandvikens IK|SE
+Sanford Titans|CA
+Sapporo Hockey Club|JP
+Sapporo Infinitys|JP
+Saskatchewan Huskies women's ice hockey|CA
+Saskatchewan Prairie Ice|CA
+Saskatoon Blazers|CA
+Saskatoon Olympics|CA
+Saskatoon Rage|CA
+Saskatoon Royals|CA
+Savitaipaleen Urheilijat|FI
+ŠAVŠ Raccoons|CZ
+SC Gaißach|DE
+SC Küsnacht|CH
+SC Langenthal Damen|CH
+SC Monachia München|DE
+SC Riessersee/Kaderhistorie
+Scarborough Sabres|CA
+Scarborough Sting|CA
+Schlittschuh Club Unterseen-Interlaken
+Schreiber Diesels|US
+Schwimmverein Hof 1911|DE
+SDYuShOR Sokil-89 Kyiv|UA
+SDYuShOR Sokil-90 Kyiv|UA
+Seacoast Spartans
+Seaforth Generals|CA
+Seahawks Hockey Club|US
+Seguin Bruins|CA
+Seguin Huskies|CA
+Seibu Bears|JP
+Selkirk Fishermen|CA
+Sexsmith Vipers|CA
+SG Nürnberg|DE
+SG Sabres/Flyers United|AT
+Shallow Lake Crushers|CA
+Sharyn Gol Miners|MN
+Shawville Pontiacs|CA
+Shediac/Cap-Pele Predators|CA
+Shelburne Muskies|CA
+Sherbrooke Cougars|CA
+Sherbrooke Vert et Or men's ice hockey|CA
+Sherwood Metros|CA
+Sherwood-Parkdale Metros|CA
+SHK Hockey|SE
+SHK Hodonín|CZ
+SHK Laima Rīga|LV
+Sicamous Eagles|CA
+Silkeborg SF|DK
+Simon Fraser University men's ice hockey|CA
+Simpeleen Urheilijat|FI
+Simpson Flyers|CA
+Sioux Lookout Flyers|US
+Six Nations Rivermen|US
+Sjödalens IK|SE
+SK Brage|NO
+SK Černošice|CZ
+SK HC Maan Cheb|CZ
+SK Minerva Boskovice|CZ
+SK Reidulf|NO
+SK Spero|NO
+SK Sršni Kutná Hora|CZ
+SK Steady|NO
+SK Telč|CZ
+SK Třebechovice pod Orebem|CZ
+SK Velc Žilina|CZ
+SK Žižkov Praha|CZ
+Skautafélag Reykjavíkur íshokkídeild|IS
+SKKH Atomówki GKS Tychy|PL
+Skogsbo SK|SE
+SKP Rokycany|CZ
+Skutskärs SK|SE
+Śląsk Wrocław|PL
+Slave Lake Wolves|CA
+Slough Jets ENL|GB
+Smiths Falls Bears|CA
+SMS Warszawa|PL
+Södertälje SK Herr|SE
+Soester EG|DE
+Sokol Velká Bystřice|CZ
+Solent & Gosport Devils|GB
+Solent Devils 2|GB
+Sollentuna HC|SE
+Sölvesborgs IK|SE
+Solway Sharks|GB
+Somang Hockey|CA
+Someron Pallo|FI
+Soo Eagles|CA
+Soo Michigan Realtors|US
+Soo Thunderbirds|CA
+Sortavalan Palloilijat|FI
+South Australia Ice Hockey Association|AU|f
+South China Sharks
+South East Prairie Thunder|CA
+South Grenville Jr C Rangers|CA
+South Grenville Rangers|CA
+South Muskoka Shield|CA
+South Shore Kings|US
+South Side Lynx|CA
+Southern Alberta Mustangs|CA
+Southern Oregon Spartans|US
+Southern Suns|AU
+SPAIF|SE
+Spånga IS Hockey|SE
+Spartak MAH|RU
+Spartak Moscou|RU
+Spokane Braves|US
+Spokane Flyers|US
+Spokane Jets|US
+Spokane Spartans|US
+Sportovní klub Kadaň|CZ
+Sports Properties Acquisition Corporation|US
+Sportsklubben Kampørn|NO
+Springfield Express|US
+Springfield Kings (Illinois)|US
+Springfield Pics|US
+Springfield Pride men's ice hockey|US
+Springfield Xtreme|CA
+Spruce Kings de Prince George|CA
+Spryfield Silver & Black Attack|CA
+Squamish Wolf Pack|CA
+St. Adolphe Hawks
+St. Albert Comets|CA
+St. Albert Merchants|CA
+St. Albert Steel|CA
+St. Bon's Bluegolds|CA
+St. Boniface Canadiens|CA
+St. Boniface Mohawks|CA
+St. Boniface Riels|CA
+St. Catharines Saints|CA
+St. Cloud State Huskies men's ice hockey|US
+St. Cloud State Huskies women's ice hockey|US
+St. Croix Seawolves|CA
+St. Francis Xavier women's ice hockey|CA
+St. Francis Xavier X-Men ice hockey|CA
+St. George Dukes|CA
+St. James Canadians|CA
+St. John's Capitals|CA
+St. John's Jr. 50's|CA
+St. John's Jr. Caps|CA
+St. John's Jr. Celtics|CA
+St. Lawrence Saints men's ice hockey|US
+St. Louis Bandits|US
+St. Louis Heartland Eagles|US
+St. Louis Jr. Blues|US
+St. Malo Warriors|CA
+St. Margaret's Bay Mariners|CA
+St. Paul Canadiens|CA
+St. Paul Vulcans|US
+St. Thomas Tommies|CA
+St. Thomas Tommies men's ice hockey|US
+St. Thomas Tommies men's ice hockey|CA
+St. Thomas Tommies women's ice hockey|CA
+St. Thomas Tommies women's ice hockey|US
+St. Vital Victorias|CA
+Stade poitevin hockey club|FR
+Stadion Nový Bydžov|CZ
+Stal Mielec|PL
+Stal Sanok
+Start Katowice|PL
+Steinbach Hawks|CA
+Steinbach Huskies|CA
+Steinbach Pistons|CA
+Stella Gniezno|PL
+Stephenville Jets|CA
+Stettler Lightning|CA
+Stilon Gorzów Wielkopolski|PL
+Stittsville Royals|CA
+Stöcke IF|SE
+Stonehill Skyhawks men's ice hockey|US
+Stonehill Skyhawks women's ice hockey|US
+Stonewall Jets|CA
+Stoney Creek Sabres|CA
+Stony Plain Eagles|CA
+Stouffville Spirit|CA
+Straen Admirals|NO
+Strait Pirates|CA
+Stratford Indians|CA
+Strathcona Bruins|CA
+Strathmore Rockies|CA
+Strathmore Wheatland Kings|CA
+Streatham Hawks|GB
+Streatham Redskins|GB
+Strömsbro/Gävle HF 83|SE
+Stumbras Kaunas
+Sturgeon Falls Lumberjacks|CA
+Stuttgart Rebels|DE
+Stuttgarter ERC|DE
+Sudbury Cubs|CA
+Sudbury Nickel Barons|CA
+Sudrets HC|SE
+Südtiroler Sportverein Leifers|IT
+Summerland Steam|CA
+Summerland Sting|CA
+Summerside IceFox|CA
+Sunderland Chiefs|GB
+Suolahden Urho|FI
+Suomussalmen Palloseura|FI
+Super Series '76-77|RU
+Surrey Knights|CA
+Sutton Sting|GB
+SV Brackwede
+SV Hohenfurch|DE
+Swan Valley Stampeders|CA
+Swift Current Indians|CA
+Swift Current Rampage|CA
+Swindon Top Cats|GB
+Sydney Heat|AU
+Sydney Lightning|AU
+Sydney Maple Leafs|AU
+Sydney Sirens|AU
+Sylvan Lake Admirals|CA
+Syracuse Hornets|US
+Syracuse Stampede|US
+Taber Golden Suns|CA
+Tabergs SK|SE
+Täby HC|SE
+Tahoe Icemen|US
+Taivalkosken Kuohu|FI
+Takasu Clinic Mikage Gretz|JP
+Tallahassee Tide|US
+Tampa Bay Juniors|US
+Tamworth Cyclones|CA
+Tankista Praha|CZ
+Tavistock Royals|CA
+TDC Northern Stars|GB
+Team Canada New Year's Eve Game|CA
+Team Ulysse|CA
+Technika Hockey Brno|CZ
+Tęcza Kielce|PL
+Tegs SK Hockey|SE
+Telford Tigers 2|GB
+Telford Tigers ENL|GB
+Telford Titans|GB
+Temiscaming Royals|CA
+Temiscaming Titans|CA
+Tennessee State Tigers ice hockey|US
+Teräs-Kiekko|FI
+Terrace River Kings|CA
+Texas Jr. Brahmas|US
+Texas Renegades|US
+The Pass Red Devils|CA
+Thedford Dirty Dogs|CA
+Thessalon Flyers|CA
+Thief River Falls Norskies|US
+Thorhild Titans|CA
+Thornhill Thunderbirds|CA
+Three Hills Thrashers|CA
+Thunder Bay Bearcats|US
+Thunder Bay Beavers|CA
+Thunder Bay Bombers|CA
+Thunder Bay Bulldogs|US
+Thunder Bay Flyers|CA
+Thunder Bay Hornets|CA
+Thunder Bay K&A Twins|CA
+Thunder Bay North Stars|US
+Thunder Bay Northern Hawks|CA
+Thunder Bay Stars|CA
+Thunder Bay Twins|CA
+Thunder Hockey Club
+Tibro IK|SE
+Tignish Aces|CA
+Tikkurilan Jää-Veikot|FI
+TJ Apollo Kaznějov|CZ
+TJ Baník Líně|CZ
+TJ BK Nová Paka|CZ
+TJ Božetice|CZ
+TJ Čechie Příkosice|CZ
+TJ HC Rakovník|CZ
+TJ Hluboká nad Vltavou Knights|CZ
+TJ Horní Benešov|CZ
+TJ Hvězda Kladno|CZ
+TJ Jiskra Bezdružice|CZ
+TJ Jiskra Humpolec|CZ
+TJ Lokomotiva Česká Třebová|CZ
+TJ Lokomotiva Veselí nad Lužnicí|CZ
+TJ Město Zbiroh|CZ
+TJ Náměšť nad Oslavou|CZ
+TJ Orli Lanškroun|CZ
+TJ Sokol Horní Lukavice|CZ
+TJ Sokol Lipnice|CZ
+TJ Sokol Losiná|CZ
+TJ Sokol Malá Víska|CZ
+TJ Sokol Mníšek pod Brdy|CZ
+TJ Sokol Radomyšl|CZ
+TJ Sokol Semechnice|CZ
+TJ Sokol Solopisky|CZ
+TJ Sokol Ves Touškov|CZ
+TJ Spartak Nové Město nad Metují|CZ
+TJ Spartak Příbram|CZ
+TJ Spartak Žebrák|CZ
+TJ Sušice|CZ
+TJ Tatran Sedlčany|CZ
+TMU Bold women's ice hockey|CA
+Tokachi Obihiro Ladies|JP
+Toledo Cherokee|US
+Topeka Capitals|US
+Topeka Pilots|US
+Töreboda HF|SE
+Tornion IHC|FI
+Toronto Attack|CA
+Toronto Canada Moose|CA
+Toronto Nationals|CA
+Tottenham Steam|CA
+Towel Power|CA
+Toyo University ice hockey club|JP
+Toyota Cygnus|JP
+Trafford Metros|GB
+Trångsunds IF|SE
+Transcona Railer Express|CA
+Traverse City North Stars|US
+Trent Excalibur men's ice hockey|CA
+Tri-City Titans|US
+Tri-Town Thunder|CA
+Trinity Western Spartans men's ice hockey|CA
+Trinity Western Spartans women's ice hockey|CA
+Trollhättans HC|SE
+TSV 1862 Erding|DE
+TSV Schliersee|DE
+TSV Schongau|DE
+Tucson Icemen|US
+Tucson Tilt|US
+Tulsa Rampage|US
+Tuolluvaara IF|SE
+Turku HC|FI
+TuS Geretsried|DE
+Twin Cities Northern Lights|US
+Twin City Steel|US
+TWU Titans|CA
+Tyresö Hockey|SE
+UCL Yetis|GB
+UConn Huskies men's ice hockey|US
+UConn Huskies women's ice hockey|US
+Uddeholms IF|SE
+Uddevalla HC|SE
+UEC Mödling|AT
+UHT Sabers Oświęcim|PL
+UIC Flames men's ice hockey|US
+UK Hockey Prague|CZ
+Uleåborg AIK|FI
+Ullensaker Issportklubb|NO
+UMass Lowell River Hawks men's ice hockey|US
+UMass Minutemen ice hockey|US
+UMass Minutemen women's ice hockey|US
+UMB Hockey Team|SK
+UNB Reds men's ice hockey|CA
+UNB Reds women's ice hockey|CA
+Uncle Sam Trojans de Troy|US
+Union Garnet Chargers men's ice hockey|US
+Union Garnet Chargers women's ice hockey|US
+Union Sportive Le Vésinet Hockey|FR
+Unions Rīga|LV
+UNIted HK|CZ
+United Hockey Union|US|f
+United States Coast Guard Cutters|US
+Universel Collège Gatineau|CA
+Universel Sherbrooke|CA
+University of Manitoba Grads|CA
+University of Western Australia Hockey Club|AU
+University Spartacus|SK
+UPEI Panthers women's ice hockey|CA
+UQAC Inuk men's ice hockey|CA
+Urartu Yerevan|AM
+USA Warriors|US
+Ustinka Ust-Kamenogorsk|KZ
+Utica Jr. Comets
+Utica Mohawks|US
+Valence Hockey sur Glace|FR
+Valencia Flyers|US
+Valley Jr. Warriors|US
+Valleyfield Braves|CA
+Vancouver Griffins|CA
+Vancouver Lions
+Vancouver Villas|CA
+Vanderhoof Bears|CA
+Vänersborgs HC
+Vankleek Hill Cougars|CA
+Vansbro AIK|SE
+Varteig Ishockeyklubb|NO
+Vasa HC|SE
+Västerhaninge IF|SE
+Västerhaninge IF Ishockey|SE
+Vättersnäs IF|SE
+Vaughan Stars|CA
+Vaughan Vipers|CA
+Växjö IK|SE
+Växjö Lakers Dam|SE
+Vectis Tigers|GB
+Vegreville Rangers|CA
+Vehmaisten Urheilijat|FI
+Vermilion Tigers|CA
+Vermont Catamounts women's ice hockey|US
+Vermuntilan Tempo|FI
+Vernal Oilers|US
+Vernon Canadians|CA
+Vernon Vipers|CA
+Vėtra Wilno
+VG-62|FI
+Victoria Clubs
+Victoria Cougars|CA
+Victoria Vikes men's ice hockey|CA
+Viikingit|FI
+VIK Västerås Hockey Klubb Ungdom|SE
+Viking HC|SE
+Villach Lady Hawks|AT
+VIM-Berkut|UA
+Virginia Raiders|US
+Virserums SGF|SE
+Viry Hockey 91|FR
+VoIF Diana|SE
+Vojens Ishockey Klub|DK
+Vortex Sapporo|JP
+VŠE Falcons Prague|CZ
+VSK Technika Brno|CZ
+VTJ Ještěd Liberec|CZ
+VUT Cavaliers Brno|CZ
+Vympel Mejdouretchensk
+WA Diamonds|AU
+Wainwright Bisons|CA
+Wakatipu Wild|NZ
+Walkerton Capitals|CA
+Walpole Express|US
+Warkis|FI
+Warman Wolverines|CA
+Warrior Ice Arena|US
+Wasaga River Dragons|CA
+Washington Eagles|US
+Washington Jr. Nationals|US
+Washington Power|US
+Wausau Cyclones|US
+Wausau RiverWolves
+Wawa Travellers|CA
+Wayne State Warriors men's ice hockey|US
+Wayne State Warriors women's ice hockey|US
+Waywayseecappo Wolverines|CA
+Weiz Bulls|AT
+Wentworth Gryphins|CA
+Weserstars Bremen|DE
+West Bend Power
+West Carleton Inferno|CA
+West Chester Wolves
+West Chester Wolves|US
+West Kelowna Warriors|CA
+West Kent Steamers|CA
+West Springfield Highlanders|US
+Western Australian Ice Hockey Association|AU|f
+Western Michigan Broncos men's ice hockey|US
+Western Ontario Athletic Association||f
+Western Province Ice Hockey Association|ZA|f
+Western Red Wings|CA
+Western Royals|CA
+Western Wisconsin Hockey Conference
+Westfort Hurricanes|CA
+Westfort Maroons|CA
+Weston Dodgers|CA
+Westport Rideaus|CA
+Westshore Stingers|CA
+Westshore Wolves|CA
+Whitby Fury|CA
+Whitby Lawmen|CA
+Whitby Wildcats
+White Lions|SE
+White Rock Whalers|CA
+Whitecourt Wolverines|CA
+Whitehorse Huskies|CA
+Wichita Falls Force
+Wichita Junior Thunder|US
+Widnes Wild|GB
+Williams Ephs men's ice hockey|US
+Williams Lake Mustangs|CA
+Williams Lake Stampeders|CA
+Williams Lake TimberWolves|CA
+Winchester Hawks|CA
+Windsor Royals|CA
+Windsor St. Clair Saints|CA
+Wingham Bulls|CA
+Winnipeg Freeze|CA
+Winnipeg Maroons|CA
+Winnipeg Rangers|CA
+Wisconsin Badgers men's ice hockey|US
+Wisconsin Badgers women's ice hockey|US
+Wisconsin Wilderness|US
+Wisconsin–River Falls Falcons men's ice hockey|US
+Wisconsin–River Falls Falcons women's ice hockey|US
+WKS Gwardia Warszawa|PL
+Włókniarz Łódź|PL
+Włókniarz Zgierz|PL
+Woodstock Slammers|CA
+Wooster Oilers|US
+Worcester Warriors|US
+Yale Bulldogs men's ice hockey|US
+Yale Bulldogs women's ice hockey|US
+Yellowstone Quake|US
+Yessil Petropavlovsk|KZ
+Yonsei University Ice hockey club|KR
+York Lions women's ice hockey|CA
+Yorkton Terriers|CA
+Ytterån/Waplans SK|SE
+ŽHK Iskra Banská Bystrica|SK
+ŽHK Šarišanka Prešov|SK
+Znicz Pruszków|PL
+ZSC Lions Frauen|CH
+Академия Михайлова — Юниор|RU
+Алтайские Беркуты|RU
+Ангарский Ермак|RU
+Арктик-Университет|RU
+Арктика
+Барс|UA
+Беэр-Шева
+Блумингтон Бизон
+Буревестник|RU
+Варшавянка
+Ватиким
+Владимир|RU
+Гедера
+Горняк|RU
+Диагностика|RU
+Дизелист|RU
+Динамо|RU
+Динамо|UA
+Драгуны|RU
+Еней|UA
+Завод имени Масленникова|SU
+Заполярник
+Звезда|RU
+ІВАРс|UA
+Казахмыс|KZ
+Київ Кепіталз|UA
+КК Црвена звезда|RS
+Клин|RU
+Коммунальщик|RU
+Корд|RU
+Кристалл|RU
+КРС-БСУ
+Кфар-Сава Кингз
+Лайонс Джерузалем
+Лайтнинг
+Легион Ришон
+ЛИИЖТ
+Локо-Юниор|RU
+Локомотив
+Луч
+Львы
+Маалот Вулвз
+МГУ
+Межрегиональное отраслевое объединение работодателей профессионального хоккея|RU
+Мечел|RU
+Найтс
+Нетания Фрогс
+Ниндзяс
+Ниндзяс Бат-Ям
+ОГИ|RU
+Перцы
+Петах-Тиква Уингс
+Полёт
+Полиграфмаш|RU
+Прогресс
+Раанана Шаркс
+Ришон Монстерс
+Россия
+Россошь|RU
+СДЮШОР «Крижинка»|UA|a
+Сестри Кракен|UA
+Сильвер Фокс
+СКА
+СКА МВО
+СКА-Металлург
+Спартак
+Спартак|UA
+Тверичи
+Тель-Авив Адмиралс
+Трашерз
+Тюменские Лисицы|RU
+Факел
+Хаммерс
+Харламовец
+Хитмен
+Хокейна школа «Сокіл»|UA|a
+Центральное скаутское агентство НХЛ
+Цоран Фальконс
+Югра|RU
+Юниор-Спутник|RU
+Юность|BY
+Ямальские Стерхи|RU
+セトルブレイズ|JP
+タダノアイスホッケークラブ|JP
+明治大学スケート部|JP
+西武ホワイトベアーズ|JP
+香川アイスフェローズ|JP
+AaB Ishockey|DK
+AaB Ishockey Damer|DK
+AIK IF Herr|SE
+Albion Britons men's ice hockey|US
+Almtuna IS Dam|SE
+Älvdalens HK|SE
+Amerigol International Hockey Association|US|f
+Angels Jégkorong Sportegyesület|HU
+Ångermanland Ice Hockey Association|SE|f
+Ångermanland TV-pucken boys' team|SE
+Ankara Büyükşehir Belediyesi Spor Kulübü|TR
+Argovia Stars|CH
+ASK Crimmitschau|DD
+Asplöven HF|SE
+Aurora Ishockeyklubb Narvik|NO
+Avtomobilist Kyiv|UA
+Bålsta IF|SE
+Beijing Swift|CN
+BIK Karlskoga Herr
+BK Dixhof|SE
+Blekinge Ice Hockey Association|SE|f
+Blekinge TV-pucken boys' team|SE
+Bohuslän-Dal Ice Hockey Association|SE|f
+Bohuslän–Dal TV-pucken boys' team|SE
+Boston Bandits|US
+Boston College Club Hockey|US
+Boston Girls' Hockey Team|US
+Boston Storm|US
+Brinkens IF|SE
+Brynäs IF Herr|SE
+Cambridge Rivulettes|CA
+Condors du CÉGEP Beauce-Appalaches|CA
+CSU Știința București|RO
+Dalarna Ice Hockey Association|SE|f
+Dalarna TV-pucken boys' team|SE
+Dalarna TV-pucken girls' team|SE
+Danderyds HC|SE
+DEL All-Stars|DE
+Denison Big Red men's ice hockey|US
+Djurgårdens IF IHF Herr|SE
+ERV Chemnitz 07|DE
+Espoo Blues Naiset|FI
+Etelä-Vantaan Urheilijat Naiset|FI
+Etobicoke Dolphins|CA
+EV Zug Damen|CH
+EV Zug Women's Team|CH
+Färjestads BK Herr|SE
+Fédération française des Sports d'Hiver|FR|f
+First Nation Screaming Eagles|CA
+Flemingsbergs IF|SE
+Floda-Gråbo HC|SE
+Florida Fusion|US
+FOC Farsta IF|SE
+Frederikshavn IK Kvinder|DK
+Frölunda HC Herr|SE
+Gästrikland Ice Hockey Association|SE|f
+Gästrikland TV-pucken boys' team|SE
+Gentofte Lady Stars|DK
+Gloucester Rangers|CA
+Göteborg Ice Hockey Association|SE|f
+Göteborg TV-pucken boys' team|SE
+Gotland Ice Hockey Association|SE|f
+Gotland TV-pucken boys' team|SE
+Grimsby Red Wings|GB
+Halland TV-pucken boys' team|SE
+Hälsingland Ice Hockey Association|SE|f
+Hälsingland TV-pucken boys' team|SE
+Hammarby IF Hockey|SE
+Hammarby IF Ishockeyförening Herr|SE
+Harbin Women's Ice Hockey Team|CN
+Härryda HC|SE
+HC Cherokees|CZ
+HC Energia Karlovy Vary|CZ
+HC Manki Jičín|CZ
+HC Neuilly-sur-Marne Féminin Elite|FR
+HC Příbram|CZ
+HC Thurgau Ladies|CH
+HC Vita Hästen
+HCM Galati
+Hebei Women's Ice Hockey Team|CN
+Herlev IK Kvinder|DK
+Herning IK|DK
+HK Kometerna|SE
+HK Polyot|RU
+Hockey Club de Châlons-en-Champagne|FR
+Hockey Club Vlci Jablonec nad Nisou
+Hornstulls IF|SE
+Hovås HC|SE
+HV71 Herr|SE
+Hvidovre Ishockey Klub Kvinder|DK
+Ice Devils Bad Nauheim|DE
+ICE Dream Košice|SK
+Icefighters Leipzig|DE
+IF Björklöven Dam|SE
+IF Björklöven Herr|SE
+IF Johanniterpojkarna|SE
+IK Göta B|SE
+Itä-Helsingin Kiekko Naiset|FI
+Jääkiekon SM-liiga|FI
+Jämtland–Härjedalen Ice Hockey Association|SE|f
+Jämtland–Härjedalen TV-pucken boys' team|SE
+Karlskrona HK Herr|SE
+Kenya Federation of Ice Sports|KE|f
+KHL Stars
+Kinder- und Jugendsportschule "Heinrich Rau" Berlin|DD|a
+Kinder- und Jugendsportschule Erfurt|DD|a
+Komi men's bandy team|SU
+KSC Küssnacht am Rigi|CH
+Kungliga Hälsinge Flygflottiljs IF|SE
+Kvarnsvedens GoIF|SE
+Lexington Patriots|US
+Linköping HC Herr|SE
+Lions Hockey|SE
+London Dragons|GB
+Luleå HF Herr|SE
+MAC Budapest Women|HU
+MAC Marilyn Budapest|HU
+Malax IF|FI
+Malmö Redhawks Dam|SE
+Malmö Redhawks Herr|SE
+Medelpad Ice Hockey Association|SE|f
+Medelpad TV-pucken boys' team|SE
+Men's ice hockey club
+MERC-Eishockey Mannheim|DE
+Metallurg Achinsk|SU
+Miami RedHawks women's ice hockey|US
+Mora IK Herr|SE
+Nacka HK Dam|SE
+Nepean Jr. Wildcats|CA
+Norrbotten Ice Hockey Association|SE|f
+Norrbotten TV-pucken boys' team|SE
+Norrbotten TV-pucken girls' team|SE
+Northern Wildcats|CA
+Oak Ridges Dynes|CA
+Odense IK Kvinder|DK
+Ontario women's ice hockey team|CA
+Örebro County Ice Hockey Association|SE|f
+Örebro County TV-pucken boys' team|SE
+Örebro IK Herr|SE
+Östergötland Ice Hockey Association|SE|f
+Östergötland TV-pucken boys' team|SE
+Pelicans 2000|FI
+Pittsburgh Yellow Jackets|US
+Puolangan Ryhti|FI
+Qiqihar R&DT Women's Ice Hockey Club|CN
+Rampage Veszprém|HU
+Real Torino HC|IT
+Region East|SE|f
+Region North|SE|f
+Region South|SE|f
+Region West|SE|f
+Rødovre Mighty Bulls Q|DK
+Rögle BK Herr|SE
+Rungsted Ishockey Klub|DK
+Russia 25|RU
+Sanesu Orques|JP
+SC Rapperswil-Jona Lakers Damen|CH
+SC Reinach Damen|CH
+Shanghai WHT|CN
+Sharks Mechelen|BE
+Sharks Women Mechelen|BE
+Sheffield Bears|GB
+SHIGA BLUE RIZE IHC|JP
+Showa University Blue Winds|JP
+Sichuan Women's Ice Hockey Team|CN
+Silesian Metropolis Katowice|PL
+SK Karviná|CZ
+Skåne Ice Hockey Association|SE|f
+Skåne TV-pucken boys' team|SE
+Skellefteå AIK Herr|SE
+ŠKO Miloslavov|SK
+SKSO Yekaterinburg|RU
+Skycity Stampede|NZ
+SL Ludvika|SE
+Småland Ice Hockey Association|SE|f
+Småland TV-pucken boys' team|SE
+Småland TV-pucken girls' team|SE
+Södermanland Ice Hockey Association|SE|f
+Södermanland TV-pucken boys' team|SE
+Södermanland TV-pucken girls' team|SE
+Sörhaga IK|SE
+Sorunda-Ösmo HC|SE
+Stallarholmens AIF|SE
+Stockholm TV-pucken boys' team|SE
+Stockholm TV-pucken girls' team|SE
+SV Apfeldorf|DE
+Syracuse Women’s Club Hockey|US
+Thule IF|SE
+Timrå IK Herr|SE
+TJ Jiskra Třeboň|CZ
+Tokyo Wilds Blaze|JP
+Top Team Peking|CN
+Torpedo Öskemen|KZ
+Trelleborgs IF|SE
+TuS 1860 Pfarrkirchen|DE
+TuS Harsefeld|DE
+Tuusulan Juniorikiekko ry|FI
+Tweedia Crest|JP
+Uppland Ice Hockey Association|SE|f
+Uppland TV-pucken boys' team|SE
+Värmland Ice Hockey Association|SE|f
+Värmland TV-pucken boys' team|SE
+Värmland TV-pucken girls' team|SE
+Väsby IK HK Herr|SE
+Västerås IK Herr|SE
+Västerbotten Ice Hockey Association|SE|f
+Västerbotten TV-pucken boys' team|SE
+Västergötland Ice Hockey Association|SE|f
+Västergötland TV-pucken boys' team|SE
+Västergötland TV-pucken girls' team|SE
+Västmanland Ice Hockey Association|SE|f
+Västmanland TV-pucken boys' team|SE
+Växjö Lakers Herr|SE
+Veddige HK|SE
+VHL Stars|RU
+Vilhelmina IK|SE
+Vislanda IF|SE
+VLCI Žilina|SK
+Vympel Mezhdurechensk|RU
+ŽHK Michalovce|SK
+ŽHK Poprad|SK
+ŽHKm Zvolen|SK
+Молот-Прикамье-2|RU

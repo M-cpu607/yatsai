@@ -1,0 +1,451 @@
+Clube de Regatas do Flamengo|BR
+Botafogo FR|BR
+Grasshopper Zurich|CH||GC
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+Fédération internationale des sociétés d'aviron|CH|f|FISA
+Dinamo Moscou|RU
+Sportclub Magdebourg|DD
+CS Dinamo București|RO
+Buckeyes d'Ohio State|US
+Trojans de l'USC|US
+Golden Bears de Californie|US
+Huskies de Washington|US
+Orange de Syracuse|US
+AZS Wrocław|PL
+Beavers de l'État de l'Oregon|US
+Blue Devils de Duke|US
+Bulldogs de Gonzaga|US
+Circolo Canottieri Napoli|IT
+Club Universitario de Buenos Aires|AR
+CSM Bucarest|RO
+Heidelberger Ruderklub 1872 e.V.|DE
+Frank Samuelsen et George Harbo|US
+Midshipmen de la Navy|US
+NTNUI|NO
+Association d'aviron Hondarribia|ES
+Club athlétique Illunbe|ES
+Club d'aviron Aita Mari|ES
+Club d'aviron Arkote|ES
+Club d'aviron Cabo de Cruz|ES
+Club d'aviron Camargo|ES
+Club d'aviron Deusto|ES
+Club d'aviron Hibaika|ES
+Club d'aviron Isuntza|ES
+Club d'aviron Mecos|ES
+Club d'aviron Ondarroa|ES
+Club d'aviron Orio|ES
+Club d'aviron Urdaibai|ES
+Club d'aviron Zarautz|ES
+Club de Regatas Lima|PE
+Club de régates Perillo|ES
+Club San Fernando|AR
+Itsasoko Ama|ES
+Laredo Aviron Club|ES
+Liceo Naval|AR
+Regatas Corrientes|AR
+Société d'aviron Koxtape|ES
+Société d'aviron San Pedro|ES
+Société sportive d'aviron Astillero|ES
+Société sportive d'aviron Kaiku|ES
+Société sportive d'aviron Pedreña|ES
+Société sportive Samertolameu|ES
+Société sportive Tirán|ES
+British Rowing|GB|f
+Broncos de Santa Clara|US
+Charilaos Trikoupis Messolonghi B.C.|GR
+Circolo Canottieri Aniene|IT
+Circolo Nautico Posillipo|IT
+Club d'aviron Arraun Lagunak|ES
+Club d'aviron Colindres|ES
+Club d'aviron Getaria|ES
+Club d'aviron Getxo|ES
+Club d'aviron Pontejos|ES
+Club d'aviron Raspas|ES
+Club d'aviron San Nicolas|ES
+Club d'aviron Santander|ES
+Club d'aviron Ur-Kirolak|ES
+Club d'aviron Zierbena|ES
+Club de Mar de Castropol|ES
+Club de Remo Ares|ES
+Club de Remo Puebla|ES
+Club do Mar Mugardos|ES
+Club Náutico Hacoaj|AR
+Club sportif d'aviron Kaiarriba|ES
+Deutscher Ruderverband|DE|f
+Donibaneko Arraunlariak|ES
+Hamar IL|NO
+Lions de Loyola Marymount|US
+Montevideo Rowing Club|UY
+Reale Società Canottieri Cerea|IT
+Royal Barcelona Maritime Club|ES
+Royal Tarragona Yacht Club|ES
+Santoña Club d'aviron|ES
+SC Einheit Dresden|DD
+Société sportive culturelle Michelin|ES
+Société sportive d'aviron Castreña|ES
+1972 New Zealand eight|NZ
+Asociación Deportiva Esteirana Remo|ES
+Budapesti Honvéd SE|HU
+Buenos Aires Rowing Club|AR
+Canottieri Lario|IT
+Círculo de Labradores|ES
+Club Canottieri Italiani|AR
+Club d'aviron Algorta|ES
+Club d'aviron Elantxobe|ES
+Club d'aviron Iberia|ES
+Club d'aviron La Maruca|ES
+Club d'aviron Mundaka|ES
+Club d'aviron Peñacastillo|ES
+Club d'aviron Ur Joko|FR
+Club de Mar Bueu|ES
+Club de Remo Amegrove|ES
+Club de Remo Barquereño|ES
+Club de Remo Coruxo|ES
+Club de Remo Náutico de Riveira|ES
+Club de Remo Rianxo|ES
+Club de Remo Suances|ES
+Club de Remo Vilaxoán|ES
+Club Mendoza de Regatas|AR
+Club Natació Badalona|ES
+Club Natació Banyoles|ES
+Club Náutico de Luanco|ES
+Club Náutico Sevilla|ES
+Club Remo Chapela|ES
+Club sportif Fortuna|ES
+Club sportif Santiagotarrak|ES
+Clube Fluvial Portuense|PT
+CSKA Kiev|UA
+Fédération italienne d'aviron|IT|f
+Fédération royale belge d'aviron|BE|f
+Gruppo Sportivo FIAT|IT
+Hellenic Nautical Club of Alexandria|EG
+Hernani Arraun Elkartea|ES
+Kälarne IK|SE
+Lapurdiko Arraun Taldea|FR
+Mutriku Arraun Taldea|ES
+Real Club Náutico de Vigo|ES
+Reale Yacht club canottieri Savoia|IT
+Regatta Club Guanabara|BR
+Rowing club Vila de Cangas|ES
+Royal Regatta Club of Alicante|ES
+Sociedade Deportiva As Xubias|ES
+Sport Club do Porto|PT
+The Gold Four|DK
+Tolosaldeko Arraun Kluba|ES
+Bærum RK|NO
+Calgary Dinos|CA
+Campana Boat Club|AR
+Centro Deportivo Mariñeiro|ES
+Centro Natación Helios|ES
+Chimparta|ES
+Chinese Rowing Association|CN|f
+Christ Church Boat Club|GB
+Circolo Canottieri Roma|IT
+Circolo Eridano|IT
+Círculo Cultural Deportivo Cesantes|ES
+Club d'aviron Bermeo|ES
+Club de Mar de Aviles|ES
+Club de Regatas L'Aviron|AR
+Club de Regatas Rosario|AR
+Club de Remo A Cabana|ES
+Club de Remo Busturialdea|ES
+Club de Remo Carasa-Voto|ES
+Club de Remo Cedeira|ES
+Club de Remo Kiriko|ES
+Club de Remo Muros|ES
+Club de Remo San Pantaleón|ES
+Club de Remo Virxe da Guía|ES
+Club Deportivo Amaikak Bat|ES
+Club Deportivo Esperanza|ES
+Club Deportivo Jaizkibel|ES
+Club Esportiu Universitari|ES
+Club Nàutic Bétulo|ES
+Club Náutico El Masnou|ES
+Club Naval de Pontevedra|ES
+Clube de Regatas Saldanha da Gama|BR
+Comisión de Remo Donostia|ES
+Croatian Rowing Federation|HR|f
+Dolphin Club|US
+Empuje (Donostia)|ES
+Endaika|FR
+Erster Kieler Ruder-Club von 1862|DE
+Estonian Rowing Association|EE|f
+Fédération américaine d'aviron|US|f
+Fédération française d'aviron|FR|f
+Fédération suisse des sociétés d'aviron|CH|f
+Gießener Rudergesellschaft 1877|DE
+Globe Rowing Club|GB
+Grêmio Náutico União|BR
+Ibaeta (remo)|ES
+Ibaialde Arraun Elkartea|FR
+Intercollegiate Rowing Association|US|f
+Kai-alde|ES
+Loiolatarra|ES
+Lübecker Ruder-Gesellschaft von 1885|DE
+Lutxana Arraun Elkartea|ES
+Merton College Boat Club|GB
+National Association of Amateur Oarsmen||f
+Oiartzungo Itsaslapurrak Arraun Elkartea|ES
+Pakistan Rowing Federation|PK|f
+Paris Crew|CA
+Pocock Rowing Center|US
+Real Club Mediterraneo|ES
+Redbirds|CA
+Remeros del Nalón|ES
+Rowing Australia|AU|f
+Rowing Club Genovese|IT
+Rowing Federation of India|IN|f
+Ruderverein Neptun Konstanz|DE
+Scilly Boys
+Slovenian Rowing Federation|SI|f
+Società Canottieri Esperia-Torino|IT
+Société nautique d'Avignon|FR
+South End Rowing Club|US
+Sport nautique bisontin|FR
+SV Halle|DE
+TeamBath|GB
+The East Flemish Rowing League|BE
+Tigre Sailing Club|AR
+Txapel Aundi|ES
+Unione Canottieri Livornesi|IT
+West Australian Rowing Club|AU
+Wisconsin Badgers crew|US
+1982 New Zealand eight|NZ
+1984 Canadian Mens Rowing Eight|CA
+AB Severn Rowing Club|GB
+American Collegiate Rowing Association|US|f
+Arkonia Szczecin (klub wielosekcyjny)|PL
+Associação Atlética São Paulo|BR
+Australian Paralympic Rowing Team|AU
+Austrian Rowing Federation|AT|f
+AZS Politechnika Wrocławska|PL
+Badok 13 Beteranoen Arraunketa Elkartea|ES
+Bamberger Rudergesellschaft von 1884|DE
+Bari Vogatori 1894|IT
+Bilbao Arraunlari Beteranoak|ES
+Bremer Ruder-Club Hansa|DE
+Bremer Ruderverein von 1882|DE
+Brown University Rowing|US
+Bryn Mawr Owls|US
+Canottieri Caprera|IT
+Canottieri Padova|IT
+Canottieri Sebino
+Canottieri Ticino Pavia|IT
+Canottieri Trieste|IT
+Canottieri Varese|IT
+Celler Ruderverein|DE
+Cercle des Régates de Bruxelles|BE
+Circolo Canottieri Saturnia|IT
+Circolo Nautico Stabia|IT
+Club de Mar de Barcelona|ES
+Club de Rem Santa Cristina|ES
+Club de Rem Tortosa|ES
+Club de Remo Argoños|ES
+Club de remo Ciudad de Sevilla|ES
+Club de Remo Deba|ES
+Club de Remo Guadalquivir 86|ES
+Club de Remo La Planchada|ES
+Club de Remo La Unión de Medal|ES
+Club de Remo Lodosa|ES
+Club de Remo Narón|ES
+Club de Remo Olímpico do Mandeo|ES
+Club de Remo Robaleira|ES
+Club de Remo Ruber|ES
+Club de Remo San Felipe|ES
+Club de Remo Torrevieja|ES
+Club de Remo Trasmiera|ES
+Club de Remo Txampa|ES
+Club de Remo URME|ES
+Club Deportivo Náutico Itsas-Lagunak de Barakaldo|ES
+Club Deportivo Rebalaje|ES
+Club Deportivo Universitario Polideportivo Valencia|ES
+Club do Mar Noia|ES
+Club Karepas|ES
+Club Nàutic Amposta|ES
+Club Nàutic Salou|ES
+Club Náutico de Navarra|ES
+Club Náutico Remeros del Navia|ES
+Club nautique Libourne 1876|FR
+Club Remo do Miño|ES
+Colby Mules|US
+Cornell Big Red rowing|US
+Crefelder Ruder-Club 1883|DE
+Dansk Forening for Rosport|DK
+Donau-Ruder-Club Ingolstadt von 1889|DE
+Donsö IS|SE
+Duisburger Ruderverein|DE
+Erster Wiener Ruderclub LIA|AT
+Esbo Idrottsförening|FI
+Espoon Tapiot|FI
+Essen-Werdener Ruder-Club von 1896|DE
+Fédération tunisienne d'aviron|TN|f
+Federazione Italiana Canottaggio Sedile Fisso|IT|f
+Finnish Canoeing and Rowing Federation|FI|f
+Fremantle Rowing Club|AU
+Getaria-Tolosa|ES
+Ghana Rowing and Canoeing Association|GH|f
+Grêmio Náutico Gaúcho|BR
+Gruppo Sportivo Paralimpico della Difesa|IT
+Gymnastics Society Ligure Christopher Columbus|IT
+Hammarby IF Rodd|SE
+Hanauer Ruderclub Hassia|DE
+Hanauer Rudergesellschaft 1879|DE
+Hannoverscher Ruder-Club von 1880|DE
+Heilbronner RG Schwaben|DE
+Horten Roklubb|NO
+HRV Böllberg/Nelson|DE
+Hürther Rudergesellschaft|DE
+Idroscalo Club|IT
+Japan Rowing Association|JP|f
+Kansas Crew|US
+Karlsruher Ruder-Verein Wiking v. 1879|DE
+Kettwiger Rudergesellschaft|DE
+Koblenzer Ruderclub Rhenania 1877/1921|DE
+Kristiansand RK|NO
+Mainzer Ruder-Gesellschaft 1898|DE
+Mainzer Ruder-Verein von 1878|DE
+Mannheimer Ruder-Club von 1875|DE
+McGill University Rowing Club|CA
+Michigan Men's Rowing Team|US
+Mountain Pacific Sports Federation|US|f
+Münchener Ruder-Club von 1880|DE
+National Women's Rowing Association|US
+Nesteen Soutajat|FI
+Neusser Ruderverein|DE
+Norges Roforbund|NO|f
+Norsk Roklub Berlin|DE
+Norske Studenters Roklub|NO
+Oarsome Foursome|AU
+Olympischer Ruderclub Rostock von 1956|DE
+Omilos Ereton|GR
+Pasai Donibaneko traineruak|ES
+Passauer Ruderverein von 1874|DE
+Pelops Meladias|TR
+Plentzia Traineru Baltza Arraun Kluba|ES
+Real Club Náutico de Valencia|ES
+Real Madrid rowing|ES
+Regensburger Ruderverein von 1898|DE
+Rendsburger Ruderverein|DE
+RG Wiking Berlin|DE
+Romanian Rowing Federation|RO|f
+Rowing Canada|CA|f
+Rowing Ireland|IE|f
+Rowing New Zealand|NZ|f
+Rowing South Africa|ZA|f
+Rowing Victoria|AU|f
+Ruder- und Tennisgesellschaft Wesel|DE
+Ruder-Club Karlstadt 1928|DE
+Ruder-Club Nassovia Höchst 1881|DE
+Ruder-Club Saar 1885|DE
+Ruder-Union Arkona Berlin 1879|DE
+Ruder-Verein Osterholz-Scharmbeck von 1901|DE
+Ruderclub Meschede|DE
+Ruderclub Nürtingen|DE
+Ruderclub Undine Radolfzell|DE
+Ruderclub Westfalen Herdecke 1929|DE
+Rudergesellschaft Germania Kiel|DE
+Rudergesellschaft München 1972|DE
+Rudergesellschaft Treis-Karden 1969|DE
+Rudergesellschaft Wetzlar 1880|DE
+Rudergruppe Geesthacht von 1912|DE
+Ruderklub am Baldeneysee|DE
+Ruderverein Dorsten|DE
+Ruderverein Rauxel 1922|DE
+Ruderverein Saarbrücken|DE
+Ruderverein Treviris 1921|DE
+Ruderverein Weser von 1885|DE
+Rudervereinigung Hellas-Titania Berlin|DE
+RV Ingelheim 1920|DE
+Saarbrücker Rudergesellschaft Undine|DE
+Sala Calvet|ES|a
+Scholastic Rowing Association of America||f
+Schweriner Rudergesellschaft|DE
+Schwimmverein Hof 1911|DE
+Scottish Rowing|GB|f
+Seattle Pacific Falcons|US
+Seccio Esportiva Universitat D'Alacant|ES
+Sestaoko traineruak|ES
+Società Canottieri Ceresio|CH
+Società Canottieri Trinacria|IT
+Società Ginnastica Triestina Nautica|IT
+Società Nautica Giacinto Pullino|IT
+Società Triestina Canottieri Adria 1877|IT
+Spanish Rowing Federation|ES|f
+Spartak Moscou|RU
+Steeler Ruder-Verein|DE
+Stuttgarter Rudergesellschaft von 1899|DE
+Sudbury Rowing Club|GB
+Swan River Rowing Club|AU
+Syracuse Orange men's rowing|US
+Turnverein 1877 Essen-Kupferdreh|DE
+Turun Soutajat|FI
+UCLA Women's Rowing|US
+Ulmer Ruderclub Donau|DE
+UMass Minutewomen rowing|US
+University of St Andrews Boat Club|GB
+USC Magdeburg|DE
+USV Potsdam|DE
+USV TU Dresden|DE
+Vänersborgs roddklubb|SE
+Vaxholms Roddförening|SE
+Vihtavuoren Pamaus|FI
+Virginia Scholastic Rowing Association|US|f
+Wassersportverein Honnef|DE
+Wellington Rowing Association|NZ|f
+West Side Rowing Club|US
+Western Washington Vikings women's rowing|US
+Worcester College Boat Club|GB
+Würzburger Ruderverein Bayern von 1875/1905|DE
+ZLAC Rowing Club|US
+Гребной клуб "Знамя"|RU
+A.E. Xino-Xano Deltebre|ES
+A.V. Baix A Mar Torredembarra|ES
+Arab Rowing Federation||f
+Asociación Deportiva Remeros de Calafell|ES
+Balkan Rowing Association||f
+Barcelona Club de Rem|ES
+Capgrossos de Mataró|ES
+Cincinnati Junior Rowing Club|US
+Club de Rem Xon´S Empuriabrava|ES
+Club de Remo Pescadores|ES
+Club de Remo Río Grande|ES
+Club de Remo Treumal|ES
+Club Esportiu Les Panteres Grogues|ES
+Club Esportiu Olimpic Barcelona|ES
+Club Nàutic Flix|ES
+Club Nàutic Móra D'Ebre|ES
+Club Nàutic Premià|ES
+Club Nautic Sant Carles de la Ràpita|ES
+Club Nàutic Sant Pere Pescador|ES
+Club Rem Arenys|ES
+Club Rem Delta|ES
+Club Rem Mataró|ES
+Club Rem Palamós|ES
+Commonwealth Rowing Association||f
+Czech Rowing Association|CZ|f
+Donau-Ruder-Club Ingolstadt|DE
+European Rowing Confederation|CH|f
+Federación aragonesa de remo|ES|f
+Federación Gallega de Remo|ES|f
+Fédération africaine des sociétés d'aviron||f
+Grup Esportiu Nàutic de Roses|ES
+Kinder- und Jugendsportschule "Paul Gesche" Berlin|DD|a
+Kinder- und Jugendsportschule Halle|DD|a
+Kinder- und Jugensportschule Neubrandenburg|DD|a
+Lorne Amateur Aquatic Club|CA
+Oceania Rowing Confederation||f
+Palestine Sailing and Rowing Federation|PS|f
+Pan American Rowing Confederation||f
+Polyteknisk Roklub|DK
+Qatar Sailing & Rowing Federation|QA|f
+Rowing club Badalona|ES
+Ruderclub des Johanneums|DE
+South American Rowing Confederation||f
+Sport Club Siemensstadt Berlin|DE
+Sport Nautique Universitaire de Bruxelles|BE
+SSV Wichern-Schule|DE
+Syracuse Orange rowing|US
+TJ Jiskra Třeboň|CZ
+UAE Sailing and Rowing Federation|AE|f
+Uganda Rowing Federation|UG|f
+Vent d'Estrop-Vogadors de Cambrils|ES

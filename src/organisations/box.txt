@@ -1,0 +1,340 @@
+Eintracht Francfort|DE||SGE
+Boca Juniors|AR||CABJ
+Club Atlético River Plate|AR||CARP
+Hambourg SV|DE||HSV
+SE Palmeiras|BR||SEP
+CA San Lorenzo|AR||CASLA
+Racing Club de Avellaneda|AR
+Estudiantes de La Plata|AR
+Argentinos Juniors|AR||AAAJ
+National Collegiate Athletic Association|US|f|NCAA IAAUS
+CA Lanús|AR
+CA Rosario Central|AR||CARC
+CA Banfield|AR
+CA Huracán|AR
+International Boxing Federation||f|IBF
+World Boxing Association|||WBA
+World Boxing Council||f|WBC
+World Boxing Organization|||WBO OMB
+Club Atlético Colón|AR
+Tennis Borussia Berlin|DE
+Fenerbahçe Spor Kulübü|TR||FBSK
+Club Atlético Platense|AR
+Club Atlético All Boys|AR
+Dinamo Moscou|RU
+World Boxing|CH|f
+Club Atlético Almirante Brown|AR
+Club Atlético Temperley|AR
+Club Atlético Talleres (Remedios de Escalada)|AR
+Club Deportivo Morón|AR
+International Boxing Organization||f|IBO
+Djurgårdens IF|SE||DIF
+European Boxing Union||f
+Club Atlético Defensores de Belgrano|AR
+SSV Ulm 1846|DE
+Club Atlético San Telmo|AR||CAST
+New York Athletic Club|US||NYAC
+Alvarado de Mar del Plata|AR
+BSV 92 Berlin|DE
+Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+TSV Schwaben Augsburg|DE
+World Boxing Union||f
+AZS Wrocław|PL
+Confédération européenne de boxe||f|EBC CEB EUBC
+Ethnikos Athènes|GR
+Fédération mondiale de boxe professionnelle||f
+International Boxing Council||f
+North American Boxing Federation||f|NABF
+Club Universitario de Buenos Aires|AR
+Reinickendorfer Füchse|DE
+Sarmiento de Resistencia|AR
+ASKV Francfort/Oder|DD
+Üsküdar BSK|TR
+VfB Friedrichshafen|DE
+World Boxing Federation
+ASC Göttingen von 1846|DE
+Club Atlético Sarmiento (La Banda)|AR
+Club Banco Nación|AR
+Fight Club Akhmat
+International Boxing Union||f
+Sandvikens AIK|SE
+TSC Berlin|DE
+Union africaine de boxe||f
+Bjørnevatn IL|NO
+Boxing Federation of Russia|RU|f
+EA Patras|GR
+SV Polizei Hambourg|DE
+Székesfehérvári MÁV Előre SC|HU
+Turun Urheiluliitto|FI
+USA Boxing|US|f
+Apollon Kalamarias|GR
+Asian Boxing Confederation||f
+Astana Arlans|KZ
+Atlético Boxing Club|AR
+Club Deportivo Bilbao|ES
+Croatian Boxing Federation|HR|f
+CS Universitatea Cluj-Napoca|RO
+Fédération française de boxe|FR|f
+Gwardia Wrocław|PL
+IF Linnéa|SE
+Ionikos Nikaias|GR
+Lithuanian Sports Club Makabi|LT
+Most Valuable Promotions|US
+North American Boxing Council|US|f
+Oslo AK|NO
+Panathinaikós Athlitikós Ómilos|GR
+PTSV Aachen|DE
+Regatta Club Guanabara|BR
+Streetbeefs
+Trabzonspor|TR
+Uzbek Tigers|UZ
+Väderstads IK|SE
+Wisła Cracovie|PL
+Åmot IF|NO
+Balıkesir Büyükşehir Belediyespor|TR
+Błękitni Kielce|PL
+Boxing Alley|NZ
+Boxing Union of Ireland|IE|f
+Chinese Boxing Federation|CN
+Club Atlético Ayacucho|AR
+Club Social y Deportivo Argentinos del Sud|AR
+CSA Steaua București|RO
+CSM Târgoviște|RO
+Djurgårdens IF Boxningsförening|SE
+Fagersta AIK|SE
+Federația de Box din Moldova|MD|f
+Federația Română de Box|RO|f
+Fédération tunisienne de boxe|TN|f
+Fenerbahçe Boxing|TR
+Futebol Clube do Porto|PT
+G.N.O. Aris Nikaias|GR
+Harvard Boxing Club|US
+IF Pors|NO
+IL ROS|NO
+Japan Boxing Federation|JP|f
+Kemin Into|FI
+National Sporting Club|GB
+Norwegian Boxing Federation|NO|f
+Oceania Boxing Confederation||f
+Oulun Tarmo|FI
+Panachaiki GE|GR
+Saudi Arabian Boxing Federation|SA|f
+SC Berlin|DE
+SC Krefeld 05|DE
+SC Nürnberg 04|DE
+Sotra SK|NO
+SV Halle|DE
+Teiken Boxing Gym|JP
+Turngemeinde Bornheim|DE
+Uganda Boxing Federation|UG|f
+Ukrainian Atamans|UA
+Valkeakosken Haka|FI
+VfL Stade|DE
+Yenimahalle Belediyesi SK|TR
+AEK Athens Boxing Club|GR
+Air Force Falcons boxing|US
+Årsta AIK|SE
+ASB Radomiak Radom|PL
+Asia Boxing Confederation||f
+ASKİ SK|TR
+Atletklubben Jyden|DK
+Bairoa Gym|US
+BC Sportmann|DE
+Bergens AK|NO
+Bhiwani Boxing Club|IN
+BK av 1930|NO
+BK Avance|SE
+Boxers Legia Warszawa|PL
+Boxing NZ|NZ|f
+Boxverband Mecklenburg-Vorpommern|DE|f
+British and Irish Boxing Authority|GB|f
+British Lionhearts|GB
+BTS Broń Radom|PL
+Cambridge University Amateur Boxing Club|GB
+Česká boxerská asociace|CZ|f
+CIK Boksning|DK
+Club de boxe de Montluel|FR
+CS Rapid București|RO
+Deutscher Boxsport-Verband|DE|f
+Doxa Virona|GR
+El Khadra Sport|TN
+Espérance sportive de Tunis|TN
+Estonian Boxing Association|EE|f
+ESV Dresden|DE
+Federación Chilena de Boxeo|CL|f
+Fédération congolaise de boxe|CD|f
+Fédération uruguayenne de boxe|UY|f
+Federazione pugilistica italiana|IT|f
+Finnish Boxing Federation|FI|f
+Fiskeviks IF|SE
+GB Boxing|GB|f
+Górnik Pszów|PL
+Gwardia Warszawa|PL
+Hamburger Turnerbund von 1862|DE
+Hausbruch-Neugrabener Turnerschaft|DE
+HBC Heros|DE
+Helsingin Tarmo|FI
+Hohnstädter SV|DE
+Hong Kong Boxing Association|CN|f
+HSG DHfK Leipzig|DD
+Indian Boxing Federation|IN|f
+International Boxing Club of New York|US
+Karihaaran Tenho|FI
+Kempeleen Pyrintö|FI
+Kokkolan Jymy|FI
+La Colonia Youth Boxing Club|US
+Lindholm BK|DK
+ŁKS Łódź|PL
+LSU Tigers boxing|US
+Magyar Ökölvívó Szakszövetség|HU
+Majornas BK|SE
+Mayfair Sporting Club|GB
+McGuigan Harrison Athletic Club|US
+MKB Mazur Ełk|PL
+MTV Ludwigsburg|DE
+Narva BK|SE
+National Collegiate Boxing Association|US|f
+Newbridge boxing club|GB
+Norrköpings Boxningsklubb Akilles|SE
+Olimp Szczecin|PL
+Olympiacos|GR
+Orpington Boxing Club|GB
+Oslo Bokseklubb|NO
+Oxford University Amateur Boxing Club|GB
+P.O. Agiou Thoma Goudi|GR
+Panachaiki Boxing Club
+Polytechnic Boxing Club|GB
+PSV 90 Dessau-Anhalt|DE
+Rafael Trejo Boxing Gym|CU
+Redbergslids BK|SE
+Repton Boxing Club|GB
+Romerike Bokseklubb|NO
+Rovaniemen Reipas|FI
+Royal Moroccan Boxing Federation||f
+RVCA Sport
+Saltsjöbadens IF|SE
+San Francisco Athletic Club|US
+SC Freising|DE
+SC Freital|DE
+Service of Physical and Pupil Education of Cities Police|GR
+Skorpion Szczecin|PL
+Società Ginnastica Milanese Forza e Coraggio|IT
+South African National Boxing Organisation|ZA|f
+Spartak Moscou|RU
+Sportgymnasium Chemnitz|DD|a
+SSV Bornheim|DE
+Stade lavallois omnisports|FR
+Stal Sanok
+Surinamese Boxing Federation|SR|f
+SV Fortuna Langenau|DE
+Svenska Boxningsförbundet|SE|f
+Sydney Uni Boxing Club|AU
+Tampereen Voimailuseura|FI
+TV Dingolfing|DE
+TV Fischbek|DE
+United States Intercollegiate Boxing Association|US
+USV Potsdam|DE
+VfL Lintorf|DE
+Wielkopolski Klub Bokserski|PL
+Winning Boxing Club|SE
+Wybrzeże Gdańsk|PL
+Zagłębie Lubin|PL
+Zebra Boxing Club|UG
+Казахстанская Федерация профессионального бокса|KZ
+Национальная лига профессионального бокса Украины|UA
+横浜光ボクシングジム|JP
+1. SC Norderstedt|DE
+Alania Fighting Team|RU
+Alebtong Boxing Club|UG
+Armada Bokseklubb|NO
+Arua Boxing Club|UG
+AS Poissy Boxe|FR
+Bayerischer Amateur-Box-Verband|DE|f
+Berliner Box-Verband|DE|f
+Bii Fit Boxing Club|UG
+BK Örnen|SE
+Boggie Boxing Club|UG
+Brawn Boxing Club|UG
+Busega Boxing Club|UG
+Busoga United Boxing Club|UG
+Cornell Big Red boxing|US
+Ddembe Boxing Club|UG
+East Coast Boxing Club|UG
+Eastcoast Boxing Club|UG
+Edward Boxing Club|UG
+Federación aragonesa de boxeo|ES|f
+Florida Gators boxing|US
+Gideon Boxing Club|UG
+Godfather Boxing Club|UG
+Gulu Boxing Club|UG
+Hønefoss SK|NO
+IK Balder|SE
+Illinois Fighting Illini boxing|US
+Jab Boxing Club|UG
+Kabaga Boxing Club|UG
+Kalema Boxing Club|UG
+Kalerwe Boxing Club|UG
+Kalinabiri Boxing Club|UG
+Kampala Capital City Authority KCCA|UG
+Kampala high school boxing club|UG
+Kanyanya Boxing Club|UG
+Katrini Boxing Club|UG
+Katwe Boxing Club|UG
+Kibuli Boxing Club|UG
+Kinder- und Jugendsportschule Cottbus|DD|a
+Kinder- und Jugendsportschule Gera|DD|a
+Kinder- und Jugendsportschule Halle|DD|a
+Kinder- und Jugensportschule Frankfurt (Oder)|DD|a
+Kira Boxing Club|UG
+Kitante Boxing Club|UG
+Kiwatule Boxing Club|UG
+Kololo Boxing Club|UG
+Kololo High School Boxing Club|UG
+Kyanja Boxing Club|UG
+La Cultura Del Barrio|AR
+Longacre Athletic Club|US
+Lubya Boxing Club|UG
+Lukanga Boxing club|UG
+Makindye Boxing Club|UG
+Mbale Boxing Club|UG
+Moss Bokseklubb|NO
+MTV Schrobenhausen|DE
+Mukono Boxing Club|UG
+Musta Boxing Club|UG
+Mutajjazi Boxing Club|UG
+Mutajjazi Boxing lub|UG
+Nakawa Boxing club|UG
+Namugoona Boxing Club|UG
+Namuwongo Boxing Club|UG
+Nansana Kyebando Boxing Club|UG
+Nsangi Boxing Club|UG
+Pan American Boxing Confederation|PA|f
+Pioneer Sporting Club|US
+Police Boxing Club|UG
+Rhino Boxing Club|UG
+Rise and Shine Boxing Club|UG
+Rocky Road Gym Moscow|RU
+San Jose State Spartans boxing|US
+Spanish Boxing Federation|ES|f
+Sparks Boxing Club|UG
+Ssaku Boxing Club|UG
+SSV Jahn 1889 Regensburg|DE
+SSV Wichern-Schule|DE
+TCB Fight Factory|US|a
+Tebazalwa Boxing Club|UG
+Telegrafen|NO
+TSV 1862 Bad Reichenhall|DE
+TSV Haar|DE
+TuS 1860 Pfarrkirchen|DE
+Twentieth Century Athletic Club|US
+UBF Boxing Club|UG
+UBF Select Boxing Club|UG
+University of Pain boxing club|UG
+Värnamo BK|SE
+Virginia Cavaliers boxing|US
+West Coast Boxing Club|UG
+Wisconsin Badgers boxing|US
+Wisconsin–Superior Yellowjackets boxing|US
+Yale Bulldogs boxing|US
+Yesu Akwagala Boxing Club|UG
+Zana Boxing Club|UG

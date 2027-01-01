@@ -4,6 +4,8 @@ import { ChampVille } from './ChampVille'
 import { enColonnes } from './villes'
 import { C } from './theme'
 import { ChoixStructure } from './ChoixStructure'
+import { ChampOrganisation } from './ChampOrganisation'
+import { OptionsSport } from './ChoixSport'
 import { structure as infosStructure } from './structures'
 import { Logo } from './Halo'
 import { useReferentiels } from './referentiels'
@@ -14,36 +16,12 @@ import { CaseConditions } from './EcranConditions'
 import { ChampCodeClub } from './ChampCodeClub'
 import { noterCodeInscription } from './codeClub'
 import { AGE_SANS_ACCORD, emailValide, noterParentInscription } from './accordParental'
-import { Loader2, X, Mail, Lock, User as UserIcon, Building2, Calendar, MapPin, Flag, Trophy, Upload, FileCheck2 } from 'lucide-react'
+import { Loader2, X, Mail, Lock, User as UserIcon, Calendar, Flag, Trophy } from 'lucide-react'
 
 // Les postes viennent de la table `positions` (voir src/referentiels.js).
 // La liste était auparavant codée en dur ici, en double avec App.jsx, avec
 // la consigne de « rester en phase » — ce qu'elle n'était plus. Une seule
 // source, celle que la base fait respecter.
-
-// Liste compacte des sports (alignée avec SPORTS dans App.jsx)
-const SPORTS = [
-  { id: 'foot', label: 'Football', icon: '⚽' },
-  { id: 'basket', label: 'Basketball', icon: '🏀' },
-  { id: 'athle', label: 'Athlétisme', icon: '🏃' },
-  { id: 'nat', label: 'Natation', icon: '🏊' },
-  { id: 'tennis', label: 'Tennis', icon: '🎾' },
-  { id: 'rugby', label: 'Rugby', icon: '🏉' },
-  { id: 'hand', label: 'Handball', icon: '🤾' },
-  { id: 'box', label: 'Boxe', icon: '🥊' },
-  { id: 'mma', label: 'MMA', icon: '🥋' },
-  { id: 'volley', label: 'Volleyball', icon: '🏐' },
-  { id: 'badminton', label: 'Badminton', icon: '🏸' },
-  { id: 'pingpong', label: 'Tennis de table', icon: '🏓' },
-  { id: 'karting', label: 'Karting', icon: '🏎️' },
-  { id: 'golf', label: 'Golf', icon: '⛳' },
-  { id: 'cyclo', label: 'Cyclisme', icon: '🚴' },
-  { id: 'esport', label: 'Esport', icon: '🎮' },
-  { id: 'cricket', label: 'Cricket', icon: '🏏' },
-  { id: 'football-us', label: 'Football américain', icon: '🏈' },
-  { id: 'baseball', label: 'Baseball', icon: '⚾' },
-  { id: 'hockey', label: 'Hockey sur glace', icon: '🏒' },
-]
 
 // ─── UI helpers (DÉFINIS HORS du composant pour rester stables) ──
 // Sinon React les recrée à chaque render → unmount/remount + perte de focus.
@@ -696,9 +674,7 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                     className="w-full px-3 py-3 rounded-xl text-base outline-none"
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
-                    {SPORTS.map(s => (
-                      <option key={s.id} value={s.id}>{s.label}</option>
-                    ))}
+                    <OptionsSport />
                   </select>
                 </Section>
 
@@ -753,14 +729,8 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                 )}
                 {hasClub === true && !parCode && (
                   <Section title="Nom de ton club">
-                    <div className="relative">
-                      <Building2 size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
-                        style={{ color: C.textDim }} />
-                      <input type="text" value={club} onChange={(e) => setClub(e.target.value)}
-                        placeholder="Ex : OL Centre Formation" maxLength={80}
-                        className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
-                        style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
-                    </div>
+                    <ChampOrganisation valeur={club} onChange={setClub} sport={sport} pays={ville.country}
+                      placeholder="Écris son nom" libelle="Nom de ton club" />
                   </Section>
                 )}
 
@@ -851,26 +821,18 @@ export default function Auth({ initialMode = 'login', initialRole = 'athlete', o
                   <ChoixStructure valeur={structure} onChange={setStructure} />
                 </Section>
 
-                <Section title="Pour quelle organisation ?">
-                  <div className="relative">
-                    <Building2 size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2"
-                      style={{ color: C.textDim }} />
-                    <input type="text" value={organization} onChange={(e) => setOrganization(e.target.value)}
-                      placeholder={infosStructure(structure)?.exemple || 'Ex : Paris Saint-Germain'} required maxLength={80}
-                      className="w-full pl-10 pr-3 py-3 rounded-xl text-base outline-none"
-                      style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }} />
-                  </div>
-                </Section>
-
                 <Section title="Ton sport principal">
                   <select value={sport} onChange={(e) => setSport(e.target.value)}
                     className="w-full px-3 py-3 rounded-xl text-base outline-none"
                     style={{ backgroundColor: C.surface, color: C.text, border: '1px solid transparent' }}>
                     <option value="">— Choisir un sport —</option>
-                    {SPORTS.map(s => (
-                      <option key={s.id} value={s.id}>{s.label}</option>
-                    ))}
+                    <OptionsSport />
                   </select>
+                </Section>
+
+                <Section title="Pour quelle organisation ?">
+                  <ChampOrganisation valeur={organization} onChange={setOrganization} sport={sport} structure={structure || 'club'} requis
+                    placeholder={infosStructure(structure)?.exemple || 'Ex : Paris Saint-Germain'} libelle="Pour quelle organisation ?" />
                 </Section>
 
                 {/* Critères de recrutement */}

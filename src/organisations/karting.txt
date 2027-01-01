@@ -1,0 +1,346 @@
+Scuderia Ferrari|IT
+Red Bull Racing|AT
+Fédération internationale de l'automobile|FR|f|FIA AIACR
+National Association for Stock Car Auto Racing|US|f
+Hendrick Motorsports|US
+Penske Racing|US
+INDYCAR|US
+Manor Racing|GB||MRT
+Aston Martin F1 Team|GB
+English Racing Automobiles|GB||ERA
+Surtees Racing Organisation|GB
+Embassy-Hill|GB
+All American Racers|US
+Chip Ganassi Racing|US||CGR
+Formula One Constructors Association|||FOCA
+Fittipaldi Automotive|BR
+Toyota Gazoo Racing|JP||GR TGR
+Manor Motorsport|GB
+Toyota Gazoo Racing Europe GmbH|JP||TTE
+International Motor Sports Association|US|f|IMSA
+Apollon Racing|CH
+Derrington-Francis|GB
+LDS|ZA
+Chaparral Cars|US
+Charouz Racing System|FR
+Connew Racing Team|GB
+Cupra Racing|ES
+Roush Fenway Keselowski Racing|US
+Scirocco-Powell|GB
+Shannon Racing Cars|GB
+Behra-Porsche|FR
+Joe Gibbs Racing|US||JGR
+M-Sport|GB
+PHM Racing
+Scuderia Coloni|IT
+Scuderia Lancia|IT
+Hilmer Motorsport|DE
+McGuire|AU
+Richard Childress Racing|US||RCR
+LN4 Fusion|GB
+Mercedes Junior Team
+OAK Racing|FR
+Brun Motorsport|FR
+Écurie Ecosse|GB
+Écurie Maarsbergen|NL
+Furniture Row Racing|US
+Manthey Racing|DE
+Audi Sport|DE
+Automobile Club de Monaco|MC
+Écurie Belge|BE
+Ed Carpenter Racing|US
+Fédération française du sport automobile|FR|f
+Larbre Compétition|FR
+National Hot Rod Association|US|f
+Nissan e.dams|FR
+Pratt & Miller|US
+Qatar World Rally Team
+23XI Racing|US
+British Racing Drivers' Club|GB
+Écurie Bleue|FR
+EKS RX|SE
+Front Row Motorsports|US
+Grave Digger
+Kyle Busch Motorsports|US
+Level 5 Motorsports|US
+Lucchini Engineering|IT
+Ma-con Motorsport
+Petty Enterprises|US
+SRO Motorsports Group
+Welter Racing|FR
+Wood Brothers Racing|US
+Zengő Motorsport|HU
+Andretti Formula E Team
+Atlético de Madrid|ES
+Champion Racing|FR
+Ferm Power Tools World Rally Team
+Iron Lynx|IT
+JTG Daugherty Racing|US
+Kamaz Master|RU
+Olympiacos CFP|GR
+PSV Eindhoven
+Scuderia Achille Varzi|AR
+Toyota Team Europe
+Volkswagen RX Sweden
+AO Racing|US
+Bigfoot
+Bozian Racing|FR
+Car Guy Racing|JP
+D'Station Racing|JP
+Earnhardt Ganassi Racing|US
+Écurie Lutetia
+France - Girondins de Bordeaux|FR
+Garage 59|GB
+Gebhardt Motorsport|DE
+Greaves Motorsport|GB
+Hall of Fame Racing|US
+Haupt Racing Team|DE
+Heart Of Racing Team|US
+Liverpool Football Club (Superleague Formula)|GB
+Muscle Milk Pickett Racing|US
+National Auto Sport Association|US|f
+Olympique lyonnais|FR
+OMV Rally Team
+Optimum Motorsport|GB
+Proteam Motorsport|IT
+Rick Ware Racing|US
+Royal Automobile Club de Belgique|BE|f
+RuSPORT|US
+Russian Automobile Federation|RU|f
+Societa Valdostana Automobili|IT
+Triarsi Competizione|US
+Vector Sport|GB
+Wright Motorsports|US
+AWA|CA
+BAM Racing|US
+Beck Motorsports
+Bill Davis Racing|US
+Deutscher Motor Sport Bund|DE|f
+DiGard Motorsports|US
+Düsseldorfer Automobil- und Motorsport-Club 05|DE
+El Toro Loco
+EmiliodeVillota Motorsport|ES
+Federação Portuguesa de Automobilismo e Karting|PT|f
+Fiat en rallye|IT
+Gradient Racing|US
+Heros Racing|JP
+Honda Formula Dream Project
+Kronos Citroën World Rally Team
+Maurer Motorsport|DE
+Maximum Destruction
+Monster Mutt
+Paul Miller Racing|US
+PDM Racing|US
+Pfaff Motorsports|CA
+Polski Związek Motorowy|PL|f
+Racing Team Holland|NL
+Richard Mille Racing Team|FR
+Scuderia Villorba Corse
+Sport Club do Porto|PT
+Sporting Clube de Portugal (Superleague Formula)|PT
+Team Seattle|US
+Toyota Gazoo Racing Argentina|AR
+TR3 Racing|US
+Van Merksteijn Motorsport
+XADO Motorsport|UA
+360 Racing|GB
+750 Motor Club|GB
+Academy Rally|RU
+ADA Engineering
+Alegra Motorsports|US
+ALM Motorsport|EE
+Asociación Corredores Turismo Carretera|AR
+Asociación Uruguaya de Volantes|UY
+Astana Dakar Team|KZ
+Azar Motorsports|AR
+Bassani Racing|BR
+Brazilian Automobile Confederation|BR
+British Racing and Sports Car Club
+Busby Racing
+Canaan Motor Club|US
+Confederation of Australian Motor Sport|AU|f
+Dawson Racing|US
+Dole Racing|AR
+DTA Racing|AR
+Era Motorsport|US
+Evans GP|AU
+FastMD Racing|US
+FDC Motor Sport|AR
+Fédération tunisienne de l'automobile|TN|f
+Federazione Auto Motoristica Sammarinese|SM|f
+Forty7 Motorsports|US
+GC Kompetition|FR
+GetSpeed Performance
+GF Racing|AR
+Gilbert / Korthoff Motorsports|US
+GMG Racing|US
+Green Brave|JP
+GT Racing|AR
+Herberth Motorsport|DE
+Hong Kong, China Automobile Association|CN|f
+International Motor Contest Association||f
+JE Motorsport|AR
+Joensuun Urheiluautoilijat|FI
+LRD Performance|AR
+Mark Petch Motorsport|NZ
+MAZ-SPORTauto|BY
+MDK Motorsports|US
+Midas Carrera Team|AR
+Mo Nunn Racing|US
+Modified Racing Series|US|f
+Motorsport Association of Pakistan|PK|f
+MotorSport New Zealand|NZ
+NACAM
+Norges Motorsportforbund|NO|f
+NTe Sport|US
+Octanos Competición|AR
+Pacific Racing Team|JP
+Peregrine Racing|US
+Performance Tech Motorsports|US
+Porfesa Competición
+Pro Racing|AR
+Racing Experience|LU
+Ram Racing|AR
+Realteam Racing|CH
+RV Racing Sports|AR
+Saudi Automobile and Motorcycle Federation|SA|f
+Schumacher CLRT|FR
+Scuderia Marzotto|IT
+SDE Competición|AR
+Sean Creech Motorsport|US
+Sprint Racing|AR
+SunEnergy1 Racing|AU
+Team Scandia|US
+Team X44|GB
+Toj|DE
+Top Gun Racing|US
+Torino Motorsport
+Van der Steur Racing|US
+WIN Autosport|US
+Спортски ауто мото савез Републике Српске|BA
+1. MBC 70/90 Halle|DE
+1. MSC Seelze|DE
+AG Team|RU
+AK Dubrovnik Racing|HR
+Ambrogio Racing|AR
+American Rally Association|US|f
+Archangel Motorsports|US
+Audi Sport Italia|IT
+Australian Auto Sport Alliance|AU|f
+Automobile Club San Marino|SM|f
+Automobile Federation of Iran|IR|f
+Ave Motorsports|US
+BGB Motorsports|US
+Bonver Dakar Project|CZ
+Bromley Motorsport
+BTC Racing
+Clay Greenfield Motorsports
+Commissione Sportiva Automobilistica Italiana|IT|f
+Cunningham Motorsports|US
+Deware Racing Group
+Dilango Racing|LK
+DMSC Bielefeld|DE
+Eastalent Racing Team|AT
+Emirates Motorsports Organisation|AE|f
+Escuderia Motor Atlètic Terrassa Hockey Club|ES
+Evo Street Racers|US|f
+Federación de Automovilismo Deportivo de Chile|CL|f
+Federación Gallega de Automovilismo|ES|f
+Federation of Automobile and Motorcycle Sports of People's Republic of China|CN
+Federation of Motorsports Clubs of Uganda|UG|f
+Federazione Italiana Fuoristrada|IT|f
+Fuckmatiè World Rally Team|IT
+Fusion Motorsport|GB
+Goldcrest Motorsports|US
+HART|US
+Hispanic Racing Team
+Honda Malaysia Racing Team|MY
+Hong Kong Kart Club
+Hotchkis Racing
+James Hylton Motorsports
+JDX Racing|US
+Jerry O'Connell Racing
+Joanneum Racing Graz|AT
+JPG Racing|AR
+K-PAX Racing
+Kelly-Moss Road and Race|US
+Kinds MK|SE
+KohR Motorsports|US
+Korthoff Preston Motorsports|US
+L.A. Honda World Racing|US
+Leigh Miller Racing|US
+Lincoln Sport Group|AR
+Lone Star Racing|US
+Maffi Racing
+MBC Kierspe|DE
+MC Post Leipzig|DE
+McCumbee McAleer Racing|US
+MenX
+Mexican AutoSport Federation|MX|f
+Mike Cope Race Cars|US
+Moto Club Igualada|ES
+Moto Club Manresa|ES
+Motorsport UK|GB|f
+Motorsport98|BE
+Motorsportclub Schefflenz e.V. im ADAC|DE
+Motorsports in Action|CA
+Motosur|SR
+MSC Kobra Malchin|DE
+MSC Pattensen|DE
+MSC Walldürn|DE
+Munkfors Motorclub|SE
+Murillo Racing|US
+MV2S Racing|FR
+NMK Hamar|NO
+Norges Bilsportforbund|NO|f
+Norsk Motor Klubb|NO
+NV Autosport|US
+Oil Competición|AR
+PK Sport
+Portuguese Motorcycling Federation|PT|f
+Project Three Racing
+Rebel Rock Racing|US
+REVSTAR|CA|f
+Robert Noaker Racing|US
+Romanian Federation of Sports Motoring|RO|f
+Roper Racing|US
+RSR Racing|US
+Rwanda Automobile Club|RW|f
+Scott Racing
+Scuderia Lupini|IT
+Shepherd Racing Ventures|US
+Silver Hare Racing|US
+Sprint Bandits|US|f
+Stephen Cameron Racing|US
+Tango Rally Team|AR
+Team Nasamax
+Team TGM|US
+Topp Racing|US
+UGent Racing|BE
+United States Hot Rod Association|US|f
+Victor Gonzalez Racing Team|US
+Volt Racing|US
+Vuik Racing
+VWV Racing|US
+Федерація мотоспорту України|UA
+الاتحاد المصري للسيارات والدراجات النارية|EG|f
+الاتحادية الجزائرية للرياضات الميكانيكية|DZ|f
+AMC Neckar und Elz e.V.|DE
+Ansa Motorsports|US
+Club l'Alpine Francilienne|FR
+Dome Racing
+EVANGELION RACING|JP
+Federación aragonesa de automovilismo|ES|f
+Fórmula Gades|ES
+IGraal
+KartSport Wellington|NZ
+MSC Asbach e.V.|DE
+NordVPN
+Rao-Bradley-Merhi
+RhinoShield
+Road Shagger Racing|US
+Rockwell Autosport Development|US
+Rondeau|FR
+Team Motion Racing|AU
+Tierce Racing
+Ü Motorsport
