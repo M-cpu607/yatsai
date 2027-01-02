@@ -1,4 +1,3 @@
--- PAS ENCORE EN PRODUCTION : attend une confirmation dans Supabase.
 -- Codes envoyés par e-mail : prouver son adresse de club, et changer
 -- l'adresse de son compte. Les e-mails partent de la fonction Edge codes-email.
 
