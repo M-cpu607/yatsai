@@ -1242,5 +1242,7 @@
 "Amateur": "هاوٍ",
 "Sans badge": "بلا شارة",
 "Avant de donner un badge : appelle l'organisation au numéro de son site officiel, et demande si la personne y travaille. « Pro » est réservé aux clubs professionnels, « Amateur » vaut pour tous les autres, semi-professionnels compris.": "قبل منح الشارة: اتصل بالجهة على الرقم المذكور في موقعها الرسمي، واسأل إن كان هذا الشخص يعمل لديها. «محترف» للأندية المحترفة فقط، و«هاوٍ» لكل الأندية الأخرى، بما فيها شبه المحترفة.",
-"Doré pour un club professionnel, bleu pour un club amateur ou une fédération. Il rassure les joueurs, et permet de créer les codes de ton club.": "ذهبية لنادٍ محترف، وزرقاء لنادٍ هاوٍ أو اتحاد. تُطمئن اللاعبين وتتيح لك إنشاء رموز ناديك."
+"Doré pour un club professionnel, bleu pour un club amateur ou une fédération. Il rassure les joueurs, et permet de créer les codes de ton club.": "ذهبية لنادٍ محترف، وزرقاء لنادٍ هاوٍ أو اتحاد. تُطمئن اللاعبين وتتيح لك إنشاء رموز ناديك.",
+"Ajouter {0} à la liste des clubs": "إضافة {0} إلى قائمة الأندية",
+"Ses collègues auront le badge tout de suite. Décoche si cette adresse est aussi celle d'une mairie, d'une école ou d'une entreprise.": "سيحصل زملاؤه على الشارة فورًا. ألغِ التحديد إذا كان هذا العنوان تستخدمه أيضًا بلدية أو مدرسة أو شركة."
 }

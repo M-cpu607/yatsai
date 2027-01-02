@@ -39,8 +39,9 @@ function Bouton({ plein, occupe, onClick, children }) {
 
 // Une décision à prendre, puis son résultat — réversible tant que l'écran
 // est ouvert, pour rattraper un doigt qui glisse. `choix` : les façons de dire
-// oui, chacune avec sa valeur.
-function Dossier({ nom, sous, onNom, children, choix, refuser, texteAccepte, texteRefuse, bloque, decider }) {
+// oui, chacune avec sa valeur. `option` : un réglage qui part avec la décision,
+// donc inutile une fois qu'elle est prise.
+function Dossier({ nom, sous, onNom, children, option, choix, refuser, texteAccepte, texteRefuse, bloque, decider }) {
   const [etat, setEtat] = useState(null) // null | false (refusé) | la valeur acceptée
   const [occupe, setOccupe] = useState(false)
   const [erreur, setErreur] = useState('')
@@ -61,6 +62,7 @@ function Dossier({ nom, sous, onNom, children, choix, refuser, texteAccepte, tex
         <span className="block text-sm mt-0.5" style={{ color: C.textDim }}>{sous}</span>
       </button>
       {children}
+      {etat === null && option}
       {erreur && <p role="alert" className="text-sm font-semibold mt-3" style={{ color: C.red }}>{erreur}</p>}
       {etat === null ? (
         <div className="flex gap-2 mt-4">
@@ -101,6 +103,10 @@ function Titre({ children, n }) {
   )
 }
 
+// Son adresse de club est prouvée, et la liste ne la connaît pas encore.
+const estUnClub = (d) => ['club', 'federation'].includes(d.profil.structure)
+const peutAjouter = (d) => !!d.email_club && !d.club_connu && estUnClub(d) && !!d.profil.organization?.trim()
+
 // Un badge déjà donné : on en change la couleur, on le retire, on le rend.
 function BadgeDonne({ demande, onNom }) {
   const [badge, setBadge] = useState(demande.profil.badge || 'amateur') // 'pro' | 'amateur' | null (retiré)
@@ -109,7 +115,7 @@ function BadgeDonne({ demande, onNom }) {
   const changer = async (valeur) => {
     if (valeur === badge) return
     setOccupe(true); setErreur(false)
-    const { error } = await supabase.rpc('decider_badge', { p_demande: demande.id, p_badge: valeur })
+    const { error } = await supabase.rpc('decider_badge', { p_demande: demande.id, p_badge: valeur, p_ajouter_club: !!demande.club_ajoute })
     setOccupe(false)
     if (error) { console.error('Badge :', error); setErreur(true) } else setBadge(valeur)
   }
@@ -138,6 +144,7 @@ export function FileDeVerification({ onSelectProfile, sports }) {
   const [file, setFile] = useState(null)
   const [liens, setLiens] = useState({}) // chemin du document → lien temporaire
   const [erreur, setErreur] = useState(false)
+  const [sansClub, setSansClub] = useState({}) // id de demande → true : ne pas ajouter son club à la liste
 
   const charger = useCallback(async () => {
     setErreur(false)
@@ -181,8 +188,20 @@ export function FileDeVerification({ onSelectProfile, sports }) {
               {enAttente.map(d => (
                 <Dossier key={d.id} nom={d.profil.full_name} sous={d.profil.organization || tr('Aucune organisation indiquée')}
                   onNom={() => onSelectProfile?.(d.profil)}
-                  refuser={tr('Refuser')} choix={[{ valeur: 'amateur', texte: tr('Amateur') }, { valeur: 'pro', texte: tr('Pro') }]} bloque={!['club', 'federation'].includes(d.profil.structure)} texteAccepte={tr('Badge donné')} texteRefuse={tr('Demande refusée')}
-                  decider={(badge) => supabase.rpc('decider_badge', { p_demande: d.id, p_badge: badge || null })}>
+                  refuser={tr('Refuser')} choix={[{ valeur: 'amateur', texte: tr('Amateur') }, { valeur: 'pro', texte: tr('Pro') }]} bloque={!estUnClub(d)} texteAccepte={tr('Badge donné')} texteRefuse={tr('Demande refusée')}
+                  decider={(badge) => supabase.rpc('decider_badge', { p_demande: d.id, p_badge: badge || null, p_ajouter_club: peutAjouter(d) && !sansClub[d.id] })}
+                  option={peutAjouter(d) && (
+                    <label className="mt-4 flex items-start gap-3 cursor-pointer">
+                      <input type="checkbox" checked={!sansClub[d.id]} onChange={(e) => setSansClub(s => ({ ...s, [d.id]: !e.target.checked }))}
+                        className="mt-0.5 w-5 h-5 flex-shrink-0" style={{ accentColor: C.text }} />
+                      <span className="text-sm leading-snug" style={{ color: C.text }}>
+                        {tr('Ajouter {0} à la liste des clubs', <strong dir="ltr" className="break-all">@{d.email_club.split('@')[1]}</strong>)}
+                        <span className="block mt-1" style={{ color: C.textDim }}>
+                          {tr("Ses collègues auront le badge tout de suite. Décoche si cette adresse est aussi celle d'une mairie, d'une école ou d'une entreprise.")}
+                        </span>
+                      </span>
+                    </label>
+                  )}>
                   {d.motivation && <p dir="auto" className="text-[15px] leading-relaxed mt-4 whitespace-pre-wrap break-words" style={{ color: C.text }}>{d.motivation}</p>}
                   <dl className="mt-4 flex flex-col gap-1.5">
                     <Fait nom={tr('Recrute pour')}>{structure(d.profil.structure)?.nom || tr('Pas encore indiqué. À choisir dans « Modifier le profil » avant de pouvoir être vérifié.')}</Fait>

@@ -134,7 +134,7 @@ export function creerFauxSupabase(options = {}) {
     recruteurs[0],
   ].map((p, i) => ({
     id: uuid(600 + i), status: i ? 'approved' : 'pending', created_at: '2026-12-20T10:00:00Z', inscrit_le: '2026-12-18T09:00:00Z',
-    email: i ? 'm.duval@exemple.fr' : 'sonia.m@exemple.fr', email_club: i ? null : 's.marchetti@fcrennessud.exemple', club_connu: null,
+    email: i ? 'm.duval@exemple.fr' : 'sonia.m@exemple.fr', email_club: i ? null : 's.marchetti@fcrennessud.exemple', club_connu: null, club_ajoute: false,
     motivation: i ? null : 'Je suis responsable du recrutement U15 à U19. Vous pouvez joindre le secrétariat du club pour confirmer.',
     profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, structure: p.structure, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified, badge: p.badge },
   }));
