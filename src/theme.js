@@ -12,6 +12,7 @@ export const C = {
   borderGold: 'rgba(255,219,122,0.3)',
   gold: '#FFDB7A', goldDeep: '#F5C04A',
   goldSoft: 'rgba(255,219,122,0.13)',
+  bleu: '#5AA9FF',             // le badge des clubs amateurs, et lui seul
   glace: '#A9D8FF',            // l'autre bord du halo : lumière froide
   text: '#FFFFFF',
   textDim: 'rgba(255,255,255,0.66)',

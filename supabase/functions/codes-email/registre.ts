@@ -1,7 +1,9 @@
 // Depuis quand ce nom de domaine existe ? Un club qui disparaît laisse filer le
 // sien : on le rachète pour quelques euros, et on reçoit le code du club.
 // Seul le nom de domaine part au registre, jamais l'adresse. Certains pays
-// (.de, .es, .it…) ne répondent pas : on ne sait pas, et on ne bloque pas.
+// (.de, .es, .it…) n'ont pas de registre public : on répond « pas récent », et la
+// liste ne garde de chez eux que des clubs connus. Un registre en panne ou qui
+// ne donne pas la date, lui, donne null : valider_email_club tranche.
 const UN_AN = 365 * 24 * 3600 * 1000;
 
 export async function domaineRecent(email: string, chercher: typeof fetch = fetch) {
@@ -13,13 +15,13 @@ export async function domaineRecent(email: string, chercher: typeof fetch = fetc
         headers: { Accept: "application/rdap+json" },
         signal: AbortSignal.timeout(4_000),
       });
-      if (!r.ok) { await r.body?.cancel(); if (r.status === 404 || r.status === 400) continue; return false; }
+      if (!r.ok) { await r.body?.cancel(); if (r.status === 404 || r.status === 400) continue; return null; }
       const { events } = await r.json();
       const date = Date.parse(events?.find((e: { eventAction?: string }) => e.eventAction === "registration")?.eventDate);
-      return Date.now() - date < UN_AN;
+      return Number.isNaN(date) ? null : Date.now() - date < UN_AN;
     } catch (e) {
       console.error("registre :", (e as Error).name);
-      return false;
+      return null;
     }
   }
   return false;

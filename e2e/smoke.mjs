@@ -297,7 +297,7 @@ ok('Code du club : club et centre de formation confirmés',
   let recruteur = false, badge = false;
   await p.route('**/rpc/get_my_profile', async (route) => {
     const r = await route.fetch(); const profil = await r.json();
-    await route.fulfill({ response: r, json: recruteur ? { ...profil, is_recruiter: true, role: 'recruiter', structure: 'club', organization: 'Stade rennais', verified: badge } : profil });
+    await route.fulfill({ response: r, json: recruteur ? { ...profil, is_recruiter: true, role: 'recruiter', structure: 'club', organization: 'Stade rennais', verified: badge, badge: badge ? 'pro' : null } : profil });
   });
   const lire = () => p.locator('body').innerText();
   const code = p.getByLabel('Code à 6 chiffres');
@@ -336,14 +336,14 @@ ok('Code du club : club et centre de formation confirmés',
   await p.screenshot({ path: `${SHOT}/10-code.png` });
   await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
   await p.getByText('Demande de badge envoyée').waitFor().catch(() => {});
-  ok('Badge : une adresse inconnue part en vérification', /En cours d'examen/.test(await lire()) && !/Compte vérifié/.test(await lire()));
+  ok('Badge : une adresse inconnue part en vérification', /En cours d'examen/.test(await lire()) && !/Club professionnel/.test(await lire()));
   await p.getByRole('button', { name: /^Demande de badge envoyée/ }).click();
   await p.getByLabel('Ton adresse e-mail du club').fill('camille@staderennais.fr');
   await p.getByRole('button', { name: 'Recevoir un code' }).click();
   await code.fill('123456');
   badge = true;
   await p.getByRole('button', { name: 'Confirmer', exact: true }).click();
-  await p.getByText('Compte vérifié').waitFor().catch(() => {});
+  await p.getByText('Club professionnel').waitFor().catch(() => {});
   ok("Badge : l'adresse du club le donne tout de suite", /Ton badge vaut pour Stade rennais/.test(await lire()));
   await c.close();
 }

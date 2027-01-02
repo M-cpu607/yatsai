@@ -3,7 +3,10 @@
 #   pip install tldextract
 #   python3 outils/organisations/domaines_monde.py <dossier de collecter.py>
 #
-# Écrit domaines-du-monde.txt : domaine | f (fédération) | noms. Une fois le
+# Écrit domaines-du-monde.txt : domaine | p (club professionnel) ou
+# f (fédération) | noms. Est professionnel le club qui joue, ou a joué ces
+# dernières saisons, dans un championnat de ligues-pro.txt, ou que nomme
+# clubs-pro.txt. Une fois le
 # fichier poussé, la base le charge (rien n'en est retiré) :
 #   select net.http_get('https://raw.githubusercontent.com/<dépôt>/<commit>/outils/organisations/domaines-du-monde.txt');
 #   select public.importer_domaines_clubs(content) from net._http_response where id = <numéro rendu>;
@@ -15,7 +18,8 @@
 #   - les sites qui ne portent pas le nom du club (hébergeurs, ligues, journaux) ;
 #   - ceux d'une entreprise, d'une ville ou d'une école : trop de monde y a une
 #     adresse sans travailler au club ;
-#   - les clubs peu connus, dont le nom de domaine expire et se rachète ;
+#   - les clubs peu connus dont le registre ne dit pas l'âge du nom de domaine :
+#     il a pu expirer et être racheté ;
 #   - les homonymes d'un club bien plus connu.
 import collections, hashlib, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -127,7 +131,12 @@ for f in os.listdir(f'{ICI}/../../src/organisations'):
 ids = sorted(k for k, x in orgs.items() if x['liens'] >= 3)
 tous = sorted(orgs, key=lambda k: -orgs[k]['liens'])
 sites = par_lots('SELECT ?c ?w ?fin ?l WHERE { VALUES ?c { § } ?c p:P856 ?s. ?s ps:P856 ?w; wikibase:rank ?r. FILTER(?r != wikibase:DeprecatedRank) OPTIONAL { ?s pq:P582 ?fin } OPTIONAL { ?c wdt:P118 ?l } }', tous, 400)
-avec = sorted({x['c'] for x in sites if orgs[x['c']]['liens'] >= 3})
+# L'adresse de contact que publient certains clubs : parfois un autre domaine que leur site.
+sites += [{'c': x['c'], 'w': '//' + x['m'].rsplit('@', 1)[1]} for x in demander('SELECT ?c ?m WHERE { ?c wdt:P968 ?m; wdt:P641 [] }') if x['c'] in orgs and '@' in x['m']]
+avec = sorted({x['c'] for x in sites})
+ligues = [l.split(' ', 1)[0] for l in open(f'{ICI}/ligues-pro.txt', encoding='utf-8')]
+pros = {x['c'] for g in ('SELECT ?c WHERE { VALUES ?l { § } ?c p:P118 ?s. ?s ps:P118 ?l. FILTER NOT EXISTS { ?s pq:P582 [] } }',
+    'SELECT DISTINCT ?c WHERE { VALUES ?l { § } ?s wdt:P3450 ?l; wdt:P1923 ?c. { ?s wdt:P580 ?d } UNION { ?s wdt:P585 ?d } FILTER(YEAR(?d) >= 2022) }') for x in par_lots(g, ligues, 40)}
 finis = {x['c'] for x in par_lots('SELECT DISTINCT ?c WHERE { VALUES ?c { § } { ?c wdt:P576 [] } UNION { ?c wdt:P3999 [] } }', avec, 250)}
 alias = collections.defaultdict(set)
 for x in par_lots('SELECT ?c ?a WHERE { VALUES ?c { § } ?c rdfs:label|skos:altLabel|wdt:P1813|wdt:P1448 ?a. FILTER(lang(?a) IN ("fr","en","mul","es","de","it","pt")) }', avec, 250): alias[x['c']].add(x['a'])
@@ -137,7 +146,7 @@ for x in sites:
     d, chemin = domaine(x['w'])
     if not d: continue
     c = x['c']; usagers[d].add(c)
-    if 'fin' in x or c in finis or orgs[c]['liens'] < 3: continue
+    if 'fin' in x or c in finis: continue
     nom = SECTION.sub('', re.sub(r'\s+', ' ', (orgs[c]['nom'] or '').replace('|', ' '))).strip()
     if cle(nom) in proposes and porte_le_nom(d, [nom, *alias[c]]):
         candidats[d][c] = (*proposes[cle(nom)], bool(CHEMIN.match(chemin)) or candidats[d].get(c, (0,) * 4)[3])
@@ -153,6 +162,7 @@ plus_connu = collections.Counter()
 for x in orgs.values():
     k = cle(SECTION.sub('', x['nom'] or '')); plus_connu[k] = max(plus_connu[k], x['liens'])
 
+RESERVE = re.compile(r'\b(B|C|II|III|2|Jong|Jeunes|Jugend|Juvenil|Castilla|Atl[eè]tic B|Academy|Youth|Reserves?|réserve|Primavera|U-?\d\d|Under-\d\d)\b(?!\.)', re.I)
 rejets, refus, lignes = collections.Counter(), [], []
 def motif(d, clubs):
     lab = colle(d.split('.')[0]); marque = MARQUE.search(lab)
@@ -169,7 +179,7 @@ def motif(d, clubs):
     # entreprise, et parfois son adresse. Les plus connues ont la leur.
     if not marque and not fede and liens < 13 and pays & {'Q17', 'Q884', 'Q865', 'Q843', 'Q902'} and not ('foot' in sports and liens >= 8): return 'nom de sponsor'
     if not any(v[3] for v in clubs.values()) and not marque: return 'page chez un autre'
-    if liens < 5 and not CONTROLABLE.search(d): return 'peu connu'
+    if liens < 5 and not CONTROLABLE.search(d) and not clubs.keys() & pros: return 'peu connu'
     # Une ligue, un hébergeur : des clubs qui n'ont pas un mot en commun.
     if len(usagers[d]) >= 3 and not (fede and liens >= 12) and liens < 30:
         n = collections.Counter(m for c in usagers[d] for m in set(mots(' '.join([orgs[c]['nom'] or '', *alias[c]]))) - COMMUNS if len(m) > 1)
@@ -179,12 +189,24 @@ for d, clubs in candidats.items():
     clubs = {c: v for c, v in clubs.items() if d in GARDER or 3 * orgs[c]['liens'] >= plus_connu[cle(v[0])]}
     m = motif(d, clubs) if clubs else 'homonyme'
     if m: rejets[m] += 1; refus.append((max(orgs[c]['liens'] for c in candidats[d]), d, m, orgs[next(iter(candidats[d]))]['nom'])); continue
-    tri = sorted(clubs, key=lambda c: (-orgs[c]['liens'], orgs[c]['nom']))
+    # Le premier nom est celui qu'affichera le profil : jamais l'équipe réserve si le club y est.
+    tri = sorted(clubs, key=lambda c: (bool(RESERVE.search(clubs[c][0])), -orgs[c]['liens'], orgs[c]['nom']))
     noms = list({cle(clubs[c][0]): clubs[c][0] for c in reversed(tri)}.values())[::-1]
-    lignes.append((d, 'f' if clubs[tri[0]][1] == 'f' else '', noms, orgs[tri[0]]['liens'], sorted(set().union(*(v[2] for v in clubs.values())))))
+    lignes.append((d, 'p' if clubs.keys() & pros else 'f' if clubs[tri[0]][1] == 'f' else '', noms, orgs[tri[0]]['liens'], sorted(set().union(*(v[2] for v in clubs.values())))))
+# Les corrections faites à la main.
+for l in open(f'{ICI}/clubs-pro.txt', encoding='utf-8'):
+    if l.startswith('#') or not l.strip(): continue
+    d, _, nom = l.strip().lstrip('-').partition(' ')
+    i = next((i for i, x in enumerate(lignes) if x[0] == d), None)
+    if i is not None: lignes[i] = (d, '' if l[0] == '-' else 'p', *lignes[i][2:])
+    elif nom: lignes.append((d, 'p', [nom], 0, []))
+# fcbarcelona.es est au même club que fcbarcelona.com.
+nom_de = lambda l: {(l[0].split('.')[0], cle(n)) for n in l[2]}
+dores = set().union(*(nom_de(l) for l in lignes if l[1] == 'p'))
+lignes = [(l[0], 'p', *l[2:]) if l[1] == '' and nom_de(l) & dores else l for l in lignes]
 lignes.sort()
 with open(f'{ICI}/domaines-du-monde.txt', 'w', encoding='utf-8') as f:
     for d, g, noms, _, _ in lignes: f.write('|'.join([d, g, *noms]) + '\n')
 json.dump(lignes, open(f'{DOSSIER}/domaines.json', 'w'), ensure_ascii=False)
 json.dump(sorted(refus, reverse=True), open(f'{DOSSIER}/refus.json', 'w'), ensure_ascii=False)
-print(len(lignes), 'domaines retenus ;', dict(rejets))
+print(len(lignes), 'domaines retenus ;', dict(collections.Counter(l[1] for l in lignes)), dict(rejets))

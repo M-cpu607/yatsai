@@ -1,8 +1,9 @@
 import { tr, LOCALE, DROITE_A_GAUCHE, LANGUES, choixLangue, choisirLangue } from './langue.js'
 import { useEffect, useState } from 'react'
-import { ArrowLeft, BadgeCheck, ChevronDown, ChevronRight, Loader2, Shield } from 'lucide-react'
+import { ArrowLeft, ChevronDown, ChevronRight, Loader2, Shield } from 'lucide-react'
 import { supabase } from './supabase'
 import { C } from './theme'
+import { Badge, nomBadge } from './Badge'
 import { ModaleDocument } from './EcranConditions'
 import { VERSION } from './plantages'
 import { chargerFile, nombreEnAttente, nombreVideosEnAttente } from './FileDeVerification'
@@ -153,8 +154,7 @@ function CompteVerifie({ profil, onProfil }) {
   }
 
   if (demande === undefined) return null
-  const badge = <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />
-  if (profil.verified) return <Groupe><Ligne titre={tr('Compte vérifié')} droite={badge}
+  if (profil.verified) return <Groupe><Ligne titre={nomBadge(profil.badge, profil.structure)} droite={<Badge profil={profil} size={20} />}
     detail={autreClub ? tr("Ton badge vaut pour {0}, le club de cette adresse. Ton profil l'indique maintenant.", autreClub) : tr('Ton badge vaut pour {0}.', profil.organization)} /></Groupe>
   if (profil.structure === 'agence') return <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Réservé aux clubs et aux fédérations pour l'instant.")} /></Groupe>
   if (!profil.structure) return (
@@ -165,7 +165,7 @@ function CompteVerifie({ profil, onProfil }) {
     <Groupe>
       <Ligne titre={attend ? tr('Demande de badge envoyée') : tr('Demander le badge vérifié')} aria-expanded={ouvert} onClick={() => setOuvert(o => !o)} droite={<Fleche ouvert={ouvert} />}
         detail={attend ? tr("Le {0}. En cours d'examen.", new Date(demande.created_at).toLocaleDateString(LOCALE))
-          : demande?.status === 'rejected' ? tr('Ta dernière demande a été refusée. Tu peux en refaire une.') : tr('Il rassure les joueurs, et permet de créer les codes de ton club.')} />
+          : demande?.status === 'rejected' ? tr('Ta dernière demande a été refusée. Tu peux en refaire une.') : tr('Doré pour un club professionnel, bleu pour un club amateur ou une fédération. Il rassure les joueurs, et permet de créer les codes de ton club.')} />
       {ouvert && (
         <div className="px-4 pb-4 space-y-3 fade-in">
           {sansAdresse && !attend ? (

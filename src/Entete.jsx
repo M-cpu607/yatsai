@@ -1,6 +1,7 @@
 import { tr } from './langue.js'
-import { ArrowLeft, BadgeCheck } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { C } from './theme'
+import { Badge } from './Badge'
 
 const haut = { paddingTop: 'max(16px, calc(env(safe-area-inset-top, 0px) + 8px))' }
 
@@ -18,7 +19,7 @@ export function Nom({ profil, taille = 'text-base' }) {
   return (
     <span className="flex items-center gap-1.5 min-w-0">
       <span className={`${taille} font-semibold truncate`} style={{ color: C.text }}>{profil?.full_name || tr('Utilisateur')}</span>
-      {profil?.verified && <BadgeCheck aria-label={tr('Vérifié')} size={15} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+      <Badge profil={profil} />
     </span>
   )
 }

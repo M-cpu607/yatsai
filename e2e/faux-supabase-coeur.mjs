@@ -123,20 +123,20 @@ export function creerFauxSupabase(options = {}) {
   ].map(([full_name, organization, city, structure], i) => ({
     ville: VILLES[city],
     id: uuid(700 + i), full_name, organization, structure, messaging_pref: 'all', city, region: null, country: 'France', username: 'recruteur' + i, avatar_url: null, banner_url: null,
-    verified: structure !== 'agence', is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
+    verified: structure !== 'agence', badge: structure === 'agence' ? null : i % 2 ? 'amateur' : 'pro', is_recruiter: true, role: 'recruiter', sport: 'foot', position: null, position_id: null, club: null,
     age: null, gender: null, nationality: null, level: null, followers_count: 120, following_count: 60, videos_count: 0,
     recruiting_gender: 'all', recruiting_age_min: 15, recruiting_age_max: 18, recruiting_levels: ['regional', 'centre_formation'], match_source: null,
   }));
 
   // ── À vérifier par l'administrateur ────────────────────────────────
   const demandes = [
-    { ...recruteurs[1], id: uuid(702), full_name: 'Sonia Marchetti', organization: 'FC Rennes Sud', city: 'Rennes', verified: false },
+    { ...recruteurs[1], id: uuid(702), full_name: 'Sonia Marchetti', organization: 'FC Rennes Sud', city: 'Rennes', verified: false, badge: null },
     recruteurs[0],
   ].map((p, i) => ({
     id: uuid(600 + i), status: i ? 'approved' : 'pending', created_at: '2026-12-20T10:00:00Z', inscrit_le: '2026-12-18T09:00:00Z',
     email: i ? 'm.duval@exemple.fr' : 'sonia.m@exemple.fr', email_club: i ? null : 's.marchetti@fcrennessud.exemple', club_connu: null,
     motivation: i ? null : 'Je suis responsable du recrutement U15 à U19. Vous pouvez joindre le secrétariat du club pour confirmer.',
-    profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, structure: p.structure, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified },
+    profil: { id: p.id, full_name: p.full_name, avatar_url: null, organization: p.organization, structure: p.structure, sport: p.sport, city: p.city, is_recruiter: true, verified: p.verified, badge: p.badge },
   }));
   const preuves = [athletes[10], athletes[11]].map((a, i) => ({
     statut: 'pending', preuve: `${a.id}/1.pdf`, level: a.level, centre_formation: !!i,
@@ -420,7 +420,7 @@ export function creerFauxSupabase(options = {}) {
       delete codesEmail.club;
       const club = verifie && !/rennais/i.test(profil.organization) ? 'Stade rennais' : undefined;
       if (club) profil.organization = club;
-      if (verifie) profil.verified = true;
+      if (verifie) Object.assign(profil, { verified: true, badge: 'pro' });
       return envoyer(200, { verifie, club });
     }
     if (u.pathname === '/rest/v1/rpc/mon_accord_parental') {
@@ -502,13 +502,13 @@ export function creerFauxSupabase(options = {}) {
       if (!profil.is_admin) return envoyer(403, { message: "Réservé à l'administrateur" });
       return envoyer(200, { demandes, preuves: preuves.filter((p) => p.statut === 'pending') });
     }
-    if (u.pathname === '/rest/v1/rpc/decider_certification') {
+    if (u.pathname === '/rest/v1/rpc/decider_badge') {
       const b = JSON.parse(corps || '{}');
       const d = demandes.find((x) => x.id === b.p_demande);
-      d.status = b.p_accepter ? 'approved' : 'rejected';
-      d.profil.verified = b.p_accepter;
+      d.status = b.p_badge ? 'approved' : 'rejected';
+      Object.assign(d.profil, { verified: !!b.p_badge, badge: b.p_badge });
       const r = recruteurs.find((x) => x.id === d.profil.id);
-      if (r) r.verified = b.p_accepter;
+      if (r) Object.assign(r, { verified: !!b.p_badge, badge: b.p_badge });
       return envoyer(204, null);
     }
     if (u.pathname === '/rest/v1/rpc/file_des_signalements') return envoyer(200, { total: signales.length, liste: signales, suspendus });
@@ -529,7 +529,7 @@ export function creerFauxSupabase(options = {}) {
     }
     if (u.pathname === '/rest/v1/rpc/decider_preuve') {
       const b = JSON.parse(corps || '{}');
-      preuves.find((x) => x.profil.id === b.p_joueur).statut = b.p_accepter ? 'approved' : 'rejected';
+      preuves.find((x) => x.profil.id === b.p_joueur).statut = b.p_badge ? 'approved' : 'rejected';
       return envoyer(204, null);
     }
     if (u.pathname === '/storage/v1/object/sign/level-proofs') {

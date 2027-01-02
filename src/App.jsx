@@ -3,7 +3,7 @@ import React, { useState, useRef, useEffect, useMemo, useCallback } from 'react'
 import { createPortal } from 'react-dom';
 import {
   Heart, MessageCircle, Bookmark, Share2, Volume2, VolumeX,
-  Plus, Search, User, BadgeCheck,
+  Plus, Search, User,
   ChevronDown, ChevronUp, RotateCcw, Camera, X, ArrowLeft,
   Play, Pause, MapPin as PinIcon, Trash2, CheckCircle2, Star, NotebookPen,
   Mail, Edit3, Loader2, Send, SlidersHorizontal,
@@ -22,6 +22,7 @@ import { suivre, couleurs } from './suivi';
 import { C } from './theme';
 import { Halo, Logo } from './Halo';
 import { Avatar } from './Avatar';
+import { Badge, Coche, nomBadge } from './Badge';
 import { SPORTS, posteLisible } from './sports';
 import { OptionsSport } from './ChoixSport';
 import { ChampOrganisation } from './ChampOrganisation';
@@ -153,7 +154,7 @@ function ChampSelect({ label, icon, optionnel, value, onChange, options, placeho
 const COLONNES_PROFIL_PUBLIC = [
   'id', 'username', 'full_name', 'age', 'sport', 'position', 'position_id',
   'club', 'bio', 'avatar_url', 'banner_url', 'is_recruiter', 'organization', 'structure',
-  'verified', 'created_at', 'city', 'region', 'country', 'gender',
+  'verified', 'badge', 'created_at', 'city', 'region', 'country', 'gender',
   'nationality', 'level', 'has_club', 'centre_formation', 'recruiting_gender', 'recruiting_levels',
   'recruiting_age_min', 'recruiting_age_max', 'is_private', 'hide_age',
   'hide_location', 'messaging_pref', 'level_proof_status',
@@ -835,7 +836,7 @@ function SupabaseVideoCard({ data, muted, onToggleMute, engagement, onLike, onOp
           <span className="min-w-0">
             <span className="flex items-center gap-1.5">
               <span className="etendu text-[19px] font-extrabold leading-tight truncate" style={{ color: C.text }}>{authorName}</span>
-              {auteur.verified && <BadgeCheck size={17} fill={C.gold} stroke={C.bg} strokeWidth={2.4} className="flex-shrink-0" />}
+              <Badge profil={auteur} size={17} />
             </span>
             {identite && <span className="block text-sm truncate" style={{ color: 'rgba(255,255,255,0.82)' }}>{identite}</span>}
           </span>
@@ -2451,7 +2452,7 @@ function ProfileCard({ profile, onSelect, onToggleShortlist, shortlistStatus }) 
         <span className="min-w-0">
           <span className="flex items-center gap-1.5">
             <span className="etendu text-[16px] font-bold truncate" style={{ color: C.text }}>{profile.full_name || tr('Utilisateur')}</span>
-            {profile.verified && <BadgeCheck size={15} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+            <Badge profil={profile} size={15} />
           </span>
           <span className="block text-sm truncate mt-0.5" style={{ color: C.text }}>{ligne(l1)}</span>
           <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{ligne(l2)}</span>
@@ -3178,7 +3179,7 @@ function CarteDossier({ item, isRecruiterViewer, onOuvrir }) {
         <span className="flex-1 min-w-0">
           <span className="flex items-center gap-1.5">
             <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || tr('Utilisateur')}</span>
-            {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+            <Badge profil={p} size={14} />
           </span>
           <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
         </span>
@@ -3211,7 +3212,7 @@ function RequestCard({ item, isRecruiterViewer, onDecide, onSelectProfile, onOpe
         <button onClick={() => p && onOpenChat?.(p)} className="flex-1 min-w-0 text-start" aria-label={tr('Ouvrir la conversation')}>
           <span className="flex items-center gap-1.5">
             <span className="text-base font-semibold truncate" style={{ color: C.text }}>{p?.full_name || tr('Utilisateur')}</span>
-            {p?.verified && <BadgeCheck size={14} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />}
+            <Badge profil={p} size={14} />
           </span>
           <span className="block text-[13px] truncate" style={{ color: C.textDim }}>{qui}</span>
         </button>
@@ -4184,7 +4185,7 @@ function ShortlistDbRow({ athlete, currentStatus, actualStatus, onUpdateStatus, 
             <div className="font-semibold text-sm truncate" style={{ color: C.text }}>
               {athlete.full_name || tr('Athlète')}
             </div>
-            {athlete.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
+            <Badge profil={athlete} size={12} />
             {isPendingSign && (
               <span className="px-1.5 py-0.5 rounded text-[11px] font-bold font-mono inline-flex items-center gap-1"
                 style={{ backgroundColor: C.surface2, color: C.textDim }}>
@@ -4874,7 +4875,7 @@ function FollowsListModal({ userId, kind, currentUserId, myFollowing,
                       <div className="flex-1 min-w-0">
                         <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
                           {p.full_name || tr('Utilisateur')}
-                          {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
+                          <Badge profil={p} size={12} />
                         </div>
                         <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                           {p.is_recruiter ? `${p.organization || tr('Recruteur')}` : tr('Athlète')}
@@ -5101,7 +5102,7 @@ function SignedAthletesListModal({ recruiterId, onClose, onLoadSignedAthletes, o
                   <div className="flex-1 min-w-0">
                     <div className="text-sm font-semibold truncate flex items-center gap-1.5" style={{ color: C.text }}>
                       {p.full_name || tr('Athlète')}
-                      {p.verified && <BadgeCheck size={12} fill={C.gold} stroke={C.bg} strokeWidth={2.5} />}
+                      <Badge profil={p} size={12} />
                     </div>
                     <div className="text-[11px] truncate" style={{ color: C.textDim }}>
                       {SPORTS.find(s => s.id === p.sport)?.label || p.sport || tr('Sport')}
@@ -6324,7 +6325,7 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
     <div className="px-5 mt-5 fade-in">
       <div className="flex items-start gap-2">
         <h1 className="text-[34px] font-extrabold" style={{ color: C.text, lineHeight: 1 }}>{profile.full_name || tr('Utilisateur')}</h1>
-        {profile.verified && <BadgeCheck aria-label={tr('Vérifié')} size={24} fill={C.gold} stroke={C.bg} strokeWidth={2.3} className="flex-shrink-0 mt-1" />}
+        <Badge profil={profile} size={24} className="flex-shrink-0 mt-1" />
       </div>
 
       <LigneIdentite parts={athlete ? [sansClub ? tr('Sans club') : profile.club, lieu]
@@ -6341,6 +6342,9 @@ function IdentiteProfil({ profile, vuParSoi = false, extraPastilles = null }) {
         </dl>
       )}
       <div className="flex flex-wrap gap-2 mt-4 empty:hidden">
+        {recruteur && profile.verified && profile.badge && (
+          <PastilleProfil><span className="flex items-center gap-1.5"><Coche niveau={profile.badge} size={14} aria-hidden="true" />{nomBadge(profile.badge, profile.structure)}</span></PastilleProfil>
+        )}
         {athlete && centreFormationVisible(profile) && <PastilleProfil>{tr('Centre de formation vérifié')}</PastilleProfil>}
         {extraPastilles}
       </div>

@@ -19,11 +19,11 @@ test('un sous-domaine remonte au domaine, sans donner l\'adresse', async () => {
   assert.equal(await domaineRecent('camille@Pro.Club.co.uk', registre({ 'club.co.uk': il_y_a(5), 'co.uk': il_y_a(9000) }, vus)), true)
   assert.deepEqual(vus, ['pro.club.co.uk', 'club.co.uk'])
 })
-test('registre muet, en panne ou sans date : on ne bloque pas', async () => {
+test('pays sans registre : pas récent ; registre en panne ou sans date : on ne sait pas', async () => {
   assert.equal(await domaineRecent('a@club.de', registre({})), false)
-  assert.equal(await domaineRecent('a@club.de', async () => { throw new Error('délai') }), false)
-  assert.equal(await domaineRecent('a@club.de', async () => new Response('', { status: 429 })), false)
-  assert.equal(await domaineRecent('a@club.de', async () => Response.json({})), false)
+  assert.equal(await domaineRecent('a@club.de', async () => { throw new Error('délai') }), null)
+  assert.equal(await domaineRecent('a@club.de', async () => new Response('', { status: 429 })), null)
+  assert.equal(await domaineRecent('a@club.de', async () => Response.json({})), null)
 })
 
 test('la liste des clubs du monde est bien formée', () => {
@@ -32,7 +32,7 @@ test('la liste des clubs du monde est bien formée', () => {
   assert.equal(new Set(lignes.map((l) => l[0])).size, lignes.length)
   for (const [d, genre, ...noms] of lignes) {
     assert.match(d, /^[a-z0-9.-]+\.[a-z]{2,}$|^[a-z0-9.-]+\.xn--[a-z0-9-]+$/)
-    assert.ok(genre === '' || genre === 'f')
+    assert.ok(['', 'f', 'p'].includes(genre))
     assert.ok(noms.length && noms.every((n) => n.length > 1 && n.length <= 80))
     assert.ok(!/^(gmail|yahoo|hotmail|outlook|orange|free|facebook|wixsite|google)\.|(^|\.)edu$/.test(d), d)
   }

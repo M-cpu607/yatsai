@@ -8,7 +8,7 @@ import { LONGUEUR_CODE, STATUTS_CLUB, afficherCode, dateLongue, lireCode, nettoy
 export function CarteClub({ club, statut, expireLe, action, onAction }) {
   return (
     <div className="rounded-2xl ps-4 pe-1.5 py-3 flex items-center gap-3" style={{ backgroundColor: C.surface }}>
-      <BadgeCheck size={22} fill={C.gold} stroke={C.bg} strokeWidth={2.4} className="flex-shrink-0" />
+      <BadgeCheck size={22} fill={C.text} stroke={C.bg} strokeWidth={2.4} className="flex-shrink-0" />
       <span className="flex-1 min-w-0">
         <span className="block text-[15px] font-bold leading-tight break-words" style={{ color: C.text }}>{club}</span>
         <span className="block text-[13px] mt-0.5" style={{ color: C.textDim }}>
