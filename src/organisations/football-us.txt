@@ -120,6 +120,7 @@ Tigers de Memphis|US
 Volunteers du Tennessee|US
 Wildcats de Kansas State|US
 Wildcats de Villanova|US
+Amsterdam Crusaders|NL
 Asian Federation of American Football||f
 Aztecs de San Diego State|US
 Barcelona Dragons|ES
@@ -387,6 +388,7 @@ Los Angeles Dons|US
 Los Angeles Temptation|US
 Lowlanders Białystok|PL
 Lübeck Cougars|DE
+Maastricht Wildcats|NL
 Maribor Generals|SI
 Maroons de Chicago|US
 Minsk Zubrs|BY
@@ -454,6 +456,7 @@ Alicante Sharks|ES
 All Mitsubishi Lions|JP
 Allgäu Comets|DE
 Alp Devils|SI
+Alphen Eagles|NL
 Amager Demons|DK
 American Football League All-Time Team|US
 Argentona Bocs|ES
@@ -513,6 +516,7 @@ Craigavon Cowboys|GB
 Dallas Desire|US
 Danish American Football Federation|DK|f
 Dauphins de Nice|FR
+Delft Dragons|NL
 Delhi Defenders|IN
 Delta Devils de l'université d'État de la Vallée du Mississippi|US
 Demons de Northwestern State|US
@@ -555,6 +559,7 @@ Herlev Rebels|DK
 Hertfordshire Cheetahs|GB
 Herzliya Hammers|IL
 Hildesheim Invaders|DE
+Hilversum Hurricanes|NL
 Hurricanes de Montpellier|FR
 Illinois Fighting Illini football|US
 Ingolstadt Dukes|DE
@@ -684,9 +689,12 @@ AIK Amerikansk Fotboll|SE
 Altis Paredes Lumberjacks|PT
 American Football & Cheerleading Federation Luxembourg|LU|f
 American Football Association of Finland|FI|f
+American Football Bond Nederland|NL|f
 American Football Federation of Uganda|UG|f
 American Football Israel|IL|f
 American Football Verband Deutschland|DE|f
+Amsterdam Panthers|NL
+Amsterdam Rams|NL
 Amstetten Thunder|AT
 Anadolu Rangers|TR
 Andenne Bears|BE
@@ -697,6 +705,7 @@ Arcángeles de Puebla|MX
 Arizona Wildcats football|US
 Arkansas Razorbacks football|US
 Armada Szczecin|PL
+Arnhem Falcons|NL
 As One Black Eagles|JP
 Aschaffenburg Stallions|DE
 Astana Wolves|KZ
@@ -839,6 +848,7 @@ Graz Black Widows|AT
 Green Bay Chill|US
 Greensboro Prowlers|US
 Grofovi Novi Kneževac|RS
+Groningen Giants|NL
 GS Demons|FI
 Guangzhou Power|CN
 Guelfi Firenze|IT
@@ -910,9 +920,11 @@ Las Vegas Sin|US
 Lausanne University Club of American football|CH
 Lazio Marines|IT
 Leicester Falcons|GB
+Lelystad Commanders|NL
 Leones Anáhuac Cancún|MX
 Liberty Flames football|US
 Liège Monarchs|BE
+Lightning Leiden|NL
 Lindenwood Lions|US
 Lisbon Casuals Crusaders|PT
 Lohja Crusaders|FI
@@ -989,6 +1001,7 @@ New Zealand American Football Federation|NZ|f
 Nicholls Colonels|US
 Nidaros Domers|NO
 Nihon Phoenix football|JP
+Nijmegen Pirates|NL
 Niš Imperatori|RS
 Nojima Sagamihara Rise|JP
 Norfolk Nighthawks|US
@@ -1032,6 +1045,7 @@ Pune Marathas|IN
 Purdue Boilermakers football|US
 Qingdao Clipper
 Quad City Steamwheelers|US
+Raiders de La Haye|NL
 Raleigh Rebels|US
 Ravens de Carleton|CA
 Recklinghausen Chargers|DE
@@ -1078,6 +1092,7 @@ South Georgia Wildcats|US
 Southeastern Louisiana Lions|US
 Southern Jaguars and Lady Jaguars|US
 Southern Miss Golden Eagles football|US
+Spijkenisse Scouts|NL
 St. Gallen Vipers|CH
 St. Louis Saints|US
 Starnberg Argonauts|DE
@@ -1133,6 +1148,7 @@ Uppsala 86ers|SE
 Utah State Aggies football|US
 Utah UFL team|US
 UTEP Miners football|US
+Utrecht Dominators|NL
 UTSA Roadrunners football|US
 Vanderbilt Commodores football|US
 Västerås Roedeers|SE
@@ -1205,10 +1221,14 @@ Alfred Saxons football|US
 Alfred State Pioneers football|US
 Algarve Pirates|PT
 Algarve Sharks|PT
+Alkmaar Aces|NL
 All-Arena|US
 Allegheny Gators football|US
 Allen Yellow Jackets football|US
 Alma Scots football|US
+Almelo Phantoms|NL
+Almere Flevo Phantoms|NL
+Almere Jets|NL
 Alvernia Golden Wolves football|US
 Amarillo Venom|US
 Amay Atomics|BE
@@ -1253,10 +1273,12 @@ Arkansas–Monticello Boll Weevils football|US
 Arkansas–Pine Bluff Golden Lions football|US
 Armia Poznań|PL
 Arminia Spartans|DE
+Arnhem Running Bears|NL
 Ashford Raiders|GB
 Ashland Eagles football|US
 ASI Panthers|US
 Asker Lynx|NO
+Assen Bulldogs|NL
 Associação Nordestina de Futebol Americano|BR
 Association tunisienne de football américain|TN|f
 Assumption Greyhounds football|US
@@ -1644,6 +1666,7 @@ Ebenfurth Mustangs|AT
 Edinboro Fighting Scots|US
 Edinboro Fighting Scots football|US
 Ege Dolphins|TR
+Eindhoven Raptors|NL
 Eindhoven Valkyries|NL
 Ekaterinburg Mad Wolves|RU
 Ekaterinburg Ural Lightnings|RU
@@ -1700,6 +1723,7 @@ Flaglions|FI
 Flamengo Futebol Americano|BR
 Flémalle Flames|BE
 Flensburg Sealords|DE
+Flevo Phantoms|NL
 Flibustiers de Villeneuve-Saint-Georges|FR
 Flint Flames|US
 Flint Phantoms|US
@@ -1840,6 +1864,7 @@ Hokuriku Collegiate American Football League|JP
 Holy Cross Crusaders football|US
 Holyoke Bombers|US
 Holyoke Hurricanes|US
+Hoorn Unicorns|NL
 Hope Flying Dutchmen|US
 Hope Flying Dutchmen football|US
 Houma Conquerors|US
@@ -2724,6 +2749,7 @@ Utah Jynx|US
 Utah Saints|US
 Utah Tech Trailblazers football|US
 Utah Warriors|US
+Utrecht Vikings|NL
 Valdosta State Blazers football|US
 Valparaiso Crusaders football|US
 Varna Sharks|BG
@@ -2787,6 +2813,7 @@ West Coast Phoenix|FI
 West Coast Trojans|GB
 West Coast Wolverines|AU
 West Florida Argonauts football|US
+West Frisian Outlaws|NL
 West Georgia Wolves football|US
 West Michigan Ironmen|US
 West Michigan Mayhem|US
@@ -2887,6 +2914,7 @@ Zokugaku Chameleons
 Zürich Bay Bandits|CH
 Zürich Falcons|CH
 Zwolle Blue Jays|NL
+Zwolle Warriors|NL
 Zydeco Spice|US
 Здолбунівські Орли|UA
 Сирены

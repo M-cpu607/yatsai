@@ -111,6 +111,7 @@ PSV 90 Dessau-Anhalt|DE
 PTSV Hof|DE
 Rheinischer Schützenbund|DE|f
 SC Regensburg|DE
+Schietsportvereniging De Vrijheid Hoogeveen|NL
 Schützenbund Osnabrück-Emsland-Grafschaft Bentheim|DE|f
 Scottish Target Shooting|GB|f
 Service of Physical and Pupil Education of Cities Police|GR
@@ -122,6 +123,7 @@ Stadtturnverein Winterthur|CH
 Standschützen Oberwinterthur|CH
 Stock Exchange Rifle Club|GB
 Stuttgarter Schützengilde|DE
+SV Drachten|NL
 Target Shooting New Zealand|NZ|f
 The Borough of Wandsworth Rifle Club|GB
 Thüringer Schützenbund|DE|f
@@ -130,6 +132,7 @@ Ukrainian Shooting Federation|UA|f
 Unione italiana di tiro a segno|IT|f
 USA Shooting|US|f
 VSC Dukla Banská Bystrica|SK
+Welsh Target Shooting Federation|GB|f
 West Virginia Mountaineers rifle|US
 Westfälischer Schützenbund|DE|f
 World Field Target Federation||f
@@ -980,6 +983,7 @@ Weeley Rifle Club|GB
 Wellingborough & District Rifle Club|GB
 Wellington Rifle & Pistol Club|GB
 Wells & District Field Target Club|GB
+Welsh Airgun Association|GB|f
 Welwyn Phoenix Rifle Club|GB
 Wendover Rifle Club|GB
 Wessex Biathlon & Nordic Ski Club|GB

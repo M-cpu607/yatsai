@@ -151,6 +151,7 @@ FK Lielvārde|LV
 FK Talsi|LV
 Flaktveit IK|NO
 Floor Fighters Chemnitz|DE
+Floorball Agents|NL
 Floorball Canada|CA|f
 Floorball Danmark|DK|f
 Florbal Chomutov|CZ
@@ -163,6 +164,7 @@ Hjulsbro IK|SE
 Hof IL|NO
 Höllvikens IBF|SE
 Holmlia SK|NO
+HSK|NL
 IBF Älvstranden|SE
 IBF Blue Fox|FI
 IBK Lockerud|SE
@@ -187,6 +189,8 @@ Malmö FBC|SE
 Masters Ulbroka/LU|LV
 MFBC Leipzig|DE
 Monolitten IL|NO
+Musketiers|NL
+Nederlandse Floorball en Unihockey Bond|NL|f
 Nordiques Floorball Club de Tourcoing|FR
 Örnsköldsvik IBK|SE
 Oulun Tarmo|FI
@@ -222,6 +226,8 @@ Tsunami Záhorská Bystrica|SK
 TV Lilienthal|DE
 Tverlandet IL|NO
 Tyresö Trollbäcken IBK|SE
+U.C. Face Off|NL
+UFC Utrecht|NL
 UHC Döbeln 06|DE
 UHC Lok Reinach|CH
 UHC Uster
@@ -293,6 +299,7 @@ Carlshamns IBK|SE
 Club Deportivo Unihockey Gijón|ES
 Copenhagen FC|DK
 CUF Leganés|ES
+D.S.F.V. Blue Falcons|NL
 Dalen IL|NO
 DJK Holzbüttgen|DE
 Donsö IS|SE
@@ -342,6 +349,7 @@ Floorball Canonniers Nantes|FR
 Floorball Ciampino|IT
 Floorball club biterrois|FR
 Floorball Club Iceberg|UA
+Floorball Flames Nijmegen|NL
 Floorball Iisalmi FBI|FI
 Floorball klub Galaks|SI
 Floorball Mainz|DE
@@ -623,6 +631,7 @@ Sokol Wien|AT
 Sola IBK|NO
 Solfjäderstaden IBK|SE
 Solrød Floorball Team|DK
+Sonics Floorball Amersfoort|NL
 Spartak Pelhřimov|CZ
 Sportiva Unihockey Mendrisiotto|CH
 Sportlife Kungälv IBK|SE
@@ -632,6 +641,7 @@ SSC Hochdahl|DE
 SSF Dragons Bonn|DE
 Stavanger IBK|NO
 Steelers|FI
+Stick2It|NL
 Sunds Seahawks|DK
 Sundsvall City IBC|SE
 Sundsvall FBC|SE
@@ -657,7 +667,9 @@ Tuupovaaran Urheilijat|FI
 TV Schriesheim|DE
 Tvååkers IBK|SE
 TVK Leegid|EE
+UA Sonics|NL
 UC Yverdon|CH
+UFC Lions|NL
 UH Appenzell|CH
 UH Lejon Zäziwil|CH
 UHC Alligator Rum|AT

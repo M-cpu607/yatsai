@@ -14,6 +14,7 @@ FC Internazionale Milano|IT||IM FCIM
 Manchester City FC|GB||MCFC
 Società Sportiva Calcio Napoli|IT||SSCN
 Club Atlético de Madrid|ES||ATM
+Ajax Amsterdam|NL
 Palermo F.C.|IT
 AS Rome|IT||ASR
 Paris Saint-Germain FC|FR||PSGFC PSG
@@ -47,6 +48,7 @@ Genoa CFC|IT
 Persépolis Football Club|IR
 VfB Stuttgart|DE
 Beşiktaş JK|TR||BJK
+Feyenoord Rotterdam|NL
 Leeds United|GB||LUFC
 West Ham United FC|GB||WHU WHUFC
 Borussia Mönchengladbach|DE
@@ -58,6 +60,7 @@ Crystal Palace FC|GB||CPFC
 Dynamo Kiev|UA
 Fulham FC|GB||FFC
 Parme Calcio 1913|IT
+PSV Eindhoven|NL||PSV
 Southampton FC|GB||SFC
 Torino Football Club|IT
 Werder Brême|DE
@@ -115,6 +118,7 @@ SC Fribourg|DE
 Al Nasr Riyad|SA
 Celta de Vigo|ES||RCCV
 Chakhtar Donetsk|UA
+FC Twente|NL
 Fluminense FC|BR
 Bolton Wanderers FC|GB||BWFC
 Cardiff City F.C.|GB||CCFC
@@ -160,6 +164,7 @@ OGC Nice|FR||OGCN
 Sporting Clube de Braga|PT
 1. FC Kaiserslautern|DE||FCK
 Al Ahly SC|EG
+AZ Alkmaar|NL||AZ
 Málaga CF|ES||MCF
 Real Saragosse|ES
 1. FC Nuremberg|DE||FCN
@@ -230,6 +235,7 @@ Berner Sport Club Young Boys|CH||BSCYB
 Blackpool FC|GB||BFC
 CA Independiente|AR||CAI
 Charlton Athletic FC|GB||CAFC
+FC Groningue|NL
 FC Lorient|FR||FCL
 FC Zurich|CH||FCZ
 FK Atlantas Klaipėda|LT
@@ -275,7 +281,10 @@ NK Maribor|SI
 PFC Ludogorets 1945|BG
 Racing Club de Avellaneda|AR
 Red Bulls de New York|US||NYRB RBNY
+SC Heerenveen|NL
+Sparta Rotterdam|NL
 Stade brestois 29|FR||SB29
+Vitesse Arnhem|NL
 1. FC Heidenheim 1846|DE||FCH
 AC Monza|IT||ACM
 Club Deportivo Leganés|ES
@@ -283,6 +292,7 @@ Delfino Pescara|IT
 Dinamo Minsk|BY
 FC Hansa Rostock|DE
 FC Midtjylland|DK
+FC Utrecht|NL||UTR
 FC Viktoria Plzeň|CZ
 Fortaleza Esporte Clube|BR
 Frosinone Calcio|IT
@@ -313,6 +323,7 @@ Sienne FC|IT
 SK Brann|NO
 SK Sturm Graz|AT
 SV Darmstadt 98|DE||SV98
+ADO La Haye|NL
 Al-Ahli SC|SA
 Al-Sadd SC|QA
 Angers SCO|FR||SCO
@@ -338,6 +349,7 @@ F91 Dudelange|LU
 FC Energie Cottbus|DE
 FC Lugano|CH
 FC Malines|BE
+Fédération royale néerlandaise de football|NL|f|KNVB
 FK Bodø/Glimt|NO
 Kaïrat Almaty|KZ
 Kilmarnock Football Club|GB||KFC
@@ -416,6 +428,7 @@ FC Santa Coloma|AD
 FK Vardar Skopje|MK
 Hapoël Tel-Aviv|IL
 Kashima Antlers|JP
+NEC Nimègue|NL||NEC
 New York City FC|US||NYCFC
 NK Olimpija Ljubljana|SI
 Real Madrid Castilla|ES||RMCCF
@@ -442,6 +455,8 @@ Fédération de football de Bosnie-Herzégovine|BA|f
 FK AS Trenčín|SK
 Football Club Nordsjælland|DK||FCN
 Futebol Clube Paços de Ferreira|PT
+Go Ahead Eagles|NL||GAE
+Heracles Almelo|NL
 KF Partizan Tirana|AL
 KF Tirana|AL
 L. R. Vicence|IT
@@ -466,6 +481,7 @@ Carpi Football Club 1909|IT
 CF Os Belenenses|PT||CFB
 Chakhtior Salihorsk|BY
 Club Deportivo Numancia|ES
+Excelsior Rotterdam|NL
 FK Željezničar Sarajevo|BA
 Kawasaki Frontale|JP
 Kayserispor|TR
@@ -477,6 +493,8 @@ Lincoln Red Imps|GI
 Modène Football Club|IT
 NK Celje|SI
 Novara Calcio|IT
+PEC Zwolle|NL||PEC
+RKC Waalwijk|NL
 Royale Union Saint-Gilloise|BE||USG RUSG
 Sanfrecce Hiroshima|JP
 Wolfsberger AC|AT
@@ -503,6 +521,7 @@ Fédération de Russie de football|RU|f
 Fédération de Serbie de football|RS|f
 Fire de Chicago|US||CHI CF97
 FK Rabotnički Skopje|MK
+Fortuna Sittard|NL
 Hapoël Beer-Sheva|IL
 HB Tórshavn|FO
 HŠK Zrinjski Mostar|BA
@@ -563,6 +582,7 @@ Shanghai Shenhua FC|CN
 Shirak FC|AM
 Tokyo Verdy|JP
 Valenciennes FC|FR||USVA VAFC
+VVV Venlo|NL||VVV
 Whitecaps de Vancouver|CA
 Admira Wacker|AT
 Atlanta United FC|US
@@ -574,6 +594,7 @@ Club Deportivo Lugo|ES
 Clube Desportivo Santa Clara|PT
 Conseil de l'association internationale de football|||IFAB
 CS Universitatea Craiova|RO
+De Graafschap Doetinchem|NL||GRA
 FC Baník Ostrava|CZ
 FC Spartak Trnava|SK
 Fédération d'Irlande de football|IE|f|FAI FIF
@@ -593,11 +614,13 @@ Keşla FK|AZ
 KF Kukës|AL
 Metalist Kharkiv|UA
 MFK Ružomberok|SK
+NAC Breda|NL||NAC NACB
 NSÍ Runavík|FO||NSÍ
 Odds BK|NO
 Oxford United Football Club|GB||OUFC
 Pakhtakor Tachkent|UZ
 Rīgas FS|LV
+Roda JC|NL||RJC
 Samsunspor|TR
 SC Astra Ploiești|RO
 Sepahan Ispahan|IR
@@ -655,6 +678,7 @@ Al-Gharafa Sports Club|QA
 Al-Rayyan SC|QA
 Association irlandaise de football|GB|f|IFA
 Birkirkara Football Club|MT
+Cambuur Leeuwarden|NL
 CF Puebla|MX
 CF Universidad de Chili|CL
 Cliftonville Football Club|GB||CFAC
@@ -665,7 +689,9 @@ Crewe Alexandra FC|GB||CAFC
 Danubio Fútbol Club|UY
 Defensor Sporting Club|UY
 Esporte Clube Vitória|BR||ECV
+FC Emmen|NL
 FC Narva Trans|EE
+FC Volendam|NL||VOL
 Fédération d'Israël de football|IL|f|IFA
 Fédération de Lituanie de football|LT|f
 Fédération de Malte de football|MT|f|MFA
@@ -933,6 +959,7 @@ AC Bellinzone|CH
 AC Reggiana|IT
 Adana Demirspor|TR
 Akhisar Belediyespor|TR
+Almere City FC|NL||ALM
 AS La Jeunesse d'Esch|LU
 Athlétic Club arlésien|FR||ACAA
 CE Sabadell|ES
@@ -1117,6 +1144,8 @@ Entente sportive sétifienne|DZ||ESS
 Europa FC|GB
 Fagiano Okayama|JP
 FC Al-Feiha|SA
+FC Dordrecht|NL
+FC Eindhoven|NL
 FC Kuressaare|EE
 FC Nitra|SK
 FC Petrolul Ploiești|RO
@@ -1140,6 +1169,7 @@ Persija Jakarta|ID
 PFC Lokomotiv Plovdiv|BG
 Real Jaén|ES
 Saturn Ramenskoïe|RU
+SC Telstar|NL||SCT
 Sharjah SC|AE
 Società Sportiva Calcio Ancona|IT
 Spartak Subotica|RS
@@ -1231,6 +1261,7 @@ Clyde Football Club|GB
 Coleraine Football Club|GB
 Ehime Football Club|JP
 Étoile sportive du Sahel|TN
+FC Den Bosch|NL||DBO FCDB
 FC Gifu|JP
 FC United of Manchester|GB||FCUM
 Fédération bolivienne de football|BO|f|FBF
@@ -1412,12 +1443,14 @@ HNK Gorica|HR
 IK Start|NO
 Jenis Noursoultan|KZ
 JK Tallinna Kalev|EE
+Jong Ajax|NL
 Jorge Wilstermann Cochabamba|BO
 KF Trepça|XK
 Linköpings FC|SE||LFC
 Lucchese 1905|IT
 Mersin İdman Yurdu|TR
 MS Ashdod|IL
+MVV Maastricht|NL||MVV
 Naftan Novopolotsk|BY
 Nasaf Qarshi|UZ
 Neftchi Ferghana|UZ
@@ -1577,6 +1610,7 @@ South Melbourne FC|AU
 Talaba SC|IQ
 Tampines Rovers Football Club|SG
 The Strongest La Paz|BO
+TOP Oss|NL
 Union des associations arabes de football|SA|f|UAFA
 Union Douala|CM
 Unione Sportiva Dilettantistica Novese|IT
@@ -1643,6 +1677,7 @@ Gainare Tottori|JP
 GKS Bełchatów|PL
 Gzira United Football Club|MT
 HB Køge|DK
+Helmond Sport|NL
 Horoya Athlétique Club|GN
 Jaguares de Chiapas|MX
 Jönköpings Södra IF|SE
@@ -2020,6 +2055,7 @@ Vanraure Hachinohe|JP
 Veres Rivne|UA
 VfB Lübeck|DE
 Vila Nova Futebol Clube|BR
+VV La Haye|NL
 Zvezda 2005 Perm|RU
 A.C. Nagano Parceiro|JP
 Al Ahli Tripoli SC|LY
@@ -2053,6 +2089,7 @@ Club de Deportes Cobresal|CL
 Club Deportivo La Equidad|CO
 Daring Club Motema Pembe|CD
 Dinamo Samarqand|UZ
+Door Wilskracht Sterk Amsterdam|NL||DWS
 Dover Athletic FC|GB||DAFC
 Duli Pengiran Muda Mahkota Football Club|BN
 Dynamos Football Club|ZW
@@ -2647,6 +2684,7 @@ Dunaújváros FC|HU
 Fajr Jam Bushehr F.C.|IR
 FB Gulbene|LV
 FC Anyang|KR
+FC Blauw-Wit Amsterdam|NL
 FC Spaeri|GE
 FC Triesen|LI
 FC Wohlen|CH
@@ -2678,6 +2716,7 @@ IFK Eskilstuna|SE
 IL Hødd|NO
 Jaguares de Córdoba Fútbol Club|CO
 JK Dünamo Tallinn|EE
+Jong PSV|NL
 Julius Berger Football Club|NG
 Junior Sevan FC|AM
 K Berchem Sport|BE
@@ -2755,6 +2794,7 @@ Wollongong Wolves Football Club|AU
 Xelaju MC|GT
 York United Football Club|CA||Y9FC
 A.F.C. Fylde|GB||AFCF KWFC
+AFC Ajax|NL
 AFC Tubize|BE
 Akademik Sofia|BG
 Al Khaleej Club|AE
@@ -3178,6 +3218,7 @@ Zulia Fútbol Club|VE
 A.C. Cuneo 1905 Olmo|IT
 AaB Ålborg|DK
 Abia Warriors Football Club|NG
+Achilles '29|NL
 AFC Leopards|KE
 Águia de Marabá Futebol Clube|BR
 ÅIFK Turku|FI
@@ -3190,6 +3231,7 @@ Al-Mesaimeer Sports Club|QA
 Al-Shabab SC|OM
 Alki Oroklini|CY
 Aluminium Arak F.C.|IR
+Amsterdamsche FC|NL
 Angoulême CFC|FR
 Arnett Gardens Football Club|JM
 AS Cherbourg Football|FR
@@ -3346,6 +3388,7 @@ Plateau United Football Club|NG
 Potenza Calcio|IT
 Pro Sesto 1913|IT
 Profesionalen Futbolen Klub Šumen 2010|BG
+PSV/FC Eindhoven|NL||PSV
 Qingdao F.C.|CN
 Quang Ninh Charcoal F.C.|VN
 Raja de Beni Mellal|MA
@@ -3367,6 +3410,7 @@ Santos Futebol Clube de Angola|AO
 São Cristovão FR|BR
 SAS Épinal|FR
 SC Eendracht Alost|BE
+Schiedamse Voetbal Vereniging|NL||SVV
 SD Tarazona|ES
 Senglea Athletic Football Club|MT
 Séwé Sport de San-Pédro|CI
@@ -3566,6 +3610,7 @@ IK Oddevold|SE||IKO
 Independiente Campo Grande|PY
 Irtych Omsk|RU
 Jableh SC|SY
+Jong AZ|NL
 JS El Massira|MA
 Jwaneng Galaxy FC|BW
 Kazincbarcikai SC|HU
@@ -3643,6 +3688,7 @@ Rakvere JK Tarvas|EE
 Raufoss IL|NO
 Rayong F.C.|TH
 RCD Majorque B|ES
+RCH|NL||RCH
 Reading F.C. Women|GB
 Real Balompédica Linense|ES
 Rio Branco Esporte Clube|BR
@@ -3662,6 +3708,7 @@ Skövde AIK|SE||SAIK
 SO l'Emyrne|MG
 Società Sportiva Chieti Calcio|IT
 Sport Bissau e Benfica|GW
+Sportclub Enschede|NL
 Sporting Clube da Praia|CV
 Stade gabésien|TN
 Stal Stalowa Wola|PL
@@ -3876,6 +3923,7 @@ Imbabura Sporting Club|EC
 Internacional de Madrid CF|ES
 Invincible Eleven|LR
 JEF United Ichihara Chiba Ladies|JP
+Jong FC Utrecht|NL||JUT
 K Tubantia Borgerhout VK|BE
 Kabul Bank Football Club|AF
 Kadji Sport Academies|CM
@@ -3889,6 +3937,7 @@ KIF Helsinki|FI
 Kochi United Sports Club|JP
 Kolding IF|DK
 Komlói Bányász SK|HU
+Koninklijke HFC|NL
 Korabi Peshkopi|AL
 KS Besëlidhja Lezhë|AL
 KSZO Ostrowiec Świętokrzyski|PL
@@ -4011,6 +4060,7 @@ Vitória Futebol Clube|BR
 Welshpool Town Football Club|GB
 Weston-super-Mare A.F.C.|GB||WAFC
 Wolverines du Michigan|US
+XerxesDZB|NL
 Xorazm FK Urganch|UZ
 Yaracuyanos FC|VE
 Young Buffaloes Football Club|SZ
@@ -4219,6 +4269,7 @@ Havadar S.C.|IR
 Highlanders Football Club|ZW
 Homenmen Beyrouth|LB
 Horsham F.C.|GB
+Houdt Braef Standt|NL
 Huracán Football Club|UY
 Hutteen SC|SY
 Iberia Los Ángeles|CL
@@ -4319,6 +4370,7 @@ Poole Town F.C.|GB||PTFC
 Princesa do Solimões Esporte Clube|BR
 Puaikura FC|NZ
 PWD Bamenda|CM
+Quick Boys|NL
 Racing Club de Bobo|BF
 Racing Louisville Football Club|US
 Rail Club du Kadiogo|BF
@@ -4330,6 +4382,7 @@ Razorbacks de l'Arkansas|US
 Real Club Deportivo Carabanchel|ES
 Real Madrid Juvenil|ES
 Real Mamoré|BO
+Real Rincon|NL
 Real Santa Cruz|BO
 Redditch United F.C.|GB||RUFC
 Requins de l'Atlantique FC|BJ
@@ -4354,6 +4407,7 @@ SM Sanga Balende|CD
 Sociedad Deportiva Eibar|ES
 Société Omnisports de l'Armée|CI
 Sport Club Corinthians Paranaense|BR
+Sportclub Heerenveen|NL
 Sportist Svoge|BG
 SR Delémont|CH
 Stade olympique châtelleraudais|FR
@@ -4365,6 +4419,7 @@ Stomil Olsztyn|PL
 Stourbridge F.C.|GB
 SV Arminia Hanovre|DE
 SV Estrella|AW
+SV Juventus|NL
 SV Lafnitz|AT
 SV Racing Club Aruba|AW
 Świt Nowy Dwór Mazowiecki|PL
@@ -4465,6 +4520,7 @@ Ayutthaya United F.C.|TH
 Bandari Football Club|KE
 Barranquilla Fútbol Club|CO
 BBCU F.C.|TH
+Be Quick 1887|NL
 Beitar Tel Aviv Ramla F.C.|IL
 Belmopan Bandits|BZ
 Benoni Premier United Football Club|ZA
@@ -4724,6 +4780,7 @@ Polokwane City F.C.|ZA
 Pontypridd Town Association Football Club|GB
 Prisons SC|TZ
 Qaradağ FK|AZ
+Quick Den Haag|NL
 Qviding FIF|SE
 Rahimo Football Club|BF
 Ranger Football Club|KH
@@ -4796,6 +4853,7 @@ SSG 09 Bergisch Gladbach|DE
 Stabæk FK|NO
 Stade plabennécois Football|FR
 Stationery Stores Football Club|NG
+SV Britannia|NL
 SV Dakota|AW
 SV Deportivo Nacional|AW
 SV Dessau 05|DE
@@ -4850,6 +4908,7 @@ Vilhena Esporte Clube|BR||VEC
 Vis Pesaro dal 1898|IT
 Vittsjö GIK|SE
 VSG Altglienicke|DD
+VV DOS|NL
 Welayta Dicha|ET
 Wellington Olympic Association Football Club|NZ
 Western Mass Pioneers|US
@@ -4966,6 +5025,7 @@ Carshalton Athletic F.C.|GB
 Catuense Futebol SA|BR
 Cavaliers de la Virginie|US||UVA
 CD Elgoibar|ES
+Centro Social Deportivo Barber|NL
 Cercle olympique de Bamako|ML
 Ceres Futebol Clube|BR
 CF Olimpia Satu Mare|RO
@@ -5011,6 +5071,7 @@ Coton Sport Football Club|BJ
 Cray Wanderers F.C.|GB
 CSD Merlo|AR
 CSF Spartanii Selemet|MD
+CSV Apeldoorn|NL
 Curepipe Starlight Sports Club|MU
 Dayton Dutch Lions|US||DDL
 Deer Abi Saeed - SC|JO
@@ -5138,6 +5199,7 @@ Idéal Sports Tighennif|DZ||IST
 Idrottsföreningen Kamraterna|SE||IFK
 IF Sylvia|SE
 Ifira Black Bird F.C.|VU
+IJsselmeervogels Spakenburg|NL
 Ilūkstes NSS|LV
 Imolese Calcio 1919|IT
 Imortal DC|PT
@@ -5263,6 +5325,7 @@ Recreio Desportivo de Águeda|PT
 ReinMeer Aomori|JP
 Remo Stars Football Club|NG
 RKS Radomsko|PL
+RKSV Centro Dominguito|NL
 RKSV Scherpenheuvel|CW
 Rot-Weiss Francfort|DE
 Rovers Football Club|US
@@ -5326,6 +5389,7 @@ Szczakowianka Jaworzno|PL
 Tacoma Defiance|US
 Taguatinga Esporte Clube|BR
 Tarbiat Yazd F.C.|IR
+Team Envy|US
 Textáfrica do Chimoio|MZ
 Tigers de Clemson|US
 Törekvés SE|HU
@@ -5570,6 +5634,7 @@ Cotton Factory Club|ET
 CR Flamengo|BR
 CS Minerul Lupeni|RO
 CS moulien|FR
+De Treffers|NL||TRE
 Delta Téléstar Gabon Télécom FC|GA
 Deltra Putra Sidoarjo|ID
 Deportes Colchagua|CL
@@ -5580,6 +5645,7 @@ Deportivo Paraguayo|AR
 Deportivo Santaní|PY
 Desportivo Brasil|BR
 Desportivo de Guadalupe|ST
+DHC Delft|NL
 Difaâ Riadhi Baladiat Tadjenanet|DZ
 Dolcan Ząbki|PL
 Dolomiti Bellunesi Calcio|IT
@@ -5979,12 +6045,16 @@ Stocksbridge Park Steels FC|GB
 Strindheim IL|NO
 Stroguino Moscou|RU
 Super ESCOM|MW
+SV Bubali|NL
 SV Heimstetten|DE
+SV La Fama|NL
 SV Leo Victor|SR
 SV Röchling Völklingen 06|DE
 SV Seligenporten|DE
 SV SNL|SR||SNL
+SV Spakenburg|NL
 SV Spittal|AT
+SV Vitesse|NL
 Syzran-2003|RU
 Tanta FC|EG
 Tartu Olümpia JK|EE
@@ -6001,6 +6071,7 @@ Toros de Rio Grande Valley FC|US
 TP USCA Bangui|CF
 Tricon Cahul|MD
 Triumph de Greenville|US
+TSV NOAD|NL||NOAD
 Turun Palloseura|FI||TPS
 U.S. Folgore Caratese A.S.D.|IT
 U.S. Pianese|IT
@@ -6024,11 +6095,13 @@ US FRAN|BF
 US Lusitanos Saint-Maur|FR
 US Massese 1919|IT
 USC Landhaus Wien|AT
+UVV Utrecht|NL||UVV
 Vancouver Rise Football Club|CA
 Vastese Calcio 1902|IT
 Vatican Amateur Sports Association||f
 Vauxhall Motors F.C.|GB||VMFC
 Venados FC|MX
+Vespo|NL
 VfB 1905 Marbourg|DE
 VfL Benrath|DE
 VfL Neckarau|DE
@@ -6038,6 +6111,9 @@ Viimsi JK|EE
 Virtus Francavilla Calcio|IT
 Vita Club Mokanda|CG
 Vívó és Atlétikai Club|HU
+VOC Rotterdam|NL
+VV Harkemase Boys|NL
+VV Noordwijk|NL
 Wakriya Athletic Club|GN
 West Adelaide Soccer Club|AU
 Westfalia Rhynern|DE
@@ -6300,6 +6376,7 @@ East Kilbride F.C.|GB
 Edirnespor|TR
 Empire Football Club|AG
 Energetik Əli-Bayramlı FK|AZ
+Enschedese Boys|NL
 Esenler Erokspor|TR
 Eskhata Khujand|TJ
 Eskilstuna City FK|SE
@@ -6322,11 +6399,13 @@ FC Chernihiv|UA
 FC Elektrometalurh-NZF Nikopol|UA
 FC Erpeldange 72|LU
 FC Gara Altyn|TM
+FC Hilversum|NL
 FC Holguín|CU
 FC Kairat Academy|KZ
 FC Khobi|GE
 FC Koeppchen Wormeldange|LU
 FC Krymteplytsia Molodizhne|UA
+FC Lisse|NL
 FC Lokomotiv Jalal-Abad|KG
 FC Manas Talas|KG
 FC Mendrisio|CH
@@ -6397,6 +6476,7 @@ Football Club Nania Accra|GH
 Football Club Sports Réunis Haguenau|FR
 Football Writers' Association|GB
 Fortuna Babelsberg|DE
+Fortuna Sittard Vrouwen|NL
 Fostiras FC|GR
 Fotbal Club Arieșul Turda|RO
 Frøya official association football team|NO
@@ -6445,6 +6525,7 @@ Harrow Borough F.C.|GB
 Hay el-Arab SC|SD
 Hekmeh FC|LB
 Hetten FC|SA
+HHC Hardenberg|NL
 Hibernian Ladies|GB
 Hima Dushanbe|TJ
 Hitra official association football team|NO
@@ -6515,6 +6596,7 @@ Kolejarz Stróże|PL
 Köpenicker SC|DE
 Kota Ranger FC|BN
 Kotwica Kołobrzeg|PL
+Kozakken Boys|NL
 KS Arkonia Szczecin|PL
 KS Lublinianka|PL
 KS Śląsk Świętochłowice|PL
@@ -6650,6 +6732,7 @@ PSBS Biak Numfor|ID
 PSPS Pekanbaru|ID
 Qingdao Hailifeng F.C.|CN
 Queen's Island Football Club|GB
+Quick 1888|NL
 Racing Club de Lens|FR
 Raheny United Football Club|IE
 Rahian Kermanshah F.C.|IR
@@ -6669,6 +6752,7 @@ Reinickendorfer Füchse|DE
 Resovia Rzeszów|PL
 Retrô Futebol Clube Brasil|BR
 Rhodes association football team
+Rijnsburgse Boys|NL
 Røa Fotball Elite|NO
 Roan United Football Club|ZM
 Roaring Lions FC|GB
@@ -6752,6 +6836,7 @@ Super Reds FC|SG
 Suwon UDC WFC|KR
 SV Bad Aussee|AT
 SV Eichede|DE
+SV Estrellas|NL
 SV Feldkirchen|AT
 SV Lichtenberg 47|DE
 SV Rödinghausen|DE
@@ -6834,6 +6919,7 @@ Villarreal CF C|ES
 Villemomble Sports|FR
 Vipolže Stadium|SI
 Vulcânicos Futebol Clube|CV
+VVA/Spartaan|NL
 Walking Bout Company|SR
 Wau Salaam F.C.|SS
 Wellington United Association Football Club|NZ
@@ -7200,6 +7286,7 @@ Estudiantes de Caracas|VE
 Étoile sportive aiglons briviste|FR
 Étoile sportive de Béni Khalled|TN
 European Amputee Football Federation||f
+Excelsior Barendrecht|NL
 F.C. Felgueiras 1932|PT
 F.C. Hound Dogs|GB
 F.C. Kiryat Gat|IL
@@ -7392,6 +7479,8 @@ Guardia Dushanbe|TJ
 Guaynabo Fluminense FC|US
 Guédiawaye Football Club|SN
 Guildford City F.C.|GB
+GVV Velocitas Groningen|NL
+GVVV|NL
 Gwardia Koszalin|PL
 Hai Quan|VN
 Hakoah Czernowitz|RO
@@ -7401,6 +7490,7 @@ Haro Deportivo|ES
 Hasle-Løren IL|NO
 Helenites|US
 Helsingin Jalkapalloklubi|FI
+Hermes DVS Schiedam|NL
 Herne Bay F.C.|GB
 Hetman Zamość|PL
 Hillingdon Borough F.C.|GB
@@ -7444,8 +7534,10 @@ Jeunesse sportive d'El Biar|DZ
 Jeunesse Sportive De Jijel|DZ
 Jiangsu Suning Ladies Football Club|CN
 JK Maag Tammeka Tartu|EE
+Jong FC Twente|NL
 Jonsereds IF|SE
 Juventud Pergamino|AR
+JVC Julianadorp|NL
 K Racing Waregem|BE
 Kaburé Esporte Clube|BR
 Karela United FC|GH
@@ -7591,6 +7683,7 @@ Olympique du Kef|TN
 Olympique Noisy-le-Sec banlieue 93|FR
 Olympique Saumur FC|FR
 Olympique Star|BI
+ONS Sneek|NL
 Os Dinâmicos|ST
 OSV Hanovre|DE
 Ouanaminthe FC|HT
@@ -7781,6 +7874,7 @@ SV Excelsior|SR
 SV Falkensee-Finkenkrug|DE
 SV Fortuna Magdebourg|DE
 SV Germania 90 Schöneiche|DE
+SV Saestum|NL
 SV Schermbeck|DE
 SV Wiesbaden 1899|DE
 T.C. Sports Club|MV
@@ -7829,6 +7923,7 @@ UM Escobedo|ES
 Undy Athletic A.F.C.|GB
 Unidos de Lisboa|PT
 Unión de Curtidores|MX
+Union Deportivo Banda Abou|NL
 Union Royale La Louvière Centre|BE
 Union sportive d'Albi|FR
 Union sportive de Chantilly|FR
@@ -7874,6 +7969,11 @@ Villalonga FC|ES
 Vitória de Guimarães B|PT
 Vobkent FK|UZ
 Voltigeurs castelbriantais|FR
+VV Alkmaar|NL
+VV Baronie|NL
+VV Gemert|NL
+VV Katwijk|NL
+VVSB|NL
 Wagad|SO
 Waltham Abbey F.C.|GB
 Waltham Forest FC|GB
@@ -7949,6 +8049,7 @@ Ag. Dimitrios F.C.|GR
 Agarista-ȘS Anenii Noi|MD
 Aiginiakos FC|GR
 Aigles du Congo
+Ajax Sportman Combinatie|NL
 Akwa Starlets FC|NG
 Al Dharha Tripoli|LY
 Al Hamriyah Club|AE
@@ -8050,6 +8151,7 @@ Association sportive Tiaré Tahiti
 Associazione Milanese del Calcio|IT
 Astur CF|ES
 Asudalyk Achgabat|TM
+ASWH|NL
 Atherstone Town F.C.|GB
 Athletic Union of Greek Alexandria|EG
 Athlone Town Association Football Club Ladies|IE
@@ -8130,6 +8232,7 @@ Bulova SA|CN
 Bumprom Gomel|BY
 Burgan SC|KW
 Busan Transportation Corporation FC|KR
+BVV Barendrecht|NL
 C.D. General Velásquez|CL
 CA Pinto|ES
 Cacusan CF|TL
@@ -8275,6 +8378,7 @@ CSM Pașcani|RO
 CSU Galați|RO
 CTE Colatina Futebol Clube|BR
 Cumberland United|AU
+CVV Willemstad|NL
 Dąb Katowice|PL
 Dadjè Football Club|BJ
 Daejeon Korail FC|KR
@@ -8323,6 +8427,7 @@ Dynamos Football Club|ZA
 East Grinstead Town F.C.|GB
 Eastern Flames Football Club
 EB/Streymur/Skála|FO
+EHC Hoensbroek|NL
 Einheit Rudolstadt|DE
 Eisbachtaler Sportfreunde 1919|DE
 El Minya FC|EG
@@ -8351,6 +8456,8 @@ Etoile Sportive Porto-Novo|BJ
 Eutin 08|DE
 Evesham United F.C.|GB
 Évreux Football Club 27|FR
+EVV|NL
+Excelsior Maassluis|NL
 F.B.C. Calangianus 1905|IT
 F.C. Aprilia Racing Club|IT
 F.C. Cabinda|AO
@@ -8679,6 +8786,7 @@ Guangdong GZ-Power F.C.|CN
 Guêpiers du Lac|BI
 Guidonia Montecelio 1937 F.C.|IT
 Gümüşhanespor|TR
+GVV Unitas|NL
 Gyeongju Korea Hydro & Nuclear Power FC|KR
 Haidari F.C.|GR
 Hajduk Split B|HR
@@ -8830,6 +8938,7 @@ La Salle FC|VE
 Łada Togliatti|RU
 Lagarto Esporte Clube|BR
 Lautaro de Buin|CL
+LDLC OL|FR
 Lechia Zielona Góra|PL
 Leigh Genesis F.C.|GB
 Lelle SK|EE
@@ -8971,6 +9080,7 @@ Nyköpings BIS|SE
 Nyva-2 Vinnytsia|UA
 OC Bukavu Dawa|CD
 OC Muungano|CD
+ODIN '59|NL
 OFK Dunajská Lužná|SK
 OFK Odžaci|RS
 OFK Teplička nad Váhom|SK
@@ -9046,6 +9156,7 @@ PSNI F.C.|GB
 Pyrkivä Turku|FI
 Qrendi F.C.|MT
 Queens Park Rangers Sports Club|GD
+Quick '20|NL
 Quixadá Futebol Clube|BR
 Racca Rovers|NG
 Racing Club Harelbeke|BE
@@ -9248,6 +9359,7 @@ Suzuyo Shimizu F.C. Lovely Ladies|JP
 Suzzara Calcio|IT
 SV Alemannia Waldalgesheim|DE
 SV Alsenborn|DE
+SV Argon|NL
 SV Caiquetio|AW
 SV Chemie Böhlen|DE
 SV Friedrichsort|DE
@@ -9279,6 +9391,7 @@ Team Thorengruppen SK|SE
 Tegs SK|SE
 Tekirdağspor|TR
 Tepecik B.S.|TR
+Ter Leede|NL
 Terrible de la Côte Ouest Boeny|MG
 Thamesmead Town F.C.|GB
 Thaqafi Tulkarem|PS
@@ -9381,6 +9494,7 @@ US Hollerich Bonnevoie|LU
 US Thionville-Lusitanos|FR
 USC Bassam|CI
 USJF Ravinala|MG
+USV Hercules|NL
 Utebo FC|ES
 Uttaradit FC|TH
 Vallentuna BK|SE
@@ -9449,6 +9563,7 @@ Whyteleafe F.C.|GB
 Widad Adabi Boufarik|DZ
 Wiener Fußball-Verband|AT
 Winchester City F.C.|GB
+WKE|NL
 Wollongong United|AU
 Women Hellas Verona|IT
 Wrexham Association Football Club Women|GB
@@ -9525,6 +9640,7 @@ A.S.D. Sporting Club Trestina|IT
 A.S.D. Torviscosa|IT
 A.S.D. Verucchio|IT
 A.T.A.|GL
+A.V.V. Zeeburgia|NL
 AAK UNISEL FC|MY
 Abaeté Futebol Clube|BR
 Abano Calcio|IT
@@ -9544,6 +9660,7 @@ Adamstown Rosebuds FC|AU
 Adana İdmanyurduspor|TR
 Adıyamanspor|TR
 Adlershofer BC|DE
+ADO '20|NL
 ADR União|TL
 AE Nikaia|GR
 AEC Manlleu|ES
@@ -9644,6 +9761,7 @@ Arcadia Shepherds F.C.|ZA
 Argentino de Mendoza|AR
 Ariquemes Futebol Clube|BR
 Armenian Sports Club|IR
+Arriba Perú|NL
 Arsenal Wanderers|MU
 Arseto Solo|ID
 ART Municipal Jalapa|NI
@@ -10126,6 +10244,7 @@ CSM Medgidia|RO
 Cuautla FC|MX
 Cuiavia Inowrocław|PL
 Cultural Géminis|PE
+CV Velocitas Breda|NL
 Cwmamman United A.F.C.|GB
 Cwmbran Celtic F.C.|GB
 Dachau|DE
@@ -10183,6 +10302,7 @@ DLR Waves Football Club|IE
 Doc's United FC
 Dons de San Francisco|US
 Dorados Fuerza UACH|MX
+Dordrechtse Football Club|NL
 Dos Caminos Sport Club|VE
 Dourados Atlético Clube|BR
 Dragonas Independiente del Valle|EC
@@ -10206,6 +10326,7 @@ Eckernförder SV|DE
 École de football Saint-Christophe|IT
 Ecoredipharm|MG
 Edo Queens Football Club|NG
+EFC Prinses Wilhelmina|NL
 Egham Town F.C.|GB
 Eiðis Bóltfelag|FO
 Eidsvold Idrettsforening|NO
@@ -10270,6 +10391,7 @@ ETO FC Győr|HU
 Euran Pallo|FI
 Euroformat Kyiv|UA
 Évry Football Club|FR
+Excelsior '31|NL
 F.C. Asenovets|BG
 F.C. Café|TL
 F.C. Morobe Wawens|PG
@@ -10405,6 +10527,7 @@ FC Lero|TL
 FC Levski (Lom)|BG
 FC Levski Karlovo|BG
 FC Lica-Lica Lemorai|TL
+FC Lienden|NL
 FC Linköping City|SE
 FC Livyi Bereh-2 Kyiv|UA
 FC Lokomotyv Donetsk|SU
@@ -10733,9 +10856,11 @@ Guerreros de Tabasco|MX
 Gulf Komara F.C.|PG
 Gulf United Football Club|AE
 Guna Trading F.C.|ET
+GVAV-Rapiditas|NL
 Gwangju Gwangsan FC|KR
 Gwiazda Bydgoszcz|PL
 Gymnasium F.C.|GB
+Haaksbergse Sport Club 1921|NL
 Habenhauser FV|DE
 Hadiya Hossana FC|ET
 Hadley F.C.|GB
@@ -10763,8 +10888,10 @@ Hawa FC|BN
 Hawick Royal Albert Football Club|GB
 Hedemora SK|SE
 Heliopolis SC|EG
+HERA United|NL
 Hércules CF|ES
 Hertford Town F.C.|GB
+HFC EDO|NL
 HinterReggio Calcio|IT
 HNK Borovo|HR
 HNK Dinara|HR
@@ -10779,6 +10906,7 @@ Houston Dutch Lions|US
 Houston FC|US
 Hovås Billdal IF|SE
 HSV Borussia Friedenstal|DE
+HSV Hoek|NL
 Huda Hue F.C.|VN
 Huddinge IF|SE
 Hullbridge Sports F.C.|GB
@@ -10872,6 +11000,7 @@ Junak Drohobycz|PL
 Juvenil Reyes|GQ
 Juventud Alianza|AR
 Juventus Italia Football Club|IT
+JVC Cuijk|NL
 JVW FC|ZA
 K Bocholter VV|BE
 K Londerzeel SK|BE
@@ -10912,6 +11041,7 @@ KF Oriku|AL
 KF Shqiponja
 KF Valbona|AL
 KFC Herentals|BE
+KFC Koog|NL
 KFC Sparta Petegem|BE
 Khaan Khuns Crown Club|MN
 Khadamat Rafah|PS
@@ -11021,6 +11151,7 @@ Loto-Popo Football Club|BJ
 Loughborough Dynamo F.C.|GB
 Louves Minproff de Yaoundé|CM
 LSB Riga|LV
+LSC 1890|NL
 LSV Markersdorf|DE
 Luarca CF|ES
 Ludwigshafener SC 1925|DE
@@ -11215,6 +11346,7 @@ Oakleigh Cannons FC|AU
 Ocean City Nor'easters|US
 Odisha Football Club
 OF Ierapetra|GR
+OFC Oostzaan|NL
 Offenburger FV 07|DE
 OFK Balkan Mirijevo|RS
 Ogaden Anbassa|ET
@@ -11433,7 +11565,10 @@ Ribadesella CF|ES
 Riga Vanderer|LV
 Rio Negro Esporte Clube|BR
 Rio Verde Esporte Clube|BR
+RKSV DCG|NL
+RKSV Groene Ster|NL
 Rocafuerte Fútbol Club|EC
+Rohda Raalte|NL
 Roma Rovers|LS
 Roma United|GB
 Rondonópolis Esporte Clube|BR
@@ -11519,6 +11654,7 @@ SC Brasil|BR
 SC Ell|LU
 SC Eltersdorf|DE
 SC Geislingen|DE
+SC Genemuiden|NL
 SC Germania 1899 Bremen|DE
 SC Kakhovka|UA
 SC Kouroucien|FR
@@ -11533,6 +11669,7 @@ SC Sélestat|FR
 SC Spelle-Venhaus|DE
 SC Sperber Hambourg|DE
 SC Staaken 1919|DE
+SC Telstar VVNH|NL
 SC Toronto|CA
 SC Viktoria 06 Griesheim|DE
 SC Vilkhivtsi|UA
@@ -11656,6 +11793,7 @@ Southampton F.C. Academy|GB|a
 Southern California Seahorses|US
 Spånga IS FK|SE
 Sparta Brodnica|PL
+Sparta Nijkerk|NL
 Sparta Prague|CZ
 Spartak Chtchiolkovo|RU
 Spartak Kijów|SU
@@ -11714,6 +11852,7 @@ Stars Association for Sports|LB
 Start Taszkent|SU
 Steaua Chisinau|MD
 Stenløse BK|DK
+Sterk Door Combinatie Putten|NL
 Stewarts & Lloyds Corby A.F.C.|GB
 STIR sportive de Zarzouna|TN
 Stirling Lions|AU
@@ -11768,10 +11907,12 @@ SV St-Georg 1895|DE
 SV St. Ingbert|DE
 SV Stern Britz 1889|DE
 SV Urfahr|AT
+SV VELO Wateringen|NL
 SV Wörgl|AT
 SVA Bad Hersfeld|DE
 Sverdlovchi O‘rtasaray|SU
 SVG Göttingen 07|DE
+SVV Scheveningen|NL
 Swadhinata KS|BD
 Swansea University F.C.|GB
 Swindon Supermarine F.C.|GB
@@ -11802,6 +11943,7 @@ Tauranga City United Association Football Club|NZ
 TC Elima|CD
 Team Bangladesh F.C.|PW
 Team Socceroo F.C.|PH
+TEC VV|NL
 Téhéran Club|IR
 Tempo Tallinn|EE
 TEPCO Mareeze|JP
@@ -11992,7 +12134,11 @@ Vonds Ichihara|JP
 Vovovo FC|SZ
 VSK Aarhus|DK
 VSK Osterholz-Scharmbeck|DE
+VSV Velsen|NL
 Vulturii Textila Lugoj|RO
+VV Capelle|NL
+Vv Hoogeveen|NL
+VV Sneek Wit Zwart|NL
 VVS (Sofia)|BG
 Waggeryds IK|SE
 Waikato United|NZ
@@ -12171,6 +12317,7 @@ Acatlán F.C.|MX
 Accra Inter Allies|GH
 ACDC F.C.|TH
 Achaea Football Clubs Association|GR|f
+Achilles 1894|NL
 ACN Muara Badak|ID
 Acros FC|BZ
 ACS Fortuna Covaci|RO
@@ -12199,6 +12346,7 @@ Aetolia-Acarnania Football Clubs Association|GR|f
 AF Calahorra|ES
 Afak FC|IQ
 Afak Relizane|DZ
+AFC '34|NL
 AFC Porth|GB
 AFC Wimbledon Ladies|GB
 Afif FC|SA
@@ -12427,6 +12575,7 @@ Amesbury Town F.C.|GB
 Amkal|RU
 Amlwch Town F.C.|GB
 Ampthill Town F.C.|GB
+Amsterdam Gençler Birliği|NL
 Anagennisi Arta|GR
 Anah SC|IQ
 Anambra Pillars F.C.|NG
@@ -12459,6 +12608,7 @@ Araguacema Futebol Clube|BR
 Arar F.C.|SA
 Araripina Futebol Clube|BR
 ARBV Hanovre|DE
+ARC|NL
 Ardeer Thistle F.C.|GB
 Ardita Ausonia Football Club|IT
 Ardley United F.C.|GB
@@ -12495,6 +12645,7 @@ AS Veti|CD
 AS.Laranja Kyoto|JP
 ASC 09 Dortmund|DE
 ASC Air Mauritanie|MR
+ASC De Volewijckers|NL
 ASC Dudweiler|DE
 ASC El Ahmedi|MR
 ASC Imraguens|MR
@@ -12519,6 +12670,7 @@ Askon Jakymiwka|UA
 Asociación Atlética Escuela Superior Madre Celeste|BR
 Asociación Deportiva Centenario|AR
 Asociación Deportiva Orión|PA
+Asser Christelijke Voetbalvereniging|NL
 Assi IF|SE
 Åssiden IF|NO
 Associação Atlética Guarany|BR
@@ -12574,6 +12726,8 @@ Asteras Tripolis F.C.|GR
 Astra Hungary FC|HU
 Astrio Begijnendijk|BE
 ASV Cham 1863|DE
+ASV De Dijk|NL
+ASV Dronten|NL
 ASV Feudenheim|DE
 ASV Herzogenaurach|DE
 ASV Neumarkt|DE
@@ -12859,6 +13013,7 @@ Buxmont Torch FC|US
 Büyükşehir Belediye Ankaraspor|TR
 BV 04 Dortmund|DE
 BV Union 05 Krefeld|DE
+BVV|NL
 C.D. Audaz|SV
 C.D. Beja|PT
 C.D. Estrela|PT
@@ -13043,6 +13198,7 @@ Chandongja Sports Club|KP
 Chanmari F.C.|IN
 Chapadinha Futebol Clube|BR
 Chapelton Maroons F.C.
+Charloisse Voetbalvereniging|NL
 Charlottenburger SV Olympia 1897|DE
 Chattogram City FC|BD
 Chattrakan City F.C.|TH
@@ -13324,6 +13480,7 @@ DBU Funen|DK|f
 DBU Jutland|DK|f
 DBU Zealand|DK|f
 DC Power Football Club|US
+De Graafschap|NL
 Deal Town F.C.|GB
 Defensor Zarumilla|PE
 Delaware Wings|US
@@ -13367,6 +13524,7 @@ Dewantara United F.C.|ID
 DGF Flensborg|DE
 Dhanmondi Cricket Academy|BD
 Dhi Qar SC|IQ
+Dijkse Boys|NL
 Dijla SC|IQ
 Dina Farms FC|EG
 Dina Kenitra Futsal Club
@@ -13396,11 +13554,13 @@ Dos Hermanas CF|ES
 Douala Athletic Club|CM
 Double Action Ladies Football Club
 Douglas High School Old Boys A.F.C.|GB
+DOVO|NL
 Downfield F.C.|GB
 Downham Town F.C.|GB
 Downtown Heroes FC
 Doxa Kranoula F.C.|GR
 Doxa Vyronas F.C.|GR
+Drachtster Boys|NL
 Dragør Boldklub|DK
 Drama Football Clubs Association|GR|f
 Drangedal IL|NO
@@ -13409,6 +13569,7 @@ Družstevník Topoľníky|SK
 Družstevník Veľký Horeš|SK
 DSK Shivajians F.C.|IN
 DSV 78 Hanovre|DE
+DTD|NL
 Dudulluspor Women FC|TR
 Duhaney Park F.C.|JM
 Duisbourg FV 08|DE
@@ -13420,6 +13581,7 @@ Dunedin City|NZ
 Duquecaxiense Futebol Clube|BR
 Durban United F.C.|ZA
 DVC Eva's Tirlemont|BE
+DWP|NL
 Dynamo de Québec|CA
 Dynamo FC|GH
 Dynamo Unacob FC de Parakou|BJ
@@ -13429,6 +13591,7 @@ East Tennessee State Buccaneers|US
 Eastbourne United Association F.C.|GB
 Eastern Sporting Union|IN
 Eastern Stars F.C.|PG
+EBOH|NL
 EC Ferro Carril|BR
 Éclair AC|HT
 École de football Yéo Martial|CI
@@ -13695,6 +13858,7 @@ FC Peresvet Podolsk|RU
 FC Phoenix
 FC Pommern Greifswald|DE
 FC Port Moresby|PG
+FC Presikhaaf|NL
 FC Preussen 07 Hameln|DE
 FC Preußen Burg|DE
 FC Progress Chernyakhovsk|RU
@@ -13791,8 +13955,10 @@ Fenerbahçe S.K. Academy|TR
 Feni Soccer Club|BD
 Fenix FC (Catalonia)|ES
 Ferroviário Pemba|MZ
+Feyenoord Academy|NL
 FFC Brauweiler Pulheim|DE
 FFC Heike Rheine|DE
+FFS|NL
 FH men's football|IS
 Fico Tay Ninh F.C.|VN
 Fields Park A.F.C.|GB
@@ -13925,6 +14091,7 @@ Flamengo Esporte Clube de Arcoverde|BR
 Fleet Spurs F.C.|GB
 Fleetwood United F.C.|AE
 Fleisher Yarn|US
+Flevo Boys|NL
 Flint Tønsberg|NO
 Flisa AIL|NO
 Flor de Caña FC|NI
@@ -14152,6 +14319,7 @@ Gwarek Zabrze|PL
 Gweru United FC|ZW
 Gwynfi United F.C.|GB
 Gymnastics Club Ergotelis|GR
+Haaglandia|NL
 Habbaniyat Al-Sumood SC|IQ
 Habo IF|SE
 HAC-Nordstern Wien|AT
@@ -14235,6 +14403,7 @@ Hobart Zebras|AU
 Hoddesdon Town F.C.|GB
 Hoi Fan|CN
 Holbeach United F.C.|GB
+Hollandia Victoria Combinatie|NL
 Hollywood United F.C.|US
 Hols IF|SE
 Holstebro BK|DK
@@ -14265,7 +14434,9 @@ Huracán de San Rafael|AR
 Huracán FC de Caguas|US
 Huracanes Fútbol Club|GQ
 Huskvarna Södra IS|SE
+HVV Hollandia|NL
 Hythe Town F.C.|GB
+HZVV|NL
 I.S.P.E F.C.|MM
 IB Khemis El Khechna|DZ
 Ibstock United F.C.|GB
@@ -14407,6 +14578,7 @@ Jong Ambon F.C.|ID
 Jong KAA Gent
 Jönköping Bandy IF|SE
 Jos Nosy-Bé|MG
+JOS Watergraafsmeer|NL
 José María Arguedas de Andahuaylas|PE
 Joué-lès-Tours FCT|FR
 Joy F.C.|LS
@@ -14432,6 +14604,7 @@ K Merksem-Antwerpen Noord SC|BE
 K Olsa Brakel|BE
 K Vilvorde FC|BE
 K-W United FC|CA
+K. Utile Dulci 1875|NL
 Kaaseman F.C.|GH
 Kabinburi F.C.|TH
 Kada City F.C.|NG
@@ -14706,6 +14879,7 @@ Loubha FC de Télimélé
 Loughborough University F.C.|GB
 Louth Town F.C.|GB
 Lozo Sport|GA
+LRC Leerdam|NL
 LSK Sparta Kaunas|LT
 Luceafărul București|RO
 Luftwaffen-Sportverein Posen
@@ -15066,6 +15240,7 @@ Olimpia Koło|PL
 Olimpia-Lechia Gdańsk|PL
 Olímpico Esporte Clube|BR
 Olymp Berlin|DE
+Olympia Haarlem|NL
 Olympia Sofia
 Olympiacos F.C. Youth Academy|GR
 Olympic FC|AU
@@ -15086,6 +15261,7 @@ Ontinyent 1931 CF|ES
 Operário Atlético Clube|BR
 Operário Esporte Clube|BR
 Orange County FC|US
+Oranje Nassau Groningen|NL
 Oratory Youths F.C.|MT
 Orceana Calcio|IT
 Örebro Syrianska IF|SE
@@ -15571,6 +15747,7 @@ Rishøj Boldklub|DK
 Rissa IL|NO
 Ritondo S.C. Malanje|AO
 Riverside Olympic|AU
+RKAV Volendam|NL
 RKB Arma|LV
 RKS Ursus|PL
 RKVV Olympia|SR
@@ -15710,6 +15887,7 @@ Saturn-1991 Saint-Pétersbourg|RU
 Sävast AIF|SE
 Savonlinnan Työväen Palloseura|FI
 Savusavu FC|FJ
+SC 't Gooi|NL
 SC 1903 Weimar|DE
 SC Atlétiko Saliña|CW
 SC Austro Fiat Wien|AT
@@ -15718,7 +15896,9 @@ SC Berliner Amateure|DE
 SC Bewegung XX|AT
 SC Blau-Weiß 06 Köln|DE
 SC Brühl 06/45|DE
+SC Buitenveldert|NL
 SC Bustelo|PT
+SC Emma|NL
 SC Goldau|CH
 SC Hansa 1898 Bremen|DE
 SC Lourinhanense|PT
@@ -15737,6 +15917,7 @@ SC United Bantams|US
 SC Utexafrica|CD
 SC Vorwärts-Wacker 04|DE
 SC West Cologne|DE
+SC Woezik|NL
 SC Zofingen|CH
 SCD Independiente (Camp Redó)|ES
 Schleswig 06|DE
@@ -15966,6 +16147,7 @@ Sport José Gálvez|PE
 Sport Juan Bielovucic|PE
 Sport Progreso|PE
 Sport Quelimane e Benfica|MZ
+Sportclub Feyenoord|NL
 Sportfreunde 01 Dresde-Nord|DE
 Sportfreunde Eintracht Freiburg|DE
 Sportfreunde Oestrich-Iserlohn|DE
@@ -16105,6 +16287,8 @@ SV Bürmoos|AT
 SV BVB 49|DE
 SV Concordia Plauen|DE
 SV Cosmos|SR
+SV Deurne|NL
+SV Die Haghe|NL
 SV Empor Berlin|DE
 SV Esternberg|AT
 SV Fortuna Leipzig|DE
@@ -16117,12 +16301,14 @@ SV Grün-Weiß Lübben|DE
 SV Hermsdorf|DE
 SV Hönnepel-Niedermörmter|DE
 SV Höntrop|DE
+SV Huizen|NL
 SV Jai Hanuman|SR
 SV Jong Aruba|AW
 SV Kurhessen Kassel|DE
 SV Leobendorf|AT
 SV Lindenau 1848|DE
 SV Lyss|CH
+SV Meerssen|NL
 SV Mehring|DE
 SV Memmelsdorf|DE
 SV Oberachern|DE
@@ -16140,6 +16326,8 @@ SV Warnemünde Fußball|DE
 SV Wienerberg|AT
 SV Wilhelmsburg|DE
 SV Young Boys
+SV Zwaluwen Wierden|NL
+SVA Papendorp|NL
 Svalbard Turn IL|NO
 Svendborg forenede Boldklubber|DK
 SVK Beiertheim|DE
@@ -16324,6 +16512,7 @@ TSV Herrsching|DE
 TSV Heusenstamm|DE
 TSV Kottern|DE
 TSV Landsberg|DE
+TSV LONGA|NL
 TSV Milbertshofen|DE
 TSV Rudow 1888|DE
 TSV Trebgast|DE
@@ -16510,9 +16699,11 @@ Västerås BK30|SE
 Västerås IK Fotboll|SE
 Vatan Sport Bremen|DE
 Vatukoula FC|FJ
+VC Vlissingen|NL
 Vejgaard Boldspilklub|DK
 Velarde CF|ES
 Vélez CF|ES
+Velox|NL
 Vénissieux Football Club|FR
 Venomous Vipers|GH
 Veraguas United Fútbol Club|PA
@@ -16569,11 +16760,29 @@ Vitória do Mar Futebol Clube|BR
 Vittangi SK|SE
 Viveiro Club de Fútbol|ES
 Volotchanine Vychni Volotchek|RU
+Voorschoten '97|NL
 Vorup Frederiksberg Boldklub|DK
 Voskhod Stara Mayachka|UA
 VSV Union Wacker Breslau|DE
+VUC|NL
 Vuku IL|NO
+VV Bennekom|NL
+VV Buitenpost|NL
 VV Cicerone|SR
+VV De Zouaven|NL
+VV Dongen|NL
+VV Drachten|NL
+VV Goes|NL
+VV Heerenveen|NL
+VV Jubbega|NL
+VV Kloetinge|NL
+VV Leeuwarden|NL
+VV Oude Maas|NL
+Vv Rigtersbleek|NL
+VV Rijsoord|NL
+VV Schoten|NL
+VV Smitshoek|NL
+VV Staphorst|NL
 Wä IF|SE
 Waasland Beveren-Sinaai Girls|BE
 Wafa Wydad|MA
@@ -16605,6 +16814,7 @@ Western Strikers|AU
 Westfields F.C.|GB
 WFC Arena Kyiv|UA
 WFC Luhanochka Luhansk|UA
+WHC Wezep|NL
 Whitton United F.C.|GB
 Widad Riadhi Bentalha|DZ
 Widnes F.C.|GB
@@ -16629,6 +16839,7 @@ WR M'Sila|DZ
 WSC Frisia 1895 Wilhelmshaven|DE
 Wuhan Hongxing Bairun F.C.|CN
 Wuhłyk Krasnoarmiejsk|SU
+WV-HEDW|NL
 Wydad de Casablanca|MA
 Wythenshawe Town F.C.|GB
 X-Beam F.C.|SB
@@ -16676,6 +16887,7 @@ Zakynthos Football Clubs Association|GR|f
 Zalang|GA
 Zamora F.C B|VE
 Zawisza Bydgoszcz SA|PL
+ZFC|NL
 ŽFK Biljanini Izvori
 ŽFK Budućnost Podgorica
 ŽFK Isloč-RGUOR|BY
@@ -16692,6 +16904,7 @@ Zob Ahan Novin Isfahan F.C.|IR
 Zoman Football Club|CI
 Zoo Kericho F.C.|KE
 Zorka-BDU|BY
+Zuidoost United|NL
 ZVK Ford Genk|BE
 Zwiahel-750 Nowogród Wołyński|UA
 Żytyczi Żytomierz|UA
@@ -16722,6 +16935,7 @@ Zwiahel-750 Nowogród Wołyński|UA
 Шурчи-Лочин|UZ
 Язъяван Лочинлари|UZ
 立正大学サッカー部|JP
+'t Fean '58|NL
 «Дружба»|UA
 1. DFC Leoben|AT
 1. FC 08 Birkenfeld|DE
@@ -16880,6 +17094,7 @@ Aberaeron F.C.|GB
 Abercarn United A.F.C.|GB
 Aberdeen East End F.C.|GB
 Aberdeen University F.C.|GB
+Abergavenny Town Women's Football Club|GB
 Abermule A.F.C.|GB
 Abertillery Excelsiors A.F.C|GB
 Aberystwyth University F.C.|GB
@@ -16911,6 +17126,7 @@ ACFD Pordenone|IT
 Achaiki F.C.|GR
 Achilleas Farsalon FC|GR
 Achilleas Neokaisareia F.C.|GR
+Achilles Veen|NL
 ACoconut FC|SR
 Acriano Futebol Clube|BR
 ACS Electrica Timișoara|RO
@@ -16920,6 +17136,7 @@ ACS Mediaș 2022|RO
 ACS USV Iași|RO
 Acton Football Club|AU
 Actonians L.F.C.|GB
+ACV Volharding|NL
 AD Cartaya|ES
 AD Colmenar Viejo|ES
 AD Comerciantes FC|PE
@@ -16937,6 +17154,7 @@ AD Vos Esperança|TL
 Adansi United FC
 ADC Lobão|PT
 Addiewell F.C.
+Adelborsten Voetbalvereniging|NL
 Adıyaman FK|TR
 Admiral F.C.|KE
 Admiralty F.C.|PG
@@ -17097,6 +17315,7 @@ Albero Kobe|JP
 Albert Foundry F.C.|GB
 Albion Rovers F.C.|GB
 Albury Football Club|AU
+Alcmaria Victrix|NL
 Alebrijes de Oaxaca Premier|MX
 Ałeksandrija Kijów
 Alemannia 06 Haselhorst|DE
@@ -17123,6 +17342,7 @@ Almagro CF|ES
 Älmhults IF|SE
 Almondsbury UWE F.C.|GB
 Alness United F.C.|GB
+Alphense Boys|NL
 Alsancak Yeşilova SK
 Alstermo IF Fotboll|SE
 Altay S.K.
@@ -17319,9 +17539,12 @@ ASA Fodbold|DK
 Åsa IF|SE
 Åsane Fotball Damer|NO
 Asarums IF|SE
+ASC '75|NL
 ASC Bouaké|CI
 ASC CS Sucrière
+ASC SDW|NL
 ASC Socogim|MR
+ASC Waterwijk|NL
 ASD Athletic Club Palermo|IT
 ASD Golfo Paradiso Pro Recco Camogli Avegno|IT
 ASDCF Riviera di Romagna|IT
@@ -17356,6 +17579,7 @@ ASOS Rainbow AC
 ASPTT Strasbourg|FR
 Assam Rifles
 Assens FC|DK
+Asser Boys|NL
 Associação Atlética Araguaia|BR
 Associação Atlética Bataguassu|BR
 Associação Atlética Campos Elíseos|BR
@@ -17491,6 +17715,7 @@ ASV Hollfeld|DE
 ASV Wuppertal|DE
 ASV Zirndorf|DE
 ASVO FC|BJ
+ATC '65|NL
 ATE PEK Ergaton|CY
 ATE PEK Parekklisias|CY
 Ateneo F.C.|PH
@@ -17572,6 +17797,7 @@ Australian National University Football Club|AU
 Austrått IL|NO
 Ava Tehran W.F.C.
 Avant Garde Sportive Mascara
+AVC Sexbierum|NL
 Avengers FC
 Avenir Club de Tombouctou|ML
 Avenir Foot Lozère|FR
@@ -17580,6 +17806,8 @@ Aventura Kawaguchi|JP
 Avia Sports Bangui|CF
 Avon United|NZ
 Avondale United FC|IE
+AVV|NL
+AVV Swift|NL
 Awanhard Drohobycz|SU
 Awanhard Gorłówka|UA
 Awanhard Stalino|UA
@@ -17595,6 +17823,7 @@ Azores de Hidalgo|MX
 Azot Gorłówka Dolna|UA
 Azoweć Berdiańsk|UA
 AZS Uniwersytet Jagielloński
+AZSV|NL
 Azucareros de Córdoba
 B.G. Sports Club|MV
 B52/Aalborg FC|DK
@@ -17685,6 +17914,7 @@ Barmouth & Dyffryn United F.C.|GB
 Barn United F.C.|GB
 Barnton F.C.|GB
 Barrancas Fútbol Club|AR
+Barry Town United Women FC|GB
 Barsbütteler SV|DE
 Barton Town Old Boys F.C.|GB
 Basania FC
@@ -17703,8 +17933,11 @@ BAYS FC
 Bazooka F.C.|GH
 BBV Union Bremen|DE
 BC Sport Kassel|DE
+BCV|NL
 BCzA Korosteń|UA
 BDA Duszanbe
+Be Quick '28|NL
+Be Quick Dokkum|NL
 BEA Mountain FC|LR
 Beachlands Maraetai AFC
 Beann Mhádagháin F.C.
@@ -17742,6 +17975,7 @@ Bentegodi Verona|IT
 Bergdalens IK|SE
 Bergens Fotboldklub|NO
 Berks & Bucks Football Association
+Berlin Swifts F.C.|GB
 Beşikdüzüspor|TR
 Beskid Andrychów|PL
 Besnispor|TR
@@ -17809,6 +18043,8 @@ Blandford United F.C.|GB
 Blankenburger FV|DE
 Blantyre Victoria F.C.|GB
 Blau-Weiß Hohen Neuendorf|DE
+Blauw Geel '38|NL
+Blauw-Wit Beursbengels|NL
 Blauw-Wit Excelsior Combinatie
 Blekitni Kielce|PL
 Błękitni Wronki|PL
@@ -17850,6 +18086,7 @@ Bollstanäs SK|SE
 Bollullos CF|ES
 Bologne CF|IT
 Bolshevik Zaporizhia|SU
+Bolswardia|NL
 Bom Jesus Esporte Clube|BR
 Bombada FC|GM
 Bøn Fotballklubb|NO
@@ -17920,6 +18157,7 @@ Brixham AFC|GB
 BRM Kuala Kangsar F.C.
 Bro Cernyw F.C.|GB
 Broadfields United F.C.|GB
+Broekster Boys|NL
 Bromyard Town F.C.|GB
 Brønderslev IF|DK
 Brondesbury F.C.|GB
@@ -17947,6 +18185,7 @@ BSK Ledinci|BA
 BSK Olympia Neugablonz|DE
 BSS Sporting Club
 BSV 90 Brand-Erbisdorf|DE
+BSV Boeimeer|NL
 BSV Brandenburg|DE
 BSV Eintracht Sondershausen|DE
 BSV Grün-Weiss Neukölln|DE
@@ -17999,6 +18238,8 @@ BV Barmen 04|DE
 BV Buer 07|DE
 BV Langendreer 07|DE
 BV Osterfeld|DE
+BVC '12|NL
+BVV De Kennemers|NL
 Bwlch Rangers A.F.C.|GB
 Byuksan Players FC|KR
 C.A. Albion|BR
@@ -18035,6 +18276,7 @@ C.F. Orgullo Reynosa|MX
 C.H. Star|ER
 C.O.D United football club of Lagos|NG
 C.P.D Aberffraw|GB
+C.P.D. Cerrigydrudion|GB
 C.P.D. Felinfach
 C.P.D. Gronant
 C.P.D. Llanystumdwy
@@ -18059,6 +18301,7 @@ CA Paris 14|FR
 CA Pueblonuevo|ES
 CA Pulpileño|ES
 CA Riachense|PT
+CAB|NL
 Cáceres Esporte Clube|BR
 Cachoeira Futebol Clube|BR
 Cadbury Athletic F.C.|GB
@@ -18669,6 +18912,7 @@ Colorado Springs Ascent|US
 Colorado Springs Blizzard|US
 Colori e simboli del Torino Football Club|IT
 Colville Park A.F.C.|GB
+Combinatie Sportclub Wilnis|NL
 Comercial Aguas Verdes|PE
 Comillas CF|ES
 Commercial Bank of Ethiopia Sports Association|ET
@@ -18814,6 +19058,7 @@ CSM Târgu Jiu|RO
 CSM Târgu Mureș|RO
 CSM Victoria Carei|RO
 CSU Alba Iulia|RO
+CSV BOL|NL
 CT da Barra Funda|BR
 CT Joaquim Grava|BR
 CU Micaelense|PT
@@ -18833,6 +19078,10 @@ Cunupia F.C.
 Cuprum Polkowice|PL
 Curitiba Hurricanes|BR
 CUS Bologna|IT
+CVV Blauw Wit '34|NL
+CVV de Jodan Boys|NL
+CVV Mercurius|NL
+CVVO|NL
 Cwm Albion F.C.|GB
 Cwm Albions F.C.
 Cwm Wanderers A.F.C.|GB
@@ -18894,6 +19143,8 @@ Dawu Youngstars|GH
 DBU Lolland-Falster|DK|f
 DDM F.C.|MY
 De La Salle Lady Booters football|PH
+De Valk|NL
+De Zwerver|NL
 Deanshanger Athletic F.C.|GB
 Dearne & District F.C.
 Debenham LC F.C.|GB
@@ -18950,9 +19201,11 @@ Derby Junction F.C.|GB
 Derriaghy Cricket Club F.C.|GB
 Desborough Town F.C.|GB
 Desertmartin F.C.|GB
+DESK|NL
 Desna Chernihiv FC Youth Academy
 Desportivo Aliança|BR
 Determine Girls|LR
+DETO|NL
 Detroit Mustangs|US
 Deutscher Turn- und Sportverein|NA
 Deutschlandsberger SC|AT
@@ -18966,6 +19219,7 @@ DGL 2000|DK
 Dhaka City F.C.|BD
 Dhaka Rangers FC
 Dharan F.C.|NP
+DHSC|NL
 Diablos Azules de Guasave|MX
 Diablos Rojos de Huancavelica|PE
 Diablos Rojos de Juliaca|PE
@@ -18974,6 +19228,7 @@ Diagoras Vrachnaiika F.C.|GR
 Diavorosso Hiroshima|JP
 Didymoteichon FC|GR
 Dieppe Bay Eagles F.C.
+Dieze West|NL
 Difâa Hamrya de Khénifra (DHKH)|MA
 Difai FK|AZ
 Digenis Agiou Nikolaou|CY
@@ -18989,6 +19244,8 @@ Dinarsuspor|TR
 Dingareh|GM
 Dingley Dell F.C.|GB
 Dingwall F.C.
+DIO Groningen|NL
+DIO Oosterwolde|NL
 Dios 1995|JP
 Discoveries SC|US
 Diss Town F.C.|GB
@@ -19023,6 +19280,8 @@ Dopolavoro Aziendale Ilva|IT
 Dopolavoro Cirio|IT
 Dorados de Sinaloa Premier|MX
 Dorchester Sports F.C.|GB
+DOS '37|NL
+DOS Kampen|NL
 Doshisha University Athletic Association Soccer Club
 Dotieas Agia F.C.|GR
 Douglas and District F.C.|GB
@@ -19057,11 +19316,15 @@ Družstevník Veľké Ludince|SK
 DSC Weipert|DE
 DSV Troppau
 DSV Victoria Zemun|RS
+DSVP|NL
+DTS Ede|NL
 Dualipa F.C.|ID
 Dublin Association F.C.|IE
 Dublin County F.C.|IE
 Dublin University Association Football Club|IE
 Dufftown F.C.|GB
+Duindorp SV|NL
+Duinrand S|NL
 Duisburger SV 1900|DE
 Duluth FC|US
 Dumfries YMCA F.C.|GB
@@ -19098,8 +19361,12 @@ Düsseldorfer SV|DE
 Düzkaya S.K.|TR
 DV Famkes Merkem|BE
 DVC 't Rozeke Antwerpen|BE
+DVC Den Dungen|NL
 DVK Gand|BE
 DVK Haacht|BE
+DVS'33 Ermelo|NL
+DVV Go-Ahead|NL
+DVVA Amsterdam|NL
 Dyce Juniors F.C.|GB
 Dyffryn Banw F.C.|GB
 Dynamique FC|BJ
@@ -19121,6 +19388,8 @@ Dynamo Winnica|UA
 Dynamo Wysokopilla|UA
 Dynamo Zaporoże
 Dżawonon Kulab
+DZC '68|NL
+DZOH|NL
 Dzongric F.C.|BT
 EA Rethymniakou|GR
 Eagle FA
@@ -19341,6 +19610,7 @@ Everton F.C.|TT
 Evolucas|FR
 Evolution FC|CA
 Évora Football Association|PT|f
+EVV Eindhoven AV|NL
 Excelsior Athlétique Club|HT
 Excelsior Puurs RSK|BE
 Excelsior-Oltenia Craiova|RO
@@ -19412,11 +19682,14 @@ Fazenda Czerniowce|UA
 FBC Aurora|PE
 FBC Melgar|PE
 FBC Piérola|PE
+FC 's-Gravenzande|NL
 FC 02 Zwickau|DE
 FC 07 Albstadt|DE
 FC 09 Olympia Lampertheim|DE
 FC 1910 Lößnitz|DE
 FC 98 Hennigsdorf|DE
+FC Aalsmeer|NL
+FC Abcoude|NL
 FC Affing|DE
 FC Ajax|CD
 FC AK|ZA
@@ -19456,6 +19729,7 @@ FC Bezhitsa|RU
 FC Bibo|CI
 FC Bidezarra|ES
 FC Bierazino|BY
+FC Birdaard|NL
 FC Bizau|AT
 FC Borislav Parvomay|BG
 FC Boskovice|CZ
@@ -19464,6 +19738,7 @@ FC Botev Kozloduy|BG
 FC Botev Novi Pazar|BG
 FC Brandenburg 03|DE
 FC Brestžylbud|BY
+FC Breukelen|NL
 FC Brugg|CH
 FC Budăi|MD
 FC Budišov-Nárameč|CZ
@@ -19474,6 +19749,7 @@ FC Büsingen|DE
 FC Cambrils|ES
 FC Carmen București|RO
 FC Cartagena B|ES
+FC Castricum|NL
 FC Cetatea Târgu Neamț|RO
 FC CFKiS Lobnya|RU
 FC Chauray|FR
@@ -19491,6 +19767,7 @@ FC Dardania Lausanne|CH
 FC Dava Soroca|MD
 FC Davis|US
 FC Dedinje|RS
+FC Den Helder|NL
 FC Denver|US
 FC Déolois|FR
 FC Deportivo Galicia|GB
@@ -19520,6 +19797,7 @@ FC Fakel-M Voronezh|RU
 FC FarDU|UZ
 FC Flamingo
 FC Flénu|BE
+FC Fochteloo|NL
 FC Fortuna Brazi|RO
 FC Futura|FI
 FC Gardabani|GE
@@ -19544,6 +19822,7 @@ FC Hirnyk Novoiavorivsk|UA
 FC Hlinsko|CZ
 FC Hlobyne|UA
 FC Höchst|AT
+FC Hoensbroek|NL
 FC Horses Šúrovce|SK
 FC Hürth|DE
 FC Impuls Lubny
@@ -19600,6 +19879,7 @@ FC Lankowitz|AT
 FC Legion Poltava
 FC Lehioner Dnipro|UA
 FC Lejre|DK
+FC Lewenborg|NL
 FC Liburni Gjakovë
 FC Liestal|CH
 FC Lokomotiv Dryanovo|BG
@@ -19668,6 +19948,7 @@ FC Pružany|BY
 FC Psel Hadiach|UA
 FC PSK Dinskaya|RU
 FC Puente Tocinos|ES
+FC Purmerend|NL
 FC Queens Park|GB
 FC Radolfzell|DE
 FC Rapid Lugano|CH
@@ -19678,6 +19959,7 @@ FC Rauma|FI
 FC Ravda 1954|BG
 FC Red Bull Salzburg|AT
 FC Red-Black-Egalité 07 Pfaffenthal-Weimerskirch
+FC Rijnvogels|NL
 FC Ripensia Timișoara|RO
 FC Rokyta|UA
 FC Rosich|RU
@@ -19773,6 +20055,8 @@ FC Vinnytsia|UA
 FC Volga-d Ulyanovsk|RU
 FC Vynogradiv|UA
 FC Wels|AT
+FC Winterswijk|NL
+FC Wolvega|NL
 FC Wülflingen|CH
 FC Yanagimachi|JP
 FC Yenisey-2 Krasnoyarsk|RU
@@ -19797,6 +20081,7 @@ Feather River Golden Eagles|US
 Federación de Estudiantes de Guadalajara|MX|f
 Fédéral Sporting FC du Noun|CM
 Federal Triangles Soccer Club|US
+Fédération Néerlandaise de Football Professionnel|NL|f
 Fedics United F.C.|NA
 Feildians Athletic Association|CA
 Feira Futebol Clube|BR
@@ -20109,6 +20394,7 @@ Fortaleza C. E. I. F. Fútbol Club Femenino|CO
 Forth Wanderers FC|GB
 Fortuna 1975 Lelydorp|SR
 Fortune FC|GM
+Forum Sport|NL
 Forza F.C.|PH
 Fotbal Club Farul Constanța
 Fotbal Club Sportiv Școlar Tecuci|RO
@@ -20138,9 +20424,11 @@ Freier TuS Regensburg|DE
 Fremad Valby|DK
 Frenz United Football Club|MY
 Frères Jeunesse Skikda
+Friese Boys|NL
 Frimley Green F.C.|GB
 Frohnauer SC|DE
 Frontera Rivera|UY
+FS Deinum|NL
 FS Napajedla|CZ
 FSC Dziatlava|BY
 FSV 1911 Bärenstein|DE
@@ -20213,6 +20501,7 @@ FV Lörrach|DE
 FV Olympia Laupheim|DE
 FV Ravensburg|DE
 FV Stahl Finow|DE
+FVC|NL
 FVgg Mombach 03|DE
 G.D. Igreja Nova|PT
 G.D. Jackson Garcia|AO
@@ -20254,8 +20543,10 @@ Garrick F.C.|GB
 Gartcairn F. A. Juniors|GB
 Gasib Barabai|ID
 Gasma Enrekang|ID
+GAVC|NL
 Gavilanes de Matamoros|MX
 Gaydzak Nicosia|CY
+GC & FC Olympia|NL
 GD Alcochetense|PT
 GD Corôa da Brava|CV
 GD O Coruchense|PT
@@ -20283,6 +20574,7 @@ Germania Wernigerode|DE
 Germania Wolfenbüttel|DE
 Geroskipou FC|CY
 Geroskipou FC Ladies|CY
+GeuzenMiddenmeer|NL
 Għarb Rangers F.C.|MT
 Ghor Al-Safi SC|JO
 Gia Dinh FC
@@ -20301,11 +20593,13 @@ Gisborne Thistle|NZ
 Gislaveds IS|SE
 Giwa Football Club|NG
 Gladiadores FC|US
+Glascoed FC|GB
 Glasgow Girls F.C.|GB
 Glasgow Mets|GB
 Glasgow Perthshire F.C.|GB
 Glasshoughton Welfare A.F.C.|GB
 Glenafton Athletic F.C.|GB
+Glenavy F.C.|GB
 Glenrothes F.C.|GB
 Glentanar F.C.|GB
 Glenvale F.C.
@@ -20358,6 +20652,8 @@ Grangetown Boys Club F.C.
 Grankulla IFK Fotboll|FI
 Granscena Niigata FC|JP
 Grapiúna Atlético Clube|BR
+GRC '14|NL
+GRC Groningen|NL
 Great Lever F.C.|GB
 Great Yarmouth Town F.C.|GB
 Greater Binghamton FC|US
@@ -20365,6 +20661,7 @@ Gredstedbro Boldklub|DK
 Green Bay|US
 Green Bay-Titirangi United|NZ
 Green Fuel F.C.
+Greencastle Rovers F.C.|GB
 Greenhithe Football Club|NZ
 Greenisland F.C.|GB
 Greenock Juniors F.C.|GB
@@ -20401,6 +20698,7 @@ Gryphons de London|CA
 GSC Banco di Roma|IT
 GSS Keravnós Nicosie|CY
 GSV Moers|DE
+GSVV|NL
 Guadix Club de Fútbol|ES
 Guanabara City Futebol Clube|BR
 Guanambi Atlético Clube|BR
@@ -20431,12 +20729,14 @@ Güstrower SC 09|DE
 Guwahati Town Club|IN
 Güzide Gebzespor
 Gvarv Idrettslag|NO
+GVC Wageningen|NL
 Gwambina F.C.|TZ
 Gwelup Croatia|AU
 Gyöngyösi AK|HU
 Gyulai FC|HU
 Hà Nội I W.F.C.|VN
 Ha'amoko United Youth|TO
+Haarlem Kennemerland|NL
 Haben|ER
 Håbo FF|SE
 Haddington Athletic F.C.|GB
@@ -20551,6 +20851,7 @@ Hay Al-Wadi SC|SD
 Hay St Marys F.C.|GB
 Hayling United F.C.|GB
 Haywards Heath Town F.C.|GB
+HCSC|NL
 Headington Amateurs F.C.|GB
 Health School|BT
 Heaven Eleven FC|LR
@@ -20560,6 +20861,7 @@ Heddal Idrettslag|NO
 Hedens IF|SE
 Hedesunda IF|SE
 Heeley F.C.|GB
+Heerenveense Boys|NL
 Heeressportverein Hubertus Kolberg|DE
 Heffners/Ortvikens IF|SE
 Heights F.C.
@@ -20573,6 +20875,7 @@ Hemsworth Miners Welfare F.C.|GB
 Heng Tai|CN
 Hengrove Athletic F.C.|GB
 Henley Town F.C.|GB
+Henllan F.C.|GB
 Hepco Arak F.C.|IR
 Hércules CF B|ES
 Herefordshire County Football Association|GB|f
@@ -20684,6 +20987,7 @@ Hörvikens IF|SE
 Hosilot Dangara
 Hotspurs|NA
 Houston Toros|US
+HOV/DJSCR|NL
 Hovdebygda IL|NO
 Høvik Idrettsforening|NO
 Hovshaga AIF|SE
@@ -20696,9 +21000,12 @@ Hoyo Sukarabu F.C.|JP
 Hrafit Zaporoże|UA
 Hrań Buzowa|UA
 Hrvatski tipografski športski klub Zagreb|HR
+HSC|NL
 HSG Universität Greifswald|DE
 HŠK Ilirija Zagreb|HR
 HŠK Slavija Zagreb|HR
+HSV Celeritas|NL
+HSV De Zuidvogels|NL
 HSVK Academia Zagreb|HR
 Huai Thalaeng F.C.|TH
 Huércal-Overa CF|ES
@@ -20724,6 +21031,13 @@ Husqvarna FF Dam|SE
 Husqvarna IF|SE
 Husum Boldklub|DK
 Husumer SV|DE
+HV Veerhuys|NL
+HVCH|NL
+HVV DSK|NL
+HVV Helmond|NL
+HVV Hengelo|NL
+HVV Te Werve|NL
+HVV Tubantia|NL
 Hyderabad City Police|IN
 Hyderya Sports FC
 Hyssna IF|SE
@@ -20736,6 +21050,7 @@ Ibom Youths FC|NG
 Ibri Club|OM
 Idéal Sportif Mostaganem
 İdmangücü|TR
+Ido's Football Club|NL
 Idrettslaget Bølgen|NO
 Idrettslaget Fri|NO
 Idrettslaget Leik|NO
@@ -20792,6 +21107,8 @@ Ihud Bnei Baqa F.C.|IL
 Ihud Bnei Kafr Qara F.C.|IL
 Ihud Bnei Majd al-Krum F.C.|IL
 Ihud Bnei Shefa-'Amr F.C.
+IJ.V.C.|NL
+IJ.V.V. Stormvogels|NL
 IK Arvika|SE
 IK Fyris|SE
 IK Östria Lambohov|SE
@@ -20989,6 +21306,7 @@ Jokelan Kisa|FI
 Jolly Componibili Catania|IT
 Jomala IK|FI
 Jong Genk|BE
+Jonker Boys|NL
 Jönköpings AIF|SE
 Jonstorps IF|SE
 Jordal Idrettsforening|NO
@@ -21005,6 +21323,7 @@ Juazeiro Empreendimentos Esportivos|BR
 Juba Sangha FC
 Juban Danja|AL
 Jubbah FC|SA
+Juliana '31|NL
 Junidense Fútbol Club|VE
 Junior de Managua|NI
 Junior FC|SR
@@ -21282,6 +21601,7 @@ Kiwi Soccers|US
 Kjellmyra Idrettslag|NO
 Kjøkkelvik IL|NO
 Klagenfurter AC|AT
+Kleurrijk Elftal|NL
 Klevas Šiauliai|LT
 Klub ligových brankářů|CZ
 Klub Malog Fudbala Kolubara|RS
@@ -21363,6 +21683,7 @@ KSK Sint-Paulus Opwijk|BE
 KSKL Ternat|BE
 KSKV Zwevezele|BE
 KSRKS (Ternopil)
+KSV BWO|NL
 KSV Geraardsbergen|BE
 KSV Mol|BE
 Kuan Tai|CN
@@ -21421,6 +21742,7 @@ La Palma CF|ES
 La Unión CF|ES
 La Viena FC|EG
 Labëria FC|AL
+LAC Frisia 1883|NL
 Łada Biłgoraj|PL
 Lady Eagles de Charlotte|US
 Lady Strikers F.C.|GH
@@ -21480,6 +21802,8 @@ Lechia Dzierżoniów|PL
 Lechia Tomaszów Mazowiecki|PL
 Lechia-Polonia Gdańsk|PL
 Leeds UFCA F.C.
+Leekster Eagles|NL
+Leeuwarder Zwaluwen|NL
 Lefkimmi S.C.|GR
 Lefkothea Latsion|CY
 Legia Chełmża|PL
@@ -21623,6 +21947,7 @@ Lonestar Kashmir F.C.|IN
 Long Buckby A.F.C.|GB
 Long Island Rough Riders women|US
 Long Melford F.C.|GB
+Longa '30|NL
 Longside F.C.|GB
 Longwell Green Sports F.C.|GB
 Lopes Tavares F.C.|GB
@@ -21681,6 +22006,7 @@ Lusitânia Sport Club|BR
 Luvian Veto|FI
 Lviv Oblast Football Federation|UA|f
 Lvnirosso NC|JP
+LVV Friesland|NL
 Lweza FC|UG
 Lwiwianka Lwów
 Lyallpur FC|PK
@@ -21794,6 +22120,7 @@ Markuban Matador FC|ID
 Marlow United Football Club|GB
 Marmara Üniversitesi Spor|TR
 Marquette Golden Eagles men's soccer|US
+Marrokko|NL
 Marshall Boyaspor|TR
 Mārupes SC|LV
 Maryland Pride|US
@@ -21804,6 +22131,7 @@ Masfut CSC
 Masolo United F.C.|ID
 Massey University Football Club
 Master's FA|CA
+MASV|NL
 Matamata Swifts|NZ
 Mataró FC|ES
 Matchedje de Mocuba|MZ
@@ -21854,6 +22182,7 @@ Melli Haffari Company Ahvaz Sports Club|IR
 Melodi Jaya Sports Club|MY
 Mem Martins Sport Clube|PT
 Menai Bridge Tigers F.C.|GB
+Meppeler Sport Club|NL
 Mequinenza Club Deportivo|ES
 Meridian F.C.|GB
 Merley Cobham Sports F.C.|GB
@@ -21918,6 +22247,8 @@ Mjölby AI FF|SE
 Mjölby Södra IF|SE
 MKS Przasnysz|PL
 MKS Trzebinia-Siersza|PL
+MKV '29|NL
+MLD|NL
 MLKS Włodawianka Włodawa|PL
 MNK Našice|HR
 MNK SC|TH
@@ -21932,9 +22263,11 @@ Modafen FK|TR
 Modbury Jets|AU
 Modern Coast Rangers F.C.|KE
 Modum FK|NO
+Moerse Boys|NL
 MOF F.C.|MY
 Mohammedan Sporting Club
 Moheda IF|SE
+Moira Albion F.C.|GB
 Mołnija Charków|UA
 Mombasa Liverpool|KE
 Monarcas Morelia Premier|MX
@@ -21990,6 +22323,7 @@ MŠK Spišské Podhradie|SK
 MŠK Žilina Africa F.C.|GH
 MSV '19
 MSV Mackensen Neustettin|DE
+MSV Zeemacht|NL
 Mt Druitt Town Rangers|AU
 MTO Fukuyama FC|JP
 MTSV Hohenwestedt|DE
@@ -22023,6 +22357,7 @@ Musei Vaticani|VA
 Mushowani Stars F.C.|ZW
 Musselburgh Athletic F.C.|GB
 Mutondo Stars Football Club|ZM
+MVV Alcides|NL
 MYDA FC|UG
 Mynydd Isa Spartans F.C.|GB
 Mynydd Llandegai F.C.|GB
@@ -22102,6 +22437,7 @@ Nelson United|NZ
 Nembe City FC|NG
 Neos Asteras Rethymno F.C.|GR
 Nepean Stars FC|SL
+Neptunus-Schiebroek|NL
 Nerópolis Esporte Clube|BR
 Nesbyen IL|NO
 Netha Football Club Herentals|BE
@@ -22163,6 +22499,7 @@ Ngongotaha AFC|NZ
 NGU Nagoya F.C. Ladies|JP
 Niagara United|CA
 Nibe Boldklub|DK
+Nicator|NL
 Nico-Nicoyé|CG
 Nigeria Women Football League|NG
 Nihon University Soccer Club
@@ -22361,6 +22698,7 @@ Nogometni klub Naftaš Ivanić|HR
 Nokian Palloseura|FI
 Nong Khai F.C.|TH
 Nonthaburi F.C.|TH
+Noordhollandsche Voetbalbond|NL|f
 Norddea Hokkaido|JP
 Nordhordland BK|NO
 Nordkinn FK|NO
@@ -22401,6 +22739,7 @@ Notts Rangers F.C.|GB
 Nova Xavantina Esporte Clube|BR
 Novi Sad Football Subassociation
 Novi Sad XI
+NSC Nijkerk|NL
 NSÍ Runavík
 NSTG Eger
 NSTG Jägerndorf
@@ -22413,6 +22752,7 @@ Nuevo San Isidro|HN
 Nummelan Palloseura|FI
 Nuoto Juventus|IT
 Nusa Ina FC|ID
+NWC|NL
 Ny-Krohnborg Idrettslag|NO
 Nyala SC|ET
 Nyamityobora FC|UG
@@ -22454,6 +22794,7 @@ Ognisko Pińsk|PL
 Oikonomos Tsaritsanis FC|GR
 Oirase FC|JP
 Oita Trinita Ladies|JP
+OJC Rosmalen|NL
 Okakarara Young Warriors|NA
 Okęcie Warszawa|PL
 Oklahoma City Spirit|US
@@ -22464,6 +22805,7 @@ Old Aloysians F.C.|GB
 Old Boltonians A.F.C.
 Old Westminsters FC|GB
 Old Woodstock Town F.C.|GB
+Olde Veste|NL
 Olé Brasil Futebol Clube|BR
 Olimp-Uniwersytet Kamieniec Podolski|UA
 Olimpia|US
@@ -22492,6 +22834,7 @@ Olympique Club des Avirons|FR
 Olympique de Nouméa|FR
 Olympique Gymnaste Club Nice|FR
 Olympos Kerkyra F.C.|GR
+Olyphia|NL
 Omaha Mavericks men's soccer|US
 Omedla Football Club|ET
 Omonia Nicosia FC|CY
@@ -22501,6 +22844,7 @@ Once Caldas Femenino
 One Way Wind|WS
 ONK Dračice Đakovo|HR
 Onsala BK|SE
+ONT|NL
 Oostendensche FC|BE
 Open Fun Football Schools|DK
 Opountios F.C.|GR
@@ -22541,6 +22885,7 @@ OŠK Trenčianske Stankovce|SK
 Oslo Football Académie|SN
 Osmaniyespor|TR
 Osos Grises de Toluca|MX
+OSS '20|NL
 Ossett Albion A.F.C.|GB
 Östansbo IS|SE
 Östavalls IF|SE
@@ -22827,6 +23172,7 @@ Pontioi Katerini F.C.|GR
 Pontioi Verias F.C.|GR
 Pontyclun F.C.|GB
 Pontypridd A.F.C.
+Pontypridd United W.F.C.|GB
 Popo Park FC
 Popua|TO
 Porfyras Freattidos Sports Club|GR
@@ -22919,6 +23265,7 @@ PSV Nürnberg|DE
 PT Athletic F.C.|MY
 PTC Coconuts
 Public Works Department FC|BT
+Puck Deventer|NL
 Puebla F.C. Premier|MX
 Puerto Celeiro Viveiro|ES
 Puerto Real CF|ES
@@ -22960,6 +23307,7 @@ Quilmes Atlético Club Women|AR
 Qurdabia Sabha|LY
 Quwat Salahaddin|IQ
 R. Dolhain F.C.|BE
+R.V. & A.V. Sparta|NL
 Rabba Al-Sarhan Club
 Rabia SC|IQ
 Raça Sport Brazil|BR
@@ -23044,6 +23392,7 @@ Real Sociedad Hockey Femenino|ES
 Real Sociedade Independente|BR
 Real Sporting de Gijón C|ES
 Real Sporting San José|ES
+Real Sranang|NL
 Real Teka Club de Fútbol
 Real Tlamazolan|MX
 Real TOP Praha|CZ
@@ -23073,13 +23422,16 @@ Reinas del SUEUM de Morelia|MX
 Rekord Bielsko-Biała
 Remyra IL|NO
 Rena IL|NO
+Renado|NL
 Renaiss Gakuen Koka SC|JP
 Rennweger SV 1901|AT
 Renofa Yamaguchi FC Ladies|JP
+RES|NL
 Retford United F.C.|GB
 Rethymniakos A.O.|GR
 Reynosa F.C.|MX
 Reynosa Fútbol Club|MX
+RFC Roermond|NL
 Rhode Island Rays|US
 Rhos United F.C.
 Rhostyllen FC|GB
@@ -23125,7 +23477,33 @@ Riviera FC|FR
 Rivne Oblast Football Federation|UA|f
 Rivoli United F.C.|JM
 Rjukan IL|NO
+RKAVV|NL
+RKDFC|NL
+RKHVV|NL
 RKS Marymont Varsovie|PL
+RKSV DoCoS|NL
+RKSV Halsteren|NL
+RKSV HBC|NL
+RKSV Leonidas|NL
+RKSV Minor|NL
+RKSV Nuenen|NL
+RKSV Pancratius|NL
+RKSV Vitesse '22|NL
+RKTVC|NL
+RKVV Bakhuizen|NL
+RKVV Brabantia|NL
+RKVV DEM|NL
+RKVV DESO|NL
+RKVV Onze Gezellen|NL
+RKVV Roosendaal|NL
+RKVV Sportclub '25|NL
+RKVV STEVO|NL
+RKVV Velsen|NL
+RKVV WDZ|NL
+RKVV Westlandia|NL
+RKVV Wilhelmina|NL
+RKZVC|NL
+Robur Harlingen|NL
 Rocester FC|GB
 Rochester Lancers|US
 Rochester Med City FC|US
@@ -23134,7 +23512,9 @@ Rochester United football club|GB
 Rocklea United Soccer Club|AU
 Rockmount A.F.C.|IE
 Rockspur Fords F.C.
+Roda '46|NL
 Roda de Bara cf. temporada 98|ES
+Roda Sport|NL
 Rødde FK|NO
 Rodelindo S.A.D.P|CL
 Rodéo FC|FR
@@ -23156,6 +23536,7 @@ Ronneby BK|SE
 Rönninge/Salem Fotboll|SE
 Rönnskärs IF|SE
 Rooftop F.C.
+Ropta Boys|NL
 Røros Idrettslag|NO
 Rosador association sportive de Passamaïnty|FR
 Rosario Youth Club F.C.|GB
@@ -23275,6 +23656,8 @@ Rustington F.C.|GB
 Rutherglen Glencairn F.C.|GB
 Rutherglen Ladies F.C.|GB
 RVA FC|US
+RVV Hillesluis|NL
+RVVH|NL
 RW Dames Herentals|BE
 Rwanda FC|RW
 RWO Alzey|DE
@@ -23298,6 +23681,7 @@ S.S.D. Domegliara|IT
 S.S.D. San Nicolò Calcio|IT
 S.V. Arsenal|AW
 S.V. Deva Boys|SR
+S.V. Nieuwleusen|NL
 S.V. The Young Rhythm|SR
 Saba Novin Qom F.C.|IR
 Sabawoon Kabul FC|AF
@@ -23420,31 +23804,41 @@ SC 1893 Friedrichsthal|DE
 SC 1910 Käfertal|DE
 SC Aïn Defla|DZ
 SC Alba|PT
+SC Amelandia|NL
 SC Bad-Sobernheim|DE
 SC Bajuwaren München|DE
+SC Berlikum|NL
 SC Bettembourg Féminine
 SC Blücher Gollnow|DE
+SC Boornbergum '80|NL
 SC Borgfeld|DE
 SC Borussia 1920 Friedrichsfelde|DE
 SC Bümpliz 78|CH
 SC Burgdorf|CH
 SC Croat San Pedro|HR
 SC Damen Dörfl|AT
+SC Doesburg|NL
 SC Dornach|CH
 SC Erfurt 1895|DE
+SC Flamingo|NL
+SC Franeker|NL
 SC Fürstenfeld|AT
 SC Greven 09|DE
 SC Hakoah Hallein|AT
 SC Hartenfels Torgau 04|DE
 SC Hassel|DE
 SC Hellas|CA
+SC Helmondia|NL
+SC Joure|NL
 SC Klinge Seckach|DE
 SC Konstanz-Wollmatingen|DE
+SC Kootstertille|NL
 SC Köthen 09|DE
 SC Krefeld 05|DE
 SC Kundl|AT
 SC La Bastidienne|FR
 SC Leinefelde 1912|DE
+SC Lions '66|NL
 SC Malesherbes|FR
 SC Mannsdorf|AT
 SC Melgacense|PT
@@ -23459,10 +23853,16 @@ SC Preußen Insterburg|DE
 SC Red Star Penzing|AT
 SC Riesa-Röderau|DE
 SC Sabugal|PT
+SC Silvolde|NL
 SC Spremberg 1896|DE
+SC Stiens|NL
 SC Südmark Wien|AT
 SC Sylvia Ebersdorf|DE
+SC Terschelling|NL
+SC Twijzel|NL
 SC Urania Hamburg|DE
+SC Varsseveld|NL
+SC Veenwouden|NL
 SC Viktoria 1912 Hühnerfeld|DE
 SC Vila Verde|PT
 SC Vöhringen|DE
@@ -23473,6 +23873,7 @@ SC Zwettl|AT
 Scarlets Nakuru
 Scarva Rangers F.C.
 SCD Independiente|ES
+SCH|NL
 Schwarz-Gelb Weißenfels|DE
 Schwarz-Weiß Bregenz|AT
 Scone Thistle F.C.|GB
@@ -23480,6 +23881,7 @@ Scottish Amateur Football Association|GB
 Scottish Welfare Football Association||f
 Scouts Club|MU
 Scrosoppi FC|CA
+SCS|NL
 SD Almazán|ES
 SD Becerreá|ES
 SD Buelna|ES
@@ -23495,6 +23897,8 @@ SD Sloboda Đakovo|HR
 SD Sporting Sada|ES
 SD Textil Escudo|ES
 SD Torina|ES
+SDO Bussum|NL
+SDV Barneveld|NL
 SDYuSShOR 17|KZ
 SE Palmeiras B|BR
 Sea Boys|SR
@@ -23528,6 +23932,7 @@ Serviços de Alfândega|CN
 Sete de Junho Esporte Clube|BR
 Sete de Setembro Esporte Clube|BR
 Setia Perdana FC|BN
+SEV|NL
 Seven Acre & Sidcup FC|GB
 Seven Sisters A.F.C.|GB
 Seveners United F.C.|VU
@@ -23593,6 +23998,7 @@ Shenzhen Bogang FC|CN
 Shenzhen Pengcheng F.C.|CN
 Sherbeen SC|EG
 Sheriff Y.C.|IE
+SHH|NL
 SHIBUYA CITY FC|JP
 Shichinohe SC|JP
 Shifnal Town F.C.|GB
@@ -23638,6 +24044,7 @@ SIMA Águilas|US
 Simba FC|RW
 Simcoe County Rovers FC|CA
 Singaraja Zona Fair Play F.C.|ID
+Sint Jacob|NL
 Sirius Krzywy Róg
 Sirocco Works F.C.|GB
 Şirvan Kürdəmir|AZ
@@ -23887,6 +24294,7 @@ Sport Club Libertas Palermo|IT
 Sport Club Mackenzie|BR
 Sport Club Maguary|BR
 Sport Club República|BR
+Sport Club Sint Hubert|NL
 Sport Club Veloces|IT
 Sport Clube Camaçariense|BR
 Sport Clube Escolar Bombarralense|PT
@@ -23899,6 +24307,7 @@ Sport Clube Santo Antônio|BR
 Sport Clube Valenciano|PT
 Sport Coopsol|PE
 Sport Estrella|PE
+Sport Federatie Quintus|NL
 Sport Huamanga|PE
 Sport Macúti e Benfica|MZ
 Sport Marítimo Murtoense|PT
@@ -23906,8 +24315,12 @@ Sport Pampas|PE
 Sport Pédestre de Gand|BE
 Sport Pilsen Callao|PE
 Sport Sáenz Peña|PE
+Sport Vereent|NL
 Sport Vereniging Hollandia|AW
+Sport Vereniging Langbroek|NL
 Sport Victoria|PE
+Sportclub Makkinga|NL
+Sportclub Rijssen|NL
 Sportfreunde Dorfmerkingen|DE
 Sportfreunde Herdorf|DE
 Sportfreunde Johannisthal|DD
@@ -23928,12 +24341,15 @@ Sporting Club Tétange|LU
 Sporting Clube da Beira|MZ
 Sporting Clube do Lubango|AO
 Sporting Football Cascades|BF
+Sporting Heerlen|NL
 Sporting Ilam De Mechi FC|NP
 Sporting JAX Soccer Academy|US|a
 Sporting Khalsa F.C.|GB
 Sporting Kristina|FI
+Sporting Limburg|NL
 Sporting Pizarro|PE
 Sportivo Peñarol|AR
+Sportlust '46|NL
 Športno društvo Gerečja vas|SI
 Sports athlétiques thiernois|FR
 Sports Odisha
@@ -23942,6 +24358,7 @@ Sportsklubben Rapp|NO
 Sportsklubben Speed|NO
 Sportverein Innsbruck|AT
 Sportverein Memel|LT
+Sportvereniging Zwaluwen Den Hoorn|NL
 Sportvg Feuerbach|DE
 Sporty FC|KW
 Spring|NO
@@ -23980,6 +24397,7 @@ Sreebhumi FC
 Srimex FC|LR
 SS Pro Italia Taranto|IT
 SSK Nova|MK
+SSS '68|NL
 SSV 04 Wuppertal|DE
 SSV 1863 Sayda|DE
 SSV Aalen|DE
@@ -24036,6 +24454,7 @@ Stal Niewiadów|PL
 Stal Sanok|PL
 Stalineć Charków|SU
 Stallion Laguna Football Club
+Stânfries|NL
 Stanislaus County Cruisers|US
 Stanway Pegasus F.C.|GB
 Stapenhill F.C.|GB
@@ -24048,6 +24467,7 @@ Start|SU
 Start Łódź|PL
 Stathelle og Omegn Idrettslag|NO
 Staveley Miners Welfare FC|GB
+SteDoCo|NL
 Steel City FC|US
 Steglitzer SC Südwest|DE
 Steigen SPK|NO
@@ -24123,21 +24543,37 @@ SV 08 Kuppenheim|DE
 SV 1883 Schwarza|DE
 SV 1910 Kahla|DE
 SV 63 Brandenburg-West|DE
+SV Alkmania|NL
+SV AWC|NL
 SV Axams|AT
+SV Babberich|NL
 SV Bad Rothenfelde|DE
 SV Bavenstedt|DE
 SV Bayer Wuppertal|DE
 SV Blankenese|DE
 SV Blau-Weiß 90 Neustadt (Orla)|DE
+SV Blerick|NL
 SV Böblingen|DE
+SV Braakhuizen|NL
 SV Brackel 06|DE
 SV Concordia Ihrhove|DE
+SV DCS|NL
+SV De Griffioen|NL
+SV De Meer|NL
+SV De Meteoor|NL
+SV de Wâlde|NL
+SV DFS|NL
+SV Donkerbroek|NL
+SV DOSKO|NL
+SV DSO|NL
 SV Ehrang|DE
 SV Einheit Kamenz|DE
 SV Eintracht Salzwedel 09|DE
+SV Epe|NL
 SV Erlbach|DE
 SV Erlenbach|DE
 SV Fellbach|DE
+SV Fortuna Wormerveer|NL
 SV Fügen|AT
 SV Gelsenkirchen-Hessler|DE
 SV Germania Bietigheim 1909|DE
@@ -24150,11 +24586,17 @@ SV Guts Muths Neustadt
 SV Hafen Rostock|DE
 SV Haitzendorf|AT
 SV Hall|AT
+SV Haulerwijk|NL
 SV Heidingsfeld|DE
+SV Hielpen|NL
+SV Honselersdijk|NL
+SV Houtigehage|NL
 SV Jahnsbach|DE
 SV Jenapharm Jena|DE
+SV Jong Ambon|NL
 SV Juventud Tanki Leendert
 SV Kamal Dewaker|SR
+SV Kampong|NL
 SV Karlsruhe-Beiertheim|DE
 SV Kematen|AT
 SV Kickers Pforzheim|DE
@@ -24166,25 +24608,39 @@ SV Leipzig 1910|DE
 SV Liebertwolkwitz|DE
 SV Ludweiler-Warndt|DE
 SV Marienwerder|DE
+SV Marken|NL
 SV Mönchengladbach|DE
 SV Morlautern|DE
+SV Mulier|NL
 SV Neuhof|DE
 SV Neukirchen 21|DE
+SV Nieuw Sloten|NL
+SV Nieuw Utrecht|NL
+SV Nootdorp|NL
 SV Oberwart|AT
+SV Oeverzwaluwen|NL
 SV Olbernhau|DE
+SV Oranje Wit|NL
+SV Orion|NL
+SV Overbos|NL
+SV Panningen|NL
 SV Phönix Ludwigshafen|DE
 SV Poortugaal
 SV Prussia Elsterwerda|DE
 SV Pullach|DE
 SV Raisting|DE
 SV Ramlingen/Ehlershausen|DE
+SV Rap|NL
+SV RDM|NL
 SV Real Koyari
 SV Rheinland Mayen|DE
 SV Rhenania Köln|DE
 SV Rot-Weiß Hadamar|DE
 SV Rot-Weiß Trinwillershagen|DE
+SV RWF|NL
 SV Salamander Kornwestheim|DE
 SV Salamander Türkheim|DE
+SV Someren|NL
 SV Sophia|SR
 SV Sparta Lichtenberg|DE
 SV Sportboys|AW
@@ -24193,16 +24649,23 @@ SV Stahl Unterwellenborn|DE
 SV Stegersbach|AT
 SV Steinbach|DE
 SV Stern-Fortuna Stolp|DE
+SV Suawoude|NL
 SV Tahitie|SR
 SV Tanne Thalheim|DE
+SV Terrasvogels|NL
 SV Teuchern 1910|DE
 SV Teutonia 1901 Chemnitz|DE
 SV The Brothers|SR
+SV THOR|NL
 SV Thörl|AT
+SV TONEGO|NL
+SV TOP|NL
 SV Trupial|AW
 SV Türkspor Bremen-Nord|DE
 SV Union Salzgitter|DE
 SV Unistars
+SV Urk|NL
+SV Venray|NL
 SV Victoria Seelow|DE
 SV Waldkirch|DE
 SV Wevelgem City|BE
@@ -24214,6 +24677,7 @@ Svegs IK|SE
 SVG Einbeck|DE
 SVG Reichenau|AT
 Svolvær IL|NO
+SVV/Dordrecht'90|NL
 SW Florida Adrenaline|US
 Swan United FC|AU
 Świdniczanka Świdnik|PL
@@ -24246,6 +24710,7 @@ Taastrup FC|DK
 Tabaré Piriápolis|UY
 Tabasalu Palliklubi|EE
 Täby IS FK|SE
+TAC '90|NL
 Tadamon Beirut SC|LB
 Tadley Calleva F.C.|GB
 Tafila SCC
@@ -24294,8 +24759,10 @@ Tawfeer Futsal Team
 TC Freisenbruch
 Tchadense|CV
 TCU Horned Frogs women's soccer|US
+Team Flash|SG
 Team Northumbria F.C.|GB
 Team Viborg|DK
+Team VVCS|NL
 TeamBath|GB
 Tecamachalco Sur|MX
 Techno Aryan F.C.|IN
@@ -24314,11 +24781,13 @@ Tempo Overijse|BE
 Terengganu City F.C.|MY
 Terengganu Football Association|MY
 Teresópolis Futebol Clube|BR
+Terneuzense Boys|NL
 Ternopil Oblast Football Federation|UA|f
 Tervakosken Pato|FI
 Teutonia Lippstadt|DE
 Texas United|US
 Texas Woman's Pioneers women's soccer|US
+TFS|NL
 TG Rayong F.C.|TH
 Thackley F.C.|GB
 Than Khoáng Sản Việt Nam W.F.C.|VN
@@ -24328,6 +24797,7 @@ The Corinthians FC of San Antonio|US
 The Cove SC|AU
 The team of journalists of Ukraine on football|UA
 The White Knight|IS
+Theole|NL
 THESPA Kusatsu Challengers|JP
 Thiella Dromolaxia|CY
 Thiès Football Club|SN
@@ -24403,6 +24873,7 @@ TK Meldert|BE
 Tłoki Gorzyce|PL
 TNG Thái Nguyên W.F.C.
 Toa Payoh United|SG
+TOGB|NL
 Toho Titanium S.C.|JP
 TOK FC
 Tokai Gakuen University Soccer Club|JP
@@ -24438,7 +24909,9 @@ Torpedo Drohobycz
 Torpedo Moscow|RU
 Torpedo Odessa|UA
 Tõrva JK|EE
+TOS-Actief|NL
 Toscal Club de Fútbol|ES
+Tot Ons Genoegen Rotterdam|NL
 Total|DJ
 Totternhoe F.C.|GB
 Touch & Go FC|NA
@@ -24607,6 +25080,7 @@ Ubuntu Cape Town F.C.|ZA
 UC Cartes|ES
 UC La Estrella|ES
 UC Riverside Highlanders men's soccer|US
+UCS EDO|NL
 UD Alcúdia|ES
 UD Ciudad de Torredonjimeno|ES
 UD Fuengirola Los Boliches|ES
@@ -24630,6 +25104,7 @@ UD Talavera|ES
 UD Tegueste|ES
 UD Torre del Mar|ES
 Uddevalla IS|SE
+UDI '19|NL
 UE San Juan Atlético de Montcada|ES
 UE Tona|ES
 Ueda Gentian|JP
@@ -24755,6 +25230,7 @@ UNIRB Futebol Clube|BR
 Unirea Bascov|RO
 Unirea Jucu|RO
 UniRed Samarqand FC|UZ
+Unitas '30|NL
 United Eagles FC
 United Highlands FC
 United Services Portsmouth F.C.|GB
@@ -24806,13 +25282,18 @@ USK Stanisławów
 USL Chicago|US
 Ustrem Sofia|BG
 USV Allerheiligen|AT
+USV Holland|NL
+USV Nieuwleusen|NL
 USV Salzburg|AT
 USV Scheiblingkirchen-Warth|AT
 Utrecht XI
 Uttar Pradesh football team
 Uttara FC|BD
 Uttarakhand State Football Association|IN|f
+UVS|NL
 UWI F.C.|JM
+V en V '68|NL
+V.V. Oosterparkers|NL
 V9 Academy|GB
 Vá Luen|CN
 Vaal Professionals F.C.|ZA
@@ -24828,6 +25309,7 @@ Valencia CF (youth)|ES
 Valentine Phoenix FC|AU
 Valestrand Hjellvik Fotballklubb|NO
 Valiente Toyama|JP
+Valken '68|NL
 Valkyries du North Jersey|US
 Valle FC|HN
 Vallecas CF|ES
@@ -24856,6 +25338,7 @@ VB 1968|DK
 VB/Sumba
 VC Eendracht Houtem|BE
 VC Tielen|BE
+VC Trynwâlden|NL
 VC Vlug en Vrij Terhagen|BE
 Veberöds AIF|SE
 Veertien Mie Ladies|JP
@@ -24979,6 +25462,9 @@ VK Zepperen|BE
 VK Zwevegem Sport|BE
 Vlug en Vrij Leest|BE
 VMA IK|SE
+Voetbal Vereniging Ons Genoegen (VVOG)|NL
+Voetbalclub Rinsumageest|NL
+Voetbalvereniging Gersloot|NL
 Volda TI|NO
 Volda Turn og Idrettslag - Allidrett|NO
 Voll IL|NO
@@ -24988,10 +25474,163 @@ Voorwaarts Tirlemont|BE
 Vordingborg Idræts Forening|DK
 Võru FC Helios|EE
 Võru JK|EE
+VPV Purmersteijn|NL
 VSK VŠB TU Ostrava futsal|CZ
+VSV TONEGIDO|NL
 VTM FC
+VV Aengwirden|NL
+VV Akkrum|NL
+VV Almkerk|NL
+VV Alverna|NL
+VV Anjum|NL
+VV Annen|NL
+VV Appingedam|NL
+VV Arum|NL
+VV AS '80|NL
+VV Bakkeveen|NL
+VV Balk|NL
+VV Bedum|NL
+VV Beetgum|NL
+VV Benschop|NL
+VV Bergum|NL
+VV Berkum|NL
+VV Black Boys|NL
+VV Blauwhuis|NL
+VV Bleijerheide|NL
+VV Blija|NL
+VV Blue Boys|NL
+VV Boyl|NL
 VV Brustem Centrum|BE
+VV Callantsoog|NL
+VV Chevremont|NL
+VV CVO|NL
+VV De Bataven|NL
+VV De Blesse|NL
+VV de Lauwers|NL
+VV De Meern|NL
+VV De Monnik|NL
+VV de Noormannen|NL
+VV De Sweach|NL
+VV de Wâlden|NL
+VV Delfstrahuizen|NL
+VV Dokkum|NL
+VV Drenthina|NL
+VV Drogeham|NL
+VV Dronrijp|NL
+VV DUNO|NL
+VV Eastermar|NL
+VV EBC|NL
+VV Eemdijk|NL
+VV Emmen|NL
+VV Foarút|NL
+VV Foreholte|NL
+VV Geel Wit|NL
+VV Geldrop|NL
+VV Gestel|NL
+VV Glanerbrug|NL
+VV Gorredijk|NL
+VV Groote Lindt|NL
+VV Hardegarijp|NL
+VV Harkema-Opeinde|NL
+VV Harlingen|NL
+VV Heeg|NL
+VV Heerjansdam|NL
+VV Heino|NL
+VV Helpman|NL
+VV Heukelum|NL
+VV Hillegersberg|NL
+VV HJSC|NL
+VV Holwerd|NL
+VV Hoogezand|NL
+VV Hoogland|NL
+VV Irnsum|NL
+VV Jistrum|NL
+VV Juliana|NL
+VV Kethel Spaland|NL
+VV Kollum|NL
+VV Langezwaag|NL
+VV Langweer|NL
+VV Lemmer|NL
+VV Maarssen|NL
+VV Makkum|NL
+VV Marrum|NL
+VV Mildam|NL
+VV Minnertsga|NL
+VV Monnickendam|NL
+VV Montfoort|NL
+VV MSV '19|NL
+VV N.O.K.|NL
+VV Nieuw-Lekkerland|NL
+VV Nieuwenhoorn|NL
+VV Nieuweschoot|NL
+VV Nijland|NL
+VV Noordbergum|NL
+VV Noordscheschut|NL
+VV Nunspeet|NL
+VV ODV|NL
+VV Oerterp|NL
+VV Oldeboorn|NL
+VV Oldeholtpade|NL
+VV Oldenzaal|NL
+VV ONB|NL
+VV Oostergo|NL
+VV Oosterlittens|NL
+VV Oudega|NL
+VV Oudehaske|NL
+VV Ouwe Syl|NL
+VV Papendrecht|NL
+VV Pernis|NL
+VV QVC|NL
 VV Rassing Harelbeke|BE
+VV RCS|NL
+VV Read Swart|NL
+VV Reiger Boys|NL
+VV Reutum|NL
+VV Rheden|NL
+VV Rijperkerk|NL
+VV Rood Geel|NL
+VV Rottevalle|NL
+VV Scharnegoutum '70|NL
+VV Scherpenzeel|NL
+VV SDS|NL
+VV SHO|NL
+VV Sint Annaparochie|NL
+VV SJC|NL
+VV Sleat|NL
+VV Sliedrecht|NL
+VV SNA|NL
+VV SNS|NL
+VV Spijkenisse|NL
+VV Suameer|NL
+VV Surhuisterveen|NL
+VV Ternaard|NL
+VV Texel '94|NL
+VV Tijnje|NL
+VV TOP '63|NL
+VV Tzum|NL
+VV Tzummarum|NL
+VV UD Weerselo|NL
+VV UNA|NL
+VV Verburch|NL
+VV Vianen|NL
+VV VIOD|NL
+VV VKW|NL
+VV Wardy|NL
+VV Warga|NL
+VV Waskemeer|NL
+VV Waterpoort Boys|NL
+VV WNC|NL
+VV Workum|NL
+VV Woudsend|NL
+VV Zandhuizen|NL
+VV ZOB|NL
+VV Zuid Eschmarke|NL
+VV Zwaagwesteinde|NL
+VV Zwaluwen|NL
+VVGA|NL
+VVI|NL
+VVK/Telstar|NL
+VVT|NL
 Vyansa|MV
 Vyzantio Kokkinochoma F.C.|GR
 WA Ramdane Djamel|DZ
@@ -25036,6 +25675,7 @@ Waterford Ladies Football Club|IE
 Waterloo Rovers F.C.|GB
 Watford F.C. Under-23s|GB
 Wattsville F.C.|GB
+WAVV|NL
 Wayside Celtic F.C.|IE
 WE United FC
 Wedeler TSV|DE
@@ -25110,6 +25750,7 @@ Winnipeg Lucania FC|CA
 Winnipeg NSL team|CA
 Winterton Rangers F.C.|GB
 Wisła Sandomierz|PL
+Wispolia|NL
 Witbank Spurs F.C.|ZA
 Witheridge F.C.|GB
 WKS 1 ppLeg Wilno|PL
@@ -25136,10 +25777,13 @@ Worcester Park F.C.|GB
 Wormley Rovers F.C.|GB
 Worthing United F.C.|GB
 WSV Traisen|AT
+WTOC|NL
 Wuachon United F.C.|TH
 Wuhan New Era Football Club|CN
 Würzburger Kickers|DE
+WWS|NL
 Wychor Dniepropetrowsk|UA
+Wykels Hallum|NL
 Wymondham Town F.C.|GB
 Wympeł Kijów|SU
 Wympieł Korolow|SU
@@ -25195,6 +25839,7 @@ YSK 757 Karimun|ID
 Ystradgynlais F.C.|GB
 Yuzhanka-Mayster-C|UA
 Zaalvoetbal Club 80|BE
+ZAC|NL
 Zacatecoluca F.C.|SV
 Zağnos SK|TR
 Zagorets Nova Zagora|BG
@@ -25212,6 +25857,7 @@ Zbruch Volochysk|UA
 Zdorowja Charków|UA
 Zdrój Ciechocinek|PL
 Żebbuġ Rovers FC|MT
+Zeelandia Middelburg|NL
 Żemczużyna-2 Soczi|RU
 Zenit|RU|a
 Zenit Boyarka|UA
@@ -25224,6 +25870,7 @@ ZESCO Ndola Girls F.C.
 ZESCO Ndola Girls Football Club
 Zestoa Kirol Bazkuna|ES
 ŽF/NK Emina Mostar
+ZFC Zaandam|NL
 ZFK Dynama-Brest|BY
 ŽFK Kamenica Sasa
 ŽFK Ludogorets Razgrad
@@ -25235,6 +25882,7 @@ Zhaoqing Hengtai F.C.|CN
 Zirka Berdyczów|UA
 Zittauer BC|DE
 ZKS Granat Skarżysko|PL
+ZMVV Zeerobben|NL
 Znicz Biała Piska|PL
 ŽNK Ljubljana|SI
 ŽNK Maribor|SI
@@ -25252,6 +25900,10 @@ Zulianos Fútbol Club|VE
 Zumaiako Futbol Taldea|ES
 Zumbi Esporte Clube|BR
 Żupan Winniki|SU
+ZVV Scagha '66|NL
+ZVV Zaandam|NL
+ZVV Zaandijk|NL
+Zwaluwen '30|NL
 Αστέρας Καρδίτσας|GR
 Авангард
 Аврора|RU
@@ -25354,6 +26006,8 @@ Zumbi Esporte Clube|BR
 大成シティFC坂戸
 東京学芸大学蹴球部
 神奈川県教員サッカークラブ|JP
+'s-Gravenzandse SV|NL
+'t Vijfde|NL
 "Club Deportivo Kléber Franco Cruz|EC
 "Grupo Desportivo Aldeia Nova|PT
 "Sport Vallejo|PE
@@ -25558,6 +26212,8 @@ A2 National Division Professional Football Association|GR|f
 AABEC|BR
 Aabenraa Boldklub|DK
 Aabyhøj IF Fodbold|DK
+AAC Altforst|NL
+AAC/Olympia|NL
 Aakirkeby IF Fodbold|DK
 Aalborg KFUM Fodbold|DK
 AB Argir/B36 Tórshavn
@@ -25578,8 +26234,10 @@ Aberdyfi F.C.
 Abergele F.C.
 Abergele Town F.C.
 Abertillery Town F.C.|GB
+ABF|NL
 Abrantes F.C.|PT
 Abrasion|JP
+AC Amsterdam|NL
 AC Argonaftis Nea Kios|GR
 AC Crusaders|US
 AC Estudiantes|FI
@@ -25632,7 +26290,10 @@ Achel VV|BE
 Achileas Naoussas|GR
 Achill Rovers F.D.A.C|IE
 Achilleas Kaimakli FC|CY
+Achilles|NL
+Achilles '12|NL
 Achilles F.C.|GB
+Achilles Reek|NL
 Acholi Queens FC|UG
 Achterbroek VV|BE
 ACNFF|CG
@@ -25652,6 +26313,7 @@ ACS Speed Academy Pitești
 Acton F.C.|GB
 ACアルマレッザ飯能
 ACミドルレンジ
+AD '69|NL
 AD Cala Pozuelo|ES
 AD Campillo|ES
 AD Casar de Cáceres|ES
@@ -25715,7 +26377,9 @@ Adolfo Konder Futebol Clube|BR
 Adonis FC
 Adouma FC|GA
 Adra CF|ES
+ADS Den Haag|NL
 Adventurers F.C.|GB
+ADVEO|NL
 AE Kalampaki|GR
 AE Kyrgia|GR
 Ægir Þorlákshöfn|IS
@@ -25736,14 +26400,19 @@ AF Anges Verts
 AF Kamza 05|AL
 AFA Rímac|PE
 AFAGU Russas|BR
+AFC Arnhem|NL
 AFC Atletico Vaslui
 AFC Comprest GIM București|RO
 AFC Creil|FR
 AFC Gaz Metan Târgu Mureș|RO
 AFC Humpolec|CZ
+AFC IJburg|NL
 AFC Lancaster Lions|US
+AFC Nautilus|NL
 AFC Progresul Fundulea
+AFC Quick 1890|NL
 AFC Santa Maria de Penaguião|PT
+AFC TABA|NL
 AFC Walcountians
 AFC Welwyn
 AFC Wimbledon Development Squad and Academy|GB
@@ -25783,6 +26452,7 @@ Agrupación Deportiva Bóveda|ES
 Agrupación Deportiva Unión Carrascal|ES
 Ağstafa FK|AZ
 Ağstafa Gəncləri PFK|AZ
+AGSV Aartswoud|NL
 AGSV Bremen|DE
 Agudat Sport Ashdod F.C.
 Agudat Sport Holon F.C.|IL
@@ -25812,7 +26482,11 @@ Airdriehill F.C.|GB
 AJ Auxerre B|FR
 AJ Balata-Abriba
 Ajax America Women|US
+Ajax Breedenbroek|NL
 Ajax Futebol Clube|BR
+Ajax Hellas Youth Academy|NL
+Ajax Leiden|NL
+AJc '96|NL
 AJS Colleville-Ouistreham|FR
 AJS Monéghetti
 Ajuda United|GW
@@ -25977,6 +26651,7 @@ Alicante Recreation Club|ES
 Alingsås FC|SE
 Alit Ożarów|PL
 Alizé Fort
+Alkmaar '54|NL
 All Saints F.C.
 All-Star Team
 All-time Atletico Marte roster|SV
@@ -26052,19 +26727,27 @@ American International Yellow Jackets women's soccer|US
 American Vila Soccer|BR
 Americana Esporte Clube|BR
 Americano Football Club|BR
+Amersfoortsche Voetbalclub|NL
 Amfilochos G.F.S.|GR
 Amical club Colombe
 Amical Club de Chezani|KM
 Amicale sportive muretaine|FR
 Amicitia Viernheim|DE
+Amicitia VMC|NL
 Amitié Football Club|SN
 Ammanford Cricket Club|GB
+Ammerstolse SV|NL
 Amory Green Rovers 2nd Team
 Åmot IF Fotball|NO
 Amphini VANKEI.FC|JP
 AMSG FC|US
+Amstelveen Heemraad|NL
+Amsterdam Seref Spor|NL
+Amsterdamsche Football-Club "Sport"|NL
+AMVJ Voetbal|NL
 An Nasiriyah FC
 Anaconda Fútbol Club|EC
+Anadolu '90|NL
 Anagenissi Neo Rysio Sports Club|GR
 Anagennisi Ierapetra F.C.|GR
 Anagennisi Kolindros F.C.|GR
@@ -26088,6 +26771,7 @@ Angeles Comsbmra|MX
 Ángeles SUD F.C. Morelos|MX
 Ängelholms IF|SE
 Angelo State Rambelles soccer|US
+Angerlo Vooruit|NL
 Angivi Futebol Clube|BR
 Angkor City FC|KH
 Ängö BK|SE
@@ -26120,10 +26804,12 @@ AON Argiroupolis|GR
 AP Almansa|ES
 Apaneca FC|SV
 Aparecida Esporte Clube|BR
+Apeldoornsche Voetbalbond|NL|f
 APF F.C.
 APF Football Club
 Apodi Esporte Club|BR
 APOK Velouchi F.C.|GR
+Apollo '68|NL
 Apollon Limassol|CY
 Apollon Litochorou|GR
 Apollon Lympion|CY
@@ -26136,6 +26822,7 @@ Appalachian FC|US
 Appalachian State Mountaineers|US
 Apsley F.C.
 Apucarana Sports|BR
+Aquila|NL
 ARA F.C.|IN
 Araguari Atlético Clube|BR
 Araioses Futebol Clube|BR
@@ -26204,6 +26891,8 @@ Army Black Knights men's soccer|US
 Army Ladies Football Club
 Arnadal Idrettslag|NO
 Arnavutköy Belediyespor|TR
+Arnhemsche Voetbalbond|NL|f
+Arnhemse Boys|NL
 Arorae FC|KI
 Arorangi FC|CK
 Arquet FC|BE
@@ -26307,6 +26996,7 @@ Asaria SC
 Asas Futebol Clube|BR
 Asaşspor 1972|TR
 ASB Maghnia|DZ
+ASC '62|NL
 ASC Dahra|SN
 ASC Diambars|SN
 ASC Entou de Kiffa
@@ -26314,6 +27004,7 @@ ASC Götzendorf|AT
 ASC Hokkaido|JP
 ASC Karib
 ASC Nienburg|DE
+ASC Nieuwland|NL
 ASC Ouest
 ASC Touldé
 Ascent Academy
@@ -26332,6 +27023,7 @@ Asfordby F.C.
 ASG Vorwärts Perleberg|DD
 ASG Vorwärts Potsdam
 Åsgårdstrand Idrettsforening|NO
+ASH|NL
 Ashcombe Volleyball Club|GB
 Ashdod Dolphins
 Asheville Splash|US
@@ -26691,6 +27383,7 @@ Aston Victoria F.C.
 Astor Fotballklubb|NO
 Astoria Bydgoszcz|PL
 Åstorps FF|SE
+Astrantia SV|NL
 Astrapi F.C.|GR
 Astre sportif d'Agareb|TN
 Astre sportif de Degache|TN
@@ -26699,10 +27392,23 @@ Asturias de Puebla
 ASU Grand Santi
 Asubo Ladies FC|UG
 Asunción Football Club|PY
+ASV '33|NL
+ASV '55|NL
+ASV '57|NL
+ASV '65|NL
+ASV Apeldoornse Boys|NL
+ASV Arkel|NL
+ASV Arsenal|NL
 ASV Botnang|DE
+ASV Brouwershaven|NL
 ASV Cindrof|HR
+ASV De Flamingo's '64|NL
+ASV De Germaan|NL
 ASV Draßburg|AT
+ASV Germaan/De Eland|NL
+ASV Groen Wit '62|NL
 ASV Grünwettersbach|DE
+ASV JOGA Fortius|NL
 ASV Neufeld|AT
 ASV Novo Selo-Pandrof|HR
 ASV Nürnberg|DE
@@ -26715,7 +27421,10 @@ ASV Spratzern|AT
 ASV St. Margarethen/Lavanttal|AT
 ASV Vach|DE
 ASV Vösendorf|AT
+ASV Wartburgia|NL
+ASVB|NL
 ASVÖ FC Puch|AT
+ASW|NL
 Aszód FC|HU
 AT Farmasi FC|ID
 Atacames Sporting Club
@@ -26869,8 +27578,15 @@ Austin United FC|US
 Austral Soccer Club|AU
 Australian Women's Soccer Association|AU
 Autonama|DE
+AV Cranevelt|NL
+AV Wilhelmina|NL
 Avanti Stekene|BE
+Avanti’31|NL
 Avântul Buzău|RO
+AVC Aardenburg|NL
+AVC Heracles|NL
+AVC La Première|NL
+AVC Luctor et Emergo|NL
 Avendale Athletico|ZA
 Avenir sportif de Lala Gafsa|TN
 Avenir sportif de Sbikha|TN
@@ -26878,11 +27594,21 @@ Aviaco Madrileño CF|ES
 Aviced Fútbol Club|EC
 Avilés Stadium CF|ES
 Avio Squadra Bari|IT
+AVIOS|NL
 Avondale F.C.
 Avondale Heights SC|AU
 Avoniel F.C.|GB
 Avonmouth F.C.
 Avtomobilist|UA
+AVV Alphen|NL
+AVV America|NL
+AVV Andijk|NL
+AVV Columbia|NL
+AVV FIT|NL
+AVV SDZ|NL
+AVV Sloterdijk|NL
+AVV TOG|NL
+AVW '66|NL
 Awanhard Charków|UA
 Awtomobilist Szortandy|KZ
 Axiopolis Cernavodă|RO
@@ -26895,7 +27621,9 @@ Ayr Eglinton F.C.
 Ayr Rovers F.C.
 Ayr Thistle F.C.
 Ayrón CF|ES
+AZ 2000|NL
 Azalea BK|SE
+AZC Zutphen|NL
 Azech SF|SE
 Azkals 7s
 AZM Rovers F.C.|MY
@@ -26903,6 +27631,7 @@ Azucareros de Tezonapa|MX
 Azuero FC|PA
 Azul Athletic Club|AR
 Azusa Pacific Cougars men's soccer|US
+AZVV|NL
 B52/Aalborg FC
 B68 Toftir/NSÍ Runavík
 B73 Slagelse|DK
@@ -26991,6 +27720,7 @@ Banstead Hospital F.C.|GB
 Bantu Tshintsha Guluva Rovers F.C.|ZW
 Banyule City SC|AU
 Baralt Fútbol Club|VE
+Barbaros|NL
 Barbate CF|ES
 Barbican F.C.|JM
 Barcelona de Surquillo|PE
@@ -27027,6 +27757,7 @@ Barry Buccaneers women's soccer|US
 Bartley Green F.C.|GB
 Barton Town F.C.|GB
 Barwell Athletic F.C.|GB
+BAS-Voetbal|NL
 Basabo Tarun Sangha
 Basake Holy Stars Football Club|GH
 BASCO FC
@@ -27052,6 +27783,7 @@ Båtsfjord Sportsklubb|NO
 Battlefield F.C.
 Batu City FC Ethiopia
 Baucau FC
+Bavos|NL
 Bay Area Ambassadors|US
 Bay Area Rosal|US
 Bay State Select|US
@@ -27064,6 +27796,7 @@ BC Efferen|DE
 BC Sportfreunde 06 Dortmund|DE
 BCS Clash|US
 Beach Soccer palavasien
+Beachsoccer Lansingerland|NL
 Beacon FC|GY
 Beanibazar Sporting Club|BD
 Bearfight @ Albion SC Delaware|US
@@ -27082,6 +27815,7 @@ Bee Bob Brothers|NA
 Beeches Old Boys F.C.|GB
 Beenleigh Football Club|AU
 Beer Albion F.C.
+Beerse Boys|NL
 Beeston F.C.
 Beeston St John's F.C.
 Begby Idrettslag|NO
@@ -27104,6 +27838,7 @@ Belediye Turhalspor|TR
 Belen Belediyespor|TR
 Belfast Deaf United Football Club|IE
 Belfast United F.C.
+Belfeldia|NL
 Belford Roxo Futebol Clube|BR
 Belgrano Football Club|AR
 Bell Park Sports Club
@@ -27133,6 +27868,7 @@ Benque D.C. United|BZ
 Bentiu City SC
 Bentley Victoria Welfare F.C.|GB
 Berau Marine FC|ID
+Berdos|NL
 Berea Park F.C.|ZA
 Bereket Tedżen
 Beremendi SE|HU
@@ -27143,6 +27879,7 @@ Berg-Op FC Beerzel|BE
 Bergantiños Club de Fútbol|ES
 Bergeforsens SK|SE
 Bergen Skøyteklubb|NO
+Berghem Sport|NL
 Bergkvara AIF
 Bergs IK|SE
 Bergsängs BK|SE
@@ -27168,16 +27905,22 @@ Betim Futebol Clube|BR
 Betis Futebol Clube|BR
 Betsele IF|SE
 Betws-y-Coed F.C.
+Beuningse Boys|NL
+BEVO|NL
+Bevo Beringe|NL
+BEW|NL
 Beykoz İshaklı SF
 Beyoğlu Yeni Çarşı FK
 Bezirksverband Fußball Chemnitz|DE|f
 Bezirksverband Fußball Dresden|DE|f
+BFC|NL
 BFC Columbia 1896|DE
 BFC Columbia 1896 Berlin
 BFC Tasmania 1890|DE
 BFS BK|NO
 BG Green Maze FC
 BG Press S&RC
+BGC Floreant|NL
 BHS United|BE
 Bhutan Football Club|IR
 BI Athletics Fotball|NO
@@ -27247,6 +27990,7 @@ BK Skottfint|SE
 BK Slätta Damm/Hajduk|HR
 BK Stjernen|DK
 BK Trix|SE
+BKC|NL
 BKS Bobrzanie Bolesławiec|PL
 BKS Bochnia|PL
 Black Lane Temperance F.C.|GB
@@ -27285,6 +28029,7 @@ Blau-Weiß Niederembt|DE
 Blau-Weiß Niederlosheim|DE
 Blau-Weiß Schenefeld|DE
 Blau-Weiß Wesselburen|DE
+Blauw Wit '81|NL
 Blauwvoet Oevel|BE
 Blaze Kumamoto|JP
 Błękitni Orneta|PL
@@ -27292,6 +28037,7 @@ Błękitni Raciąż|PL
 Blessed Stars Football Academy
 Blindern Studenterhjem sports club|NO
 Bloco Esportivo Morgenau|BR
+Bloemendaal|NL
 Bloemfontein Celtic Ladies
 Bloemfontein Young Tigers|ZA
 Blofib|GW
@@ -27303,7 +28049,10 @@ Blue Guards F.C.|PH
 Blue Kumuls|PG
 Blue Ribbon Stars|ZW
 Błyskawica Gać
+BMC|NL
+BMR|NL
 BMU Alor Pantar F.C.|ID
+BNC|NL
 Bnei al-Salam Rahat F.C.|IL
 Bnei Yeechalal Rehovot F.C.|IL
 Bnei Yehud F.C.|IL
@@ -27322,6 +28071,7 @@ Boca Raton Sabres|US
 Bockenheimer FVgg 01|DE
 Bodajk SE
 Boditi City F.C.|ET
+Boekel Sport|NL
 Bogotá Fútbol Club Femenino|CO
 Boimorto Club de Fútbol|ES
 Boise State Broncos women's soccer|US
@@ -27414,7 +28164,9 @@ Bowsher|OM
 Boyacá Chicó Femenino|CO
 Boyat FK|AZ
 Boys Empire League FC
+BPC|NL
 Braås GoIF|SE
+Brabantsche Voetbalbond|NL|f
 Brache Sparta Community F.C.|GB
 Bräcke Polar Bears|SE
 Bräcke SK|SE
@@ -27427,6 +28179,7 @@ Bradley Park Rangers F.C.|GB
 Bradshaw F.C.|GB
 Bradul Putna|RO
 Bragerøens Ballklubb|NO
+Brakel Zuilichem Combinatie '14|NL
 Brålanda IF|SE
 Brämhults IK|SE
 Bramstedter TS|DE
@@ -27456,8 +28209,10 @@ Brentham F.C.|GB
 Brereton Social F.C.|GB
 Brett Sports F.C.|GB
 Brevard County Cocoa Expos|US
+Brevendia|NL
 Bricklayers and Masons F.C.|US
 Bridge City FC
+Bridgend Schools FA|GB|f
 Bridgeport Purple Knights women's soccer|US
 Bridgeton Waverley F.C.|GB
 Bridlington Trinity F.C.|GB
@@ -27511,6 +28266,7 @@ Brunsmeer Athletic F.C. Women
 Brunswick City|AU
 Brunswick F.C.
 Brunswick Latvia FC
+Bruse Boys|NL
 Brush Sports F.C.|GB
 Bryant Bulldogs men's soccer|US
 Brymbo Institute Cricket and Football Club|GB
@@ -27519,6 +28275,7 @@ Bryngwran Bulls F.C.|GB
 Brynn Central F.C.
 BS Geluveld|BE
 BS Sport Berbroek-Schulen|BE
+BSC '68|NL
 BSC 1899 Offenbach|DE
 BSC Agrispor
 BSC Brunsbüttel|DE
@@ -27526,6 +28283,7 @@ BSC Freiberg|DE
 BSC Grünhöfe|DE
 BSC Hustý
 BSC Reinickendorf 21|DE
+BSC Unisson|NL
 BSCC Łódź|PL
 BSG Aktivist Großräschen-Süd|DE
 BSG Aufbau Katzhütte
@@ -27547,11 +28305,15 @@ BSG Turbine Probstzella
 BSK Beograd|YU
 BST Galaxy FC
 BSV Al-Dersimspor|DE
+BSV Allen Weerbaar|NL
 BSV Beeck 05|DE
+BSV Bergen|NL
 BSV Juniors Villach|AT
 BSV Leeden-Ledde|DE
+BSV Limburgia|NL
 BSV Menden|DE
 BSV Müssen|DE
+BSVV|NL
 Buang F.C.|PG
 Bucaneros de Zitácuaro|MX
 Bucaramanga FSC|CO
@@ -27637,12 +28399,24 @@ BV Bad Lippspringe|DE
 BV Germania 1910 Küllenhahn|DE
 BV Hannovera 1898|DE
 BV Westfalia Bochum 1911|DE
+BVC|NL
+BVC '28|NL
+BVC Den Haag|NL
+BVC Rotterdam|NL
+BVC Utrecht|NL
+BVCB|NL
 BVH Dorsten|DE
+BVV '27|NL
+BVV '31|NL
+BVV '63|NL
+BVV Borne|NL
 Byåsen Kvinnefotball|NO
 Byneset IL|NO
 Byske FF|SE
 Byttorps IF|SE
 BYU Cougars women's soccer|US
+BZC '13|NL
+BZSV de Blauwwitters|NL
 Bzura Chodaków|PL
 C.D. Aguán
 C.D. Águila San Isidro|SV
@@ -27710,6 +28484,7 @@ C.R. Ferreira de Aves|PT
 C.S. Marítimo C|PT
 C.S. Marítimo Juniors|PT
 C.S. Virtus|IT
+C.S.V. De CJV-ers|NL
 CA Candeleda|ES
 CA Juventus Feminino
 CA Mantes|FR
@@ -28097,6 +28872,7 @@ Centro Social y Deportivo Paso de la Arena|UY
 Centro Sportivo Canavieiro|BR
 Centro Tarapacá|PE
 Centro Vecinal Unidos de Olmos|AR
+Centrum Boys|NL
 Centrum Sportsklubb|NO
 Cercle athlétique de Montreuil 93|FR
 Cercle olympique de Cerizay|FR
@@ -28228,6 +29004,7 @@ Chongqing Rich F.C.
 Chorley St George's F.C.
 Chorrillo Fútbol Club
 Chortkiv-Peduniversitet|UA
+CHRC|NL
 Christchurch High School Old Boys|NZ
 Christchurch Technical|NZ
 Christchurch Thistle|NZ
@@ -28254,6 +29031,7 @@ Cincão Esporte Clube|BR
 Cincinnati Bearcats women's soccer|US
 Cincinnati Ladyhawks|US
 Ciocanul Boekarest|RO
+CION|NL
 Circolo Sportivo Tommaso Gargallo|IT
 Círculo Deportivo Ferroviarios|EC
 Círculo Sollerense|ES
@@ -28267,6 +29045,7 @@ City of Westminster F.C.|GB
 City Ramblers F.C.
 City-Pallo|FI
 Civil Service (Wrexham) Cricket and Football Club|GB
+CJVV|NL
 CKS Czeladź|PL
 Clã da Guia|BR
 Clandown F.C.|GB
@@ -28745,6 +29524,7 @@ Club Independencia del Callao|PE
 Club Independiente Unificada|BO
 Club Internacional de Fútbol Panamá
 Club Italia-AdW|DE
+Club Italiano|NL
 Club Jorge Chávez|PE
 Club Jorge Chávez del Callao|PE
 Club José Gálvez|PE
@@ -29079,6 +29859,7 @@ Commonwealth Cosmos FC|SG
 Complejo Deportivo Santa Rosa de Las Condes|CL
 Comunal Cabrero
 Comunicaciones FC
+Con Zelo|NL
 Conceição Futebol Clube|BR
 Concepción United Football Club
 Conception Bay South Strikers FC|CA
@@ -29117,6 +29898,7 @@ Constructor de grúas
 Contagem Esporte Clube|BR
 Continental Star F.C.|GB
 Continentals F.C.|US
+Conventus '03|NL
 Conwy Legion United F.C.
 Cooks Hill United FC|AU
 Cookstown United F.C.|GB
@@ -29140,12 +29922,14 @@ Corbett Football Club
 Corbridge F.C.
 Córdoba Club de Fútbol Femenino|ES
 Cordobés F.C.
+Corenos|NL
 Corinthians F.C.|ZA
 Corinthians Jundiaiense Foot-Ball Club|BR
 Corinto F.C.|SV
 Corio Soccer Club
 Çorluspor 1947
 Cormorans sportifs de Penmarch|FR
+Corn Boys|NL
 Cornell Big Red men's soccer|US
 Cornell Big Red women's soccer|US
 Corner Brook United Soccer Club|CA
@@ -29154,6 +29938,7 @@ Coroatá Futebol Clube|BR
 Corporación Club de Deportes Temuco|CL
 Corporación Club Deportivo Arturo Fernández Vial
 Corpus Christi Professional Soccer
+Cortgene|NL
 Cortuluá Femenino|CO
 Cosmopolites SC|HT
 Cosmos FC|BB
@@ -29300,7 +30085,14 @@ CSO Ștei|RO
 CSO Viitorul Darabani|RO
 CSȘ Târgoviște|RO
 CSST Témara
+CSV|NL
+CSV '28|NL
+CSV Jong Holland|NL
+CSV Oranje Blauw|NL
+CSV Zwarte Pijl|NL
+CSVC|NL
 CT da Graciosa|BR
+CTO '70|NL
 CU Deportivo Provincial
 Cubs FC|BS
 Çubukspor|TR
@@ -29324,6 +30116,22 @@ Curridabat FC|CR
 Curzon Ashton L.F.C.|GB
 Custóias Futebol Clube|PT
 Cuxton 1991 F.C.
+CV Wieringermeer|NL
+CVC Reeuwijk|NL
+CVV Achilles|NL
+CVV Be Fair|NL
+CVV Berkel|NL
+CVV Blauw Wit (W)|NL
+CVV Fit Boys|NL
+CVV Germanicus|NL
+CVV Jong Hercules|NL
+CVV Redichem|NL
+CVV Rust Roest|NL
+Cvv Sparta Enschede|NL
+CVV Vlug en Vaardig|NL
+CVV Vriendenschaar|NL
+CVV Zwervers|NL
+CVVB|NL
 Cyclades Football Clubs Association|GR|f
 Cyprus Football Association of England||f
 Cyprus Football Athletic Agricultural Federation|CY|f
@@ -29343,6 +30151,7 @@ Czarni Witnica|PL
 Czarni-Góral Żywiec|PL
 D.A.N.S. Dorieas|GR
 D.Ç. Divriği|TR
+D.S.V.V.|NL
 Dąb Barcin|PL
 Dąb Dąbrowa Białostocka|PL
 Dabas-Gyón FC|HU
@@ -29371,6 +30180,7 @@ Dalselv Idrettslag|NO
 Dalstorps IF|SE
 Dalton United F.C.|GB
 Dalziel Rovers F.C.|GB
+Damacota|NL
 Damesvoetbal Opglabbeek|BE
 Danbury United|US
 Dandenong City Soccer Club|AU
@@ -29401,6 +30211,7 @@ Davidson Wildcats men's soccer|US
 Davis & Elkins Senators men's soccer|US
 Davis Legacy SC
 Davutpaşa SK|TR
+DAW|NL
 Dawley Town F.C.
 Dawlish Town A.F.C.|GB
 Dayrout SC|EG
@@ -29410,7 +30221,21 @@ Dayton Flyers women's soccer|US
 Dayton Gemini|US
 DBI Sports Club
 DBKL F.C.|MY
+DBN '22|NL
+DBSV|NL
+DCL|NL
+DCV|NL
 De Anza Force
+De Bocht '80|NL
+De Brug|NL
+De Egelantier Boys|NL
+De Eversberg|NL
+De Fendert|NL
+De Haantjes|NL
+De Schutters|NL
+De Tubanters 1897|NL
+De Willy's|NL
+De Zwaluw|NL
 Deaf International Football Association||f
 Deakin Ducks Football Club
 Dean F.C.
@@ -29422,8 +30247,10 @@ Débo Club de Mopti|ML
 Debreceni Kinizsi SE|HU
 Debreceni MTE
 Debub Police S.C.|ET
+DEC|NL
 Deeping Rangers F.C.|GB
 Deeping Rangers FC
+DEES|NL
 Defensor Mayta Cápac|PE
 Defensor Rímac|PE
 Defensor Sporting Club (youth)|UY
@@ -29435,6 +30262,7 @@ Del Castilho Football Club|BR
 Delaware Dynasty|US
 Delaware Fightin' Blue Hens|US
 Delay Sports Berlin|DE
+Delfia|NL
 Delfines B|MX
 Delfines de Abasolo
 Delfines de la Unacar|MX
@@ -29557,6 +30385,7 @@ Dergahspor Nürnberg|DE
 DeRo United Futbol Academy|CA
 Derwent United FC|AU
 Des Moines United FC|US
+DESM|NL
 Desportiva Piratas|BR
 Desportivo Chimoio|MZ
 Desportivo de Assomada|CV
@@ -29567,7 +30396,10 @@ Desportivo do Bengo|AO
 Desportivo Manica|MZ
 Desportivo Quelele|GW
 Desportivo Tete|MZ
+DESS|NL
 Destilaria Esporte Clube|BR
+DESTO|NL
+DESZ|NL
 Detroit Besa|US
 Detroit Mercy Titans men's soccer|US
 Detroit Mercy Titans women's soccer|US
@@ -29576,12 +30408,19 @@ Detroit United|US
 Detroit Vardar|CA
 Detroit Wheels|US
 Deutscher Fussball Klub
+DEV Doorn|NL
+DEV-Arcen|NL
 Devereux Football Club|LR
+DEVJO|NL
 Devlet Hava Meydanları İşletmesi GSK|TR
+DEVO|NL
+DEVO '58|NL
 Devon County Football Association|GB|f
 Dewa United Banten F.C.
 Dewsbury F.C.|GB
 DFC Allendorf/Eder|DE
+DFO '20|NL
+DFS|NL
 Dhaka Rangers FC Women|BD
 Dhaka United Sports Club
 Dhangadhi F.C.|NP
@@ -29595,6 +30434,7 @@ Dianella White Eagles|AU
 Dibang United FC
 Dibba Al-Fujairah Club
 Dibumba Sport|CD
+Dierensche Boys|NL
 Digenis Neochori F.C.|GR
 Dikernis SC|EG
 Dikilitaş SK|TR
@@ -29626,11 +30466,15 @@ Dinamo-D|RU
 Dinamo-Diamant Chabarowsk|RU
 Dinamo-Interros Stawropol|RU
 Dinar Belediyespor|TR
+Dindua|NL
 Dingwall Thistle F.C.|GB
 Dinnington Main Colliery F.C.|GB
 Dinnington Town F.C. Ladies
+DIO '30|NL
+DIOSA|NL
 Diósgyőri Bányász SC
 Diósgyőri VTK-B|HU
+DIOZ|NL
 Dipali Jubo Sangha
 Dirçəliş FK|AZ
 Diretoria do São Paulo Futebol Clube|BR
@@ -29639,6 +30483,7 @@ Discover Football
 Discoveries SA FC
 Disko-76 Qeqertarsuaq|GL
 Dison Sport|BE
+DIVA '83|NL
 División Profesional de Fútbol Boliviano||f
 Divisiones inferiores de Talleres|AR
 Divisiones menores de Atlético Nacional|CO
@@ -29670,9 +30515,12 @@ Djurgårdens IF Damfotbollsförening|SE
 Djurgårdens IF Handikappfotbollförening|SE
 Djurgårdsbrunns FC|SE
 Djurö/Vindö IF|SE
+DKB|NL
 DKS Dobre Miasto|PL
 DKS Lwów
 DMU FC|MN
+DNC|NL
+DOB|NL
 Dobwalls F.C.|GB
 Dodge City Conquistadors|US
 Dodos F.C.|ID
@@ -29688,7 +30536,9 @@ Domingo Dianderas FC
 Dominic Old Scholars Association|AU
 Dömitzer SV 06
 Dommitzscher SV Grün-Weiß|DE
+Domstad Majella|NL
 Don Bosco Football Club (Sénégal)|SN
+Don Bosco Grijsoord Combinatie|NL
 Doncaster Rovers F.C. Academy|GB
 Doncaster Rovers S.C.|AU
 Doncaster St. James F.C.|GB
@@ -29710,8 +30560,13 @@ Dorset County Football Association|GB|f
 Dortmunder SC 1895|DE
 Dörtyol Belediyespor|TR
 Dörtyol Gençlerbirliği|TR
+DOS '19|NL
+DOS '63|NL
+DOSC|NL
 Dösjöbro IF|SE
+DOSKO '32|NL
 Dosko Beveren|BE
+DOSL|NL
 Dosthill Colts F.C.|GB
 Dostıq FK Almatı|KZ
 Dostluk Spor Kulübü|TR
@@ -29737,10 +30592,14 @@ Dragones Toluca F.C.
 Drake Bulldogs men's soccer|US
 Dramático Athletico Club|BR
 Drammens IF|NO
+DRC|NL
+DRC '12|NL
 Dreadnought F.C.|GB
+Drentse Voetbalbond|NL|f
 Dresdner SpVgg 05|DE
 Drexel Dragons|US
 Drexel Dragons women's soccer|US
+DRL|NL
 Drogheda Stadium|IE
 Droitwich Spa F.C.|GB
 Dronfield Town F.C.|GB
@@ -29751,11 +30610,21 @@ Drumpellier F.C.
 Drwęca Nowe Miasto Lubawskie|PL
 DS Edusoccer Puerto Rico
 DS FC
+DSC '65|NL
+DSC Diepenveen|NL
 DSC Hanseat|DE
 DSC Neusalz
+DSE|NL
 DSG Breitenthal|DE
 DSG Union Perg|AT
+DSO/Ultrajectum|NL
+DSOV|NL
 DSS FC|NG
+DSV '61|NL
+DSV Deurningen|NL
+DSV Full Speed|NL
+DSZ|NL
+DTC '07|NL
 Duartina Futebol Clube|BR
 Duba Club|SA
 Duchy Hockey Club|GB
@@ -29805,14 +30674,45 @@ Dürener SpV 06|DE
 Durham Flames|CA
 Durley F.C.
 Düsseldorfer SC Viktoria 02|DE
+Dussense Boys|NL
 Dussindale & Hellesdon Rovers F.C.
 Duta FC|ID
+Dutch Caribbean Stars|NL
 Dutch Connections FC
 Duyong Fighters F.C.|MY
 DV Bilzen United|BE
 DV Zonhoven|BE
 DV8 Defenders|US
+DVC|NL
+DVC '59|NL
+DVC Appingedam|NL
+DVC Dedemsvaart|NL
+DVC'26|NL
+DVG|NL
+DVO '32|NL
+DVO '60|NL
+DVO '71|NL
+DVOA|NL
+DVOL|NL
+DVOV|NL
+DVSA|NL
+DVSG|NL
+DVSU|NL
+DVSV|NL
 DVTK Vénusz|HU
+DVV '09|NL
+DVV Davo|NL
+DVV Delft|NL
+DVV Duiven|NL
+DVV IJsselstreek|NL
+DVV Labor|NL
+DVV RDC|NL
+DVV Sallandia|NL
+DVV Turkse Kracht|NL
+DVVC|NL
+DWSM|NL
+DWSV|NL
+DWZ|NL
 Dykebar F.C.
 Dynamique Football Club d'Abomey-Calavi
 Dynamo 1950 Schönberg|DD
@@ -29822,6 +30722,10 @@ Dýnamó Höfn
 Dynamo Mjøsa Fotballklubb|NO
 Dynamo-Hild Kijów
 DYS F.C.|MY
+DZC '09|NL
+DZS|NL
+DZSV|NL
+DZV'82|NL
 E.A.C.I.|HN
 E.A.G.S. Doxa Sitagron|GR
 E.B. 98|DK
@@ -29884,6 +30788,7 @@ Edel FC|NG
 Eden Stars|BB
 Edera Calcio Forlì|IT
 Edera Sport Club|IT
+Edesche Boys|NL
 Edge Hill United FC
 Edgewater Castle FC
 Edinburgh Athletic F.C.|GB
@@ -29901,7 +30806,9 @@ Edmonton Eagles|CA
 Edmonton F.C.|GB
 Edmonton Ital Canadian SC|CA
 Edmonton North Side Legion FC|CA
+EDN '56|NL
 EDO ALL UNITED|JP
+EDON|NL
 Edremit Belediyespor|TR
 Edro Vlorë
 Eds FF|SE
@@ -29910,6 +30817,12 @@ Edsbruks IF|SE
 EDUS Aboisso|CI
 Edusport Academy F.C.|GB
 EE Guineueta|ES
+EEC|NL
+Eems Boys|NL
+Eendracht|NL
+Eendracht '30|NL
+Eendracht '82|NL
+Eendracht Arnhem|NL
 Eendracht De Haan|BE
 Eendracht Drongen 97|BE
 Eendracht Elene|BE
@@ -29924,10 +30837,13 @@ Eendracht Serskamp|BE
 Eendracht Termien|BE
 Eendracht Verrebroek|BE
 Eendracht VV Genenbos|BE
+Eerbeekse Boys|NL
 EF Concepción|ES
 EF Dolorense|ES
 EF Puebla de la Calzada|ES
 EF Taurinos de Cayey
+EFC|NL
+EFC '58|NL
 EFI Mario Calvo
 Egebjerg Fodbold|DK
 Eger SE
@@ -29936,6 +30852,8 @@ Egge IL|NO
 Eggedal IL|NO
 Egnahems BK|SE
 Egri Dózsa SE
+EGS '20|NL
+EGVV|NL
 Eibenstocker BSC 1911|DE
 Eidelstedter SV|DE
 Eidsfoss Idrettsforening|NO
@@ -29979,7 +30897,9 @@ Elektrit Wilno|PL
 Éléphant de Coléah
 Eleven Star FC|PK
 Elgin Caledonian F.C.|GB
+ELI|NL
 Elis Football Clubs Association|GR|f
+Elistha|NL
 Elite Clube Desportivo|BR
 Elitzur Jaffa Tel Aviv F.C.|IL
 Elizabeth Downs SC
@@ -29991,6 +30911,7 @@ Ellwood F.C.|GB
 Elon Phoenix|US
 Elon Phoenix women's soccer|US
 Elorrio Kirol Elkartea|ES
+Elper Boys|NL
 Elphin FC|AU
 Elpis Drama|GR
 ElPozo Ciudad de Murcia|ES
@@ -30002,13 +30923,19 @@ Emblem Idrettslag|NO
 Embuguaçuano Esporte Clube|BR
 EMD Aceuchal
 Emerald City Football Club|US
+Eminent Boys|NL
+EMM '21|NL
+EMM Randwijk|NL
 Emmanuel FC|KR
 Emmanuel Lions|US
 Emniyet SK|TR
+EMOS|NL
 Emperadores de Texcoco|MX
 Empire Strykers|US
+Emplina|NL
 Empresa de Construções Gerais Futebol Clube|BR
 Enångers IK|SE
+ENC '09|NL
 Enebakk Idrettsforening|NO
 Eneby BK|SE
 Energetyk Gryfino|PL
@@ -30038,6 +30965,7 @@ Entente sportive de Vitrolles|FR
 Entente Sportive des Trois Cités Poitiers|FR
 Entente sportive Port-la-Nouvelle 11|FR
 Entente sportive saintaise football|FR
+Enter Vooruit|NL
 Envigado Fútbol Club Femenino|CO
 Envirom FC|MW
 Envoi sportif de Regueb|TN
@@ -30046,6 +30974,7 @@ EPAC United|MW
 Epping City SC
 Epping Town F.C.|GB
 Eppleton Colliery Welfare F.C.
+Epse Gorssel Combinatie|NL
 Equador Futebol Clube|BR
 Équipe fédérale Grenoble-Dauphiné|FR
 Équipe fédérale Lens-Artois|FR
@@ -30071,6 +31000,7 @@ Erdekspor|TR
 Erdemir Ereğlispor|TR
 Erdemirspor|TR
 Ergotelis Youth Academy
+Erica '86|NL
 Erie FC
 Erie Kats|US
 Erin Rovers F.C.
@@ -30096,11 +31026,14 @@ ES Ouakam|SN
 ES Ouargla|DZ
 ES Vaux|BE
 ESA Bottelare|BE
+ESA Rijkerswoerd|NL
 Esbjerg Amatør Klub|DK
 Esbjerg fB
+ESC|NL
 ESC Glanerbrug
 ESC Rellinghausen 06|DE
 ESC Ulm|DE
+ESCA|NL
 Escândalo das papeletas amarelas|BR
 Eschweiler Sportgemeinschaft|DE
 Esclusham White Stars|GB
@@ -30197,6 +31130,7 @@ Esporte Clube Vasco da Gama|BR
 Esporte Clube Vila São Luiz|BR
 Esporte Clube XIV de Julho|BR
 Esprof Atlético de Futebol e Clube|BR
+Essche Boys|NL
 Essendon Royals SC|AU
 Essex County Football Association|GB|f
 Essor-Préchotain|FR
@@ -30236,6 +31170,7 @@ ESV Stadlau/Kaisermühlen|AT
 ESV Süd-Ost|AT
 ESV Südstern Singen|DE
 ESV Westbahn Linz|AT
+ESVV Pusphaira|NL
 Ethnikós Alexandroúpolis|GR
 Ethnikos Latsion|CY
 Ethnikos Patron|GR
@@ -30251,6 +31186,7 @@ Etoile Bruxelles|BE
 Etoiles du Mandé
 Etoiles Filantes Omnisports FC
 Eton Wick F.C.|GB
+ETS|NL
 ETSV 09 Landshut|DE
 ETSV Eintracht Kiel 1910|DE
 ETSV Hamburg|DE
@@ -30264,6 +31200,7 @@ Eusébio Esporte Clube|BR
 Euterpe Football Club|BR
 Evansville Legends FC|US
 Evansville Purple Aces men's soccer|US
+EVC|NL
 Everest Atlético Clube|BR
 Everett Rovers F.C.
 Evergreen Diplomats|US
@@ -30272,20 +31209,27 @@ Evesham Town F.C.
 Evolução dos uniformes do Botafogo de Futebol e Regatas|BR
 Evolução dos uniformes do Sport Club Corinthians Paulista|BR
 Evros Soufli|GR
+EVV Phenix|NL
+EVVC|NL
+EWC'46|NL
 Ewha Womans University Football Club|KR
+Excelsior '20|NL
 Excelsior Biévène|BE
 Excélsior F.C.|SV
 Excelsior FC Essen|BE
 Excelsior FC Évelette-Jallet|BE
 Excelsior Hamont|BE
 Excelsior Mariaburg|BE
+Excelsior Pernis|NL
 Excelsior Schoelcher|FR
 Excelsior Vorst|BE
 Excelsior Zedelgem|BE
+Excelsior Zetten|NL
 Exeter City LFC|GB
 Expreso Palmira Fútbol Club|CO
 Expreso Rojo|CO
 Expresso São Carlos Esporte Clube|BR
+EZC '84|NL
 Ezemvelo
 Ezulwini United
 F. C. Abtwil-Engelburg
@@ -30358,6 +31302,7 @@ Fairleigh Dickinson Knights men's soccer|US
 Fairpoint F.C.|GH
 Faissal Futebol Clube|BR
 Faith Ladies F.C.|GH
+Faja Lobi KDS|NL
 Fajardo FC|US
 Falaj Al Mualla CSC|AE
 Falck Arcore Calcio|IT
@@ -30416,22 +31361,27 @@ FC Aitvaras|LT
 FC Albères-Argelès|FR
 FC Alberschwende|AT
 FC Alken|BE
+FC Almere|NL
 FC Alverca B|PT
 FC Amanda|DK
 FC Amber|LT
+FC Amboina|NL
 FC Amical Saint-Prex|CH
 FC Amicitia Riehen|CH
+FC Amsterdam|NL
 FC An der Fahner Höhe|DE
 FC Anahuac|US
 FC Andelsbuch|AT
 FC Angeln 02|DE
 FC Aninoasa|RO
+FC Ankaraspor|NL
 FC Antelope Shiojiri|JP
 FC Anyang Citizen|KR
 FC Apollo 74 Gellik|BE
 FC Apollo-Nielse|BE
 FC Aqisseq Kangaatsiaq|GL
 FC Aragvelebi
+FC Aramea|NL
 FC Arbon 05|CH
 FC Argeș 1953|RO
 FC Argeș Pitești league record by opponent
@@ -30441,6 +31391,7 @@ FC Arsenal Benešov|CZ
 FC Arta
 FC Ascona|CH
 FC Askania 1900 Aschersleben|DE
+FC Assen|NL
 FC Atamob-Buffalo|MG
 FC Atlas de Bruxelles|BE
 FC Audin|TL
@@ -30450,6 +31401,7 @@ FC Austin Elite|US
 FC Avanhard Karlivka
 FC AvijaDar|BY
 FC Avrasya Gent|BE
+FC Axel|NL
 FC Ay-Yildiz Gent|BE
 FC Azalea Sport Sint-Amandsberg|BE
 FC Azzurri 90 Lausanne|CH
@@ -30473,9 +31425,13 @@ FC Beigem|BE
 FC Belceanka
 FC Belgica|BE
 FC Belovodsk|KG
+FC Bemelen|NL
 FC Beňov|CZ
 FC Bergedorf 85|DE
+FC Bergen|NL
+FC Bergh|NL
 FC Bergheim 2000|DE
+FC Berghuizen|NL
 FC Berlaar-Heikant|BE
 FC Berlin
 FC Berrechid|MA
@@ -30484,11 +31440,14 @@ FC Biel-Bienne Women|CH
 FC Bijagós|GW
 FC Bilombé|CG
 FC Binkom|BE
+FC Binnenmaas|NL
 FC Bistrița|RO
 FC Bitburg|DE
 FC Blaasveld|BE
+FC Blankenburg|NL
 FC Blau-Weiß Schloßau e.V.|DE
 FC Blo-Wäiss Itzig|LU
+FC Blok/Carillon Boys Beverwijk|NL
 FC Boda|FI
 FC Bogzești|MD
 FC Boisbriand|CA
@@ -30498,6 +31457,8 @@ FC Borght|BE
 FC Bornholm|DK
 FC Borussia 1905 Erfurt|DE
 FC Bosdam Beveren|BE
+FC Boshuizen|NL
+FC Boszoom|NL
 FC Brahmanbaria|BD
 FC Brahmanbaria Women
 FC Brakel|BE
@@ -30517,12 +31478,14 @@ FC Büderich|DE
 FC Buffalo|ZA
 FC Bulleen Lions|AU
 FC Burgsolms|DE
+FC Burgum|NL
 FC Čajka Zeĺva|BY
 FC Calcio Fest|NO
 FC Carolina Discoveries|US
 FC Čáslavice-Sádek|CZ
 FC CDC/Q7
 FC Čechie Uhříněves|CZ
+FC Chabab|NL
 FC Chammünster|DE
 FC Charvein
 FC Châtel-Saint-Denis|CH
@@ -30540,6 +31503,7 @@ FC Concordia Schneeberg|DE
 FC Copa|SE
 FC Corner|SE
 FC Cortaillod|CH
+FC Cranendonck|NL
 FC Crimmitschau|DE
 FC Cumura
 FC Cuvette
@@ -30548,9 +31512,14 @@ FC Dabas|HU
 FC Dahn
 FC Damsø|DK
 FC Daudenzell 1967 e.V.|DE
+FC Dauwendaele|NL
+FC De Bilt|NL
+FC de Rakt|NL
+FC De Westhoek|NL
 FC De Zeven Zele|BE
 FC Deccan
 FC Deisenhofen|DE
+FC Delta Sports'95|NL
 FC Dena Yasuj
 FC Desna-3 Chernihiv|UA
 FC Destelbergen|BE
@@ -30559,6 +31528,7 @@ FC Deutschland 1901 Forst
 FC Diables Rouges|FR
 FC Diepoldsau-Schmitter|CH
 FC Dingolfing|DE
+FC Dinxperlo|NL
 FC Djursholm|SE
 FC DJuSŠ Rečyckaha rajona|BY
 FC Dodo|MU
@@ -30567,8 +31537,10 @@ FC Dolní Bečva|CZ
 FC Donebach 1949 e.V.|DE
 FC Dossenheim|DE
 FC Dreeverit|FI
+FC Driebergen|NL
 FC Drottninghög|SE
 FC Druć Bialyničy|BY
+FC Drunen|NL
 FC Dubicko|CZ
 FC Dunaföldvár|HU
 FC Dürrenast|CH
@@ -30580,6 +31552,7 @@ FC Eendracht Gent|BE
 FC Eendracht Hooglede|BE
 FC Eendracht Houthalen|BE
 FC Eendracht Kapelle-op-den-Bos|BE
+FC Eibergen|NL
 FC Einsiedeln|CH
 FC Eintracht Nürnberg|DE
 FC Eiserfeld|DE
@@ -30589,6 +31562,7 @@ FC Electroputere Craiova|RO
 FC Ellikon Marthalen|CH
 FC Elmshorn|DE
 FC Elseremo Brumov|CZ
+FC Engelen|NL
 FC Epfendorf 1929|DE
 FC Équeurdreville-Hainneville|FR
 FC Erzgebirge Aue|DD
@@ -30617,6 +31591,8 @@ FC Ganderbal
 FC Garmisch-Partenkirchen
 FC Gatineau|CA
 FC Gazy Auburn
+FC Geleen Zuid|NL
+FC Gelre|NL
 FC Genappe|BE
 FC Genolier-Begnins|CH
 FC Germania 01 Bockenheim|DE
@@ -30643,9 +31619,12 @@ FC Græsrødderne|DK
 FC Grand Olympique de Menabe|MG
 FC Griffin Tokyo|JP
 FC Grone|DE
+FC Groningen|NL
+FC Grootegast|NL
 FC Grünbach|DE
 FC Guadalcanal|SB
 FC Guichen|FR
+FC Gulpen|NL
 FC Gumefens/Sorens|CH
 FC Gustavia|FR
 FC Gütersloh|DE
@@ -30653,6 +31632,7 @@ FC Haiba|EE
 FC Hakoah|CH
 FC Ħamrun Amateurs|MT
 FC Hardegger
+FC Harlingen|NL
 FC Hasental|US
 FC Hegelmann B
 FC Hégenheim|FR
@@ -30670,6 +31650,7 @@ FC Herne|BE
 FC Hertta|FI
 FC Herzogenbuchsee|CH
 FC Hessleholm|SE
+FC het Centrum|NL
 FC Heystois|BE
 FC Hirnyk Kremenchuk
 FC Hochdorf|CH
@@ -30677,11 +31658,13 @@ FC Hoger-Op Veltem|BE
 FC Holzhausen|DE
 FC Homieĺ-2|BY
 FC Hoogeinde Sint-Gillis-Waas|BE
+FC Horst|NL
 FC Huchting|DE
 FC Hustopeče|CZ
 FC Iberia 1999 B
 FC Iberia 2010
 FC Ihosy|MG
+FC IJsselmonde|NL
 FC Iliria Stockholm
 FC Illmitz|AT
 FC Imabari Ladies|JP
@@ -30694,6 +31677,7 @@ FC Isloch-2|BY
 FC Ivančice|CZ
 FC Jahn Siegen|DE
 FC Järfälla Academy|SE
+FC Jeugd '90|NL
 FC Judenburg|AT
 FC Juniper Tree
 FC Junkersdorf|DE
@@ -30708,6 +31692,7 @@ FC Kaprun|AT
 FC Kelle|BE
 FC Kennelbach|AT
 FC Kerkbrugge|BE
+FC Kerkrade-West|NL
 FC Kerksken|BE
 FC Kerzers|CH
 FC Kharaatsai|MN
@@ -30717,6 +31702,7 @@ FC Kiiu|EE
 FC Kipparit|FI
 FC Kirchberg BE|CH
 FC Kirkkonummi|FI
+FC Klazienaveen|NL
 FC Kleit Maldegem|BE
 FC KLF Poltava
 FC Kogenheim|FR
@@ -30729,13 +31715,16 @@ FC Kopřivnice|CZ
 FC Koryčany|CZ
 FC Kostelec na Hané
 FC Kouvola|FI
+FC Kraggenburg|NL
 FC Kralice na Hané|CZ
+FC Kranenburg|NL
 FC Krásný Les|CZ
 FC Kremenchuk
 FC Kronenbourg|FR
 FC Kruisstraat|BE
 FC Krukan|SE
 FC Kudrivka junior squads and academy
+FC Kunde|NL
 FC Kuřim|CZ
 FC Küssnacht|CH
 FC Kutzhof|DE
@@ -30746,6 +31735,7 @@ FC L'Assomption-Lanaudière|CA
 FC Lampedusa
 FC Lanaudière|CA
 FC Landen|BE
+FC Landgraaf|NL
 FC Langenthal|CH
 FC Langon|FR
 FC Lauterach|AT
@@ -30754,6 +31744,7 @@ FC Legin Bryukhovychi|UA
 FC Lengnau|CH
 FC Lens|CH
 FC Lenzerheide-Valbella|CH
+FC LEO|NL
 FC Levski-Rakovski Sofia|BG
 FC Liakhvi Tskhinvali
 FC Libourne-Saint-Seurin|FR
@@ -30766,8 +31757,10 @@ FC Lokomotiv 2012 Mezdra|BG
 FC Lübbecke|DE
 FC Lumezzane Femminile|IT
 FC Lynx|FI
+FC Maasgouw|NL
 FC Maasland Noord Oost|BE
 FC Madohi|TL
+FC Maense|NL
 FC Majandusmagister|EE
 FC Málaga City|ES
 FC Malenovice|CZ
@@ -30783,10 +31776,12 @@ FC Masar
 FC Maxhütte-Haidhof|DE
 FC Mayak Rokyta
 FC Mazyrski NPZ|BY
+FC Medemblik|NL
 FC Medinipur
 FC Medlánky|CZ
 FC Melsbroek|BE
 FC Mengen|DE
+FC Meppel|NL
 FC Merani Tbilisi
 FC Merchtem 2000|BE
 FC Mere|BE
@@ -30798,6 +31793,7 @@ FC Metrostroy Moscow
 FC Mina El Limón|NI
 FC MINNEAPOLIS|US
 FC Miroslav|CZ
+FC Moerstraten|NL
 FC Moghreb Akssa Tanger|MA
 FC Mölltal Obervellach|AT
 FC Mon-Uran|MN
@@ -30808,6 +31804,7 @@ FC Moravský Krumlov|CZ
 FC Moser Medical Rohrendorf|AT
 FC Mosteirense|PT
 FC Mostyska|UA
+FC Mozaïek|NL
 FC Mtskheta|GE
 FC Mühlburg 1905|DE
 FC Nakskov|DK
@@ -30821,7 +31818,9 @@ FC Nenzing|AT
 FC Netegalm|BE
 FC Netezonen Eindhout|BE
 FC Neufchâteau-Liffol|FR
+FC New Amsterdam|NL
 FC New Orleans|US
+FC NH|NL
 FC Nieuw Ledeberg|BE
 FC Nieuwendijk|BE
 FC Nikers|LV
@@ -30834,13 +31833,17 @@ FC Nyva Terebovlia|UA
 FC Nzidane
 FC Obermais|IT
 FC Oberwinterthur|CH
+FC ODA|NL
 FC Oeding|DE
+FC Oegstgeest|NL
 FC OK’DELESUN
 FC Okzhetpes Kokshetau
+FC Oldemarkt|NL
 FC Olimpia-2|MD
 FC Oltchim Râmnicu Vâlcea|RO
 FC Olympia 03 Osnabrück|DE
 FC Olympic Sint-Pieters-Gent|BE
+FC Ommen|NL
 FC One Rocket
 FC Oppuurs|BE
 FC Oranja Erpe|BE
@@ -30851,6 +31854,7 @@ FC Oster Oberkirchen|DE
 FC Ostmark Wien
 FC Östringen|DE
 FC Ottering|DE
+FC Oudewater|NL
 FC Oxaco-Boechout|BE
 FC Oxford Hemiksem|BE
 FC Pálava Mikulov|CZ
@@ -30863,6 +31867,7 @@ FC Pasvalys|LT
 FC Patriot Baryshivka Raion|UA
 FC PBS Velká Bíteš|CZ
 FC Pepingen|BE
+FC Perkouw|NL
 FC Petrovskiy Zamok Moscow|RU
 FC Pfeil Broistedt|DE
 FC Pfeil-Viktoria Nürnberg|DE
@@ -30879,8 +31884,10 @@ FC Politehnica Timişoara
 FC Polla|FI
 FC Poppel|BE
 FC Porto|PT
+FC Portugal Amsterdam|NL
 FC Pradcentr|BY
 FC Pratteln|CH
+FC Pretoria R.|NL
 FC Prishtina Bern 1990|CH
 FC Prizreni|XK
 FC Promin Poltava|UA
@@ -30895,12 +31902,16 @@ FC RAK Provodov|CZ
 FC Rapid Innsbruck|AT
 FC Real-Succes
 FC Rennertshofen|DE
+FC RIA|NL
+FC Right-Oh|NL
+FC Rijnland|NL
 FC Rillaar Sport|BE
 FC Rinconeda Polanco|ES
 FC Rio Grande|FI
 FC Rivière des Galets
 FC Rock&Roll|EE
 FC Rodalben|DE
+FC Roerdalen|NL
 FC Roma Calfa Puhaceni
 FC Rosokhach, Chortkiv Raion|UA
 FC Rot-Weiß Rankweil|AT
@@ -30913,12 +31924,14 @@ FC Rus Volgograd|SU
 FC Sääripotku
 FC Sahel|MR
 FC Saint-Jean-le-Blanc|FR
+FC Saint-Michel|NL
 FC Sairme Bagdati|GE
 Fc Samtskhe Akhaltsikhe|GE
 FC Šanchaj Sluck|BY
 FC Sankt Augustin|DE
 FC Sargans|CH
 FC Sarnen|CH
+FC Schadewijk|NL
 FC Schepdaal|BE
 FC Schmiere|DE
 FC Schöningen 08|DE
@@ -30942,6 +31955,7 @@ FC Sint-Jozef Londerzeel|BE
 FC Sint-Jozef SK Rijkevorsel|BE
 FC Sint-Martens-Latem|BE
 FC Skanderborg|DK
+FC Skillz|NL
 FC Slavianin|BY
 FC Slavoj Kladno|CZ
 FC Slavoj Olympia Bruntál|CZ
@@ -30986,6 +32000,8 @@ FC Stratford|GB
 FC Strombeek 1932|BE
 FC Sturm Hauzenberg|DE
 FC Šumava Frymburk|CZ
+FC Surhústerfean|NL
+FC Suryoye/Mediterraneo|NL
 FC Svratka Brno|CZ
 FC Sydkysten|DK
 FC Systema-Boreks Borodianka|UA
@@ -30999,11 +32015,13 @@ FC Temp Hradyzk
 FC Temp Orsha|BY
 FC Temp Sergiyev Posad|SU
 FC Tenstar Melle|BE
+FC Ter Apel '96|NL
 FC Teutonia Osnabrück|DE
 FC Teutonia Weiden|DE
 FC Tevalte Tallinn
 FC Thor Destelbergen|BE
 FC Tigers|FI
+FC Tilburg|NL
 FC Tisselt|BE
 FC Together|KR
 FC Toompea|EE
@@ -31014,16 +32032,21 @@ FC Töss|CH
 FC Tössfeld|CH
 FC Traben-Trarbach|DE
 FC Trelleborg|SE
+FC Trias|NL
 FC Trofaiach|AT
 FC Troja|LT
+FC Tunas|NL
 FC Turabdin-Babylon Pohlheim|DE
 FC Turkse Rangers Waterschei|BE
 FC Turkuaz Antwerpen|BE
 FC Turnhout|BE
 FC Twente3 IL|US
 FC Týnec nad Sázavou|CZ
+FC Uden|NL
 FC Udfordringen|DK
 FC Uíge|AO
+FC Uitgeest|NL
+FC Ulu Spor|NL
 FC Union Charlottenburg 1898
 FC Union Heilbronn|DE
 FC Union Hülzweiler|DE
@@ -31047,6 +32070,7 @@ FC Vapsi|FI
 FC Veldidena Innsbruck|AT
 FC Velké Karlovice + Karolinka|CZ
 FC Velldoris|EE
+FC Velsenoord|NL
 FC Velzeke|BE
 FC Verbroedering Hofstade|BE
 FC Verbroedering Wevelghem|BE
@@ -31065,8 +32089,10 @@ FC Viktoria 62 Bregenz|AT
 FC Viktoria e.V. Hettingen|DE
 FC Viktoria Kahl|DE
 FC Viktoria Köln|DE
+FC Vinkenslag|NL
 FC Vitkovice|CZ
 FC Vlaardingen|NL
+FC Vlotbrug|NL
 FC Vogelzang|BE
 FC Voorwaarts Nevele|BE
 FC Voran Ohe|DE
@@ -31076,11 +32102,13 @@ FC Vrije Mannen Oosterlo|BE
 FC Vsetín|CZ
 FC VSK VŠB TU Ostrava|CZ
 FC Vulturii Cutezători
+FC VVC|NL
 FC Wacker Marktredwitz|DE
 FC Waereghem Sportief|BE
 FC Walem|BE
 FC Wan|AM
 FC Wangen 05|DE
+FC Weesp|NL
 FC West Georgia
 FC Western|NZ
 FC Westfalia Scherlebeck 08/88|DE
@@ -31107,9 +32135,11 @@ FC Zell am See|AT
 FC Zemst Sportief|BE
 FC Zeta Milano|IT
 FC Zimmern e.V.|DE
+FC Zoetermeer|NL
 FC Zollikofen|CH
 FC Zoria Hoholeve
 FC Zubří|CZ
+FC Zutphen|NL
 FC Zuzenhausen|DE
 FC ZVVZ Milevsko|CZ
 FC Zwaneven|BE
@@ -31118,9 +32148,12 @@ FC.AWJ|JP
 FC.SIRIUS尾張
 FC.TOSU
 FCAK-Liberia|LR
+FCB-HWD|NL
+FCD/'t Sportcafé|NL
 FCE Atsinanana|MG
 FCF Järva-Jaani SK|EE
 FCF Val d'Orge|FR
+FCK De Hommel|NL
 FCK Salamat|FI
 FCN Espoir
 FCO Saint-Jean-de-la-Ruelle|FR
@@ -31177,6 +32210,7 @@ Ferrocarril Sud Remedios de Escalada|AR
 Ferroviário Atlético Club|BR
 Ferroviario Corrientes|AR
 Ferryhill Athletic F.C.|GB
+Festilent|NL
 Fet Idrettslag|NO
 Feutcheu FC|CM
 Feynuus FC|SO
@@ -31757,11 +32791,13 @@ Flower City 1872|US
 Fluminense Football Club no Campeonato Brasileiro de Futebol de 2011 - Série A|BR
 Fluminense Imperadores
 Flurkmarks IK|SE
+FM Sranang|NL
 FM Tauras Kaunas|LT
 FM Vilnius|LT
 FMK Grifas|LT
 FNSW NTC|AU
 Foakaidhoo FC|MV
+Focus '07|NL
 Fodboldklubben Prespa|DK
 Fodboldklubben Sorø Freja|DK
 Fodby Gymnastikforening|DK
@@ -31836,6 +32872,7 @@ Football Club Stabiese|IT
 Football Club Vivi|CD
 Football Club Weissenbühl Bern|CH
 Football Club Yutz|FR
+Football Factory|NL
 Football Far North Coast||f
 Football Federation of the 1st Department Concepción|PY|f
 Football Federation of the 2nd Department San Pedro|PY|f
@@ -31878,7 +32915,9 @@ Fort Wayne United Soccer Club|US
 Fort Worth FC|US
 Fort Worth United Soccer Club|US
 Fortaleza Clube|BR
+Fortuna '54|NL
 Fortuna 54 Geleen|NL
+Fortuna Be Quick|NL
 Fortuna Celle|DE
 Fortuna Dortmund|DE
 Fortuna Freudenberg|DE
@@ -31890,6 +32929,7 @@ Fortune Sacco FC|KE
 Forus og Gausel IL|NO
 Forus/Sandnes Ravens|NO
 Forward Club|IN
+Forza Almere|NL
 Forza Soccer Academy
 FŐSPED Szállítók SE
 Fotbal Club Carmen București|RO
@@ -31954,6 +32994,7 @@ Friedrichshagener SV 1912|DE
 Friends FC|NA
 Friends Social Welfare Organization
 Friesacher AC|AT
+Friesche Voetbalbond|NL|f
 Friesen Hänigsen|DE
 Frigorífico Atlético Clube|BR
 Frisia Loga|DE
@@ -32126,6 +33167,7 @@ FV Wied 03 Niederbieber|DE
 FV/DJK St. Georgen|DE
 FVgg Bayern Kitzingen|DE
 FVgg Weingarten|DE
+FVV|NL
 Fylde Ladies F.C.|GB
 G.A.S. Keravnos Perni F.C.|GR
 G.C.D. Vila Caiz|PT
@@ -32139,6 +33181,8 @@ G.P.S. Olympos Agiasou|GR
 G.S. Almyros|GR
 G.S. Argyroupolis|GR
 G.S. Maroussi
+G.S.S.|NL
+G.S.V.V. The Knickerbockers|NL
 Gaaal VII C.D.|ES
 Gaborone United Ladies S.C.
 Gaddafi FC|UG
@@ -32193,6 +33237,7 @@ Gaslut Luwu Utara|ID
 Gasman Majene|ID
 Gasparín FC|CL
 Gasteizko Aurrera|ES
+Gastel Vooruit|NL
 Gastor Tana Toraja|ID
 Gate City FC|US
 Gateshead Association F.C.|GB
@@ -32214,13 +33259,16 @@ GD Chaves B|PT
 GD Portel|PT
 GDC Correio da Manhã|PT
 GDR Gafetense|PT
+GDVV Martinistad|NL
 Geçitkale Günay Spor Kulübü
 Gedania 1922 Gdańsk
 Geelong A-League Bid
 Geelong Galaxy United
 Geelong Rangers|AU
+Geertruidse Boys|NL
 Gefle IF:s sluttabeller|SE
 Gelb-Weiß Hamborn|DE
+Geldersche Voetbalbond|NL|f
 Geliboluspor|TR
 Gemma Rīga|LV
 Gençlerbirliği Sports Club|TR
@@ -32254,9 +33302,14 @@ Germania Horbach|DE
 Germania Schnelsen|DE
 Germania Walsrode|DE
 Germiston Callies F.C.|ZA
+GESTA|NL
+Geulsche Boys|NL
 Geumsan Insam FC|KR
+Geusselt Sport|NL
 Geyser Football Club|TD
 Gənclik Navahı
+GFC|NL
+GFC '33|NL
 GH Bank R-bac
 Ghand Katrin F.C.
 Ghent Gazelles|BE
@@ -32290,6 +33343,8 @@ Gjerdsvika IL|NO
 Gjerstad IL|NO
 Gjøvik FK|NO
 Gjøvik sportsklubb|NO
+GJS|NL
+GKC|NL
 GKS Głuchołazy|PL
 GKS Rozbark|PL
 GKS Victoria Wałbrzych|PL
@@ -32316,10 +33371,12 @@ Global United FC
 Glomfjord IL|NO
 Gloria 2018 BN|RO
 Glória de Dourados Esporte Clube|BR
+Gloria-UC|NL
 Gloucester Celtic FC|CA
 Gloucester United F.C.|GB
 Gloucestershire County Football Association|GB|f
 Glück-Auf Sterkrade|DE
+GLZ Delfshaven|NL
 GMC United FC
 GMR FC Tanah Datar|ID
 GMT-83 Gargždai|LT
@@ -32327,6 +33384,8 @@ GNG F.C.|GB
 Gnome Athletic F.C.|GB
 Gnosjö IF|SE
 GNP Sports F.C.|GB
+Go Ahead Eagles Voetbalopleiding|NL
+Go-Ahead Kampen|NL
 Goa women's football team
 Goal Diggers F.C.
 Göçmenköy İdman Yurdu|TR
@@ -32341,7 +33400,9 @@ Godtemplaridrettslaget|NO
 Godtemplarnas IF|SE
 Godzilla United|SS
 GoIF Ginsten|SE
+Goirlese Sportvereniging Blauw-Wit|NL
 Gol IL|NO
+GOL Sport|NL
 Golborne F.C.
 Gold Coast Athletic FC
 Goldball '94|HU
@@ -32385,6 +33446,7 @@ Gostaresh Foolad Sahand F.C.|IR
 Göteborgs boll- och idrottssällskap|SE
 Götene Tor BTK|SE
 Gottne IF
+Goudswaardse Boys|NL
 Goulburn Strikers|AU
 Govan Athletic F.C.
 Govan F.C.
@@ -32392,6 +33454,7 @@ Govanhill F.C.
 Governors Athletic F.C.|GB
 Göygöl FK|AZ
 Gozo Women F.C.
+GPC Vlissingen|NL
 GPS Omens|US
 GPS Puerto Rico
 Graceland Yellowjackets men's soccer|US
@@ -32495,8 +33558,12 @@ Grimsby Rovers F.C.
 Gripenbergs BK|SE
 Grito Povo|CV
 Groen Star Beek|BE
+Groene Hart Combinatie|NL
+Groesbeekse Boys|NL
 Grom Wolsztyn|PL
 Grong IL|NO
+Groninger Boys|NL
+Groninger Voetbalbond|NL|f
 Groupement national du football amateur|MA|f
 Grouville F.C.|JE
 Grün-Rot Minerva Wittenberge|DE
@@ -32555,9 +33622,17 @@ Grytøy Idrettslag|NO
 GS Hoboken Ster|BE
 GS Mopertingen|BE
 GS Neuves-Maisons|FR
+GSAVV Forward|NL
+GSC ESDO|NL
+GSC/ODS|NL
 GSI|NO
 GSK Klaipėda|LT
 GSS Grodzisk Wielkopolski|PL
+GSV|NL
+GSV '28|NL
+GSV '38|NL
+GSV '63|NL
+GSV (Grootschermer)|NL
 GSV Maichingen|DE
 Guaimaca F.C.|HN
 Guangdong Football Association|CN|f
@@ -32604,10 +33679,20 @@ Gunung Kidul Tigers FC|ID
 Gut-Heil Neumünster|DE
 Guwahati City FC
 Guwahati F.C.|IN
+GV Groen Geel|NL
+GVA Doornenburg|NL
+GVB|NL
+GVCG|NL
+GVV|NL
+GVV '57|NL
+GVV '63|NL
+GVV Eilermark|NL
+GVV Raptim|NL
 Gwardia Lublin|PL
 Gwardia Olsztyn|PL
 Gwersyllt Foresters F.C.|GB
 GWKS Rzeszów|PL
+GWVV|NL
 Gyandu Dolphine|GH
 Gyeonggi Gwangju FC|KR
 Gymkhana FC|SG
@@ -32688,6 +33773,7 @@ Hanham Athletic F.C.|GB
 Hanley Town F.C.
 HaNo FK|NO
 Hanover F.C.
+Hansweertse Boys|NL
 Hap Kuan
 Haparanda SK/T|SE
 Hapoel Afikim F.C.|IL
@@ -32717,11 +33803,13 @@ Hapoel Ramat Yisrael F.C.|IL
 Hapoel Reineh F.C.|IL
 Hapoel Tirat Shalom F.C.|IL
 Happy Hill SC
+Hapse Boys|NL
 Hapton F.C.
 Haql Club|SA
 Hardin–Simmons Cowboys men's soccer|US
 Hardwicke A.F.C.|GB
 Harestua IL|NO
+Hargasport|NL
 Hargita TE
 Hargs BK|SE
 Harjavallan Pallo|FI
@@ -32775,6 +33863,7 @@ Haughton-le-Skerne F.C.
 Hauketo Idrettsforening|NO
 Hausbruch-Neugrabener Turnerschaft|DE
 Hausvik Fotballklubb|NO
+Hauwert '65|NL
 Havelock F.C.
 Haverford Fords men's soccer|US
 Haverhill Borough F.C.|GB
@@ -32792,8 +33881,16 @@ Hayle A.F.C.|GB
 Haymana SK|TR
 Hazara FC Quetta
 Hazells F.C.
+Hazerswoudse Boys|NL
 Hazyna Aszchabad
 HB Tórshavn
+HBC '09|NL
+HBC '22|NL
+HBSS|NL
+HBSV|NL
+HBV|NL
+HC & FC Victoria|NL
+HC & FV Olympia|NL
 HCP Poznań|PL
 Heacham F.C.|GB
 Hearts of Liddesdale F.C.
@@ -32807,6 +33904,7 @@ Hechtel FC|BE
 Heckmondwike F.C.|GB
 Hedge End Rangers F.C.
 Heeley Amateurs F.C.|GB
+Heerlen Sport|NL
 Heeslinger SC|DE
 Heesseler SV|DE
 Hegauer FV|DE
@@ -32819,6 +33917,7 @@ Heider FC|DE
 Heimdal Fotballklubb|NO
 Heisport Geel|BE
 Hekari United Football Club
+Heksenberg-NEC|NL
 Helal Ahmar Gerash F.C.|IR
 Helås IF|SE
 Heleneholms SK|SE
@@ -32827,6 +33926,7 @@ Helensburgh Union F.C.
 Helgerød IL|NO
 Heliópolis Atlético Clube|BR
 Hellas Idrætsforening|DK
+Hellas Sport Combinatie|NL
 Helle Idrettsforening|NO
 Hellrung & Grimm|US
 Helmstedter SV|DE
@@ -32846,6 +33946,7 @@ Hendrix Warriors|US
 Henger SV|DE
 Hepworth United L.F.C.|GB
 Heraa FC|SA
+Herbido|NL
 Hereford Lads Club F.C.|GB
 Hereford Thistle F.C.|GB
 Herentals SK|BE
@@ -32854,17 +33955,21 @@ Herk-de-Stad FC|BE
 Herleving Red Star Haasdonk|BE
 Herm Island F.C.
 Hermano Osaka|JP
+Hermes AVK|NL
 Hernes IL|NO
 Herning KFUM|DK
 Heroes de Veracruz|MX
 Heroínas de Tunja FSC|CO
+Herovina|NL
 Herøya IF|NO
+Herpinia|NL
 Herrljunga SK|SE
 Herstedøster Idræts Club|DK
 Hertford F.C.
 Hertford Heath F.C.|GB
 Hertfordshire Rangers F.C.|GB
 Herttoniemen Toverit|FI
+Hessen Combinatie '03|NL
 Hesseng Idrettslag|NO
 Heston Rovers F.C.|GB
 Hestrafors IF|SE
@@ -32878,7 +33983,13 @@ Heywood F.C.|GB
 Heywood United F.C.
 Heze Caozhou F.C.|CN
 Həkəri FK|AZ
+HFC Bloemenkwartier 1921|NL
+HFC DCO|NL
+HFC Heemstede|NL
+HFC'15|NL
 HGH FC|SE
+HHC '09|NL
+HHCombi|NL
 Hibernian F.C.
 Hibernian F.C. Under-20s and Academy|GB
 Hibernian Saints|US
@@ -32946,6 +34057,8 @@ Hjorted/Totebo IF|SE
 HK/Víkingur|IS
 HKS Szopienice|PL
 HKSD Croatia Helsingborg|HR
+HMSH|NL
+HMVV|NL
 HNK Bilje|HR
 HNK Bjelopoljac Mostar|HR
 HNK Buna|HR
@@ -33038,6 +34151,7 @@ Hortens Skøiteklub|NO
 Horwich F.C.
 Hospitalet Bell Sport|ES
 Hossmo BK|SE
+HOSV|NL
 Hotels International FC
 Hotspur F.C.|GB
 Houghton Main F.C.|GB
@@ -33060,11 +34174,16 @@ Howard Bison women's soccer|US
 Høydalsmo Idrottslag|NO
 Hoyland Common Athletic F.C.|GB
 Hoyland Town F.C.|GB
+HPSV|NL
 Hráčská fotbalová unie|CZ
+HRC '14|NL
+HRC '27|NL
 HROŠK Mostar|HR
 Hrvat Oakville|HR
 Hrvat St. Catharines|HR
+HS '88|NL
 HS Vestby jr.|NO
+HSC '28|NL
 HSG Uni Rostock|DE
 HŠK Atena Zagreb|HR
 HŠK Concordia Đakovo|HR
@@ -33075,7 +34194,13 @@ HŠK Svačić Petrinja|HR
 HŠK Tomislav Zenica|HR
 HŠK Zagorac Zagreb|HR
 HŠK Zrinski-Frankopan Đakovo|HR
+HSSC '61|NL
+HSV '69|NL
+HSV DUNO|NL
+HSV Escamp|NL
 HSV Fotball|NO
+HSV Sport 1889|NL
+HTC|NL
 Hua Hin Soccer Academy|TH
 Huancavilca Sporting Club|EC
 Huancayo Sporting Club|PE
@@ -33087,12 +34212,14 @@ Huddersfield Town Ladies F.C.|GB
 Hudiksvalls ABK|SE
 Hudiksvalls IF|SE
 Hudson Valley Quickstrike Lady Blues|US
+Hugo Boys|NL
 Huk Fotballklubb|NO
 Hull Brunswick F.C.|GB
 Hull City Women A.F.C.|GB
 Hull Town F.C.|GB
 Hülser Sportverein|DE
 Hulu Langat F.C.|MY
+Hulzense Boys|NL
 Humaitá Esporte Clube|BR
 Humaitá Sport Club|BR
 Humlen Ballklubb|NO
@@ -33121,24 +34248,37 @@ Hutnik Trzebinia|PL
 Hutt Valley United|NZ
 Hutton F.C.
 Hvam Idrettslag|NO
+HVC '10|NL
 Hvetlanda GIF|SE
 Hvittingfoss IL|NO
+HVV '24|NL
+HVV Batavier|NL
+HVV de Zebra's|NL
+HVV Hercules|NL
+HVV Laakkwartier|NL
+HVV ODB|NL
+Hvv RAS|NL
 Hyde F.C.
 Hyde Park Blues|US
 Hyde St George's F.C.
 Hydecroft Foot-Ball Club|BR
 Hyen IL|NO
+Hyenas FC|NL
 Hyllie IK|SE
 Hyltebruks IF|SE
+HYS|NL
 Hyundai High School Women's Football Club
 Hyunpung High School FC
 Hyvinkään Urheilutoverit|FI
+HZ '75|NL
 I. ČsDFK Brno
 I.S.P.E W.F.C.
+IASON|NL
 Iason Alli Meria F.C.|GR
 Ibarra Fútbol Club|EC
 Ibarra Sporting Club|EC
 Ibbenbürener Spvg|DE
+IBC '03|NL
 Iberia Fútbol Club|ES
 Ibestad Idrettslag|NO
 Ibom Angels F.C.|NG
@@ -33236,6 +34376,9 @@ Iggesunds IK|SE
 Igreja Nova Futebol Clube|BR
 Ihle Idrettslag|NO
 Iisalmen Pallo-Veikot|FI
+IJFC|NL
+IJVV|NL
+IJVV De Zwervers|NL
 IK Columbia Vänersborg|SE
 IK Frisco|SE
 IK Gimletroll|NO
@@ -33361,6 +34504,7 @@ Inter Fútbol Sala "B"|ES
 Inter Kashi FC
 Inter Türkspor Kiel|DE
 Inter United FC|US
+Inter Willemstad|NL
 İnter Xaçmaz FK|AZ
 Inter/Ulbra - RS|BR
 Intercollegiate Soccer Football Association|US|f
@@ -33413,6 +34557,7 @@ IRB Nezla|DZ
 IRB Sidi Aïssa|DZ
 Irchester United FC
 Ireland Rangers FC
+Irene '58|NL
 Íris SC|HU
 Irish League representative team
 Irmãos Goulart Futebol Clube|BR
@@ -33430,6 +34575,7 @@ Irvine F.C.
 Irvinestown St Molaise GFC
 Irymple Knights|AU
 IS Örnia|SE
+ISC|NL
 Ise YAMATO FC|JP
 Ishøj Boldklub|DK
 Iskra Kielce|PL
@@ -33448,6 +34594,7 @@ Itä-Hakkilan Kilpa|FI
 Itaboraí Futebol Clube|BR
 Itaboraí Profute Futebol Clube|BR
 Italia FC
+Italian Boys|NL
 Ítalo Foot Ball Club|BR
 Itapeba Atlético Clube|BR
 Itapevi Futebol Clube|BR
@@ -33464,7 +34611,9 @@ Iurretako Kirol Taldea|ES
 Iutenses Fútbol Club|VE
 Iveland Idrettslag|NO
 Ivinhema Atlético Clube|BR
+IVO Velden|NL
 Ivoire Academie Football Club
+IVV|NL
 İznikspor|TR
 Íþrótta- og ungmennafélag Keflavíkur|IS
 Íþróttafélagið Fylkir|IS
@@ -33496,6 +34645,7 @@ Jamestown F.C.
 Jamhuuriya TB|SO
 Jamina SE|HU
 Jämjö GoIF|SE
+Jan van Arckel|NL
 Jandaia Esporte Clube|BR
 Jantar Ustka|PL
 Japan Soccer College Ladies
@@ -33538,6 +34688,7 @@ Jernved IF|DK
 Jersey Portuguese F.C.|JE
 Jersey Shore Boca|US
 Jersey Wanderers F.C.|JE
+Jeugd Voetbal Opleiding Zeeland|NL
 Jeunesse athlétique d'Isle|FR
 Jeunesse Bône Athlétique Club
 Jeunesse Entente Binchoise|BE
@@ -33554,6 +34705,7 @@ JFA Academy Fukushima LSC|JP
 JFC Jelgava|LV
 JFC Skonto|LV
 Jharkhand women's football team
+JHR|NL
 Jimma Aba Buna S.C.|ET
 Jinan Xingzhou
 Jincheon HR FC|KR
@@ -33592,7 +34744,9 @@ Jokerit FC|FI
 Joliet F.C.|US
 Jølster IL|NO
 Jømna/Heradsbygd IL|NO
+Jong Brabant|NL
 Jong Eernegem|BE
+Jong FC Volendam|NL
 Jong FC Zwolle
 Jong Male VV|BE
 Jong Zulte|BE
@@ -33623,8 +34777,10 @@ JS Tahoua|NE
 JS Tixeraine|DZ
 JS Vallée du Tir|NC
 JSO Šiauliai|LT
+JSV Nieuwegein|NL
 JTEKT SC Kariya
 Juang FC|ID
+Juliana Mill|NL
 Jumilla Club Deportivo|ES
 Junge Wikinger Ried|AT
 Junior FC|IT
@@ -33635,6 +34791,7 @@ Jutrznia Białystok|PL
 Juuan Palloseura|FI
 Juve Mollem|BE
 Juvenil Andino|PE
+Juventa '12|NL
 Juventa Starachowice|PL
 Juventina Gela|IT
 Juventud Alegre F.C.|SV
@@ -33671,6 +34828,8 @@ Juventus Fútbol Club|PE
 Juventus IF|SE
 Juventus Manica|MZ
 JV De Pinte|BE
+JVC Dedemsvaart|NL
+JVV|NL
 JVW C
 JXTG Energy Mizushima Soccer Club|JP
 Jyllinge FC|DK
@@ -33708,6 +34867,7 @@ Kainat FC
 Kainuun Ärjy|FI
 KAJIKI F.C.
 Kakao Football Club Ambanja|MG
+Kakertse Boys|NL
 Kaki Bukit SC|SG
 Kalamazoo Outrage|US
 Kalamazoo Quest|US
@@ -33804,9 +34964,11 @@ Kayseri Elektrikspor|TR
 Kayserispor A2|TR
 KB Football|DK
 KB-84 Kangaatsiaq|GL
+KBV Amsterdam|NL
 KC Athletics|US
 KCCA Soccer Academy|UG|a
 KCS Machelen|BE
+KCVO|NL
 KDH Jeuk|BE
 KdNS Heule|BE
 KDS Klaipėda|LT
@@ -34073,6 +35235,7 @@ KLASA FC
 Klasiko F.C.|MY
 Klebe Sportsklubb|NO
 Klemetsrud Idrettslag|NO
+Klimmania TC|NL
 Klippans FF|SE
 Klon Babimost
 KLS Kijów|UA
@@ -34092,7 +35255,9 @@ Knattspyrnufélag Reyðarfjarðar
 Knattspyrnufélagið Hlíðarendi|IS
 Knattspyrnufélagið Þróttur
 Knausen Fotballklubb|NO
+KNDSB afdeling Voetbal|NL|f
 Knebworth F.C.|GB
+Knegselse Boys|NL
 KNK Bobovac Novi Travnik|HR
 Knowle F.C.|GB
 Knox City FC|AU
@@ -34128,6 +35293,7 @@ Kölner BV 07|DE
 Kölner Turnerschaft von 1843|DE
 Kolnes IL|NO
 Kolos|UA
+Kolping-Dynamo|NL
 Kompak Kampung Pisang FC|ID
 Kon Tum FC
 Konan University Athletic Association Soccer Club
@@ -34136,6 +35302,7 @@ Koninklijke Branddonk Sportkring Retie|BE
 Koninklijke Daring Bodegem|BE
 Koninklijke Football Club Heidebloem Pulderbos|BE
 Koninklijke Groenenhoek Sport|BE
+Koninklijke Haagse Cricket & Voetbal Vereniging|NL
 Koninklijke Nooit Verwacht Lozenhoek Keerbergen|BE
 Koninklijke Olvac|BE
 Koninklijke Olympic Koolskamp|BE
@@ -34146,6 +35313,7 @@ Konya Yolspor|TR
 Koovee|FI
 KOP SS Belitung|ID
 Korat City F.C.|TH
+Korfbalafdeling van SC Joure|NL
 Korgen Idrettslag|NO
 Korikossa Atakpame|TG
 Korona Kożuchów|PL
@@ -34156,6 +35324,7 @@ Korsgård Idrettsforening|NO
 Korson Palloilijat|FI
 Korup Idrætsforening|DK
 Koryom FC
+KOSC|NL
 Koshi Province football team
 Koshi Province women's football team
 Kosmos Voria Proastia
@@ -34194,12 +35363,14 @@ Krokom/Dvärsätts IF|SE
 Kronängs IF|SE
 Kronobergs IK|SE
 Kropps GIF|SE
+KRSV Vredenburch|NL
 Kryla Rad Zaporizhia|UA
 Krylbo IF|SE
 KRYPHSA F.C.
 Kryształ Stronie Śląskie|PL
 KS Ali Demi Tirana|AL
 KS Arnisa
+KS Broekhoven|NL
 KS Chełmek|PL
 KS Ełk|PL
 KS Kuźnia Ustroń|PL
@@ -34224,6 +35395,7 @@ KSC Keerbergen|BE
 KSC Oosterzele|BE
 KSC Wilskracht Hofstade|BE
 KSG BC/Post Augsburg|DE
+KSH|NL
 KSI|NO
 KSK 's Gravenwezel|BE
 KSK Donk|BE
@@ -34243,23 +35415,28 @@ KSK Weelde|BE
 KSK Zele|BE
 KSK Zingem|BE
 KSOC Maria-ter-Heide|BE
+KSV|NL
 KSV Alsemberg|BE
 KSV Asse|BE
 KSV Böhlerwerk|AT
 KSV Bredene|BE
 KSV De Ruiter Roeselare|BE
 KSV Drieslinter|BE
+KSV Fortissimo|NL
 KSV Heist-op-den-Berg|BE
+KSV Horn|NL
 KSV Ingelmunster|BE
 KSV Jabbeke|BE
 KSV Kortrijk|BE
 KSV Moorsele|BE
 KSV Oostkamp|BE
 KSV Oud-Turnhout|BE
+Ksv PVC|NL
 KSV Rumbeke|BE
 KSV Schriek|BE
 KSV Urberach|DE
 KSV Veurne|BE
+KSV Vragender|NL
 KSV White Star Adinkerke|BE
 KSV Wildert|BE
 Kuala Lumpur City F.C. Futsal Club
@@ -34325,6 +35502,7 @@ KVC Ichtegem|BE
 KVC Itna Itterbeek|BE
 KVC Nokere-Kruishoutem|BE
 KVC Olympic Deurne|BE
+KVC Oranje|NL
 KVC Sint-Livinus Sint-Lievens-Houtem|BE
 KVC Wingene|BE
 KVE Drongen|BE
@@ -34346,6 +35524,7 @@ KVV Hou ende Trou Zwijnaarde|BE
 KVV Kester-Gooik|BE
 KVV Klauwaerts Kemzeke|BE
 KVV Laarne-Kalken|BE
+KVV Losser|NL
 KVV Oostduinkerke|BE
 KVV Schelde Serskamp-Schellebelle|BE
 KVV Scherpenheuvel Sport|BE
@@ -34353,8 +35532,10 @@ KVV Sint-Denijs Sport|BE
 KVV Vigor Beringen|BE
 KVV Weerstand Koersel|BE
 KVV Windeke|BE
+KVVA|NL
 KVVK Bassevelde|BE
 KVZ Glabbeek|BE
+Kwiek '78|NL
 KWIK Eine|BE
 KWS Desselgem|BE
 KWS Houthulst|BE
@@ -34477,6 +35658,7 @@ Latvijas telpu futbola asociācija
 Launceston City FC|AU
 Launceston F.C.|GB
 Launton Sports F.C.|GB
+Laura Hopel Combinatie|NL
 Lausanne City FC|CH
 Lausanne Football Club|GB
 Lauterer SV Viktoria|DE
@@ -34514,6 +35696,7 @@ Leeds Adel Carnegie Hockey Club|GB
 Leeds Albion F.C.
 Leeds City Vixens L.F.C.|GB
 Leek F.C.|GB
+Leerdam Sport '55|NL
 Leers omnisports|FR
 Lees–McRae Bobcats|US
 Leeside A.F.C|IE
@@ -34524,6 +35707,7 @@ Legends FC|US
 Legia Bydgoszcz|PL
 Legia Warsaw|PL
 Legion Warszawa|PL
+Legmeervogels|NL
 Lehigh Mountain Hawks men's soccer|US
 Lehigh Mountain Hawks women's soccer|US
 Leicester Road F.C.|GB
@@ -34560,6 +35744,7 @@ Leones de Metapan|SV
 Leones de Nariño|CO
 Leones de Occidente|SV
 Leones de Saltillo FC
+Lepelstraatse Boys|NL
 Leppävaaran Pallo|FI
 Leptis sportive féminine de Lamta|TN
 Lerik PFK|AZ
@@ -34857,8 +36042,13 @@ LR Ahlen
 LSK Laćarak|RS
 LSS Voința Sibiu|RO
 LSU Lady Tigers soccer|US
+LSV Boxtel|NL
 LSV Gütersloh|DE
+LSV Lonneker|NL
 LSV Stolpmünde|DE
+LSVV|NL
+LSVV '70|NL
+LTC|NL
 Luangmual F.C.|IN
 Luba Football Club
 Lubań Maniowy|PL
@@ -34870,6 +36060,7 @@ Lubuski Związek Piłki Nożnej|PL|f
 Lubuszanin Drezdenko|PL
 Luca Soccer Club
 Luctonians RFC|GB
+Luctor Heinkenszand|NL
 Łucznik Strzelce Krajeńskie|PL
 Ludlow F.C.
 Ludlow Lusitano|US
@@ -34902,9 +36093,12 @@ Luwu Raya United F.C.|ID
 Luxemburgs voetbalelftal onder 16|LU
 Luziânia Futebol Clube|BR
 Łużyce Lubań|PL
+LV Roodenburg|NL
 LV Stallions FC
+LVV Lugdunum|NL
 LVVM|BE|f
 Lycée Ameth Fall|SN
+Lycurgus|NL
 Lye IL|NO
 Lye Town F.C.|GB
 Lyle Athletic F.C.
@@ -34929,6 +36123,7 @@ Ma-Indies Ladies
 Ma-Indies Ladies F.C.
 Maali sportif de Sejnane|TN
 Maaseik FC|BE
+Maaskantse Boys|NL
 Mabil F.C.|SS
 Mac Kay and Sutherland|CL
 Macambira Futebol Clube|BR
@@ -34964,6 +36159,7 @@ Mackay & Whitsundays Magpies Crusaders United|AU
 Mackay Wanderers FC|AU
 Madan Maharaj FC
 Madbacada FC
+Madese Boys|NL
 Madesjö IF|SE
 Madhya Bharat S.C.
 Madhyapur Youth Association|NP
@@ -35104,6 +36300,7 @@ Marist Red Foxes men's soccer|US
 Marítimo Futebol Clube Rosarense|PT
 Marítimo Sport Clube|PT
 Marjanivka|UA
+Marjola Girls|NL
 Mark Professionals|LR
 Marketing do São Paulo Futebol Clube|BR
 Markham F.C.|PG
@@ -35119,6 +36316,7 @@ Marquette Golden Eagles women's soccer|US
 Marsden F.C.
 Marshall Thundering Herd men's soccer|US
 Marshall Thundering Herd women's soccer|US
+Marshfield A.F.C.|GB
 Marstal/Rise|DK
 Marston Shelton Rovers F.C.|GB
 Martapura F.C.|ID
@@ -35148,6 +36346,7 @@ Matlock F.C.|GB
 MatSu United FC|US
 Mattersburger SV 2020|AT
 Mauripur Baloch
+Maurits|NL
 Mauro Ney Palmeiro|BR
 Mausund Idrettslag|NO
 Maverley Hughenden F.C.|JM
@@ -35165,6 +36364,7 @@ Mazovia Rawa Mazowiecka|PL
 Mazowiecki Związek Piłki Nożnej|PL|f
 Mazowsze Grójec|PL
 Mazur Karczew|PL
+MBC '13|NL
 MBMB Warriors F.C.|MY
 Mbombela United F.C.|ZA
 MBSJ F.C.|MY
@@ -35180,6 +36380,7 @@ Médias de Público do Ceará Sporting Club|BR
 Medowie FC
 Meek Idrettslag|NO
 Meerle FC|BE
+Meervogels '31|NL
 Megas Alexandros Florina F.C.|GR
 Megas Alexandros Kallithea F.C.|GR
 Megas Alexandros Orfani F.C.
@@ -35286,6 +36487,7 @@ Michigan Wolverines|US
 Michigan Wolverines women's soccer|US
 Micklefield Welfare F.C.|GB
 Mickleover Royal British Legion F.C.|GB
+Mid-Ulster F.A.|GB
 MidAmerica Nazarene Pioneers|US
 Middle Barton F.C.|GB
 Middle Tennessee Blue Raiders women's soccer|US
@@ -35303,6 +36505,7 @@ Midtbygdens IL|NO
 Miejski Klub Sportowy Pogoń Świebodzin|PL
 Mień Lipno|PL
 Miengo FC|ES
+Mifano|NL
 Mighty Avengers Football Club
 Mighty Birds|ZA
 Mighty Wanderers Queens|MW
@@ -35313,6 +36516,7 @@ Mil Réis Futebol Clube|BR
 Mile High Edge|US
 Mile Oak F.C.|GB
 Mileu Guarda Sport Clube|PT
+Milheezer Boys|NL
 Militar Foot Ball Club|BR
 Milladoiro SD|ES
 Millat FC
@@ -35391,6 +36595,8 @@ MKS Poręba|PL
 MKS Szczytno|PL
 Mleiha CSC|AE
 MM Platinum F.C.
+MMC Weert|NL
+MMO|NL
 MNK Croatia Perković|HR
 MNK Kijevo|HR
 MNK Muć Bitumina|HR
@@ -35407,6 +36613,7 @@ Moama Football Club|AU
 Moaseseh Mosatafa-lou Azerbaijan Sharqi F.C.|IR
 Moata'a FC|WS
 Mobulu Futsal Uni Bern|CH
+MOC '17|NL
 Modaspor|TR
 Modbury Vista SC
 Moelven IL Fotball|NO
@@ -35483,6 +36690,7 @@ Mörsils IF|SE
 Morton Rangers F.C.|GB
 Morvik Idrettslag|NO
 MOS Caen
+MOSA '14|NL
 MOSiR Gdańsk
 Moskvich|SU
 Mosquitoes F.C.|GB
@@ -35507,6 +36715,7 @@ Mount Vernon F.C.
 Mount Wellington Association Football Club
 Mounties Wanderers FC|AU
 Movimento São-Paulinos|BR
+MOVV|NL
 MP Kubang Pasu F.C.|MY
 MP United|IN
 Mponela United FC|MW
@@ -35518,10 +36727,13 @@ MS Tamya|EG
 MSA F.C.|ID
 MSB Woolton F.C.
 MSC Concordia Bohnental|DE
+MSH Maasduinen|NL
 MŠK Turany|SK
 MŠK Žilina B|SK
+MSP '03|NL
 MSU Denver Roadrunners|US
 MSU Denver Roadrunners women's soccer|US
+MSV '71|NL
 MSV 19 Rüdersdorf|DE
 MSV Cherusker Görlitz|DE
 MSV Jäger 7 Bückeburg|DE
@@ -35579,6 +36791,12 @@ Muşspor|TR
 Muthoot Football Academy
 Mutiara Raya FC|ID
 Mutxamel CF|ES
+MVC '19|NL
+MvR|NL
+MVV '27|NL
+MVV '29|NL
+MVV '58|NL
+MVV '69|NL
 My People FC|NG
 Myanmar Football Academy
 Myckle IK|SE
@@ -35590,6 +36808,7 @@ Mysen Idrettsforening|NO
 Myssjö-Ovikens IF|SE
 Mzamane FC
 Mzuzu United
+MZVC|NL
 N.A.B. SC|AU
 Na-Me United F.C.|TH
 Nabasa United F.C.|PG
@@ -35655,6 +36874,7 @@ National Football Club|CL
 National Intramural and Recreational Sports Association|US|f
 National University of Laos F.C.|LA
 National Westminster Bank F.C.|GB
+Nationale Nederlanden|NL
 Naugarder SC 1910|DE
 Nauti
 Navalmoral FS|ES
@@ -35664,6 +36884,7 @@ Navy Midshipmen men's soccer|US
 Navy Midshipmen women's soccer|US
 NBK Empire F.C.|MY
 NBN Kanthararom United F.C.|TH
+NBSVV|NL
 NC State Wolfpack men's soccer|US
 NC State Wolfpack women's soccer|US
 NCS FC|NA
@@ -35675,18 +36896,23 @@ Neasden Foundation F.C.|GB
 Neath F.C.
 Nebraska Bugeaters FC|US
 Nebraska Cornhuskers women's soccer|US
+NEC '92|NL
+NEC Delfzijl|NL
 Necmiati|TR
 Nederlands amateurvoetbalelftal
 Nederlands voetbalelftal in 2014
 Nederlands voetbalelftal onder 15
 Nederlands voetbalelftal onder 16
+Nederlands zaterdagelftal|NL
 Nedre Sigdal IF|NO
+Neerlandia '31|NL
 Neeroeteren FC|BE
 Nees Atromitou 2018|GR
 Negele Arsi Ketema
 Negeri Sembilan FC Under-20s and Academy
 Negeri Sembilan United F.C.
 Nelson Eastern Suburbs FC|AU
+NEO '25|NL
 Neos Amfilochos F.C.|GR
 Nepal Army F.C.
 Nepean FC|AU
@@ -35775,6 +37001,7 @@ Newtown Rangers AFC|IE
 Newtown Wanderers F.C.|GB
 NEXUS Miyakonojo FC|JP
 Neza FC
+NFC|NL
 Nganjuk Ladang FC|ID
 Ngawi FC|ID
 Ngozi City FC
@@ -35793,11 +37020,13 @@ Nida Pinczow|PL
 Nidal SC|SY
 Niedersachsen Döhren|DE
 Nielse SV (9546)|BE
+Nieuw Woensel|NL
 Nieuwmoer FC|BE
 Niğde Belediyesispor
 Niğdespor|TR
 Nigrán Club de Fútbol|ES
 Niigata University of Health and Welfare Soccer Club
+Nijmeegsche Voetbalbond|NL|f
 Nilandhoo Sports Club|MV
 Nile City FC|SS
 Nile Eagle FC|SS
@@ -36446,13 +37675,18 @@ NK Zrinski Vinogradci|HR
 NK Zrmanja Obrovac|HR
 NK Župa Dubrovačka Čibača|HR
 NK Županja '77|HR
+NKC'51|NL
 NKF Burbage F.C.|GB
+NKVV|NL
+NLC '03|NL
 NMMU F.C.|ZA
 No Pintcha dos Mosteiros|CV
 No Weapon F.C.|GH
+NOAD '32|NL
 Noarlunga United|AU
 Nobabpur KC|BD
 Nöbbele BK|SE
+NOCKralingen|NL
 Nödinge SK Fotboll|SE
 Nogari Rekub Dum F.C.
 Nogometni klub Ormož|SI
@@ -36464,6 +37698,8 @@ Nong Bua City F.C.|TH
 Nongkseh SS&CC
 Nonouti Football Club|KI
 Nonualco F.C.|SV
+Noordelijk elftal|NL
+Noordpool UFC|NL
 Noordstar VV|BE
 Noorse SV|BE
 Nor IK|SE
@@ -36533,6 +37769,7 @@ North Stars FC
 North Sutherland Rockets Football Club|AU
 North Texas Mean Green women's soccer|US
 North-west Derby|GB
+North-West F.A.|GB
 Northampton Laurels|US
 Northamptonshire County Football Association|GB|f
 Northbridge FC|AU
@@ -36590,10 +37827,13 @@ NSG Oberst Schiel|DE
 Nsingizini Hotspurs Ladies F.C.
 NŠK Podgradina|HR
 NSTC Football Team
+NSV '46|NL
+NSVV|NL
 NTNUI Fotball|NO
 Ntopwa F.C.
 Ntopwa Super Queens|MW
 NTSV Strand 08|DE
+NTVV|NL
 NUBI|DK
 Ñucanchik Pura Sporting Club
 Núcleo Universitario El Vigía ULA|VE
@@ -36602,12 +37842,17 @@ Núcleo Universitario Tovar ULA|VE
 Nueva Cádiz Fútbol Club|VE
 Nueva Santa Rosa CDF
 Nukunu FC
+Nulandia|NL
 Nunawading City FC|AU
 Nuneaton Borough AFC
 Nuneaton Griff F.C.|GB
 Nuorten Koripalloliiga|FI
 Nusaybin Demirspor|TR
+NVC|NL
+NVC Netterden|NL
+NVV Nijmegen|NL
 NW London F.C.|GB
+NWVV|NL
 NY International FC
 Nyava|RU
 Nyborg GIF|DK
@@ -36645,12 +37890,16 @@ OC Beaulieu|DZ
 Oceano Football Club|BR
 Ockelbo IF|SE
 Öckerö IF|SE
+ODC|NL
 Odd Down F.C.|GB
 Odder Fodbold|DK
+ODO|NL
 Odra Chojna|PL
 Odra Krosno Odrzańskie|PL
 Odra Wrocław|PL
+ODS|NL
 Ödsmåls IK|SE
+Odysseus '91|NL
 Oederaner SC|DE
 OFC Kostenets
 OFK 1948 Veľký Lapáš|SK
@@ -36667,7 +37916,9 @@ Ohio State Buckeyes men's soccer|US
 Ohio State Buckeyes women's soccer|US
 Ohtana/Aapua FF|SE
 Ohtanajärvi IK|SE
+OHVV|NL
 Oio Soccer Club|GW
+Oirschot Vooruit|NL
 OK Častkovce|SK
 OK Zrinski Nuštar|HR
 Okahandja Beauties|NA
@@ -36685,6 +37936,8 @@ Oklahoma United FC|US
 Okręgowy Związek Piłki Nożnej w Białymstoku|PL|f
 Okręgowy Związek Piłki Nożnej w Łomży|PL|f
 Okręgowy Związek Piłki Nożnej w Suwałkach|PL|f
+OKSV|NL
+OKVC|NL
 Olajbányász SE Szank|HU
 Old Boys FC
 Old Boys' AFC|NZ
@@ -36695,6 +37948,7 @@ Old Dominion Monarchs men's soccer|US
 Old Dominion Monarchs women's soccer|US
 Old Esthameians F.C.|GB
 Old Foresters F.C.|GB
+Old Forward|NL
 Old Harrovian Association Football Club|GB
 Old Harrovians F.C.
 Old Hill Wanderers F.C.|GB
@@ -36708,6 +37962,7 @@ Old St Mark's F.C.|GB
 Old St Paul's F.C.
 Old Wykehamists F.C.|GB
 Old Xaverians SC
+Oldambtster Boys|NL
 Oldbury Athletic F.C.|GB
 Oldbury Town F.C.
 Oldenborg Idrætsselskab|NO
@@ -36733,6 +37988,7 @@ Olimpija|LV
 Olinda Esporte Clube|BR
 Olinda Futebol Clube|BR
 Olivenza FC|ES
+OLIVEO|NL
 Olivol Football Club|UY
 Ollerton Colliery F.C.|GB
 Ollerton Town F.C.|GB
@@ -36743,7 +37999,10 @@ Oltedal Fotballklubb|NO
 Oltul Curtișoara|RO
 Olukismet FC|NG
 Oly Town FC|US
+Olympia '18|NL
+Olympia '60|NL
 Olympia Bocholt|DE
+Olympia Boys|NL
 Olympia FC Rupelmonde|BE
 Olympia Grünhain|DE
 Olympia Kirrlach|DE
@@ -36774,6 +38033,7 @@ Omegna Calcio 1906|IT
 Omid Khalkhal Ardabil F.C.|IR
 OMS Ingelmunster|BE
 OMSE
+ONA '53|NL
 Once Berlinés|SV
 Once de Abril|CR
 Once Deportivo de Manizales|CO
@@ -36784,6 +38044,9 @@ ONK 6. maj Veljun|HR
 ONK Hasić Gornji Hasić|HR
 ONODERA FC
 Onotoa Football Club|KI
+ONR|NL
+Ons Vios|NL
+Onstwedder Boys|NL
 Ontiñena CF|ES
 Onze Bravos do Malembo|AO
 Open Air Sporting Club|IT
@@ -36799,7 +38062,10 @@ Orange County F.C.
 Orange County NASL
 Orange Walk United FC
 Oranienburger FC Eintracht|DE
+Oranje Blauw '15|NL
+Oranje Nassau Almelo|NL
 Oranje van de Eeuw
+Oranjeplein-Postduiven|NL
 Örbyhus IF|SE
 Orcobol Fútbol Club|BO
 Ordem e Progresso Futebol Clube|BR
@@ -36854,6 +38120,8 @@ OSAKA KOREAN FC|JP
 Osan High School FC
 Osan Middle School FC
 Osbakken Idrettslag|NO
+OSC Amsterdam|NL
+OSC'45|NL
 ÖSG Viktoria 08 Dortmund|DE
 Oshu United FC|JP
 OŠK Rudňany|SK
@@ -36863,10 +38131,12 @@ Oslo-Sparta|NO
 Oslojuvelene FK|NO
 Oslokameratene|NO
 Oslostudentenes Idrettsklubb|NO
+OSM '75|NL
 Osmaniyespor F.C.|TR
 Osnabrücker BV 05|DE
 Osnabrücker SV 16|DE
 Osnabrücker Turnerbund|DE
+OSO|NL
 Osotspa Saraburi F.C. in Asia
 Ostadar Saiarre Kirol Taldea|ES
 Östadkulle SK|SE
@@ -36886,6 +38156,9 @@ Ostiglia Football Club|IT
 Østre Trysil Fotballklubb|NO
 Ostritzer BC|DE
 Osun Babes F.C.|NG
+OSV|NL
+OSV NITA|NL
+OSV Oud-Beijerland|NL
 Osvaldo Soriano Football Club|IT
 Oswestry Cricket Club|GB
 Oswestry F.C.
@@ -36912,9 +38185,18 @@ Ouro Velho Esporte Clube|BR
 Outdoor Games Society|ES
 OutKast F.C.|PH
 Outros esportes praticados pelo Santos Futebol Clube|BR
+OVC '21|NL
 OVC '26
+OVC '85|NL
+Overasseltse Boys|NL
+Overmaas Rotterdam|NL
 Overton United F.C.|GB
 Ovetense Fútbol Club|PY
+OVH|NL
+OVS Oudewater|NL
+OVV|NL
+OVV '67|NL
+OWIOS|NL
 Owlerton F.C.|GB
 Ownership of West Ham United F.C.|GB
 Oxford City Nomads F.C.|GB
@@ -36929,7 +38211,9 @@ Oyak Renault G.S.D.|TR
 Øygarden IL|NO
 Øystre Slidre IL|NO
 Ozark United FC|US
+OZC|NL
 Ózd-Sajóvölgye FSE|HU
+P en T|NL
 P.A.O Kalivion F.C|GR
 P.A.O. Amilla Peristeriou|GR
 P.A.O. Dioikitiriou|GR
@@ -37067,6 +38351,7 @@ PAS Pyrgos 1968|GR
 Pascoe Vale SC|AU
 Pasjonat Dankowice|PL
 Passagem Futebol Clube|BR
+Passart-VKC|NL
 Passos Futebol Clube|BR
 Pastaza Professional Soccer Association|EC|f
 Patacona Club de Futbol|ES
@@ -37088,6 +38373,7 @@ Paulistano Futebol Clube|BR
 Paulsgrove F.C.|GB
 Pavunense Futebol Clube|BR
 Pawtucket F.C.|US
+Pax Hengelo|NL
 Pax of Nagoa SC
 Paysandu Esporte Clube|BR
 Paysandu Foot Ball Club|BR
@@ -37098,6 +38384,7 @@ Peacehaven & Telscombe F.C.|GB
 Peachtree City Lazers|US
 Peak Marwich|GM
 Pearl Pia Ladies F.C.
+PEC '20|NL
 Pécsbányai Bányász
 Pécsi Bányász SC
 Pécsi BTC
@@ -37268,6 +38555,7 @@ Petroleros de Anzoátegui Fútbol Club|VE
 Peusangan Raya F.C.|ID
 PFA Antioquia|CR
 PFA Odin Sarawak F.C.
+PFC|NL
 PFC Český Dub|CZ
 PFC Ludogorets Razgrad Academy|BG
 PFC Victoria London|GB
@@ -37275,6 +38563,8 @@ PFC Vihar Gorublyane|BG
 Pfeiffer Falcons men's soccer|US
 PFK Neftchi
 Pforzheimer FC Frankonia|DE
+PGS/VOGEL|NL
+PH Almelo|NL
 Phangnga F.C.
 Phare Petit-Canal|FR
 Phénix féminin Cavaillon|FR
@@ -37345,6 +38635,8 @@ Pituaçu Futebol Clube Cajazeiras|BR
 PJK Akmenys|LT
 PK United Klaipėda|LT
 PKB Padinska Skela|RS
+PKC '83|NL
+PKC '85|NL
 PKS Berlin|PL
 PKS Sparta Białystok|PL
 PKSK Via Ludus|LT
@@ -37354,6 +38646,7 @@ Plas Madoc FC|GB
 Plateados de Cerro Azul|MX
 Platense women's football team|AR
 Platinum City F.C.|ZA
+Plattenburger Boys|NL
 Player Villafuerte|PE
 Płeso Kijów
 Plungė Sports and Recreation Center|LT
@@ -37485,6 +38778,7 @@ Powerlines F.C.|ZA
 Powiślanka Lipsko|PL
 Powiśle Dzierzgoń|PL
 PPS.Phetchabun City F.C.|TH
+PPSC|NL
 Praca Mołodeczno
 Prainha Futebol Clube|PT
 Prat de Punta Arenas|CL
@@ -37592,6 +38886,7 @@ PS Wonua Bombana|ID
 PSAD Hasanuddin|ID
 PSAD Kodam VI/MLW Balikpapan|ID
 PSAU Aceh Utara|ID
+PSCK|NL
 PSI Yurdumspor Köln|DE
 PSIS Semarang Yunior|ID
 PSKA Agam|ID
@@ -37611,13 +38906,17 @@ PST Bone|ID
 PSTK Tanjungpinang|ID
 PSTS Tanjungpinang|ID
 PSUS Uliala Seith|ID
+PSV '35|NL
 PSV 90 Dessau-Anhalt|DE
 PSV Braunschweig|DE
+PSV Hermandad|NL
 PSV Melveren|BE
 PSV München|DE
 PSV Neustrelitz|DE
+PSV Poortugaal|NL
 PSV Salzburg|AT
 PSV Wesel-Lackhausen|DE
+PSV/av|NL
 PT Young Stars SC
 PTC Pabianice|PL
 PTE-PEAC|HU
@@ -37659,6 +38958,7 @@ Putra Tresna Bali F.C.|ID
 Putte SK|BE
 Putten Idrettsforening|NO
 Pütürge Belediyespor|TR
+PVCV Vleuten|NL
 Pyebank F.C.|GB
 Pyrgos Limassol Women FC|CY
 Pytaguares Futebol Clube|BR
@@ -37683,6 +38983,9 @@ Queens Park Rangers|GB
 Queensland Academy of Sport Football Program|AU
 Queensland Sting FC
 Querétaro F.C. B|MX
+Quick Boys '31|NL
+Quick Boys '31/Venlo|NL
+Quick Steps|NL
 Quick Zone Icons|DM
 Quinara FC|GW
 Quincy Hawks men's soccer|US
@@ -37693,6 +38996,7 @@ R B Ferguson Club
 R. Superbe Kushiro|JP
 R.K. Classic|JP
 R.R.C. Peruwelz|BE
+R.S.V. Antibarbari|NL
 R.V. Juniors|LC
 R.VELHO TAKAMATSU|JP
 Raadsan SC
@@ -37701,6 +39005,7 @@ RÁBA KÖG SK
 Raça Sport Clube|BR
 Rachad de Meknès|MA
 Racing Athletic Florenvillois|BE
+Racing Boys|NL
 Racing Butsel|BE
 Racing Charleroi Couillet Fleurus
 Racing Club de Bruxelles (7759)|BE
@@ -37782,6 +39087,7 @@ Rapid FC|AU
 Rapid KL FC|MY
 Rapid Vienne
 Rapide Chabab El Harrouch|DZ
+Rapiditas|NL
 Rápido Bahía Club de Fútbol|ES
 Rapla JK Atli|EE
 Raplamaa JK|EE
@@ -37809,6 +39115,7 @@ Rävlanda AIS|SE
 Rawtenstall F.C.|GB
 Rayleigh Town F.C.
 Rayo Ciudad Alcobendas CF|ES
+RC & VV Victoria|NL
 RC Celta de Vigo Cantera|ES
 RC de Schaerbeek|BE
 RC Gentbrugge|BE
@@ -37816,11 +39123,14 @@ RC Meldert|BE
 RC Nieuwrode|BE
 RC Saint-Joseph
 RCC Kamsar
+RCL|NL
 RCS Halanzy|BE
 RCS Profondeville|BE
 RCS Verlaine|BE
 RCS Welkenraedt|BE
 RCSJ de Grivegnée|BE
+RCSV Zestienhoven|NL
+Reaal Dronten|NL
 Reading Abbey F.C.|GB
 Reading Amateur F.C.
 Reading F.C. Under-18s and Academy
@@ -37873,6 +39183,7 @@ Real Noorderijk|BE
 Real Olímpico|PE
 Real Oviedo Juvenil|ES
 Real Pajonal|SV
+Real Parbo|NL
 Real Phoenix FC|US
 Real Refineros F.C. CDS
 Real Rovers FC
@@ -37884,7 +39195,9 @@ Real Sport Arte Clube|BR
 Real Sport Club|BR
 Réal Sports de Parakou|BJ
 Real Trópico|BO
+Real United|NL
 Real Xolotlán|NI
+Real Zoetermeer|NL
 Realengo Futebol Clube|BR
 Reales de Miranda|VE
 Reales de Puebla|MX
@@ -37928,9 +39241,11 @@ Regensburger Turnerschaft|DE
 Regent Olympic F.C.|SL
 Reggio Football Club|IT
 Regional Sports|AE
+Regionale Jeugdopleiding|NL|f
 Regis Rangers|US
 Rehoboth FC|GH
 Reichsbahn Cloppenburg|DE
+Reiger Boys Zaalvoetbal|NL
 Reign FK
 Reinsfjell Fotballklubb|NO
 Rekkem Sport|BE
@@ -37953,15 +39268,19 @@ Reposaaren Kunto|FI
 RER|LV
 RES Champlonaise|BE
 RESC Houffaloise|BE
+RESIA '42|NL
 Residencia Provincial de Ávila Club de Fútbol|ES
 Respect F.C.|MY
 Retford F.C.|GB
 Retford Rail F.C.|GB
 Rethymno Football Clubs Association|GR|f
+Reusel Sport|NL
 Reyer Venezia sezione calcio
 Reyes de Texcoco|MX
 Reynir Árskógsströnd|IS
 Rēzekne|LV
+RFC|NL
+RFC 2000|NL
 RFC Bioul 81|BE
 RFC Chaudfontaine|BE
 RFC Daoukro|CI
@@ -37985,6 +39304,7 @@ Rhosllanerchrugog F.C.
 Rhostyllen Victoria FC|GB
 Rhyl & Prestatyn Ladies F.C.|GB
 Rhyl Dragons F.C.
+RIA-W|NL
 Riachão Esporte Clube|BR
 Riachuelo|AR
 Riachuelo Football Club|BR
@@ -38013,6 +39333,7 @@ Rider Broncs men's soccer|US
 Rift Valley United F.C.|KE
 Riga Mariners
 Riihimäen Palloseura|FI
+Rijswijkse Boys|NL
 Rimbo IF|SE
 Rimforsa IF|SE
 Rindal Idrettslag|NO
@@ -38030,6 +39351,7 @@ Rio Maior SC|PT
 Rio Mau Futebol Clube|PT
 Rio Pardo Futebol Clube|BR
 Río Soccer Club SJR|MX
+RIOS '31|NL
 Riostrense Esporte Clube|BR
 Riotinto Balompie|ES
 Ripley Town F.C.|GB
@@ -38052,10 +39374,175 @@ Rivier Raiders|US
 Rixdorfer FC Belle-Alliance|DE
 Riyadh XI
 RJK Märjamaa|EE
+RJO PSV-EHV|NL
+RK BVC|NL
+RKASV|NL
+RKAV|NL
+RKAVC|NL
+RKAVIC|NL
+RKBFC|NL
+RKDEO|NL
+RKDES|NL
+RKDSO|NL
+RKDSV|NL
+RKDVC|NL
+RKEDO SV|NL
+RKESV|NL
+RKFC Lindenheuvel|NL
 RKFC Lindenheuvel-Heidebloem Combinatie
+RKGSV|NL
+RKHBS|NL
+RKHSV|NL
+RKHV Geel-Wit|NL
+RKHVC|NL
+RKIVV|NL
+RKJVV|NL
+RKKSV|NL
 RKM Football Academy
+RKMSV|NL
+RKMVC|NL
+RKO|NL
+RKPSC|NL
+RKPVV|NL
 RKS Radom|PL
+RKSV|NL
+RKSV 't Peeske|NL
+RKSV Aeolus|NL
+RKSV Altior|NL
+RKSV Avesteyn|NL
+RKSV Bekkerveld|NL
+RKSV Blauw-Zwart|NL
+RKSV Boerdonk|NL
+RKSV Bornerbroek|NL
+RKSV Boxtel|NL
+RKSV Brakkenstein|NL
+RKSV BSC|NL
+RKSV Cito|NL
+RKSV Cluzona|NL
+RKSV De Ster|NL
+RKSV De Weebosch|NL
+RKSV De Zweef|NL
+RKSV DIVO|NL
+RKSV DOSR|NL
+RKSV Driel|NL
+RKSV FCV Venlo|NL
+RKSV GDA|NL
+RKSV Griendtsveen|NL
+RKSV Groen Wit|NL
+RKSV Heer|NL
+RKSV Heeze|NL
+RKSV Helenaveen|NL
+RKSV Leonidas-W|NL
+RKSV Liessel|NL
+RKSV Margriet|NL
+RKSV Meerwijk|NL
+RKSV Melderslo|NL
+RKSV Merefeldia|NL
+RKSV Meterik|NL
+RKSV Mierlo-Hout|NL
+RKSV MULO|NL
+RKSV Nemelaer|NL
+RKSV NEO|NL
+RKSV Nunhem|NL
+RKSV Odiliapeel|NL
+RKSV Oisterwijk|NL
+RKSV Olympia Schinveld|NL
+RKSV Prinses Irene|NL
+RKSV Rapid|NL
+RKSV RCD|NL
+RKSV Rhode|NL
+RKSV RODA '23|NL
+RKSV Rood-Wit Willebrord|NL
+RKSV Sarto|NL
+RKSV Schijndel|NL
+RKSV Sint George|NL
 RKSV Spartaan'20
+RKSV Spijk Vooruit|NL
+RKSV Sterksel|NL
+RKSV Sylvia|NL
+RKSV Taxandria|NL
+RKSV TOB|NL
+RKSV TYBB|NL
+RKSV Ulysses|NL
+RKSV Venhorst|NL
+RKSV Venlo|NL
+RKSV VOGIDO|NL
+RKSV Volkel|NL
+RKSV Were Di|NL
+RKSV Wittenhorst|NL
+RKSV Woensel|NL
+RKSVB|NL
+RKSVN|NL
+RKSVO|NL
+RKSVV|NL
+RKTSV|NL
+RKTSV WSJ|NL
+RKTVV|NL
+RKTVV Crescentia|NL
+RKUVC|NL
+RKVB|NL
+RKVCL|NL
+RKVV Almania|NL
+RKVV Bergeijk|NL
+RKVV Best Vooruit|NL
+RKVV Casteren|NL
+RKVV Den Dungen|NL
+RKVV DIA|NL
+RKVV Doenrade|NL
+RKVV Dommelen|NL
+RKVV DSS|NL
+RKVV Eindse Boys|NL
+RKVV EMK|NL
+RKVV Erp|NL
+RKVV Fiducia|NL
+RKVV FIOS|NL
+RKVV Grenswachters|NL
+RKVV Haelen|NL
+RKVV Havantia|NL
+RKVV HAVO|NL
+RKVV Heksenberg|NL
+RKVV JEKA|NL
+RKVV Keldonk|NL
+RKVV Koewacht|NL
+RKVV Maasbracht|NL
+RKVV Maliskamp|NL
+RKVV Mariarade|NL
+RKVV Meerburg|NL
+RKVV Menos|NL
+RKVV METO|NL
+RKVV Miranda|NL
+RKVV Montagnards|NL
+RKVV Nederwetten|NL
+RKVV Neerbeek|NL
+RKVV Nieuw Borgvliet|NL
+RKVV Nijmeegse Boys|NL
+RKVV Obbicht|NL
+RKVV ODIO|NL
+RKVV Oranje Boys|NL
+RKVV Rimboe|NL
+RKVV Rimburg|NL
+RKVV Saenden|NL
+RKVV Schijf|NL
+RKVV Sint Joost|NL
+RKVV Sint Odiliënberg|NL
+RKVV Sint-Michielsgestel|NL
+RKVV Teylingen|NL
+RKVV Tongelre|NL
+RKVV Urmondia|NL
+RKVV Vaesrade|NL
+RKVV Val Aan|NL
+RKVV Vijlen|NL
+RKVV Voerendaal|NL
+RKVV Volharding|NL
+RKVV Waalre|NL
+RKVV Walburgia|NL
+RKVV Weltania|NL
+RKVV Wijnandia|NL
+RKVV Willem I|NL
+RKVV Zwaagdijk|NL
+RKVVL/Polaris|NL
+RKVVM|NL
+RKVVO|NL
 RLC Mesvins|BE
 RM 86 Luxemburg|LU
 RMLI Gosport F.C.|GB
@@ -38065,6 +39552,7 @@ Röbäcks IF|SE
 Robber Chanties|NA
 Robert Morris Colonials men's soccer|US
 Robur|IT
+Robur et Velocitas|NL
 Roc City Boom|US
 ROC Meix-devant-Virton|BE
 Rochdale Town A.F.C.
@@ -38077,12 +39565,15 @@ Rocket City United|US
 Rockford Rampage|US
 Rockingham City FC|AU
 Rockmaster FC
+RODA '28|NL
+Roda Boys Bommelerwaard|NL
 Rødby Boldklub|DK
 Rödeby AIF|SE
 Rodeo SC
 Rodiakos AC|GR
 Rodina Media|RU
 Roffey F.C.|GB
+Rohda '76|NL
 Rohrmoser Fútbol Club|CR
 Rokkatei Maruseizu F. C.|JP
 Rölanda IF|SE
@@ -38100,6 +39591,13 @@ Rømskog Idrettslag|NO
 Rönnängs IK|SE
 Rønne forenede Boldklubber|DK
 Rønne Idrætsklub|DK
+Rood Groen LVC '01|NL
+Rood-Wit '58|NL
+Rood-Wit '62|NL
+Rood-Wit '67|NL
+Rood-Wit Zaanstad|NL
+Rooms Katholieke Velddrielse Sport Club|NL
+Roomsch-Katholieke Federatie van Roomsch-Katholieke Voetbalbonden in Nederland|NL|f
 Roots Alley Ballers|LC
 Rörsjöstaden IF|SE
 Rørvik Idrettslag|NO
@@ -38112,6 +39610,7 @@ Roslagskulla IF|SE
 Rossendale F.C.|GB
 Rossington Main F.C. Ladies
 Rosslyn F.C.
+Rossumse Voetbalvereniging|NL
 Røst Idrettslag|NO
 Rostocker Robben|DE
 Rosyth Dockyard Recreation F.C.
@@ -38159,6 +39658,7 @@ Royton A.F.C.
 Rozel Rovers F.C.|JE
 Rozo FC|GB
 RP IF|SE
+RPC|NL
 RPI Engineers men's soccer|US
 RR Breivelde-Zottegem|BE
 RRC de Boitsfort|BE
@@ -38166,16 +39666,20 @@ RRC de Waterloo|BE
 RRC Estaimpuis|BE
 RRC Longlier|BE
 RS Guadeloupe|FR
+RSC Alliance|NL
 RSC Čechie Slaný|CZ
 RSC Templeuvois|BE
 RSC Tilffois|BE
 RSD Alcalá B|ES
 RSUD Siti Fatimah FC|ID
+RSV|NL
 RSV Borken 22|DE
 RSV Braunschweig|DE
 RSV Drosendorf|DE
 RSV Germania 03 Pfungstadt|DE
 RSV Hertha Münsterberg
+RSV HION|NL
+RSV Hoekpolder|NL
 RSV Union 05 Köln|DE
 RU Auderghem|BE
 RU Hodimontoise|BE
@@ -38217,9 +39721,24 @@ Rutgers Scarlet Knights men's soccer|US
 Rutgers Scarlet Knights women's soccer|US
 Rutherglen F.C.
 Ruy Barbosa Futebol Clube|BR
+RV & AV Steeds Hooger|NL
 RV 09 Gleiwitz
+RVA Anadolu|NL
+RVC '33|NL
 RVC Hoboken|BE
 RVgg Ostmark-Hansa Danzig
+RVV AGE|NL
+RVV Blijdorp|NL
+RVV COAL|NL
+RVV DHZ|NL
+RVV Kocatepe|NL
+RVV LMO|NL
+RVV Overschie|NL
+RVV Schiebroek '94|NL
+RVV Semper Altius|NL
+RVV Swift Boys|NL
+RVV VOB|NL
+RVW|NL
 RWDM Girls|BE
 RWL Sport|BE
 Rybak Trzebież|PL
@@ -38232,12 +39751,17 @@ Ryssby IF|SE
 S.C. Panionios Dalamanaras|GR
 S.N.D. Sloga Subotica|HR
 S.V. Caravan|SR
+S.v. de Valleivogels|NL
+S.v. Enkhuizen|NL
+S.V. Hilvaria|NL
 S'Amuser FC|TL
 SA Mérignac|FR
 Sá Viana Futebol Clube|BR
 Sääksmäen Sopu|FI
 Saalfeld Titans|DE
 Saaremaa JK aameraaS|EE
+Saasveldia|NL
+SAB|NL
 SAB Spartans SC
 Sabaria SE|HU
 Sabroso Sport Clube|PT
@@ -38317,6 +39841,8 @@ Sam Nelly Football Club
 Samail SC|OM
 Samba Kickers Kienberg (Ghana_Traunwalchen)
 Sameera FC|SA
+Samenspel Doet Overwinnen Ulft Combinatie|NL
+Samenspel Doet Zegevieren Zevenaar|NL
 Samford Bulldogs women's soccer|US
 Samos Football Clubs Association|GR|f
 Samsungücü|TR
@@ -38469,6 +39995,8 @@ Saxon Rovers F.C.|ZA
 Saxonia Bernsbach|DE
 Saxons F.C.|GB
 Sayles Finishing Plant F.C.|US
+SBV|NL
+SC 't Zand|NL
 SC 08 Hellas Chemnitz
 SC 09 Brachbach|DE
 SC 09 Erkelenz|DE
@@ -38477,13 +40005,20 @@ SC 1910 Halberstadt|DE
 SC 1911 Großröhrsdorf|DE
 SC 1921 Obermaßfeld|DE
 SC Aarschot|BE
+SC AH '78|NL
 SC Alstertal-Langenhorn|DE
+SC Amstelwijck|NL
+SC Angelslo|NL
 SC Anger|DE
 SC Armin München|DE
 SC Bad Sauerbrunn|AT
+SC Badhoevedorp|NL
+SC Balkbrug|NL
 SC Baltai Kaišiadorys|LT
 SC Baltic Panevėžys|LT
+SC Bant|NL
 SC Bastia B|FR
+SC Bemmel|NL
 SC Bernburg|DE
 SC Binningen|CH
 SC Birkenfeld|DE
@@ -38491,25 +40026,40 @@ SC Birštonas|LT
 SC Bizet-Ploegsteert|BE
 SC Blücher 01 Hamburg
 SC Böckingen
+SC Bolsward|NL
 SC Borsigwalde 1910|DE
 SC Borussia Lindenthal-Hohenlind|DE
+SC Botlek|NL
+SC Brachterbeek|NL
 SC Brega 09 Brieg|PL
+SC Brummen|NL
 SC Brunn am Gebirge|AT
+SC Buitenboys|NL
+SC Caberg|NL
 SC Corso 1899 Berlin
+SC Creil|NL
 SC de Néchin|BE
 SC des Westens 1897
 SC Donaustadt
 SC Dortmund 97/08|DE
 SC Düsseldorf-West|DE
+SC Dynamo|NL
+SC EDS|NL
 SC Egenbüttel|DE
 SC Eintracht|US
 SC Eintracht 09 Großdeuben|DE
 SC Eintracht Freising|DE
 SC Eintracht Schkeuditz|DE
 SC Eintracht Sportfreunde Windecken|DE
+SC Elim|NL
 SC Elmenhorst|DE
+SC Elshout|NL
+SC Emmeloord|NL
 SC Emmen|CH
+SC Erica|NL
 SC Erika 1915 Schneidemühl
+SC Espel|NL
+SC Everstein|NL
 SC Fenerbahçe|TR
 SC Filež|HR
 SC Fortuna Köln|DE
@@ -38518,78 +40068,119 @@ SC Freising|DE
 SC Freital|DE
 SC Frem Wien|AT
 SC Gaißach|DE
+SC Gastel|NL
 SC Germania 09 Herne|DE
 SC Germania Düren|DE
 SC Germania Erftstadt-Lechenich|DE
 SC Golling|AT
+SC Gorkum|NL
 SC Grün-Weiß Vallendar|DE
+SC GSC|NL
 SC Günselsdorf|AT
 SC Gutach-Bleibach
 SC Halberg Brebach|DE
 SC Harland|AT
 SC Harsum|DE
 SC Hemmingen-Westerfeld|DE
+SC Hercules Zaandam|NL
 SC Hérouville|FR
 SC Herzogenburg|AT
 SC Himberg|AT
 SC Hirschwang|AT
 SC Hoegaarden-Outgaarden|BE
+SC Hoevelaken|NL
+SC Irene|NL
+SC Jekerdal|NL
 SC Jong Sint-Gillis|BE
 SC Kalsdorf|AT
 SC Kalvarija|LT
 SC Kapellen-Erft|DE
 SC Kittsee|AT
+SC Klarenbeek|NL
 SC Köln-Mülheim Nord|DE
 SC Korb|DE
 SC Kriens|CH
+SC Kruisland|NL
 SC Laa/Thaya|AT
 SC Lahr|DE
 SC Langenhagen|DE
 SC Lauchringen|DE
+SC Leeuwen|NL
 SC Lehe-Spaden|DE
+SC Lemele|NL
+SC Leovardia|NL
 SC Lichtenplatz|DE
+SC Loppersum|NL
+SC Lutten|NL
 SC Maccabi Lyon|FR
 SC Marchegg|AT
 SC Marchtrenk|AT
 SC Mauerbach|AT
 SC Mautner Markhof|AT
+SC Meddo|NL
 SC Melle 03|DE
 SC Mer Negro (Caracas)|VE
 SC Miliana|DZ
+SC Millingen|NL
+SC Monster|NL
 SC Montignies|BE
 SC Morlaix|FR
+SC Muiden|NL
+SC Muiderberg|NL
 SC München-Süd|DE
 SC Narjanta|LT
+SC Neptunus|NL
 SC Neubau|AT
 SC Neunkirchen|AT
 SC Norden-Union Berlin
+SC Nowruz|NL
 SC Oberhavel Velten|DE
 SC Oberlahnstein|DE
 SC Oberlahnstein 09|DE
 SC Olimpas Mažeikiai|LT
+SC Olympus|NL
+SC OMC|NL
+SC Oranje|NL
+SC Oranje Zwart Helmond|NL
 SC Ortmann|AT
+SC Overamstel|NL
+SC Overwetering|NL
 SC Petit-Waret|BE
+SC PGEM|NL
 SC Pinkafeld|AT
 SC Preußen 1909 Halberstadt|DE
 SC Preußen Altenessen|DE
+SC Purmerland|NL
 SC Pustá Polom|CZ
 SC Rapide Wedding 1893|DE
 SC Real Mississauga|CA
 SC Regensburg|DE
 SC Reichersbeuern|DE
+SC REMO|NL
 SC Retz|AT
 SC Rheden
 SC Rhein-Ahr Sinzig|DE
+SC Rijnland|NL
 SC Roland Beckum|DE
+SC Roswinkel|NL
 SC Röthis|AT
+SC Rouveen|NL
 SC Savingė|LT
+SC Scheemda|NL
 SC Schöftland|CH
 SC Schwarz-Weiss 06 Düsseldorf|DE
 SC Schwarz-Weiß Köln|DE
 SC Siegelbach|DE
+SC Sloten/Rivalen|NL
 SC Sopron|HU
+SC Spaland|NL
+SC Spirit '30|NL
 SC St. Ruprecht/Raab|AT
 SC St. Stefan|AT
+SC Stadskanaal|NL
+SC Stadspark|NL
+SC Stavenisse|NL
+SC Susteren|NL
 SC Torrevieja CF|ES
 SC TOTTORI DREAMS|JP
 SC Trausdorf|AT
@@ -38601,6 +40192,8 @@ SC Unterfrauenhaid|AT
 SC Untersiebenbrunn|AT
 SC Uxama
 SC Vahr-Blockdiek|DE
+SC Valburg|NL
+SC Veluwezoom|NL
 SC Victoria 1914 Templin|DE
 SC Vier- und Marschlande|DE
 SC Viktoria 04 Rheydt|DE
@@ -38608,33 +40201,59 @@ SC Viktoria 1911 Stargard|DE
 SC Viktoria Nürnberg|DE
 SC Viktoria XXI|AT
 SC Vistula Garfield|US
+SC Voorland|NL
+SC Waarde|NL
 SC Wedemark|DE
+SC Welberg|NL
+SC Wesepe|NL
 SC Wessling|DE
+SC Westervoort|NL
 SC Weyhe|DE
 SC Wiekevorst|BE
 SC Willingen|DE
+SC Woerden|NL
 SC Wohlensee|CH
 SC Zichen-Zussen-Bolder|BE
 SC Zonnebeke|BE
 SC/ESV Pandrof|HR
+SCD '33|NL
+SCD '83|NL
+SCE|NL
+SCG|NL
+SCG '18|NL
+SCH '44|NL
 Schadrac Football Club
+Schagen United|NL
 Schelle Sport|BE
 Schid Kijów|UA
 Schilde SK|BE
 Schmalfelder SV|DE
 Schorne College F.C.
 Schweriner SV 03|DE
+SCI|NL
 SCM Argeș Pitești|RO
 SCM Gloria Buzău|RO
 SCM Zalău|RO
+SCMH|NL
+SCN|NL
+SCO '63|NL
+SCO/TOFS|NL
 Scorpion de Bey|CM
 Scorpión FC|NI
 Scourie F.C.|GB
+SCPB '22|NL
+SCR|NL
 SCR Altach Juniors|AT
 SCS Jai-Hind|SR
+SCS Wanica Star|NL
+SCSV De Ster|NL
 SCU Ardagger|AT
 SCU Emlichheim|DE
+SCV '58|NL
+SCW|NL
 SCW Göttingen|DE
+SCW'23|NL
+SCZ|NL
 SC松江
 SD Compostela B|ES
 ŠD Cven|SI
@@ -38647,8 +40266,14 @@ SD United|US
 SD Valiño Cabo de Cruz|ES
 SD Vilasantar|ES
 SD Villaverde Norte|ES
+SDC '12|NL
 SDC Teixeiro|ES
+SDO '39|NL
+SDO '63|NL
+SDOB|NL
 SDR San Lázaro|ES
+SDS '55|NL
+SDV Rotterdam|NL
 SDYuSShOR-4 Sports School Volzhskiy
 SE Dons
 SE Sokół Porto Alegre|PL
@@ -38666,11 +40291,13 @@ Seattle Redhawks women's soccer|US
 Seattle Sounders FC Academy|US
 Seattle Sporting FC|US
 Sebat Gençlikspor
+SEC|NL
 Seca Sport Club|VE
 Sección de Acción Deportiva Galáctico Pegaso|ES
 Section sportive saint-pauloise
 Security Forces United
 SEF Junak Kurytyba|PL
+SEH|NL
 Şehitkamil Belediyespor|TR
 Seinäjoen Maila-Jussit|FI
 Seinäjoen Mimmiliiga|FI
@@ -38697,6 +40324,7 @@ Sennans IF|SE
 Sensunte Cabanas|SV
 Sényő FC|HU
 Senzala Futebol Clube|BR
+SEOLTO|NL
 Seosan Pioneer FC|KR
 Seoul Phoenix FC|MY
 Sepsiszentgyörgyi SE
@@ -38709,6 +40337,7 @@ Serhat Ardahanspor|TR
 Serrekunda United FC|GM
 Serres Football Clubs Association|GR|f
 Service of Physical and Pupil Education of Cities Police|GR
+SES Langenboom|NL
 Sesa Football Academy|IN
 Sesa Football Academy
 Setaregan Varamin FSC
@@ -38767,7 +40396,10 @@ SG Waldfischbach|DE
 SG Walluf|DE
 SG Westend Frankfurt|DE
 SGFC Athletics Sport Club|NG
+SGHA|NL
+SGO|NL
 SGO Bremen|DE
+SGVV '07|NL
 Shabab Al-Meshahda SC|IQ
 Shabab Al-Watan SC|IQ
 Shabab Sarrout Club
@@ -38877,6 +40509,8 @@ Singburi United F.C.|TH
 Singhtarua F.C. in Asian football|TH
 Singleton Strikers SC|AU
 Singsås IL|NO
+Sint Boys DES|NL
+Sint Joris|NL
 Sint-Anneke Sport|BE
 Sint-Bavo Overboelaere|BE
 Sint-Dymphna FC Zammel|BE
@@ -38904,8 +40538,11 @@ Sivasspor A2|TR
 Şırnakspor|TR
 SJ Virtuosos F.C.|MY
 SJK Leisi|EE
+SJO/SSA SVEB-Sporting ST|NL
 Sjöbo IF|SE
 Sjötulls BK|SE
+SJS|NL
+SJVV|NL
 SK 10 Premium Tartu
 SK Aaigem|BE
 SK Admira Linz|AT
@@ -39099,6 +40736,7 @@ Skjold BF
 SKK Daugis|LT
 SKK Prievidza Dolphins|SK
 SKN St. Pölten Juniors|AT
+SKNWK|NL
 SKO Merchtem|BE
 Skodje IL|NO
 Skødstrup SF|DK
@@ -39125,7 +40763,9 @@ Skromberga GIF|SE
 Skudenes UIL|NO
 Skultuna IS|SE
 Skurups AIF|SE
+SKV|NL
 SKV Oostakker|BE
+SKVW|NL
 Skylark FC|BD
 Skylark Football Club|BD
 Skyllbergs IK|SE
@@ -39142,6 +40782,7 @@ Slavia Winterslag|BE
 Slawi United F.C.|ID
 Sławija Kijów
 Slazengers F.C.|GB
+Slekker Boys|NL
 Slidre/Røn Fotballklubb|NO
 Sliema Rangers FC|MT
 Slivnishki Geroy|BG
@@ -39152,10 +40793,13 @@ Smålandsstenars GoIF|SE
 Smedjebackens FK|SE
 Smena Volkovysk|BY
 Smethwick Rangers F.C.|GB
+SML|NL
 Smørås Idrettslag|NO
 SMU Mustangs|US
 SMU Mustangs women's soccer|US
+SMVC Fair Play|NL
 Snarøya Sportsklubb|NO
+SNC '14|NL
 Snejbjerg SG&I|DK
 Snekkersten Idrætsforening|DK
 Snertingdal IF|NO
@@ -39170,9 +40814,11 @@ Snohomish United
 Snow Badgers|US
 Snowdown Colliery Welfare F.C.|GB
 SO Millau|FR
+SO Soest|NL
 Soarense Sport Clube|PT
 Sobantu Shooting Stars|ZA
 Soberano Zamora Fútbol Club|MX
+Soccer Boys|NL
 Soccer Intellectuals Ladies F.C.|GH
 Soccer Nova Scotia|CA|f
 Social Venus de Huacho|PE
@@ -39396,11 +41042,23 @@ Southwell City F.C.|GB
 Southwest Florida Manatees|US
 Sövestads IF|SE
 Soyol SC|MN
+SP Eefde|NL
+SP Haarlo|NL
+SP Lochem|NL
 SP Milizac|FR
+SP Neede|NL
+SP Rekken|NL
+SP Slenaken '63|NL
+SP Teuge|NL
+SP Zweeloo|NL
 Spandauer SC Germania 1895
 Spangereid IL|NO
 Spanish Town Police FC|JM
+Sparta '18|NL
+Sparta '25|NL
+Sparta '30|NL
 Sparta Appels|BE
+Sparta AV|NL
 Sparta Bevere|BE
 Sparta Białystok|PL
 Sparta Bydgoszcz|PL
@@ -39414,10 +41072,13 @@ Sparta Oborniki|PL
 Sparta Poznań|PL
 Sparta Prudnik|PL
 Sparta Râmnicu Vâlcea|RO
+Sparta Rotterdam Youth|NL
 Sparta Waasmunster|BE
 Sparta Wortegem|BE
+Sparta Youth Academy|NL
 Sparta Zabrze|PL
 Sparta/Bragerøen|NO
+Spartaan'20|NL
 Spartak Hrdlořezy
 Spartak Korosteń|UA
 Spartaku Korcza|AL
@@ -39441,6 +41102,7 @@ Spokane Black Widows|US
 Spokane Shine|US
 Spöland Vännäs IF|SE
 Spölands IF|SE
+Spoordonkse Boys|NL
 Sport Agustino|PE
 Sport athlétique Gazinet-Cestas|FR
 Sport Cabinda e Benfica|AO
@@ -39509,7 +41171,17 @@ Sport Viseu e Benfica|PT
 Sport Vitarte|PE
 Sportbrüder Bydgoszcz|PL
 Sportbrüder Leipzig|DE
+Sportclub Daarle|NL
+Sportclub Demen Dieden Langel|NL
+Sportclub Denekamp|NL
+Sportclub Deventer|NL
 Sportclub Elite von 1921|DE
+Sportclub Groessen|NL
+Sportclub Kotten|NL
+Sportclub Markelo|NL
+Sportclub N.E.C.|NL
+Sportclub Overdinkel|NL
+Sportclub Venlo '54|NL
 Sportfreunde 1902 Esslingen|DE
 Sportfreunde Daaden|DE
 Sportfreunde Düren|DE
@@ -39526,7 +41198,12 @@ Sportfreunde Walsum|DE
 Sportgemeinschaft (DDR)|DD
 Sportgymnasium Chemnitz|DD|a
 Sporth Clube Corinthians|BR
+Sporting '70|NL
 Sporting Academics F.C.|JE
+Sporting Adrichem|NL
+Sporting Almere|NL
+Sporting Amsterdam|NL
+Sporting Andijk|NL
 Sporting Association|PE
 Sporting Bellavista|PE
 Sporting Bishop's Waltham F.C.|GB
@@ -39568,15 +41245,23 @@ Sporting FC Haren|BE
 Sporting Football Club of Mahon|ES
 Sporting Fry|PE
 Sporting Gent|BE
+Sporting HAC|NL
 Sporting Heldergem|BE
 Sporting Khalsa F.C. Women
+Sporting Krommenie|NL
+Sporting Leiden|NL
 Sporting Malou|BE
+Sporting Maroc|NL
+Sporting Martinus|NL
 Sporting Mechelen|BE
 Sporting Merelbeke|BE
 Sporting Nevok Gruitrode|BE
 Sporting Nijlen|BE
+Sporting Noord|NL
 Sporting Rollegem|BE
 Sporting Sint-Anna|BE
+Sporting Sittard '13|NL
+Sporting ST|NL
 Sporting Tisselt|BE
 Sporting Turnu Măgurele|RO
 Sporting Universidade|ES
@@ -39592,6 +41277,8 @@ Sportivo Pedal Club|AR
 Sportivo Tintina|AR
 Sportivo Unión|PE
 Sportkring Kemzeke|BE
+Sportlust Glanerbrug|NL
+Sportlust Vroomshoop|NL
 Športno društvo Apače|SI
 Športno društvo Hajdina|SI
 Sportovní klub Horní Suchá
@@ -39623,6 +41310,7 @@ Sportsklubben Wing|NO
 Sportsman Buenos Aires|AR
 Sportul Municipal Vaslui
 Sportunion Wolfern|AT
+Sportverband Blauw-wit Roosendaal|NL
 Sportverein 1929 Wagenschwend e.V.|DE
 Sportverein Eberau|AT
 Sportverein Jugendland
@@ -39631,7 +41319,10 @@ Spring Arbor Cougars women's soccer|US
 Springbank F.C.|GB
 Springvale White Eagles|AU
 Sprotavia Szprotawa|PL
+SPS|NL
 Spurs Ladies|ZA
+SPV|NL
+SPV '81|NL
 SpV Hohenzollern-Hertha Kiel|DE
 SpV Teutonia 08 Lippstadt|DE
 SpVg Brakel|DE
@@ -39689,6 +41380,7 @@ SpVgg Trier-Zewen 1920|DE
 SpVgg Untertürkheim 07|DE
 Spvgg Weiskirchen|DE
 SpVgg-VfB 1918 Beuthen
+SPW|NL
 SR Komatsu
 SRC Alytus|LT
 Sredec Sofia
@@ -39700,12 +41392,18 @@ SS Progresul Timișoara|RO
 SS Rivière Sport|FR
 SSA Futebol Clube|BR
 Ssangyong cement football team
+SSC '55|NL
 SSC-B Boromo|BF
 SSD Opoeteren|BE
+SSE|NL
 SSG Nikola Tesla Hamburg|DE
 SSK Klaipėda|LT
 ŠSK Šiauliai|LT
 SSK Šiaulių Grifas-Ekso|LT
+SSOC|NL
+SSS'18|NL
+SSV|NL
+SSV '65|NL
 SSV 07 Schlotheim|DE
 SSV 1882 Klostermansfeld|DE
 SSV Blau-Weiß Gersdorf|DE
@@ -39716,6 +41414,7 @@ SSV Germania 1900 Wuppertal|DE
 SSV Neustadt/Sachsen|DE
 SSV Rantzau Barmstedt|DE
 SSV Textima Chemnitz|DE
+SSV Toofan|NL
 SSV Vorsfelde|DE
 SSVgg Bunzlau
 St Albans F.C.|GB
@@ -39865,6 +41564,7 @@ Steyning Town F.C.|GB
 STIA Sousse|TN
 Sticker A.F.C.|GB
 Stigens IF|SE
+Stiphout Vooruit|NL
 Stock Exchange of Thailand Football Club
 Stöcke IF|SE
 Stockholm TFF
@@ -39885,6 +41585,7 @@ Stokkem VV|BE
 Stokmarknes Idrettslag|NO
 Stomil Grudziądz|PL
 Stomil Poznań|PL
+Stompwijk '92|NL
 Stone Old Alleynians F.C.|GB
 Stonefield F.C.
 Stonehaven F.C.|GB
@@ -39908,10 +41609,12 @@ Storia del Torino Football Club|IT
 Storia dell'Associazione Sportiva Dilettantistica Sport Club Nissa 1962|IT
 Storia dell'Aston Villa Football Club
 Storia della Casertana Football Club|IT
+Storica|NL
 Storm Bodø Fotballklubb|NO
 Storm Center's|JP
 Storm FC
 Storm Hidalgo|MX
+Stormvogels '28|NL
 Stormvogels Haasrode|BE
 Stormvogels Koekelare|BE
 Stormvogels Loppem|BE
@@ -39992,6 +41695,8 @@ Supporters du Stade rennais football club|FR
 Supreme Ladies F.C.|GH
 Surf Coast FC|AU
 Surfers Paradise Apollo Soccer Club|AU
+Surinam Boys|NL
+Suriprofs|NL
 Surma Poznań|PL
 Surrey County Football Association|GB|f
 Surrey United Firefighters|CA
@@ -40006,6 +41711,7 @@ SuS Nippes 12|DE
 SuS Oberaden|DE
 SuS Olfen|DE
 SuS Timmel|DE
+Susterse Boys|NL
 Sutherland United F.C.|GB
 Sutton Town A.F.C.|GB
 Sutton Trinity F.C.|GB
@@ -40013,6 +41719,8 @@ Sutton United F.C.
 Suure-Jaani SK Kirm|EE
 Suuuuuu FC|ES
 Suvermez Kapadokyaspor
+SV 's-Graveland|NL
+SV 't Harde|NL
 SV 03 Eisfeld|DE
 SV 06 Lehrte|DE
 SV 07 Braunschweig
@@ -40035,68 +41743,152 @@ SV 1927 e.V. Seckach|DE
 SV 1936 Saasen|DE
 SV 1963 Unterneukirchen|DE
 SV 94 Geringswalde|DE
+SV Aarlanderveen|NL
 SV Aartselaar|BE
+SV Abdissenbosch|NL
+SV Achterveld|NL
 SV Adler Niederfischbach|DE
 SV Adler Osterfeld|DE
 SV Adler Weidenhausen|DE
 SV Adorf/Erzgebirge|DE
+SV Advendo|NL
+SV Aerdt|NL
 SV Alemannia 1911 Gelsenkirchen|DE
 SV Allemannia 08 Jessen|DE
 SV Allensbach|DE
+SV Alliance '22|NL
+SV Almelo|NL
+SV Almen|NL
+SV Almere|NL
+SV Altweerterheide|NL
+SV Always Forward|NL
 SV Amicitia 1900 Forst
+SV Anadolu|NL
 SV Andritz|AT
+SV Angeren|NL
 SV Anzegem|BE
+SV Apollo '69|NL
 SV Arendsee 1920|DE
+SV Argo|NL
 SV Arminia Fuhrbach|DE
 SV Arnoldstein|AT
 SV ASA Atsch|DE
 SV Askania Schipkau|DE
+SV Asonia|NL
 SV Asse|BE
 SV Athena|SR
 SV ATUS Ferndorf|AT
 SV Aubing|DE
+SV Audacia|NL
 SV Auerhammer|DE
+SV Aurora|NL
+SV Austerlitz|NL
+SV Baarn|NL
 SV Bardenbach|DE
 SV Barth 1950|DE
+SV Basteom|NL
+SV Batavia '90|NL
+SV Beatrix|NL
+SV Bedum|NL
 SV Beeckerwerth|DE
+SV Beemster|NL
 SV Beierfeld|DE
 SV Bergisch Gladbach 09|DE
 SV Berliner Brauereien|DE
+SV Bernardus|NL
 SV Bevern|DE
+SV Beverwijk|NL
 SV Biemenhorst|DE
 SV Blau Weiss Berolina Mitte 49|DE
 SV Blau-Gelb Darmstadt|DE
 SV Blau-Weiß Dingden|DE
 SV Blau-Weiß Groß Lindow 1909|DE
 SV Blau-Weiß Zorbau|DE
+SV Blauw Wit|NL
 SV Blauw Wit Temse|BE
+SV BLC|NL
 SV Blindenmarkt|AT
+SV Blokzijl|NL
 SV Boelare Eeklo|BE
+SV Bolnes|NL
+SV Bon Boys|NL
 SV Borbeck|DE
+SV Borger|NL
 SV Börnsen|DE
 SV Brackwede|DE
 SV Brackwede
 SV Brake|DE
+SV Brandevoort|NL
+SV Bredevoort|NL
 SV Breinig|DE
+SV Broekland|NL
 SV Brücken|DE
 SV Brünen|DE
+SV Brunssum|NL
+SV BSM|NL
+SV Budel|NL
 SV Bühlertal|DE
+SV Buren|NL
+SV BZC/Zuiderpark|NL
+SV Candia '66|NL
+SV Capelle|NL
+SV Carvium|NL
 SV Castrop 02|DE
+SV CDW|NL
+SV Charlois|NL
+SV CHC|NL
 SV Chemie Guben|DE
+SV Colmschate '33|NL
+SV Concordia|NL
 SV Concordia Beuren|DE
 SV Concordia Nachterstedt|DE
+SV Concordia-Wehl|NL
 SV Corso 02 Leipzig|DE
 SV Croatia Griesheim 1976|HR
 SV Croatia Hannover|HR
+SV CUPA|NL
+SV CWO|NL
+SV Dalfsen|NL
+SV De Braak|NL
+SV De Foresters|NL
+SV De Glind|NL
+SV de Heracliden|NL
+SV De Koog|NL
+SV de Paasberg|NL
+SV De Rijp|NL
+SV De Valken|NL
+SV De Vecht|NL
+SV De Wilper Boys|NL
+SV Dedemsvaart|NL
+SV DEHMusschen|NL
+SV Delden|NL
 SV Dellach/Gail|AT
+SV Deltasport Vlaardingen|NL
+SV Den Hoorn|NL
 SV Deutz 05|DE
+SV DHL|NL
+SV Diemen|NL
 SV Diesenbach|DE
+SV Dinxperlo|NL
+SV DIO|NL
+SV DIOS|NL
 SV Dirmingen|DE
 SV DJK Kolbermoor|DE
 SV Döbern|DE
 SV Donaustauf|DE
+SV Donk|NL
+SV Drieborg|NL
+Sv DSV|NL
+SV DTS|NL
 SV Ducherow
 SV Duissern 1923|DE
+SV Duiveland|NL
+SV DWO|NL
+Sv DWSH '18|NL
+SV Eemnes|NL
+SV Een|NL
+SV Egchel|NL
+SV Eikenderveld|NL
 SV Einheit 1875 Worbis|DE
 SV Eintracht 06 Trier|DE
 SV Eintracht Dolberg|DE
@@ -40108,122 +41900,265 @@ SV Eintracht Lollar|DE
 SV EK Veilsdorf|DE
 SV Elstertal Silbitz/Crossen|DE
 SV Elz|DE
+SV EMS|NL
+SV Ens|NL
+SV Enter|NL
+SV Epen|NL
+SV Epse|NL
+SV Erasmus|NL
 SV Erzhausen|DE
 SV Essling|AT
+SV Estria|NL
 SV Estudiantes
 SV Fortschritt Neustadt-Glewe|DE
 SV Fortuna '50 Neubrandenburg|DE
 SV Fortuna Bottrop 1932|DE
 SV Fortuna Langenau|DE
 SV Fortuna Regensburg|DE
+SV Fortuna Winterswijk|NL
 SV Frauenbiburg|DE
 SV Gaflenz|AT
 SV Gailingen|DE
 SV Garsten|AT
+SV Geel Wit '20|NL
+SV Geel-Zwart '30|NL
+SV Geinburgia|NL
+SV Geinoord|NL
 SV Gelb-Weiß Hamborn 1930|DE
+SV Gelders Eiland|NL
 SV Germania 08 Roßlau|DE
 SV Germania Adelsheim|DE
 SV Germania Osijek|HR
 SV Germania Tangerhütte|DE
 SV Germania Vinkovci|HR
+SV Geuldal|NL
+SV Giethoorn SE|NL
 SV Gifhorn|DE
 SV Gleinstätten|AT
 SV Glückauf Bleicherode|DE
 SV Gols|AT
 SV Göttelborn|DE
+SV Gouda|NL
 SV Graf Schwerin Deutsch Krone|DE
+SV Graftdijk|NL
+SV Gramsbergen|NL
+SV Grashoek|NL
 SV Groitzsch 1861|DE
+SV Grol|NL
+SV Grolse Boys|NL
 SV Groningen|SR
 SV Großpostwitz-Kirschau|DE
 SV Grün-Weiß Triptis|DE
 SV Grün-Weiß Weißwasser|DE
 SV Güssing|AT
+SV Haarle|NL
 SV Haidlfing|DE
 SV Haiming|AT
 SV Haka Traun|AT
+SV Halle|NL
 SV Hamborn 07|DE
 SV Hamborn 1890|DE
 SV Hannersdorf|AT
 SV Happy Evita Girls|SR
+SV Harfsen|NL
+SV Harskamp|NL
+SV Haslou|NL
+SV Hatto Heim|NL
+SV Hector|NL
+SV Heerewaarden|NL
+SV Heerlen|NL
+SV Heeten|NL
 SV Heiligenkreuz|AT
+SV Heinenoord|NL
+SV Heinkenszand|NL
+SV Helenaveen Griendtsveen|NL
+SV Helios|NL
 SV Helios 02 Leipzig|DE
 SV Helios 24 Dresden|DE
 SV Hellern|DE
 SV Hemmerden|DE
 SV Herkol Neerpelt|BE
+SV Hertha|NL
 SV Hertha Finsterwalde|DE
+SV Heumen|NL
+SV Heusden|NL
+SV Heythuysen|NL
 SV Hilden-Nord|DE
+SV Hillegom|NL
+SV HMS|NL
+SV HODO|NL
+SV Hoedekenskerke|NL
 SV Hohenfurch|DE
 SV Hohenmölsen|DE
 SV Holthausen/Biene|DE
+SV Hoofddorp|NL
+SV Hoogersmilde|NL
 SV Horchheim|DE
 SV Horst-Emscher 08|DE
 SV Hötensleben|DE
+SV Houten|NL
+SV Houtwijk|NL
+SV Huiswaard|NL
+SV Hulsberg|NL
 SV Hundsheim|AT
 SV Illingen|DE
+SV Ilpendam|NL
 SV Ingelmunster|BE
 SV Isolator Neuhaus-Schierschnitz|DE
 SV Johannstadt 90|DE
+SV Juliana '32|NL
 SV Jungingen|DE
+SV Kadoelen|NL
+SV KDO|NL
+SV Keijenburgse Boys|NL
+SV Kerkrade|NL
+SV Kickers '69|NL
+SV Kilder|NL
 SV Klausen|DE
+SV Kleine Sluis|NL
+SV KLM|NL
+SV KMD|NL
+SV Koedijk|NL
 SV Köln-Merkenich|DE
 SV Kray 04|DE
 SV Kressbronn|DE
+SV Kronenberg|NL
 SV Krottendorf|AT
 SV Kuchl|AT
 SV Kukmirn|AT
+SV Laar|NL
+SV Langeberg|NL
+SV Laren '99|NL
 SV Laubusch|DE
+SV Leidschenveen|NL
 SV Leipzig Nordwest|DE
 SV Leipzig-Thekla|DE
 SV Leithaprodersdorf|AT
 SV Leiwen|DE
+SV Lelystad '67|NL
+SV Leones|NL
+SV Leunen|NL
+SV Leveroy|NL
+SV LEW|NL
+SV Lierop|NL
+SV Lijnden|NL
 SV Löbau 1911|DE
 SV Lochau|AT
 SV Löhne-Obernbeck|DE
+SV Loil|NL
 SV Loipersbach|AT
 SV Lok Engelsdorf|DE
 SV Lok Nossen|DE
 SV Lokomotive Aschersleben|DE
+SV Lombardijen|NL
+SV Loo|NL
+SV Loosdrecht|NL
+SV Loosduinen|NL
+SV Lopik|NL
+SV Lottum|NL
 SV Ludesch|AT
 SV Mackenbach|DE
+SV Madestein|NL
+SV Maluku|NL
+SV Mariënheem|NL
 SV Markt St. Martin|AT
+SV Marum|NL
+SV Marvilde|NL
+SV MEC '07|NL
+SV Meerkerk|NL
 SV Memmelsdorf/Ufr.|DE
 SV Merkur 06 Oelsnitz|DE
 SV Merkur 1913 Volkstedt|DE
 SV Merodia|SR
+SV Merselo|NL
 SV Meßkirch 04|DE
+SV Milsbeek|NL
 SV Mitterteich|DE
 SV Mörlenbach|DE
 SV Motor Mickten-Dresden|DE
 SV Motor Süd Neubrandenburg|DE
 SV München Laim|DE
 SV Munster|DE
+SV Mussel|NL
+SV MZC '11|NL
 SV Neckargerach|DE
 SV Neuberg|AT
+SV Nevelo|NL
+SV Nicolaas Boys|NL
 SV Niederlahnstein|DE
+SV Nieuw Balinge|NL
+SV Nieuw Heeten|NL
+SV Nieuw West|NL
+SV Nieuwdorp|NL
+SV Nieuwkoop|NL
+SV Nijmegen|NL
+SV Nijverdal|NL
+SV Noord Veluwe Boys|NL
+SV Noordeloos|NL
+SV Nordea|NL
 SV Nova Gora|HR
 SV Novi Grad|HR
+SV Nyswiller|NL
 SV Oberkirch|DE
 SV Oberteuringen|DE
 SV Obertraubling|DE
+SV OBW|NL
+SV Odijk|NL
 SV Ohlstadt|DE
+SV Olympia '25|NL
+SV Omhoog|NL
+SV Ommoord|NL
+SV Onderdendam|NL
+SV ONDO|NL
+SV Oostburg|NL
+SV Oosterend|NL
+SV Oosterheem|NL
+SV Oosterwolde|NL
+SV Oostrum|NL
+SV Ophemert|NL
+Sv Orderbos|NL
 SV Otava|HR
+SV Otterlo|NL
 SV Ottfingen|DE
 SV Ottweiler|DE
+SV Ouderkerk|NL
+SV Ouwerkerk|NL
+SV OVC '63|NL
+SV Panter|NL
+SV Parkhout|NL
+SV Parkstad|NL
+SV Pesse|NL
+SV Petten|NL
 SV Pfeil 05 Leipzig|DE
 SV Phönix Bochum|DE
+SV Piershil|NL
 SV Plate|DE
+SV Polanen|NL
 SV Prag Stuttgart|DE
 SV Preußen 06 Ratibor|DE
 SV Preußen 1912 Bad Warmbrunn
 SV Preußen 90 Beeskow|DE
 SV Preußen Berlin|DE
+SV Prins Bernhard|NL
+SV Raalte|NL
 SV Rammelsbach|DE
+SV Ratti|NL
+SV Real Lunet|NL
 SV Rechnitz|AT
+SV Reeshof|NL
 SV Regis-Breitingen|DE
+SV Renesse|NL
+SV Rhoon|NL
+SV Rietvogels|NL
+SV Rijssen|NL
 SV Rippberg|DE
+SV Rivierwijkers|NL
+SV ROAC|NL
+SV Robur|NL
+SV Roggel|NL
 SV Rohrbach|AT
 SV Roland Belgern|DE
+SV Rood-Wit Veldhoven|NL
 SV Rot|DE
 SV Rot-Weiß Bad Muskau|DE
 SV Rot-Weiß Kemberg|DE
@@ -40232,79 +42167,164 @@ SV Rot-Weiss Wittlich|DE
 SV Rotation Neu Kaliß|DE
 SV Rottenmann|AT
 SV Rugenbergen|DE
+SV Ruwaard|NL
 SV San Luis Deportivo|AW
 SV San Nicolas
+SV Schalkhaar|NL
 SV Schattendorf|AT
 SV Scherpenberg|DE
+SV Schinnen|NL
 SV Schlebusch|DE
 SV Schmöckwitz-Eichwalde|DE
 SV Schmölln 1913|DE
 SV Schopfheim
 SV Schwaig|DE
 SV Schwarzach im Pongau|AT
+SV SDOL|NL
+SV SDOO|NL
 SV Seebach|CH
+SV Sibbe|NL
 SV Siegfried Materborn|DE
 SV Sigleß|AT
+SV Simonshaven|NL
+SV Simpelveld|NL
+SV Sint Adelbert|NL
 SV Sint-Antelinks|BE
+SV Siveo '60|NL
+SV Slikkerveer|NL
+SV Sluis|NL
+SV Smerdiek|NL
+SV Socii|NL
 SV Soltau|DE
 SV Sonsbeck|DE
+SV Spaarnwoude|NL
 SV Speicher|DE
+SV Spero|NL
+SV Sporting S|NL
+SV Sprundel|NL
 SV St. Jakob/Rosental|AT
 SV St. Margarethen|AT
+SV Steenderen|NL
+SV Steenwijkerwold|NL
 SV Stöckheim|DE
 SV Stoniškiai|LT
 SV Stralau 10|DE
 SV Südharz Walkenried|DE
 SV Tapfer 06 Leipzig|DE
+Sv TEO|NL
 SV Terhagen|BE
+SV Terheijden|NL
+SV Terwolde|NL
 SV Teterow 90|DE
 SV Teutonia 1913 Aschersleben|DE
+SV Texel|NL
 SV Tillmitsch|AT
+SV Tivoli|NL
+SV Triborgh|NL
 SV Trier 05|DE
 SV Turbine Finkenheerd|DE
+SV Twedo|NL
+Sv Twello|NL
+SV Tynaarlo|NL
 SV Uedesheim|DE
+SV Ulicoten|NL
 SV Union Velbert|DE
+SV Unitas '48|NL
+SV United|NL
 SV United
+SV United/DAVO|NL
 SV Unter-Flockenbach|DE
+SV Utrecht United|NL
+SV V en L De Vecht|NL
+SV Vaassen|NL
+SV Valkenswaard|NL
+SV Vasse|NL
 SV Vatan Spor Aschaffenburg|DE
+SV Vechtzoom|NL
 SV Vienenburg|DE
 SV Viktoria 1916 Schneidemühl|DE
 SV Viktoria Herxheim|DE
 SV Viktoria Kirchworbis|DE
 SV Vlaamse Ardennen|BE
+SV Vogelenzang|NL
 SV Voorde|BE
+Sv Voorwaarts|NL
 SV Vorwärts Falkenberg|DE
 SV Vötting-Weihenstephan|DE
+SV Vrone|NL
+SV Waalkanters|NL
+SV Waalstad|NL
 SV Wacker 04 Bad Salzungen|DE
 SV Wacker 04 Billstedt|DE
 SV Wacker Helbra|DE
 SV Wacker Nürnberg|DE
 SV Wacker Ströbitz|DE
 SV Waidhofen/Thaya|AT
+SV Walcheren|NL
 SV Wanhatti|SR
+SV Warmunda|NL
+SV Wassenaar|NL
+SV Wateringse Veld|NL
+SV Wateringse Veld GONA|NL
+SV WCR|NL
 SV Weil|DE
 SV Weingarten|DE
 SV Weiß-Blau Untergriesbach|DE
+SV Welsum|NL
 SV Weser 08 Bremen|DE
 SV West 03 Leipzig|DE
 SV West-Eimsbüttel|DE
+SV Westendorp|NL
+SV Westfriezen|NL
+SV Wijk aan Zee|NL
 SV WIK Pervijze|BE
 SV Wildon|AT
+SV Wilhelminaschool|NL
+SV Wilp|NL
+SV Wippolder|NL
+SV Wissel|NL
+SV Wodanseck|NL
+SV Woltersum|NL
 SV Woumen|BE
+SV Yde de Punt|NL
+SV Ysselsteyn|NL
+SV Zalk|NL
+SV Zandvoort|NL
 SV Zeedijk|SR
 SV Zeilsheim|DE
+SV Zeist|NL
 SV Zeitlarn|DE
+SV Zevenhoven|NL
+SV Zuid West DH|NL
+SV Zwart-Wit '19|NL
 SV Zweckel|DE
+SV Zwolle|NL
+SVA Assendelft|NL
+SVA Bleijerheide|NL
 SVA Gütersloh|DE
 SVA Kindberg|AT
 Svabo Tokyo
 Svalövs BK
 Svängsta IF|SE
 Svanskogs IF|SE
+SVAP '74|NL
 Svarstad IL|NO
 Svartbjörnsbyns IF|SE
 Svarteborgs FK|SE
+SVB Besiktas|NL
+SVBC|NL
+SVBO|NL
+SVBS '77|NL
+SVBV|NL
+SVC '08|NL
+SVC 2000|NL
+SVD|NL
 SVD Kortemark|BE
+SVDB|NL
+SVDPW|NL
+SVDW '75|NL
+SVE Einighausen|NL
+SVEB|NL
 Sveio IL|NO
 Svelgen TIF|NO
 Svelvik Idrettsforening|NO
@@ -40313,13 +42333,46 @@ Svensby SK|SE
 Svenskfinlands herrlandslag i fotboll|FI
 Svenstorps IF|SE
 Svett Ballklubb|NO
+SVF Cothen|NL
+SVG|NL
 SVG Bleiburg|AT
 SVG Burgkirchen|DE
 SVg Purgstall|AT
 SVg. Pottendorf|AT
+SVGG|NL
 SVH Waasmunster|BE
+SVH'39|NL
+SVHA|NL
+SVM Maartensdijk|NL
+SVM Marknesse|NL
+SVM Munstergeleen|NL
+SVME|NL
+SVMH|NL
+SVMM|NL
+SVN Landgraaf|NL
+SVN'69|NL
+SVO '68|NL
+SVO HOC|NL
+SVOC '01|NL
+SVOD '22|NL
 Svogerslev Boldklub|DK
+SVOW|NL
+SVS '65|NL
+SVS Capelle|NL
+SVS Stevensbeek|NL
+SVSH|NL
+SVSOS|NL
+SvSSS|NL
+SVV '04|NL
+SVV '56|NL
+SVV '91|NL
 SVV Damme|BE
+SVVH|NL
+SVVN|NL
+SVVV Taurus|NL
+SVW|NL
+SVW '27|NL
+SVZ|NL
 Swallownest F.C.|GB
 Swallownest Miners Welfare F.C.|GB
 Swanley Furness F.C.|GB
@@ -40328,6 +42381,7 @@ Sway F.C.
 Swedish District Football Associations||f
 Światowid Łobez|PL
 Świętokrzyski Związek Piłki Nożnej|PL|f
+Swift '64|NL
 Swifts F.C.
 Swillington Miners Welfare F.C.|GB
 Swindon Spitfires F.C.|GB
@@ -40352,6 +42406,7 @@ Szkoła Oficerska Bydgoszcz|PL
 Szombathelyi MÁV Haladás VSE|HU
 Szombathelyi Pamut SE
 Szydłowianka Szydłowiec|PL
+T.H.O.R.|NL
 T&T Club Motijheel|BD
 Tabajara Futebol Clube|BR
 Tabajara-Guaíba Futebol Clube|BR
@@ -40450,6 +42505,7 @@ Tauro Fútbol Club feminines|PA
 Taveirense|PT
 Tavla Gençlikspor|TR
 Tavşancılspor|TR
+TAVV|NL
 Tayavalla F.C.
 Tayma Club|SA
 Tayport F.C.|GB
@@ -40521,6 +42577,7 @@ Teuta Durrës B|AL
 Teutonia Uelzen|DE
 Teuvan Pallo|FI
 Teversal F.C.|GB
+TEVV|NL
 Texaco Sports Club|TT
 Texas A&M Aggies women's soccer|US
 Texas Southern Tigers women's soccer|US
@@ -40528,6 +42585,7 @@ Texas Strikers|US
 Texas Tech Red Raiders women's soccer|US
 Texas–Rio Grande Valley Vaqueros men's soccer|US
 Tərəqqi FK|AZ
+TGG|NL
 Th.O.I Avgorou|CY
 Th.O.I Filias|CY
 Th.O.I./AEK Livadion|CY
@@ -40547,12 +42605,14 @@ The Door|AL
 The English FC 1890 Berlin
 The Gap FC|AU
 The Group SC
+The Gunners|NL
 The Island F.C.|US
 The Norwegian Sports Academy's Sports Team|NO
 The Old B Bank FC
 The Philberds|GB
 The Pilgrims F.C.|GB
 The Tuesday Club|GB
+The White Boys|NL
 The Younghusband Football Academy|PH
 Theagenis Thasos|GR
 Therdthai Diamond F.C.|TH
@@ -40563,6 +42623,7 @@ Third World FC
 Thiseas Lechovou|GR
 Thistle Athletic F.C.|GB
 Thoddoo FC|MV
+Tholense Boys|NL
 Thomas United|GY
 Thomasville Dragons|US
 Thompson Rivers WolfPack|CA
@@ -40575,6 +42636,7 @@ Thornhill F.C.|GB
 Thornton Cleveleys F.C.
 Thornton Redbacks FC|AU
 Thorpe F.C.
+THOS|NL
 Thrace Football Clubs Association|GR|f
 Three Bridges L.F.C.|GB
 Thunder Foot Ball Club|BO
@@ -40921,6 +42983,7 @@ Tours Football Club|FR
 Tout Puissant CIOD de Pangi|CD
 Tout Violent Tshipepele
 Tout-Puissant Zala|CG
+TOV|NL
 Tōwa Real Estate Co. Football Club|JP
 Towarzystwo Miłośników Rozwoju Fizycznego|PL
 Towerhill F.C.
@@ -40933,6 +42996,7 @@ Toyota Soccer Club|JP
 TP Akwembé|GA
 TP Polonia Piła|PL
 TP-Kaarle|FI
+TPO|NL
 TPS Winogrady|PL
 TPS Winogrady Poznań|PL
 Trabalhista Futebol Clube|BR
@@ -40943,10 +43007,12 @@ Traiskirchen Grasshoppers|AT
 Tranås AIF Fotboll|SE
 Tranås BoIS Fotboll|SE
 Transmitto-IVECO Nemenčinė|LT
+TransvaliaZW|NL
 Travancore Royals FC
 Travancore Titanium F.C.
 Trawden Forest F.C.|GB
 Trearddur Bay United F.C.|GB
+Treebeek Sport|NL
 Treeton Reading Room F.C.|GB
 Trefonen F.C.|GB
 Tremembé Futebol Clube|BR
@@ -40964,6 +43030,7 @@ Triebeser SV|DE
 Trieste Futebol Clube|BR
 Trikala Football Clubs Association|GR|f
 Trinidad and Tobago football clubs in international competition|TT
+Trinitas Oisterwijk|NL
 Trinity (Shrewsbury) F.C.
 Trinity F.C.|JE
 Trio Futebol Clube|BR
@@ -40991,7 +43058,9 @@ Trummi SK|EE
 TS Maung Garut|ID
 TS Sporting F.C.|ZA
 TSB Schwäbisch Gmünd|DE
+TSC '04|NL
 TSC Euskirchen|DE
+TSC Irene|NL
 TSC Maryland Red Devils|US
 TSC Münster-Gievenbeck|DE
 TSC Proven|BE
@@ -41048,6 +43117,7 @@ TSV Göggingen 1875|DE
 TSV Gräfelfing|DE
 TSV Grafing|DE
 TSV Grünwald|DE
+TSV Gudok|NL
 TSV Güntersleben|DE
 TSV Hadmersleben|DE
 TSV Hagen 1860|DE
@@ -41094,11 +43164,13 @@ TSV Südwest Nürnberg|DE
 TSV Tettnang|DE
 TSV Trostberg|DE
 TSV Turnerbund München|DE
+TSV Twisk|NL
 TSV Wäldenbronn-Esslingen|DE
 TSV Westerland|DE
 TSV Wetschen|DE
 TSV Winkelhaid|DE
 TSV Zella-Mehlis|DE
+TSVV Merlijn|NL
 TTSC Buchen|DE
 TTT Merelbeke|BE
 TU Dublin F.C.
@@ -41112,6 +43184,7 @@ Tuen Mun FC|CN
 Tufan FK|AZ
 Tuffley Rovers F.C.|GB
 Tuiuti Esporte Clube|BR
+Tuldania|NL
 Tullinge TP FK|SE
 Tulloch F.C.
 Tullyvallen F.C.|IE
@@ -41217,9 +43290,15 @@ TV Kalkum-Wittlaer|DE
 TV Oberfrohna|DE
 TV Unterboihingen|DE
 TV Voerde|DE
+TVC '28|NL
+TVC Breda|NL
 Tved Boldklub|DK
 Tveit IL|NO
 Tveita IL|NO
+TVO|NL
+TVV|NL
+Twentse Profs|NL
+Twentse Voetbalbond|NL|f
 Twickenham F.C.|GB
 Twin Cities Phoenix|US
 Tyde FC|ES
@@ -41282,6 +43361,8 @@ UDC Firebirds men's soccer|US
 Uddeholms IF|SE
 Uddingston F.C.
 UDELAS Fútbol Club|PA
+UDI Enschede|NL
+UDIROS|NL
 UE Alaró|ES
 UE Avià|ES
 UE Castellar|ES
@@ -41294,6 +43375,7 @@ UFC Sankt Peter in der Au|AT
 UFC Tadten|AT
 UGA Ardziv Marseille|FR
 Uganda Secondary Schools Sports Associations|UG|f
+UHC|NL
 UIC Flames men's soccer|US
 Uilenberg SK|BE
 UiSI|NO
@@ -41303,6 +43385,7 @@ UiSI|NO
 Ulaangom City FC|MN
 Ulduz PFK|AZ
 Ulefoss SF|NO
+Ulftse Boys|NL
 Ullern Fotball|NO
 Üllő SE|HU
 Ulmer FV 1894|DE
@@ -41330,6 +43413,7 @@ Unglyn Idrettslag|NO
 Ungmennafélagið Glóðafeykir
 Ungmennafélagið Neisti
 Uni Futsal Team Bulle|CH
+Uni vv|NL
 Unia Hrubieszów|PL
 Unia Krapkowice|PL
 Unia Nowa Sarzyna|PL
@@ -41556,6 +43640,8 @@ Unione Sportiva Vercellese|IT
 Unione Sportiva Vimercatese|IT
 Unionistas de Salamanca CF B|ES
 UniSZA F.C.|MY
+Unitas '28|NL
+Unitas '59|NL
 Unitas Club|IT
 Unite MK F.C.|GB
 United Abstainers F.C.
@@ -41607,6 +43693,7 @@ UNLV Rebels|US
 UNLV Rebels women's soccer|US
 UNRI FC|ID
 Uotilan Työväen Urheilijat|FI
+UOW02|NL
 UP Lady Booters football|PH
 UP Langreo B
 UP Manica|MZ
@@ -41694,8 +43781,15 @@ UTSA Roadrunners women's soccer|US
 Utskarpen Idrettslag|NO
 Uttar Pradesh women's football team
 Uttoxeter Town F.C.|GB
+UVV '40|NL
+UVV Albatross|NL
 V.C. Eendracht Deftinge|BE
 V.V. Amar Deep
+V.v. EMMS|NL
+V.V. Koudekerk|NL
+V.v. LYRA|NL
+V.v. Oosterhoek|NL
+V.V. Streefkerk|NL
 Vaaler IF|NO
 Vaasan Pallo -52|FI
 Vadstena GIF|SE
@@ -41738,10 +43832,12 @@ Valley Renaissance
 Vallset IL|NO
 Valparaíso Wanderers Football Club|CL
 Valsøyfjord Idrettslag|NO
+Valther Boys|NL
 Valtorps IF|SE
 Vammalan Palloseura|FI
 Van DSİ SK|TR
 Van İskelespor|TR
+Van Wijk Sportvereniging|NL
 Vancouver Angels|CA
 Vancouver Island FC|CA
 Vancouver Whitecaps FC Residency
@@ -41790,6 +43886,7 @@ Västra Karups IF|SE
 Vatika FC
 Vättersnäs IF|SE
 Vauxhall Motors F.C.
+VAVV Alcmaria Victrix|NL
 Växjö Norra IF|SE
 Växjö United FC|SE
 VB Cēsis|LV
@@ -41798,6 +43895,7 @@ VC Bertem-Leefdaal|BE
 VC Boekhoute|BE
 VC De Leeuwkens Teralfene|BE
 VC Eendracht Klemskerke|BE
+VC Fleringen|NL
 VC Groot-Bijgaarden|BE
 VC Haasrode Sport|BE
 VC Herentals|BE
@@ -41808,15 +43906,26 @@ VC Moldavo|BE
 VC Rijmenam|BE
 VC Sint-Bavo Vinderhoute|BE
 VC Zwijnaarde|BE
+VCA|NL
+VCB|NL
+VCG|NL
+VCH|NL
+VCK|NL
 VCU Rams women's soccer|US
+VCW|NL
+VDL-Maassluis|NL
 VdS Nievenheim|DE
 VDU-Birštonas Kaunas|LT
+VDZ|NL
 VE Stabroek|BE
 Vear IF|NO
 Veberöd RHC|SE
 Veblungsnes Fotballklubb|NO
 Vederslöv/Dänningelanda IF|SE
 Vedița Colonești|RO
+Veenkoloniale Voetbalbond|NL|f
+Veensche Boys|NL
+Veerse Boys|NL
 Vęgoria Węgorzewo|PL
 Veitastrond Idrettslag|NO
 Veitvet Sportsklubb|NO
@@ -41827,6 +43936,8 @@ Vekta Plovdiv|BG
 VELAGO Ikoma|JP
 Velay Football Club|FR
 Vellinge IF|SE
+VELO|NL
+Velox Nuland|NL
 Vembli Fotballklubb|NO
 Vencedor Mie United Club|JP
 Vencedores de Cojedes Fútbol Club|VE
@@ -41835,7 +43946,10 @@ Vendia In Hafnia FF|DK
 Venecia FC
 Venetia Ostrów Wielkopolski|PL
 Venezia FC Femminile|IT
+Venlosche Boys|NL
+VENO|NL
 Ventspils-2|LV
+VEP|NL
 Verband Chemnitzer Fußball-Vereine|DE
 Verband Hallescher Ballspiel-Vereine|DE
 Verband Hannoverscher Fußball-Vereine|DE
@@ -41859,7 +43973,10 @@ Vestre Akers Skiklub|NO
 Vestre Trysil Idrettslag|NO
 Vestri women's football
 Vetlanda FF|SE
+VEV '67|NL
 Vevelstad IL|NO
+VEVO|NL
+VEW|NL
 Vezirköprü Belediyespor|TR
 VfB 01 Bremen|DE
 VfB 05 Knielingen|DE
@@ -41904,6 +44021,7 @@ VfB Waldshut|DE
 VfB Waltrop|DE
 VfB Weißwasser 1909|DE
 VfB Zscherndorf 1919|DE
+VFC|NL
 VFK Spartakas|LT
 VfK Südwest Leipzig|DE
 VFK-33-Gintra Šiauliai|LT
@@ -41960,10 +44078,17 @@ VfTuB 1905 Leipzig|DE
 VfV Hannover-Hainholz|DE
 VG Ballstars|GB
 VG Oostende|BE
+VHK|NL
 Viadukt SE|HU
 Viamonte Fútbol Club|AR
+Vianen Vooruit|NL
+Viboa|NL
 Victor F.C.|US
+Victoria '03|NL
+Victoria '04|NL
+Victoria '25|NL
 Victoria Bartoszyce|PL
+Victoria Boys|NL
 Victoria Buzău|RO
 Victoria Călan|RO
 Victoria F.C.
@@ -41972,6 +44097,7 @@ Victoria Fútbol Club de Medellín|CO
 Victoria Jarocin|PL
 Victoria Koronowo|PL
 Victoria Leyde|HN
+Victoria Obdam|NL
 Victoria Ostrzeszów|PL
 Victoria Ruszów|PL
 Victoria Sianów|PL
@@ -41982,9 +44108,11 @@ Victoria Września|PL
 Victorian Vikings|AU
 Victorianos Fútbol Club|VE
 Victory Eagles SC
+Victum|NL
 Vidago FC|PT
 Vienna Cherokees|AT
 Vienybė|LT
+Vierhouten '82|NL
 Vierzon Foot 18|FR
 Viettel Sports
 Vigerslev Boldklub|DK
@@ -41997,6 +44125,7 @@ Viimsi MRJK|EE|a
 Viipurin Ponteva|FI
 Viitasaaren Jalkapalloklubi|FI
 Viitorul Liteni|RO
+VIJDO|NL
 Vik IL|NO
 Viking FK 2|NO
 Viking Greenford F.C.|GB
@@ -42038,6 +44167,12 @@ Vingrom Idrettslag|NO
 Vinje Idrottslag|NO
 Vinsky FC|FR
 Vinstra Vestsida Fotballklubb|NO
+VIOD|NL
+VIOS '38|NL
+VIOS Beltrum|NL
+VIOS Oosterhesselen|NL
+VIOS Vaassen|NL
+VIOS-W|NL
 Vipers Football Club|AU
 Vipers SC Junior Team|UG|a
 Virestads IF|SE
@@ -42059,7 +44194,10 @@ Viseu 2001|PT
 Visingsö AIS|SE
 Viskafors IF|SE
 VIT Kijów
+Vitesse 1892|NL
 Vitesse Dallas|US
+Vitesse Delft|NL
+Vitesse Voetbal Academie|NL
 Vitiaz United F.C.|PG
 Vitória A.C. Bié|AO
 Vitória Antares|BR
@@ -42094,13 +44232,25 @@ VK Sparta Gent|BE
 VK Tielrode|BE
 VK Weerde|BE
 VK Wilskracht Moorsel|BE
+VKC'89|NL
 VKS Hamme-Zogge|BE
+Vlaardings kampioenschap|NL
 Vladislav Sofia|BG
+Vlijmense Boys|NL
 Vlimmeren Sport|BE
 VMI Keydets|US
 VNA Wortel|BE
+VOAB|NL
 Vöcklabrucker SC|AT
+Voetbal Academie N.E.C./FC Oss|NL
+Voetbal Club Sparta|NL
+Voetbal Combinatie Vlissingen Zeeland|NL
 Voetbal Vlaanderen|BE|f
+Voetbal-Vereeniging Amsterdam|NL
+Voetbalacademie FC Twente|NL
+Voetbalvereniging D.S.C.|NL
+Voetbalvereniging Geldrop|NL
+Voetbalvereniging NVS|NL
 Võhma Linnameeskond|EE
 VoIF Diana|SE
 Voikkaan Pallo-Peikot|FI
@@ -42115,41 +44265,757 @@ Vong Chiu
 Vongchavalitkul University F.C.|TH
 Voorwaarts Duisburg|BE
 Voorwaarts Mollem|BE
+Voorwaarts RSC|NL
+Vorstenbossche Boys|NL
 Vorupør Boldklub|DK
 Vorwärts Spoho Köln|DE
 Vorwärts Wettringen|DE
+VOSTA|NL
+VOW|NL
 VOYAGERS
 VPS Juniorit|FI
 VPU Šviesa|LT
 Vrasidas Nea Peramos FC|GR
 Vredens Druer FK|NO
+Vroomshoopse Boys|NL
 VS Destelbergen|BE
+VSC|NL
+VSCO '61|NL
 VSK Atžala|LT
 VSK Tököl
 VST Völkermarkt|AT
+VSV '31|NL
 VSV Gent|BE
+VSV Vreeswijk|NL
+VSW|NL
 VTJ VA Brno|CZ
 Vudal Gazelle F.C.|PG
 Vulcan Newton F.C.|GB
 Vulkāns Kuldīga|LV
+VV 's-Gravendeel|NL
+VV 's-Heer Arendskerke|NL
+VV 's-Heerenbroek|NL
+VV 't Goy|NL
+VV 't Vliegdorp|NL
+VV 't Zandt|NL
 VV 9000 Gent|BE
+VV Aalsmeer|NL
+VV Abbenbroek|NL
+VV ABN AMRO|NL
+VV Achates|NL
+VV Acht|NL
+VV Achtmaal|NL
+VV actief|NL
+VV Activia|NL
 VV Activitas
+VV Adorp|NL
+VV Aduard 2000|NL
+VV Advendo '57|NL
+VV Alblasserdam|NL
+VV ALC|NL
+VV Alem|NL
+VV Alexandria '66|NL
+VV Alfa Sport|NL
+VV Alkmaarsche Boys|NL
+VV Alphia|NL
+VV Altena|NL
+VV Alteveer|NL
+VV Altius|NL
+VV Ameide|NL
+VV Amstenrade|NL
+VV Amsvorde|NL
+VV APWC|NL
+VV Armada|NL
+VV Arnemuiden|NL
+VV Arnhemia|NL
+VV Asperen|NL
+VV Assendelft|NL
+VV Atlas|NL
+VV Avereest|NL
+VV Axel|NL
+VV Baakse Boys|NL
+VV Baardwijk|NL
+VV Baarlo|NL
+VV Barça|NL
+VV Bareveld|NL
+VV Bargeres|NL
+VV Barneveld|NL
+VV Batavia|NL
+VV Bato|NL
+VV Bavel|NL
+VV Be Ready|NL
+VV Beek Vooruit|NL
+VV Beekbergen|NL
+VV Beesd|NL
+VV Beilen|NL
+VV Bellingwolde|NL
+VV Bentelo|NL
+VV Berg '28|NL
+VV Bergambacht|NL
+VV Bergen|NL
+VV Bergentheim|NL
+VV Berkdijk|NL
+VV Berkhout|NL
+VV BES|NL
+VV Bevelanders|NL
+VV Biervliet|NL
+VV Bieslo|NL
+VV Bladella|NL
+VV Blankenham|NL
+VV Blauw Geel '15|NL
+VV Blauw Geel '55|NL
+VV Blauw Rood '20|NL
+VV BMT|NL
+VV Bodegraven|NL
+VV Boekoel|NL
+VV Boerakker|NL
+VV Borgercompagnie|NL
+VV Born|NL
+VV Borssele|NL
+VV Boskant|NL
+VV Brakel|NL
+VV Brederodes|NL
+VV Breskens|NL
+VV Brielle|NL
+VV Bruchterveld|NL
+VV Bruheze|NL
+VV Buggenum|NL
+VV Buinen|NL
+VV Buinerveen|NL
+VV Bunde|NL
+VV Bunnik '73|NL
+VV Buurse|NL
+VV BZS|NL
+VV C.E.C.|NL
+VV Cabauw|NL
+VV Cadzand|NL
+VV Caesar|NL
+VV Chaam|NL
+VV Chrislandia|NL
+VV CKC|NL
+VV Clinge|NL
+VV Cobu Boys|NL
+VV Colijnsplaatse Boys|NL
+VV Creil-Bant|NL
+VV Daalhof|NL
+VV Daarlerveen|NL
+VV Dalen|NL
+VV Daventria|NL
+VV DBS|NL
+VV DBV|NL
+VV De Alblas|NL
+VV De Beursbengels|NL
+VV De Blokkers|NL
+VV De Dreef|NL
+VV De Fivel|NL
+VV De Gazelle|NL
+VV De Heeg|NL
+VV De Jonge Spartaan|NL
+VV De Kieviten|NL
+VV De Leeuw|NL
+VV De Markiezaten|NL
+VV de Meeuwen|NL
+VV De Merino's|NL
+VV De Patrijzen|NL
+VV De Pelikanen|NL
+VV De Posthoorn|NL
+VV De Raven|NL
+VV de Rijnstreek|NL
+VV De Spechten|NL
+VV De Treffer '16|NL
+VV De Veluwse Boys|NL
+VV de Weide|NL
+VV De Wherevogels|NL
+VV De Zuiderburen|NL
+VV Den Bommel|NL
+VV Den Dam|NL
+VV Den Ham|NL
+VV DEO|NL
+VV DES|NL
+VV Deventer|NL
+VV DHV|NL
+VV Diepenheim|NL
+VV Dieren|NL
+VV Diever|NL
+VV Diever-Wapse|NL
+VV Dilettant|NL
+VV Dinteloord|NL
+VV Dirkshorn|NL
+VV Dodewaard|NL
+VV Doetinchem|NL
+VV Domburg|NL
+VV Domstad|NL
+VV Drechtstreek|NL
+VV DRGS|NL
+VV Drienerlo|NL
+VV Dubbeldam|NL
+VV DVO|NL
+VV DVS|NL
+VV DWB|NL
+VV Dwingeloo|NL
+VV DWOW|NL
+VV Echteld|NL
+VV Ede/Victoria|NL
+VV Eemboys|NL
 VV Eendracht Brugge|BE
+VV Eenrum|NL
+VV Eext|NL
+VV Egmondia|NL
+VV EHS '85|NL
+VV Eijsden|NL
+VV Eldenia|NL
 VV Elewijt
+VV Elsendorp|NL
+VV Elspeet|NL
+VV Elsweide|NL
+VV Emst|NL
+VV Engelbert|NL
+VV Erica '76|NL
+VV Erix|NL
+VV ESTO|NL
+VV Etten|NL
+VV Ewijk|NL
+VV Excellent|NL
+VV Ezinge|NL
+VV Farmsum|NL
+VV FDS|NL
 VV Fearless
+VV Flevo|NL
+VV Froombosch|NL
+VV FZO|NL
+VV Gassel|NL
+VV Gasselternijveen|NL
+VV Gazelle Nieuwland|NL
+VV GDC|NL
 VV Gelrode|BE
+VV Gendringen|NL
+VV GEO|NL
+VV Germania|NL
+VV GGK|NL
+VV Giessen|NL
+VV Gieten|NL
+Vv Gieterveen|NL
+VV Gilze|NL
+VV GKC|NL
+VV Glimmen|NL
+VV Godlinze|NL
+VV GOMOS|NL
+VV GONA|NL
+VV Good Luck|NL
+VV Gorecht|NL
+VV Gorssel|NL
+VV Gouderak|NL
+VV GOZ|NL
+VV Graauw|NL
+VV Grasshoppers|NL
+VV Grijpskerk|NL
+VV Groede|NL
+VV Groeneweg|NL
+VV Groningen|NL
+VV Groot Ammers|NL
 VV Groot Kapelle|BE
+VV Gruno|NL
+VV GWS|NL
+VV Haaften|NL
+VV Haagse Hout|NL
+VV Haaksbergen|NL
+VV Haarsteeg|NL
+VV Haastrecht|NL
+VV Handel|NL
+VV Hapert|NL
+VV Hardenberg '85|NL
+VV Hardinxveld|NL
+VV Haren|NL
+VV Harkstede|NL
+VV Hattem|NL
+VV Havelte|NL
+VV HBOK|NL
+VV HDS|NL
+VV HDV|NL
+VV HEBES|NL
+VV Hedel|NL
+VV Heerde|NL
+VV Hees|NL
+VV Heeswijk|NL
+VV Hegelsom|NL
+VV Heidebloem|NL
+VV Heijen|NL
+VV Heiligerlee|NL
+VV Hekelingen|NL
+VV Helden|NL
+VV Hellas|NL
+VV Hellendoorn|NL
+VV Hellevoetsluis|NL
+VV Helvoirt|NL
+VV Herkingen '55|NL
 VV Herleving Lippelo|BE
+VV Hierden|NL
+VV Hillegom|NL
+VV Hoeve Vooruit|NL
+VV Hoeven|NL
+VV Hollandia T|NL
+VV Hollandscheveld|NL
+VV Holten|NL
+VV Holthees-Smakt|NL
+VV Holwierde|NL
+VV Hontenisse|NL
+VV Hoofdplaat|NL
+VV Hoogeloon|NL
+VV Hooglanderveen|NL
+VV Hoograven|NL
+VV Hoonhorst|NL
 VV Houtem|BE
+VV HSV|NL
+VV Hulsel|NL
+VV Hulshorst|NL
+VV Hulsterloo|NL
+VV Hunsingo|NL
+VV Hunso|NL
+VV Hurwenen|NL
+VV HVZ|NL
+VV IJhorst|NL
+VV IJmuiden|NL
+VV IJzendijke|NL
+VV Internos|NL
+VV Irene|NL
+VV IVS|NL
+VV Jabeek|NL
+VV Jisp|NL
+VV Jonathan|NL
+VV Jonge Kracht|NL
+VV Kaagvogels|NL
+VV Kagia|NL
+VV Kamerik|NL
+VV Kampen|NL
+VV Kapelle|NL
+VV Keer|NL
+VV Keizerstad|NL
+VV Kerkwijk|NL
+VV Kessel|NL
+VV Kesteren|NL
+VV KGB|NL
+VV KHC|NL
+VV Kiel-Windeweer|NL
+VV Kismet|NL
+VV Klazienaveen|NL
+VV Klein Dochteren|NL
+VV Kloosterburen|NL
+VV Kloosterhaar|NL
+VV Klundert|NL
+VV Knollendam|NL
+VV Kockengen|NL
+VV Kogelvangers|NL
+VV Kolping Boys|NL
+VV Koningslust|NL
+VV Krabbendijke|NL
+Vv Krayenhoff|NL
+VV KRC|NL
+VV Kreileroord|NL
+VV Kruiningen|NL
+VV KSC|NL
+VV KSD|NL
+VV KSD-Marine|NL
+VV Kuinre|NL
+VV Kwadendamme|NL
+VV Kwadijk|NL
+VV Kwiek|NL
+VV Langeveen|NL
+VV Leek Rodenburg|NL
+VV Leiden|NL
+VV Leidsche Boys|NL
 VV Leke-Vladslo|BE
+VV Lekkerkerk|NL
+VV Lekvogels|NL
+VV Lemelerveld|NL
+VV LEO|NL
+VV Lettele|NL
+VV Lewedorpse Boys|NL
+VV Limbricht|NL
+VV Limmen|NL
+VV Linne|NL
+VV Linschoten|NL
+VV Lochuizen|NL
+VV Loenermark|NL
+VV Luctor '88|NL
+VV Lunteren|NL
+VV M.E.C.|NL
+VV Maarheeze|NL
+VV Maasdijk|NL
+VV Maastricht West|NL
+VV Macharen|NL
+VV Mamio|NL
+VV Manderveen|NL
+VV Mariahout|NL
+VV Mariënberg|NL
+VV Mariënveld|NL
+VV Marine|NL
+VV Meeden|NL
+VV Meedhuizen|NL
+VV Meeuwenplaat|NL
+VV Melissant|NL
+VV MEVO|NL
+VV Middelstum|NL
+VV MOC|NL
+VV Moerkapelle|NL
+VV Molenschot|NL
+VV Monster|NL
+VV Montferland|NL
+VV Moordrecht|NL
+VV Muntendam|NL
+VV Musketiers|NL
+VV Musselkanaal|NL
+VV MVC|NL
+VV Naaldwijk|NL
+VV Nagele|NL
+VV Nederhorst|NL
+VV Neerkandia|NL
+VV Neptunia|NL
+VV Netersel|NL
+VV Niekerk|NL
+VV Nieuw Buinen|NL
+VV Nieuw Roden|NL
+VV Nieuwe Niedorp|NL
+VV Nieuwerkerk|NL
+VV Nieuweschans|NL
+VV Nieuwkuijk|NL
+VV Nieuwland|NL
+VV Nieuwolda|NL
+VV Niftrik|NL
+VV Nijnsel|NL
+VV NOAD '67|NL
+VV Nooit Gedacht|NL
+VV Noorbeek|NL
+VV Noordhoek|NL
+VV Noordijk|NL
+VV Noordster|NL
+VV Noordwolde|NL
+VV Noviomagum|NL
+VV NSV|NL
+VV Odin|NL
+VV Oegstgeest|NL
+VV Oeken|NL
+VV Oene|NL
+VV OFB|NL
+VV Ollandia|NL
+VV Olympia|NL
+VV Olympia '28|NL
+VV Omlandia|NL
+Vv ONA|NL
+VV ONI|NL
+VV Oosterhout|NL
+VV Oosterstreek|NL
+VV Oosthuizen|NL
+VV Oostkapelle|NL
+VV Opende|NL
+VV Opijnen|NL
+VV Opperdoes|NL
+VV Oranje Wit|NL
+VV Oranje Zwart|NL
+VV Oranje-Blauw '14|NL
+VV Oring|NL
+Vv OSC|NL
+VV Ostrabeke|NL
+VV Oudemolen|NL
+VV Oudesluis|NL
+VV OVCS|NL
+VV Partij|NL
+VV Passart|NL
+VV PCP|NL
+VV Peize|NL
+VV Pekela|NL
+VV Pekelder Boys|NL
+VV Pelikaan-S|NL
+VV Peursum|NL
+VV Philippine|NL
+VV Pinkenberg|NL
+VV PJC|NL
+VV Poolster|NL
+VV Potetos|NL
+VV Prinsenland|NL
+VV Protos|NL
+VV PSZ|NL
+VV Puth|NL
+VV PWC|NL
+VV Quintus|NL
+VV Raamsdonk|NL
+VV Raptim|NL
+VV Ratum|NL
+VV Ravenstein|NL
+VV RCZ|NL
+VV Renswoude|NL
+VV Reünie|NL
+VV Reuver|NL
+VV Rhelico|NL
+VV Rhoon|NL
+VV Riel|NL
+VV Riethoven|NL
+VV Rietmolen|NL
+VV Rijen|NL
+VV Rijnmond Hoogvliet Sport|NL
+VV Rijssen Vooruit|NL
+VV Rillandia|NL
+VV Rockanje|NL
+VV Roden|NL
+VV Rolder Boys|NL
+VV Rood Wit|NL
+VV Rood Zwart|NL
+VV Rood Zwart Baflo|NL
+VV Roosteren|NL
+VV Rozenburg|NL
+VV RSC|NL
+VV RUC|NL
+VV Ruinen|NL
+VV Ruinerwold|NL
+VV Ruurlo|NL
+VV RVU|NL
+VV RWB|NL
+VV Sanderbout|NL
+VV SBC|NL
+VV Schaesberg|NL
+VV Schagen|NL
+VV Schalkwijk|NL
+VV Scharn|NL
+VV Scheerwolde|NL
+VV Schellinkhout|NL
+VV Schelluinen|NL
+VV Schimmert|NL
+VV Schipluiden|NL
+VV Schoondijke|NL
+VV Schoonebeek|NL
+VV Schoonhoven|NL
+VV SCKR-Ransdaal|NL
+VV SCM|NL
+VV SCP|NL
+VV Sellingen|NL
+VV SEP|NL
+VV Serooskerke|NL
+VV SETA|NL
+VV SEW|NL
+VV SGV|NL
+VV SHE|NL
+VV Siddeburen|NL
+VV SIOL|NL
+VV SIOS|NL
+VV Sittard|NL
+VV SIZO|NL
+VV SJN|NL
+VV SJZ|NL
+VV Sleen|NL
+VV Sleeuwijk|NL
+VV Sluiskil|NL
+VV Smilde '94|NL
 VV Sparta Ursel|BE
+VV Spartanen|NL
+VV Spaubeek|NL
+VV Spirit|NL
+VV Sportief|NL
+VV Sprinkhanen|NL
+VV Spui|NL
+VV SRC|NL
+Vv SSS|NL
+VV SSW|NL
+VV Standaard|NL
+VV Stedum|NL
+VV STEEN|NL
+VV Steenbergen|NL
+VV Steensel|NL
+VV Steenwijk|NL
+VV Steenwijker Boys|NL
+VV Stellendam|NL
+VV Sterrenwijk|NL
+VV Stevensweert|NL
+VV Stokkum|NL
+VV Stolwijk|NL
+VV Stormvogels '64|NL
+VV Strandvogels|NL
+VV Strijen|NL
+VV Stroe|NL
+VV Succes|NL
+VV SVC|NL
+VV SVH|NL
+VV SVI|NL
+VV SVIJ|NL
+VV Swalmen|NL
+VV Sweel|NL
+VV Teisterbanders|NL
+VV Terborg|NL
+VV Terhole|NL
+VV Terlo|NL
+VV Terneuzen|NL
+VV Terschuurse Boys|NL
+VV THB|NL
+VV THEO|NL
 VV Tielt|BE
+VV Tiendeveen|NL
+VV Titan|NL
+VV TKA|NL
+VV TLC|NL
+VV Tolbert|NL
+VV Tollebeek|NL
+VV TOP '27|NL
+VV Toxandria|NL
+Vv Trekvogels|NL
+VV Tricht|NL
+VV Trinitas|NL
+VV TSC|NL
+Vv Twenthe|NL
+VV Uchta|NL
+VV UDO|NL
+VV Uffelte|NL
+VV Unicum|NL
+VV UNIO|NL
+VV Union|NL
+VV UNO|NL
+VV Uno Animo|NL
+VV Usquert|NL
+VV Utrecht|NL
+VV VAKO|NL
+VV Valthermond|NL
+VV Van Nispen|NL
+VV VCO|NL
+VV Veelerveen|NL
+VV Veendam 1894|NL
+VV Veenendaal|NL
+VV Veenhuizen|NL
+VV Veere|NL
+VV Veldhoek|NL
+VV Veritas|NL
+VV Vesdo|NL
+VV Vessem|NL
+VV Vesta|NL
+VV VEV|NL
+Vv Victoria '28|NL
+VV Vierpolders|NL
+VV Vilsteren|NL
+VV Viola|NL
+VV Virtus|NL
+VV Vitesse '63|NL
+VV VIVOO|NL
+VV Vlodrop|NL
+VV Vogelwaarde|NL
+VV Volharding '32|NL
 VV Volkegem|BE
+VV Voorst|NL
+VV Voorwaarts|NL
+VV VOP|NL
+VV Vorden|NL
+VV VOS|NL
+VV Vosmeer|NL
+VV Vosseveld|NL
+VV VRC|NL
+VV Vrederust|NL
+VV Vuren|NL
+VV VVW|NL
+VV VZV|NL
+VV Wacker-van Dijk|NL
+VV Wadenoyen|NL
+VV Wagenborger Boys|NL
+VV Walram|NL
+VV Wapenveld|NL
+VV Wapserveen|NL
+VV Warffum|NL
+VV Waspik|NL
+VV Waterloo|NL
+VV WDS|NL
+VV Wedde|NL
+VV Weerdinge|NL
+VV Wemeldinge|NL
+VV Wernhout|NL
+VV West Frisia|NL
+VV Westerbroek|NL
+VV Westerkwartier|NL
+VV Westerlee|NL
+VV Westerwolde|NL
 VV Westkapelle|BE
+VV WFB|NL
+VV Wieldrecht|NL
+VV Wieringerwaard|NL
+VV Wijster|NL
+VV Wijthmen|NL
+VV WIK|NL
+VV Wildervank|NL
+VV Wilhelmus|NL
+VV Willemsoord|NL
+VV Wilsum|NL
+VV Winkel|NL
+VV Winsum|NL
+VV Winterswijk|NL
+VV Wiron|NL
+VV Witkampers|NL
+VV WODAN|NL
+VV Wolfaartsdijk|NL
+VV Wolfersveen|NL
+VV Worth-Rheden|NL
+VV Woubrugge|NL
+VV Woudenberg|NL
+VV Woudia|NL
+VV Woudrichem|NL
+VV WWV|NL
+VV Yerseke|NL
+VV Young Boys|NL
+VV Zaamslag|NL
+VV Zaltbommel|NL
+VV Zandpol|NL
+VV ZBC|NL
+VV ZEC|NL
+VV Zeddam|NL
+VV Zeester|NL
+VV Zeevogels|NL
+VV Zeewolde|NL
+VV Zelhem|NL
+VV Zevenhuizen|NL
+VV Zierikzee|NL
+VV ZIGO|NL
+VV Zinkwegse Boys|NL
+VV ZRC Herenmarkt|NL
+VV Zuidermeer|NL
+VV Zuidhorn|NL
+VV Zuidlaarderveen|NL
+VV Zuidland|NL
+VV Zuidwolde|NL
+VV Zuilichem|NL
+VV Zundert|NL
+VV Zwaluwe|NL
+VV Zwammerdam|NL
+VV Zwanenburg|NL
+VV Zwartemeer|NL
+VV Zwartewaal|NL
+VV Zwentibold|NL
+VVA '71|NL
+VVAC|NL
+VVAK|NL
+VVC '68|NL
 VVC Beernem|BE
+VVG '25|NL
+VVGZ|NL
+VVH|NL
+VVH/Velserbroek|NL
+VVIJ|NL
+VVJ|NL
+VVK|NL
+VVK '68|NL
+VVL|NL
+VVLK|NL
+VVO|NL
+VVOO|NL
+VVOP|NL
+VVOR|NL
+VVR|NL
+VVS '46|NL
+VVS Oostwold|NL
+VvSambeek|NL
+VVSV '09|NL
+VVU Ardahanspor|NL
+VVV Westzaan|NL
+VVV'03|NL
+VVZ '49|NL
+VVZ Zaandam|NL
+VVZA|NL
+VWC|NL
 Vyron Kavala F.C.|GR
 WA Boufarik|DZ
 WA Rouiba
+Waard Molenboys Combinatie|NL
 Wacky Rollers FC|DM
 Wadebridge Town F.C.|GB
 Wadham Lodge F.C.|GB
@@ -42192,6 +45058,7 @@ Warley County Borough F.C.|GB
 Warley F.C.|GB
 Warmińsko-Mazurski Związek Piłki Nożnej|PL|f
 Warmley football club|GB
+Warnsveldse Boys|NL
 Warrington A.F.C.
 Warsash F.C.
 Warstones Wanderers F.C.|GB
@@ -42221,7 +45088,10 @@ Wawonii Putra FC|ID
 Waxool FC|SO
 Wayne State Wildcats|US
 WB Meftah|DZ
+WBSV|NL
 WDB Kaunas|LT
+WDS '19|NL
+WEC|NL
 Weddinger FC 1908
 Wednesbury Strollers F.C.|GB
 Wednesbury Town F.C.|GB
@@ -42229,6 +45099,7 @@ Wednesfield F.C.|GB
 Weha Serawoch|ET
 Wehrmacht SG Minden|DE
 Weimarer FFC|DE
+Weiteveense Boys|NL
 Wekerletelepi SC
 Wel Lidzbark|PL
 Welling Town F.C.|GB
@@ -42244,6 +45115,7 @@ Wem Town F.C.|GB
 Wem Town L.F.C.|GB
 Wenatchee Fire|US
 Wendron United F.C.|GB
+WEO|NL
 Werderaner FC Viktoria 1920|DE
 Werribee City football club|AU
 West Belconnen Warriors
@@ -42275,6 +45147,7 @@ West Virginia Mountaineers|US
 West Wales Football Association||f
 West Wallsend FC|AU
 Westbourne F.C.|GB
+Westerbeekse Boys|NL
 Western Australian National Training Centre|AU
 Western Condors FC|AU
 Western District Toros|AU
@@ -42304,6 +45177,7 @@ Wezel Sport FC|BE
 WFC Beroe Stara Zagora|BG
 WFC Paldin Plovdiv
 WFC Spartak-2 Moscow|RU
+WGW|NL
 Whifflet Shamrock F.C.
 Whitburn F.C.
 Whitburn Junior F.C.|GB
@@ -42331,6 +45205,8 @@ Whittlesey Athletic F.C.|GB
 Whitwick Imperial F.C.
 Whitwick White Cross FC|GB
 Whitworth Valley F.C.|GB
+WHS|NL
+WHV|NL
 Whyalla Croatia|HR
 Wichita B-52s|US
 Wichita Jets|US
@@ -42352,9 +45228,14 @@ Wigan A.F.C.
 Wigan Athletic F.C Women
 Wigan Rovers F.C.|GB
 Wigston Fields F.C.|GB
+Wijhe '92|NL
+WIK '57|NL
 WIK Boekel|BE
 WIK Eine|BE
 Wiker SV|DE
+Wilhelmina '08|NL
+Wilhelmina '26|NL
+Wilhelmina Boys|NL
 Wilhelmsburger SV 93|DE
 Wilhelmshaven 05|DE
 Wilia Wilno|PL
@@ -42397,11 +45278,14 @@ Wishaw F.C.
 Wishaw Swifts F.C.
 Wissa Szczuczyn|PL
 Wits University F.C.|ZA
+Witteveense Boys '87|NL
 Witton F.C.|GB
 Witwatersrand University Women's F.C.
+Wivos|NL
 Wizards Futbol Club|US
 WJK Juniorit|FI
 WK Sint-Goriks|BE
+WKA Alexandria|NL
 WKG Marine-Flakschule Swinemünde|DE
 WKS 4 dsp Brześć|PL
 WKS 82 pp Brześć|PL
@@ -42416,6 +45300,7 @@ Włókniarz Pabianice|PL
 Włókniarz Zelów|PL
 Włókniarz Zgierz|PL
 Wodzisławska Szkoła Piłkarska|PL
+Woenselse Boys|NL
 Wofford Terriers men's soccer|US
 Wofford Terriers women's soccer|US
 Wokingham & Emmbrook F.C.|GB
@@ -42467,17 +45352,35 @@ Wright State Raiders women's soccer|US
 Wrockwardine Wood F.C.
 WS Bulskamp|BE
 WS Lovrienden Lotenhulle|BE
+WSC|NL
 WSG Wietersdorf|AT
+WSV|NL
+WSV '30|NL
 WSV Fohnsdorf|AT
 WSV Unterammergau|DE
+WSV Well|NL
 WSV Wendschott|DE
 WSV-ATSV Ranshofen|AT
+WSW|NL
 WU-17 rinktinė|LT
 Wuhan Jiangcheng F.C.|CN
 Wüstenbrander SV 1862|DE
+WV KCC '13|NL
+WVC|NL
+WVC (Oude Wetering)|NL
+WVF|NL
+WVV '28|NL
+WVV '34|NL
+WVV '67|NL
+WVV 1896|NL
+WVV Constantia|NL
+WVV Wageningen|NL
+WVW Weurt|NL
+WWNA|NL
 Wynberg St Johns|ZA
 Wynnum District SC|AU
 Wyoming Cowboys soccer|US
+WZC Wapenveld|NL
 Xallas Fútbol Club|ES
 Xangongo do Cunene|AO
 Xavier F.C.|FM
@@ -42569,6 +45472,7 @@ Yücespor|TR
 Yukon Selects S.C.|CA
 Yüksekova Cilospor|TR
 Yven Idrettsforening|NO
+Z.V.V. Avanti|NL
 Zaalvoetbalklub Eisden Dorp|BE
 Zaalvoetbalklub Sint-Truiden|BE
 Zachodniopomorski Związek Piłki Nożnej|PL|f
@@ -42587,15 +45491,22 @@ Zanesville Athletic FC|US
 Zatoka Braniewo|PL
 Zawod im. Lenina Krasnohoriwka
 Zazalar Spor Kulübü|TR
+ZBC '97|NL
 Zbruch-Ahrobiznes|UA
+ZBVH|NL
+ZCFC|NL
 Zdrowie Garwolin|PL
 Zèbres FC|RW
+Zeeland Sport|NL
+Zeeuwsche Voetbalbond|NL|f
 Zelmer Rzeszów|PL
+Zenderen Vooruit|NL
 Zenit Kijów|UA
 Zenit Tallinn|EE
 Zénith
 Zenith Myllypuro|FI
 Zennester Hombeek|BE
+ZFC Zuidlaren|NL
 ŽFK Fruškogorac|RS
 ŽFK Gorica
 ŽFK Lovćen
@@ -42613,6 +45524,7 @@ Zjednoczeni Przytoczna|PL
 ŻKS Makabi Białystok|PL
 ZLG Atzendorf
 Znannia Chersoń|UA
+ZNC|NL
 ŽNK 4 rijeke Karlovac|HR
 ŽNK Beketinci|HR
 ŽNK Bilo|HR
@@ -42660,15 +45572,44 @@ Zonguldakspor|TR
 Zorros de Reynosa|MX
 Zorroza Fútbol Club|ES
 ZPL Vilnius|LT
+ZSC|NL
+ZSC '62|NL
+ZSC Patria|NL
+ZSGOWMS|NL
+ZSV|NL
+ZSV Zelos|NL
+ZSW|NL
+Zuid-Drentsche Voetbalbond|NL|f
+Zuidelijk elftal|NL
 Zulia Fútbol Club
 Zulia Fútbol Club "B"|VE
 ZVC Klein-Brabant|BE
+ZVV '56|NL
+Zvv Adelaars|NL
+ZVV Be Quick|NL
+ZVV Blauw Wit '66|NL
+ZVV De Esch|NL
+ZVV De Hoven|NL
+ZVV Demi Sport|NL
+ZVV Meervogels|NL
+ZVV Pelikaan|NL
 ZVV Volendam
+ZVV Zaanlandia|NL
+ZVV Zilvermeeuwen|NL
+ZVV Zutphania|NL
+Zwaluw VFC|NL
+Zwaluwen Utrecht 1911|NL
+Zwart Wit '63|NL
 Zwart Wit Eendracht Kessel|BE
 Zwartberg FC|BE
+Zwartemeerse Boys|NL
+Związek Artystek Polskich we Lwowie|NL
 Zwierzyniecki Kraków|PL
 Zwiezda Moskwa|RU
+Zwolsche Boys|NL
 Żyrardowianka Żyrardów|PL
+ZZC '20|NL
+ZZVV|NL
 Þorlákur|IS
 Α. Ο. Αρίων Σητείας
 Α.Γ.Σ. Ήφαιστος Νίκαιας|GR
@@ -44059,6 +47000,7 @@ AD Santa Rosa|CR
 Adamawa Queens F.C.|NG
 Adamjee Jute Mills|BD
 ADFB La Rambla|ES
+ADO Den Haag Beloften|NL
 Adrian Bulldogs men's soccer|US
 Adrianino Atlético Clube|BR
 AE Sant Vicençs|ES
@@ -44099,6 +47041,7 @@ AJ Ambomo|GA
 AJ Auxerre C|FR
 AJ Auxerre D|FR
 Ajax FC Accra|GH
+Ajax Talententeam|NL
 AJSS Saintes|FR
 Akanthou|CY
 Akol FC|UG
@@ -45065,6 +48008,7 @@ CSM Puteaux|FR
 CSO Amnéville B|FR
 CSO Retezatul Hațeg|RO
 CSSM Le Havre|FR
+Culmore Y.F.C.|GB
 Cuniburo Fútbol Club
 Czarni Połaniec
 D.G.S.|DM
@@ -47943,6 +50887,7 @@ SC Haidmühle|DE
 SC Hamm 02|DE
 SC Happurg|DE
 SC Haßbergen|DE
+Sc Heerenveen Belofte-vrouwen|NL
 SC Hertha Aisch|DE
 SC Herzogenaurach-Nord|DE
 SC Herzogsreut|DE
@@ -48705,6 +51650,7 @@ SV 66 Oberbergkirchen|DE
 SV 66 Pondorf|DE
 SV 73 Langendorf|DE
 SV 76 Krautheim|DE
+SV Abbenes|NL
 SV Abenberg|DE
 SV Achslach|DE
 SV Achteltal|DE
@@ -50786,6 +53732,7 @@ Vitry-le-François SA|FR
 Vk Berchem|BE
 VOB Holledau|DE
 Vodskov IF|DK
+Voetbalafdeling van SC Joure|NL
 Voetbalclub De Durvers|BE
 Voetbalclub FC Tielt|BE
 Voetbalclub Hercules

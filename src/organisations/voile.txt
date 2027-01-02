@@ -36,8 +36,11 @@ Ben Ainslie Racing|GB
 Dongfeng Race Team
 Hellerup Sejlklub|DK
 Il Moro di Venezia|IT
+Koninklijke Nederlandsche Zeil- & Roeivereeniging|NL
 Neva Yacht Club|RU
+Royal Maas Yacht Club|NL
 Royal Tarragona Yacht Club|ES
+Royal Ulster Yacht Club|GB
 Team Origin|GB
 Team SCA|SE
 TSG Weinheim|DE
@@ -91,6 +94,7 @@ International Association for Disabled Sailing
 Italia|IT
 Japan Sailing Federation|JP|f
 JK Labud|HR
+KARZV De Hoop|NL
 Korea Sailing Federation|KR
 Le Défi|FR
 Marine-Regatta-Verein|DE
@@ -159,6 +163,7 @@ George Washington University Sailing Team|US
 Gitana Team|FR
 Great Britain SailGP Team|GB
 Green Comm Racing
+Harlinger Watersportvereniging|NL
 Harvard Crimson sailing|US
 Hong Kong Sailing Federation
 HSN Sailing Team|ES
@@ -169,6 +174,9 @@ Irish Sailing Association|GB|f
 Island Sailing Club|GB
 Italy SailGP Team|IT
 Koninklijk Belgisch Yachting Verbond|BE
+Koninklijke Dordrechtsche Roei- en Zeilvereeniging|NL
+Kralingsche Zeil Club|NL
+KWV Frisia|NL
 Lake Macquarie Yacht Club|AU
 Larkollen IL|NO
 Macedonia Sailing Association|MK
@@ -185,6 +193,7 @@ Philippine Sailing Association|PH|f
 Poblenou Sailing Club|ES
 Real Club Náutico de Arrecife|ES
 Rheinbrüder Karlsruhe|DE
+Royal Yacht Club Hollandia|NL
 Ruder- und Tennisgesellschaft Wesel|DE
 Saarower Segler-Verein am Werl|DE
 Sailing Federation of Ukraine|UA
@@ -267,5 +276,6 @@ Team Sodebo|FR
 Team Tilt|CH
 TJ Jiskra Třeboň|CZ
 UAE Sailing and Rowing Federation|AE|f
+Watersportvereniging Braassemermeer|NL
 Watersportvereniging Noord-Zuid
 YB Sailing|FR

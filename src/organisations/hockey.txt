@@ -410,6 +410,7 @@ Kristall Saratov|RU
 Latvian Ice Hockey Federation|LV|f
 Miskolci JJSE|HU
 Molot Prikamie Perm|RU
+Netherlands Ice Hockey Association|NL|f
 Pats de Regina|CA
 Petes de Peterborough|CA
 Railers de Worcester|US
@@ -457,6 +458,7 @@ Fédération française de hockey sur glace|FR|f|FFH FFHG
 Fédération israélienne de hockey sur glace|IL|f
 Fédération suisse de hockey sur glace|CH|f|SEHV FSHG SIHF
 Firebirds de Flint|US
+Friesland Flyers|NL
 Ghost Pirates de Savannah|US
 GKS Jastrzębie|PL
 GKS Katowice|PL
@@ -481,6 +483,7 @@ Humo Tachkent|UZ
 Hungarian Ice Hockey Federation|HU|f|MJSZ
 Huskies du Connecticut|US
 HYC Herentals|BE
+HYS La Haye|NL
 Iermak Angarsk|RU
 IF Troja-Ljungby|SE
 Kazakhmys Satpaïev|KZ
@@ -501,6 +504,7 @@ Schlittschuh Club Langenthal|CH
 Shanghai Dragons|CN
 ŠHK 37 Piešťany|SK
 Skautafelag Akureyrar|IS
+Tilburg Trappers|NL
 Tingsryds AIF|SE||TAIF
 Tōhoku Free Blades|JP
 Tønsberg Vikings|NO
@@ -513,6 +517,7 @@ Bilyï Bars Brovary|UA
 Borås HC|SE
 Boxers de Bordeaux|FR
 Dinamo Balachikha|RU
+Dolphin Kemphanen|NL
 Ducs d'Angers|FR
 Eagles du Cap-Breton|CA
 EC Bad Tölz|DE
@@ -577,6 +582,7 @@ Väsby IK HK|SE
 Victorias de Montréal|CA
 Wranglers de Calgary|CA
 Altaï Barnaoul|RU
+Amstel Tijgers Amsterdam|NL
 Anglet Hormadi Élite|FR
 As de Québec|CA
 Association pour le développement du hockey mulhousien|FR
@@ -679,6 +685,7 @@ Rovaniemen Kiekko-79|FI
 Royals de New Westminster|CA
 SaPKo|FI
 Silver Kings de Cobalt|CA
+Smoke Eaters Geleen|NL
 Stars de Syracuse|US
 SКА-1946|RU
 Thistles de Kenora|CA
@@ -717,6 +724,7 @@ Fédération de Corée du Sud de hockey sur glace|KR|f
 Fédération de Mongolie de Hockey sur Glace|MN|f
 Fighting Saints de Dubuque|US
 Flyers de Saint-Louis|US
+Groningen Grizzlies|NL
 Hamilton Hammers|CA
 Hasle-Løren IL|NO
 Haukat Järvenpää|FI
@@ -770,6 +778,7 @@ Mohawks de Cincinnati|US
 Neftianik Leninogorsk|RU
 New Zealand Ice Hockey Federation|NZ|f
 Newcastle Vipers|GB
+Nijmegen Emperors|NL
 Nogaro Bilbao|ES
 Olimpia Kirovo-Tchepetsk|RU
 Orlik Opole|PL
@@ -1018,6 +1027,7 @@ Cubs du cap Cod|US
 DEC Salzburg Eagles|AT
 Dinamo București|RO
 Dinamo-Raubichi Minsk|BY
+Dordrecht Lions|NL
 Dundalk Bulls|IE
 Dutchmen d'Union|US
 ECDC Memmingen|DE
@@ -1081,6 +1091,7 @@ Hockey Punks Vilnius|LV
 Hockey sur glace Dunkerque|FR
 Holmen Hockey|NO
 Hornets de Huntington|US
+Hotwings Panters|NL
 Houston Apollos|US
 HS Riga|LV
 Ice de l'Indiana|US
@@ -1200,6 +1211,7 @@ Tiger Cubs de Hamilton|CA
 Tolpar Ufa|RU
 Tornado du Texas|US
 Toronto Ontarios|CA
+Utrecht Dragons|NL
 Uzbekistan Ice Hockey Federation|UZ|f
 Valbo HC|SE
 Vallentuna Hockey|SE
@@ -1214,6 +1226,7 @@ WSFUAE|AE|f
 Yokohama GRITS|JP
 Akademija Michajłowa|RU
 Americans de Great Falls|US
+Amsterdam G's|NL
 Ankaj s.k|TR
 Arctic Blast du Minnesota|US
 Aris Thessaloniki Ice Hockey Club|GR
@@ -1449,6 +1462,7 @@ Raiders de Georgetown|CA
 Rapid Bucarest|RO
 Råslätts SK|SE
 Reaktor|RU
+Red Eagles Hertogenbosch|NL
 Reds du Nouveau-Brunswick|CA
 Reims Champagne Hockey|FR
 Rhinos de la Côte Centrale|AU
@@ -2693,6 +2707,7 @@ EHC Uzwil
 EHC Waldkraiburg|DE
 EHL Wolves|CH
 Eiksmarka Ishockeyklubb|NO
+Eindhoven High Techs|NL
 Eishockey Club Adelboden
 Eishockey Club Seewen
 Eishockey Club Wiki-Münsingen
@@ -3250,6 +3265,7 @@ Leeds Knights|GB
 Legion Simferopol|UA
 Lehigh Mountain Hawks men's ice hockey|US
 Lehion Kałusz|UA
+Leiden Lions|NL
 Leksands IF Herr|SE
 Leningradets|RU
 Lerums BK|SE
@@ -4305,6 +4321,7 @@ Albion Britons men's ice hockey|US
 Almtuna IS Dam|SE
 Älvdalens HK|SE
 Amerigol International Hockey Association|US|f
+Amsterdam Tigers|NL
 Angels Jégkorong Sportegyesület|HU
 Ångermanland Ice Hockey Association|SE|f
 Ångermanland TV-pucken boys' team|SE
@@ -4338,6 +4355,7 @@ Danderyds HC|SE
 DEL All-Stars|DE
 Denison Big Red men's ice hockey|US
 Djurgårdens IF IHF Herr|SE
+Dordrecht Lady Lions|NL
 ERV Chemnitz 07|DE
 Espoo Blues Naiset|FI
 Etelä-Vantaan Urheilijat Naiset|FI
@@ -4496,6 +4514,7 @@ TuS 1860 Pfarrkirchen|DE
 TuS Harsefeld|DE
 Tuusulan Juniorikiekko ry|FI
 Tweedia Crest|JP
+UNIS Flyers Heerenveen|NL
 Uppland Ice Hockey Association|SE|f
 Uppland TV-pucken boys' team|SE
 Värmland Ice Hockey Association|SE|f

@@ -93,6 +93,7 @@ Fédération suisse de gymnastique|CH|f
 Finlands Svenska Gymnastikförbund|FI|f
 Freiburger Turnerschaft von 1844|DE
 Grup Excursionista i Esportiu Gironí|ES
+GVAV-Rapiditas|NL
 Gymnastics Federation of Nigeria|NG|f
 Hamar IL|NO
 IFK Mora|SE
@@ -191,6 +192,8 @@ Japan Gymnastics Association|JP|f
 Kalandseid IL|NO
 KDYUSSH Champion Kyiv|UA|a
 Københavns Kvindelige Gymnastikforening|DK
+Koninklijk Nederlands Gymnastiek Verbond|NL|f
+Koninklijke Nederlandse Gymnastiek Unie|NL|f
 Kotkan Kiri|FI
 Laitilan Jyske|FI
 Lübecker Turnerschaft von 1854|DE
@@ -221,6 +224,7 @@ Società Italiana di Tiro a Segno|AR
 Société de gymnastique de Porto Alegre|BR
 Sotra SK|NO
 South Essex Gymnastics Club|GB
+Sport Federatie Quintus|NL
 Sportvg Feuerbach|DE
 SV Germania Obrigheim|DE
 SV Halle|DE
@@ -255,6 +259,7 @@ VfL Pirna-Copitz|DE
 VfL Stade|DE
 Vorarlberger Turnerschaft|AT
 Welsh Gymnastics|GB|f
+WIK-FTC|NL
 World Champions Centre
 1. FC Spich|DE
 A.E. Psychikou|GR
@@ -285,10 +290,14 @@ Aurore Oetrange|LU
 Bangor Gymnastics Club|GB
 Baselbieter Turnverband|CH
 Basingstoke Gymnastics Club|GB
+BATO Haarlem|NL
 Bele Barkarby IF|SE
 Blé qui lève, Tinlot|BE
 Bofors Gymnastikförening|SE
 Bollebygds SK|SE
+Bosan Turnacademie|NL
+BrabantSport|NL
+BredaGym|NL
 Bremer Turnverband|DE
 BTV Luzern|CH
 Buckeye Gymnastics|US
@@ -315,6 +324,7 @@ CSM Léglise|BE
 Dals Långeds IK|SE
 Darmstädter TSG 1846|DE
 De Gympies Keerbergen|BE
+De Hazenkamp Gymsports|NL
 De Studerendes Idræt Odense|DK
 Diamonds Gymnastics Club|GB
 Diddelenger Turnveräin|LU
@@ -416,6 +426,7 @@ Kokkolan Veikot|FI
 Koninklijke Katholieke Turnvereniging Nut en Vermaak Vzw|BE
 Koninklijke Turnkring Rust-Roest Brugge|BE
 KTV Chemnitz|DE
+KTV Olympia|NL
 Kunstturnen Kanton Bern|CH
 Kunstturner-Vereinigung des Kantons Solothurn|CH
 KunstTurnVereinigung Ruhr-West|DE
@@ -474,6 +485,7 @@ Pelops Meladias|TR
 Pipers Vale Gymnastics Club|GB
 Porin Tarmo|FI
 Portsmouth Gymnastics Centre|GB
+Pro Patria Zoetermeer|NL
 PSV 90 Dessau-Anhalt|DE
 PTSV Hof|DE
 Quakenbrücker TSV|DE
@@ -489,6 +501,7 @@ Royal Glenora Club|CA
 Royal Vaillante Saint Georges|BE
 RSV Borken 22|DE
 Rugby Gymnastics Club|GB
+S.v. VOLO|NL
 SAADI Gymnastics|GB
 Saarländischer Turnerbund|DE|f
 Sächsischer Turn-Verband|DE|f
@@ -522,14 +535,17 @@ Società Ginnastica Pro Novara|IT
 Sofielunds IF|SE
 Sokol Pardubice|CZ
 South African Gymnastics Federation|ZA|f
+Sparta Nijmegen|NL
 Sportfreunde Kladow|DE
 Sportgymnasium Chemnitz|DD|a
 Sporting Club Belvaux|LU
+Sportverband Blauw-wit Roosendaal|NL
 SpVgg Rommelshausen|DE
 SSC Freisen|DE
 SSD Brixia|IT
 SSV Blau-Weiß Gersdorf|DE
 St. Galler Turnverband|CH
+St. Mauritius Volendam|NL
 Stadtturnverein Winterthur|CH
 Stal Sanok
 Stanford Cardinal men's gymnastics
@@ -550,8 +566,10 @@ SV Groitzsch 1861|DE
 SV Lok Engelsdorf|DE
 SV Lokomotive Aschersleben|DE
 SV Motor Mickten-Dresden|DE
+SV Pax Haarlemmermeer|NL
 SV Rippberg|DE
 SV Roland Belgern|DE
+SV Twello|NL
 SV Union Velbert|DE
 SV Warnemünde|DE
 SV Weiß-Blau Untergriesbach|DE
@@ -567,6 +585,8 @@ The Gymnastics Association of Hong Kong, China|CN|f
 Thurgauer Turnverband|CH
 Thüringer Turnverband|DE|f
 Tolworth Gymnastics Club|GB
+Top Turnen Zuid-Holland|NL
+Topsport Noord Heerenveen|NL
 Trainingszentrum Fürstenland Frauen|CH
 TS Riemann Eutin|DE
 TSC Münster-Gievenbeck|DE
@@ -591,14 +611,18 @@ TSV Niederviehbach|DE
 TSV Nord Harrislee|DE
 TSV Turnerbund München|DE
 TuRa Harksheide|DE
+Turnacademie Regio Zwolle|NL
 Turner-Club Gelsenkirchen 1874|DE
 Turnfabrik|CH
 Turngemeinde Hochheim am Main 1845|DE
 Turnkring Kerels Waasmunster|BE
 Turnkring Reynaert Kemzeke|BE
+Turnschool Alianza Waalwijk|NL
 Turnsport Rüti|CH
 Turnverband Luzern Ob- und Nidwalden|CH
 Turnverband Mittelrhein|DE
+Turnvereniging Turnz|NL
+Turnz Amsterdam Gymnastics|NL
 Turnzentrum Saarländischer Turnerbund|DE
 TuS Durmersheim|DE
 TuS Eisbergen|DE
@@ -748,6 +772,7 @@ SG 1978 Waldbrunn|DE
 SG Sandbach|DE
 SG Sportfreunde Marmagen/Nettersheim|DE
 SG Traktor Neukirchen|DE
+Sint Mauritius|NL
 Sport Club Siemensstadt Berlin|DE
 Sportclub Cottbus Turnen|DE
 Sporting Athens (rhythmic gymnastics)|GR

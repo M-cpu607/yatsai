@@ -65,6 +65,7 @@ Sunwolves|JP
 Waratahs|AU
 Belgrano Athletic Club|AR
 Connacht Rugby|IE
+Dragons|GB
 Fédération française de rugby|FR|f|FFR
 Fédération irlandaise de rugby à XV|GB|f|IRFU
 Football Club de Grenoble rugby|FR
@@ -184,6 +185,7 @@ Fédération ivoirienne de rugby|CI|f
 Fédération japonaise de rugby à XV|JP|f
 Fédération kazakhe de rugby à XV|KZ|f
 Fédération kényane de rugby à XV|KE|f
+Fédération néerlandaise de rugby à XV|NL|f
 Fédération roumaine de rugby à XV|RO|f
 Fédération sud-africaine de rugby à XV|ZA|f
 Fédération suédoise de rugby à XV|SE|f
@@ -398,6 +400,7 @@ Coca Cola West Red Sparks|JP
 Counties Manukau Rugby Football Union|NZ|f
 Cross Keys RFC|GB
 CS Universitatea Cluj-Napoca|RO
+Delta|NL
 Deportivo Roca|AR
 Deutscher Rugby Club Hannover|DE
 Dogos XV|AR
@@ -519,6 +522,7 @@ Ballynahinch RFC|IE
 Bandeirantes Rugby Club|BR
 Barbarians de la Nouvelle-Zélande|NZ
 Barnes Rugby Football Club|GB
+Belfast Harlequins|GB
 Blagnac Rugby féminin|FR
 Blagnac Sporting Club rugby|FR
 Breakers de San Diego|US
@@ -623,6 +627,7 @@ La Única Rugby Taldea|ES
 Los Tarcos Rugby Club|AR
 Loughborough Lightning|GB
 Luján Rugby Club|AR
+Maesteg RFC|GB
 Manawatu Rugby Union Team|NZ
 Manly RUFC|AU
 Marlborough Rugby Union||f
@@ -763,6 +768,7 @@ Akita Northern Bullets|JP
 Alfa Rugby Bydgoszcz|PL
 Anzac XV
 Arrasate Rugby Elkartea|ES
+ASRV Ascrum|NL
 Association sportive de Villeurbanne et de l’Éveil lyonnais rugby|FR
 Association sportive soustonnaise rugby|FR
 Association sportive Tournefeuille rugby|FR
@@ -929,6 +935,7 @@ Guasca Rugby Clube|BR
 Guatemala Quetzal Rugby Club|GT
 Guy's, Kings and St. Thomas' Rugby Football Club|GB
 Gwalia Lightning|GB
+Haagsche Rugby Club|NL
 Hamilton RFC|GB
 Harvard rugby|US
 Highfield RFC|IE
@@ -972,9 +979,11 @@ Las Vegas Blackjacks RFC|US
 Latvian Rugby Federation|LV|f
 Le Havre Athletic Club rugby|FR
 Lechia Gdańsk|PL
+Leidse Rugbyclub DIOK|NL
 LeRIRO Fukuoka|JP
 Limpopo Blue Bulls|ZA
 Linköpings Rugbyklubb|SE
+Llwynypia RFC|GB
 London New Zealand RFC|GB
 Lons Section paloise rugby féminin|FR
 Louisiana State University rugby|US
@@ -1044,6 +1053,7 @@ Professional Rugby League (Russia)|RU
 Puma Bisenzio Rugby|IT
 Pwllheli RFC
 Quimic Equip Rugby|ES
+R.V. & A.V. Sparta|NL
 Randers RC|DK
 Ravenscourt Park Football Club|GB
 RC Argo|UA
@@ -1078,6 +1088,7 @@ Rugby Club Armia Tbilissi|GE
 Rugby Club Aubenas Vals|FR
 Rugby Club CERN|CH
 Rugby Club Châteaurenard|FR
+Rugby Club Hilversum|NL
 Rugby Club Jiki|GE
 Rugby Club Leuven|BE
 Rugby Club los Matreros|AR
@@ -1093,7 +1104,9 @@ Rugby Clube de Oeiras|PT
 Rugby olympique de Grasse|FR
 Rugby Québec|CA|f
 Rugbyclub Diabolos|BE
+Rugbyclub Eindhoven PSV|NL
 Rugbyclub Maasland|BE
+Rugbyclub Wageningen|NL
 RugbyWA|AU|f
 Rwandan Rugby Federation||f
 Sagene IF|NO
@@ -1250,6 +1263,7 @@ Alamo City Rugby Football Club|US
 Alba Rumburk|CZ
 Albatros Rugby Club|AR
 Alianza Jesús María, Social, Aérea y Deportiva|AR
+Alkmaarse Rugby union Football Club|NL
 All Reds Rugby Roma|IT
 Allan Glen's RFC|GB
 Allegheny Rugby Union|US|f
@@ -1260,6 +1274,7 @@ Alumni Rugby Club|PE
 American Cougars|US
 Amicale sportive bortoise|FR
 Amicale sportive vauréenne|FR
+Ammanford RFC|GB
 Amoskeag Rugby Club
 Annan RFC|GB
 Anselmians RUFC
@@ -1399,6 +1414,7 @@ Bradford Bulls Academy|GB
 Bramalea Satellites|CA
 Bravos de Venezuela|VE
 Brecon RFC|GB
+Bredase Rugby Club|NL
 Brentwood RFC|GB
 Bridgend Athletic RFC|GB
 Bridgend Sports RFC|GB
@@ -1439,6 +1455,7 @@ BYU men's rugby|US
 BYU Women's Rugby|US
 C' Chartres Rugby|FR
 Caciques Cabimas Rugby Football Club|VE
+Cadetten Rugby Football Society|NL
 Caen Rugby Club|FR
 Caerleon R.F.C.|GB
 Caithness RFC|GB
@@ -1468,6 +1485,7 @@ Carmarthen Athletic RFC|GB
 Carnoustie HSFP|GB
 Cartha RFC|GB
 Cashel RFC|IE
+Castricumse Rugbyclub|NL
 Cayman Rugby Football Union|GB|f
 CBS Sport Rugby|DK
 Central Province Rugby Football Union|LK
@@ -1541,6 +1559,7 @@ Club sportif nuiton|FR
 Club Tilcara|AR
 Club Universitario de Rugby del Nordeste|AR
 Club Vicentinos Hockey & Rugby|AR
+Clwb Rygbi Cymry Caerdydd|GB
 Clydebank RFC|GB
 Clydesdale RFC, Glasgow|GB
 Clydesdale RFC, South Lanarkshire
@@ -1662,6 +1681,7 @@ Excalibur Rugby|CA
 Excelsior Rugby Club|NZ
 Exeter University RFC|GB
 Exmouth RFC|GB
+EZRC Oemoemenoe|NL
 Fairfield University Men's Rugby Football Club|US
 Far North Coast Rugby Union|AU|f
 Federación Boliviana de Rugby|BO|f
@@ -1894,6 +1914,7 @@ Lindenwood Lions men's rugby|US
 Lindfield Rugby Club|AU
 Linna RC
 Lion Fangs|JP
+Llandaff RFC|GB
 Llangennech RFC|GB
 LLU Sporta klubs|LV
 Lochaber RFC|GB
@@ -2038,11 +2059,13 @@ Norths Devils|AU
 Northumberland Rugby Football Union|GB|f
 Notts, Lincs & Derbyshire Rugby Football Union||f
 Novocastrians Rugby Football Club|GB
+NRC The Wasps|NL
 NS Wanderers RC
 Nuneaton RFC|GB
 Oban Lorne RFC|GB
 Odisha Rugby Football Association|IN|f
 Odisha rugby union team|IN
+Oemoemenoe|NL
 Okehampton RFC|GB
 Old Aloysians RFC|GB
 Old Blue RFC|US
@@ -2127,6 +2150,7 @@ Pontllanfraith RFC
 Pontyberem RFC
 Pontyclun RFC
 Pontycymmer RFC
+Pontypool United RFC|GB
 Port Adelaide RUFC|AU
 Port Hacking
 Portadown RFC
@@ -2174,6 +2198,7 @@ Rauma Ice Pack
 RC Antares
 RC Avusy|CH
 RC Bonn-Rhein-Sieg|DE
+RC Den Helder|NL
 RC Dnepr|UA
 RC Evko-More
 RC Genève Plan-les-Ouates|CH
@@ -2256,9 +2281,12 @@ Rugby Club San Marino|SM
 Rugby Club Tricastin|FR
 Rugby Club Veyle Saône|FR
 Rugby Club Visé|BE
+Rugby Club Waterland|NL
+Rugby Club West-Friesland|NL
 Rugby Club Winterthur|CH
 Rugby Épernay Champagne|FR
 Rugby féminin Dijon Bourgogne|FR
+Rugby Football Club Oisterwijk Oysters|NL
 Rugby Football Union Midland Division||f
 Rugby Football Union Northern Division||f
 Rugby Football Union South West Division||f
@@ -2283,6 +2311,12 @@ Rugby Union Club Piešťany|SK
 Rugby-Verband Baden-Württemberg|DE|f
 Rugby-Verband Bayern|DE|f
 Rugby-Verband Sachsen|DE|f
+Rugbyclub Eemland|NL
+Rugbyclub the Black Panthers|NL
+Rugbyclub The Dukes|NL
+Rugbyclub The Hookers|NL
+Rugbyclub The Stone Lions|NL
+Rugbyclub Zwolle|NL
 Rumney RFC
 Rwanda Rugby Federation|RW|f
 Ryukoku University Rugby Club|JP
@@ -2448,6 +2482,7 @@ Swords RFC
 Syro-lebanese Club of Buenos Aires|AR
 Syston RFC|GB
 SZTE EHÖK SE|HU
+Taffs Well RFC|GB
 Taibach RFC|GB
 Tailevu Knights
 Taipei Baboons
@@ -2471,6 +2506,7 @@ Team Northumbria|GB
 Teignmouth R.F.C.|GB
 Tenby United RFC|GB
 Thanet Wanderers
+The Pickwick Players|NL
 The Saints Rugby School|CH
 Thornensians RUFC
 Thornes Football Club|GB
@@ -2609,6 +2645,7 @@ Ushuaia Rugby Club|AR
 Usk RFC
 USV Potsdam|DE
 Utah Warriors|US
+Utrechtse Rugby Club|NL
 Uttoxeter Rugby Club|GB
 Vagabonds R.U.F.C.|GB
 Valdosta State University Rugby Club|US
@@ -2765,6 +2802,7 @@ C.R. Veneto Rugby|IT|f
 C.U.R.P.S. Cavalieri Union Rugby Prato Sesto|IT
 Cadettes de Gascogne|FR
 Calgary Canadian Irish Athletic Club|CA
+Cambrian Welfare RFC|GB
 Cameroonian Rugby Federation|CM|f
 Camp Hill RFC|GB
 Campbeltown Kintryre|GB
@@ -2870,6 +2908,7 @@ Pédale Stade tarusate|FR
 Perth Gold|AU
 Pirates Club|ZA
 Premiership Rugby Limited|GB
+Pro Rugby Wales|GB
 Puketapapa Roskill RFC|NZ
 Queensferry RFC|GB
 Ravens Košice RC|SK
@@ -2957,5 +2996,6 @@ Wimborne Rugby Club|GB
 Withycombe Rugby Football Club|GB
 Witney Rugby Football Club|GB
 Wydad Athletic Club
+Zevenaarse Rugby Club De Duuvels|NL
 Zimbabwe Goshawks|ZW
 追手門学院大学ラグビー部|JP

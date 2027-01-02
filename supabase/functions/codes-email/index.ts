@@ -9,6 +9,7 @@
 // Un secret, partagé avec accord-parental : BREVO_CLE_API.
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { messageCode } from "./message.ts";
+import { domaineRecent } from "./registre.ts";
 
 const EXPEDITEUR = { name: "Yatsai", email: "contact@yatsai.app" };
 const CORS = {
@@ -77,7 +78,13 @@ Deno.serve(async (req) => {
     // P0001 : un refus expliqué, écrit pour la personne.
     if (error?.code === "P0001") return json({ erreur: error.message });
     if (error) throw new Error(error.message);
-    const resultat = await envoyer(email.trim().toLowerCase(), messageCode(langue, usage, data.code));
+    const adresse = email.trim().toLowerCase();
+    // Avant d'envoyer : le code ne doit pas pouvoir servir avant la réponse.
+    if (usage === "club") {
+      const { error: e } = await base.rpc("noter_domaine_recent", { p_compte: user.id, p_recent: await domaineRecent(adresse) });
+      if (e) throw new Error(e.message);
+    }
+    const resultat = await envoyer(adresse, messageCode(langue, usage, data.code));
     if (resultat === "refuse") {
       const { error: e } = await base.rpc("annuler_code_email", { p_compte: user.id, p_usage: usage });
       if (e) console.error("annuler_code_email :", e.message);

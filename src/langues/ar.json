@@ -1238,5 +1238,7 @@
 "C'est une adresse personnelle. Il faut celle que ton club t'a donnée.": "هذا عنوان شخصي. نحتاج إلى العنوان الذي أعطاك إياه ناديك.",
 "Cette adresse sert déjà pour un autre compte.": "هذا العنوان مستخدم في حساب آخر.",
 "Cette adresse sert déjà pour un compte Yatsai.": "هذا العنوان مستخدم في حساب على Yatsai.",
-"L'adresse n'a pas été changée. Réessaie.": "لم يتغيّر العنوان. حاول مرة أخرى."
+"L'adresse n'a pas été changée. Réessaie.": "لم يتغيّر العنوان. حاول مرة أخرى.",
+"Ton badge vaut pour {0}, le club de cette adresse. Ton profil l'indique maintenant.": "شارتك خاصة بـ{0}، النادي صاحب هذا العنوان. ملفك يُظهره الآن.",
+"Adresse confirmée par code, mais ce nom de domaine existe depuis moins d'un an. Appelle le club avant de vérifier.": "تم تأكيد العنوان برمز، لكن اسم النطاق هذا موجود منذ أقل من سنة. اتصل بالنادي قبل التحقق."
 }

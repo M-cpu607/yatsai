@@ -86,6 +86,7 @@ Comité olympique algérien|DZ|f
 Comité olympique et sportif roumain|RO|f|COSR
 Comité olympique uruguayen|UY|f|COU
 Conseil national olympique du Brunei|BN|f
+NOC*NSF|NL|f
 Weymouth and Portland National Sailing Academy|GB
 Comité national olympique de la République du Kirghizistan|KG|f
 Comité national olympique de la République islamique d'Iran|IR|f
@@ -193,6 +194,7 @@ Comité paralympique d'Océanie|AU|f
 Comité paralympique européen|AT|f|EPC
 Fédération internationale de wushu||f
 Football Club de Lyon|FR
+HBS-Craeyenhout|NL
 Maccabi Haïfa|IL
 PAOK Salonique|GR||PAOK
 Racing Club de France|FR||RCF
@@ -238,6 +240,7 @@ PacWest Racing|US
 Turun Palloseura|FI||TPS
 Ungmennafélag Grindavíkur|IS
 Vívó és Atlétikai Club|HU
+VOC Rotterdam|NL
 Yacht Club de France|FR||YCF
 Association Européenne du Sport Universitaire|SI|f
 Bækkelagets SK|NO
@@ -414,6 +417,7 @@ Fédération Suédoise de Parasport|SE|f
 FK Atmosfera (1973)|LT
 Football Federation of Abkhazia||f
 Grup Excursionista i Esportiu Gironí|ES
+GVAV-Rapiditas|NL
 Hamar IL|NO
 Hellenic Paralympic Committee|GR|f
 Hellerup IK|DK
@@ -538,6 +542,9 @@ CSO Voluntari|RO
 Datschiburger Kickers|DE
 DBU Copenhagen|DK|f
 Deutsche Jugendkraft|DE|f
+Discendo Discimus|NL
+DSV Concordia|NL
+Dutch Waterski Association|NL|f
 Dynamo
 Eishockey Club Dübendorf|CH
 Eishockey Club Frauenfeld|CH
@@ -636,6 +643,7 @@ Münchener Eislauf-Verein|DE
 National Paralympic Committee of China|CN|f
 National Smallbore Rifle Association|GB|f
 Nauru Soccer Federation||f
+Nederlandse Onderwatersport Bond|NL|f
 Nigeria Rugby League|NG|f
 Nordiska Schackförbundet||f
 Norges Turmarsjforbund|NO|f
@@ -781,6 +789,7 @@ Annabichler SV|AT
 Anorthosis Famagusta|CY
 AONS Milon|GR
 Äppelvikens ridskola|SE
+Aquarijn|NL
 Arab Handball Federation||f
 Arago sport orléanais|FR
 Ardagh GAA
@@ -874,6 +883,7 @@ CA Fola Esch|LU
 CAAC Brazil|BR
 Cachorros Neza
 Calzada Rugby Club de Gijón|ES
+Capitals Leeuwarden|NL
 Cavigal Nice Sports|FR
 Ceará Sporting Club|BR
 Central Association for the Promotion of Sports in Sweden|SE|f
@@ -908,6 +918,7 @@ Club Deportivo Reducto|UY
 Club Deportivo Texcoco
 Club des Joyeusetés d'Oran|DZ
 Club Esportiu Hispano Francès|ES
+Club Foos Amsterdam|NL
 Club Natació Rubí|ES
 Club Nàutic del Garraf|ES
 Club Náutico de San Antonio Abad|ES
@@ -954,6 +965,7 @@ Comité Paralímpico y Asociación Deportiva de Discapacitados Físicos de Hong 
 Comité Territorial de Football de Saint-Barthélemy||f
 Comité Territorial Olympique et Sportif de Nouvelle-Calédonie||f
 Comité Territorial Olympique et Sportif des Iles Wallis et Futuna||f
+Computerschaak Vereniging Nederland|NL|f
 Confederação Brasileira de Orientação|BR|f
 Contract Recognition Board|CH|f
 Cottage Park Yacht Club|US
@@ -970,6 +982,7 @@ CUS Torino|IT
 CUS Vérone|IT
 Dæhlenengen Ski- og Ballklubb|NO
 Daman and Diu Football Association||f
+De Halter|NL
 De Sprénger Echternach
 Defensora Sollerense|ES
 Desportivo da Matola|MZ
@@ -1044,9 +1057,11 @@ Federazione Sammarinese Nuoto|SM|f
 Filbyterna Linköping|SE
 Fimleikafélagið Björk
 Finedon Dolben Cricket Club
+Fit Door Sport|NL
 Fjord Cricket Club|NO
 Fjordager Idrætsforening|DK
 FK Sparta Košíře|CZ
+Flitsclub Sneek|NL
 FLOT|DK
 Football Association of Odisha|IN|f
 Football Association of Perlis|MY
@@ -1056,6 +1071,7 @@ Forti e Liberi|IT
 Frederiks AIF|DK
 Free Foresters Cricket Club|GB
 Frem Odense|DK
+Friese Schaakbond|NL|f
 FV Dudenhofen|DE
 G.S. Niki Volou|GR
 G.S. Peristeri|GR
@@ -1178,6 +1194,7 @@ Klub hokeja na ledu Grič|HR
 Knickerbocker Sailing Association|US
 Kolos|UA
 Komiteti Paralimpik i Kosovës|XK|f
+Koninklijke Nederlandse Gymnastiek Unie|NL|f
 Konnerud IL|NO
 Korea Hapkido Federation|KR|f
 Korea Lacrosse Association||f
@@ -1304,6 +1321,7 @@ Nauru Handball Association|NR|f
 Naver Athletic Camanachd Club
 Nepal Handball Association||f
 Nepal Ice Hockey Association|NP|f
+Netherlands Royal Shooting Sport Association|NL|f
 Newtownbreda F.C.
 Nfhs|US|f
 Nidaros Roller Derby|NO
@@ -1336,6 +1354,7 @@ OK Denseln|SE
 OK Sutjeska Nikšić|ME
 Oldenburger Schützenbund|DE|f
 Olympic Brugge|BE
+Omniworld|NL
 ONK Metković|HR
 Örebro SK|SE
 ORK Dalma Split|HR
@@ -1414,6 +1433,7 @@ Reinsvoll Idrettsforening|NO
 Reismusketen-Schützengesellschaft
 RFC Gouda
 Rheinhessischer Turnerbund|DE
+Rijwieltoerclub Rally|NL
 Rjukan IL|NO
 RK Dubrovnik|HR
 RK Jerkovac|HR
@@ -1462,6 +1482,7 @@ SC Berlin-Grünau|DD
 SC Blau-Weiß Papenburg
 SC Dynamo Hoppegarten|DD
 SC Janus Sport|DE
+SC Joure|NL
 SC Krefeld 05|DE
 SC Lauental|DE
 SC Nürnberg 04|DE
@@ -1805,6 +1826,7 @@ AC Waasland|BE
 Academia Emeritense Fútbol Club
 Achilles Club|GB
 Achilles International|US|f
+Acrobatische Dans Sport Bond Nederland|NL|f
 ACT Kassel|DE
 ADB Koblenz
 Admira Stanisławów
@@ -1904,6 +1926,9 @@ Amicale Anderlecht Avia Hockey Club
 Amicale sportive muretaine|FR
 Amis Gymnastes Lausanne
 Ammerud Idrettsforening|NO
+Amsterdam GAC|NL
+Amsterdam Waterproof|NL
+Amsterdamse Atletiek Combinatie|NL
 An Sporran Darts Club|AT
 An Tóchar GAA
 Anagenissi Neo Rysio Sports Club|GR
@@ -1945,6 +1970,7 @@ Arkonia Szczecin (klub wielosekcyjny)|PL
 Arminia Bockum-Hövel|DE
 Arminia Ickern|DE
 Arminia Kapellen-Hamb|DE
+Arno Racing|NL
 Artemis|FI
 Aruba Basketball Bond|AW|f
 Åryds IK|SE
@@ -2091,6 +2117,8 @@ Australian Underwater Federation|AU|f
 Automobil Club d’Andorra|AD
 Automobilklub Ziemi Kłodzkiej|PL|f
 Automóvel Clube de Campos|BR
+AV Marvel|NL
+AV Spiridon|NL
 Avant-Garde de Saint-Denis|FR
 Avant-garde laïque de Fougères|FR
 Avenir sportif de La Marsa|TN
@@ -2104,6 +2132,7 @@ AZS Politechnika Warszawska|PL
 AZS UAM Poznań|PL
 AZS UMK Toruń|PL
 AZS Uniwersytet Zielonogórski|PL
+Aztecs VC|GB
 Azzurri Conversano|IT
 B'rith Maccabim Atid|IL
 Bad Homburg Sentinels
@@ -2141,6 +2170,7 @@ Basket Betekom|BE
 Basketball Tasmania|AU|f
 Basketballclub Kufstein Towers|AT
 Basler Ruder-Club|CH
+BATO Haarlem|NL
 Bavaria Football & Cricket Club
 Bayerischer Fechterverband|DE|f
 Bayern Munich
@@ -2247,6 +2277,7 @@ Bornheim Badgers|DE
 Borussia Hückelhoven|DE
 Borussia Körprich
 Boruta Zgierz|PL
+Bosan Turnacademie|NL
 Botafogo de Futebol e Regatas|BR
 Botswana national handball federation|BW|f
 Botswana National Sports Council|BW|f
@@ -2258,14 +2289,17 @@ Box-Club 72 Braunschweig|DE
 Boxclub Traktor Schwerin|DE
 Boxing Canada||f
 Boyle GAA
+BrabantSport|NL
 Bragerøens Ballklubb|NO
 Brantford Redskins|CA
+Bras de Fer|NL
 Brasília Alligators|BR
 Brasília Búfalos|BR
 Brasília/CSUV-1|BR
 Brattås CK|SE
 Brazil Rowing Federation|BR|f
 BRC Zugvogel Berlin 1901|DE
+BredaGym|NL
 Breitenfelder SV|DE
 Bremer Turnverband|DE
 Bremerhaven Whales|DE
@@ -2393,6 +2427,7 @@ CBS Sport|DK
 CD Progreso de Cocula
 Ceará Caçadores|BR
 Cedars Motorsport|ES
+Celeritas-Donar|NL
 Central Division GAA Board|US|f
 Central Football||f
 Central Jersey Splash
@@ -2728,6 +2763,7 @@ Comité Paralímpico Somalí|SO|f
 Comité Paralímpico Tayiko|TJ|f
 Comité Paralímpico Venezolano|VE|f
 Comité paralympique du Congo|CG|f
+Commonwealth Games Wales|GB|f
 Complejo Deportivo Teniente Origone|AR
 Confederação Brasileira de Boxe|BR|f
 Confederação Brasileira de Capoeira|BR|f
@@ -2777,6 +2813,7 @@ Craobh Rua GAA
 Crash Eagles Kaarst|DE
 CREFF|ES
 Criciúma Basquete Clube|BR
+Cricket Club Baarn|NL
 Cricketers Club of London
 Croatian Canoe Federation||f
 Croatian Motorcycle Federation|HR|f
@@ -2854,8 +2891,14 @@ Daring Club Leuven Atletiek|BE
 Darmstädter Fecht-Club|DE
 DC Breeze|US
 DC Mara|BY
+DC Rinsumageest|NL
 DC Vegesack Bremen|DE
+De Aldegeaster Skomskowers|NL
 De Gympies Keerbergen|BE
+De Hazenkamp Gymsports|NL
+De IJsselmeeuwen|NL
+De Meere|NL
+De Meierijers|NL
 Deaf Sports Australia|AU|f
 Deaf Sports New Zealand|NZ|f
 DEC Tigers Königsbrunn|DE
@@ -2899,6 +2942,7 @@ Diana-57|FI
 Diddelenger Turnveräin|LU
 Digenis Akritas Morphou|CY
 Dijon Université Club
+DIOS|NL
 Dirty River Roller Grrrls|FI
 DJK Gütersloh|DE
 DJK SF Budenheim|DE
@@ -2916,8 +2960,10 @@ Djurgårdens IF Kampsportförening
 Djurgårdens IF Skolidrott
 Djurgårdens ryttarklubb|SE
 DLC Aachen|DE
+Dodgeball Bond Nederland|NL|f
 Doense-Vebbestrup Idrætsforening|DK
 Dokka Sportsklubb|NO
+Donar|NL
 Donegal Boston
 Dortmunder Hockey-Gesellschaft|DE
 Dowdallshill GF & AC
@@ -2929,6 +2975,7 @@ Drammens Atletklubb|NO
 Drammens Skiklub|NO
 Dreadnots GFC
 Dream Team Cheerleaders|FI
+Dreambike Racing Nederland|NL
 Dridma Rivas Sófbol Club|ES
 Dronfield Gymnastics Academy|GB
 Drukarz Warszawa|PL
@@ -2939,6 +2986,7 @@ Drumragh Sarsfields GAC|GB
 Drumsö Kanotister|FI
 DSC Posen|DE
 DSW 1912 Darmstadt|DE
+DSZ'16|NL
 DTSG Lemberg|UA
 Dublin Wheelers
 Dudley and Stourbridge Harriers
@@ -2953,6 +3001,7 @@ Durham University Hockey Club
 Düsseldorf Gladiators|DE
 Düsseldorf Rams|DE
 Düsseldorfer Yachtclub|DE
+DwO '15|NL
 Džiugas B|LT
 E.V.I.F|DK
 Ealing Southall and Middlesex Athletics Club|GB
@@ -2972,7 +3021,9 @@ Edifício Hilton Santos|BR
 Edinburgh Academical Cricket Club|GB
 Edinburgh Athletic Club
 Edinburgh University Shinty Club|GB
+Eerste Delftse Handbalvereniging|NL
 Effect’s 2012 Coburg|DE
+EFGaming|US
 Ege Yıldızları SK|TR
 EHC Bremerhaven|DE
 EHC Dürnten Vikings
@@ -3042,6 +3093,7 @@ Espérance sportive de Tunis|TN
 Espírito Santo Black Knights|BR
 Espoon Akilles|FI
 Espoon Hiihtoseura|FI
+ESport Rhein-Neckar|DE
 Esporte Clube Estivadores|BR
 Esporte Clube Humaitá|BR
 Esporte Clube Internacional|BR
@@ -3115,6 +3167,7 @@ FC Bavaria Wörth
 FC Blau-Weiß Schalkau
 FC Blau-Weiß Worms
 FC Borussia Brandenburg|DE
+FC De Westhoek|NL
 FC Élougeois|BE
 FC Epe|DE
 FC Erbach|DE
@@ -3344,6 +3397,7 @@ Flensburger Schwimmklub
 Fliegerclub Eichstätt|DE
 Fliegergruppe an der RWTH Aachen|DE
 Fliegergruppe Wien|AT
+Flik-Flak|NL
 Floorball Bad Ischl|AT
 FloorballBB United
 Florvåg Idrettsforening
@@ -3374,6 +3428,7 @@ Frankfurter Kanu-Verein 1913|DE
 Frankfurter Polo Club|DE
 Frankfurter Turnverein 1860|DE
 Frankfurter Volleyball Verein|DE
+Fraternitas|NL
 Fraugde Gymnastik- og Idrætsforening|DK
 Fred Luz|BR
 Fredericia Speedway
@@ -3410,6 +3465,7 @@ Funky Team|FI
 Fusion Gymnastics Wales|GB
 Fútbol Club de La Habana
 Futebol Santa Cruz|BR
+Futsal Club Tiel|NL
 FV 08 Püttlingen
 FV 1912 Mettingen|DE
 FV 1912 Wiesental|DE
@@ -3422,6 +3478,7 @@ FV Langenargen
 FV Rheingold Rübenach|DE
 FV Steinau|DE
 FVgg Mühlacker 08|DE
+G.A.G.V. Pitch|NL
 G.S. Maroussi
 Gadderbaumer TV|DE
 Gaeil Fhánada
@@ -3462,6 +3519,7 @@ Giralda
 Girls' Sports Club|SG
 Girondins de Bordeaux omnisports|FR
 Gjøvik Skiklubb|NO
+GJT Meerburg Zoeterwoude|NL
 GKS Gedania Gdańsk|PL
 GKS Wybrzeże Gdańsk|PL
 Gladiators Legion|US
@@ -3490,6 +3548,7 @@ Goianos Rugby Clube|BR
 Good Counsel-Liffey Gaels
 Goodguys Rod & Custom Association||f
 Gorcumse Roei- en Zeilvereniging
+Gorkumse Atletiek en Triathlon vereniging Typhoon|NL
 Górnik Czechowice|PL
 Górnik Czerwionka|PL
 Górnik Sosnowiec|PL
@@ -3527,6 +3586,7 @@ Gruppo Sportivo Paralimpico della Difesa|IT
 Gruppo Sportivo San Michele Poggio a Caiano|IT
 GS Diagoras Rhodes|GR
 GSTK Zagreb|HR
+GTV De Hazenkamp|NL
 Guarani EC|BR
 Guards Athletic Association|CA
 Guatemala Football Club
@@ -3599,6 +3659,7 @@ Hammarby IF Friidrott|SE
 Hanauer FG 1899|DE
 Hanauer SC 1960|DE
 Handball Association of Zambia|ZM|f
+Handboogvereniging Prins Bernhard|NL
 Handels IF|SE
 Haninge cheer elite|SE
 Haninge Power Cheer and Dance|SE
@@ -3639,6 +3700,8 @@ HC Giants|FI
 HC Heidelberg|DE
 HC KJH|FI
 HC Nokia|FI
+HC Wittenhorst|NL
+HCH Heerenveen|NL
 HCLG Leipzig|DE
 HcM|FI
 Heathrow Gymnastics Club|GB
@@ -3664,6 +3727,7 @@ Helsinki Lacrosse|FI
 Helsinki Mets|FI
 Helsinki Triathlon|FI
 Hendon Gymnastics Club|GB
+Hengelose IJsclub|NL
 Herceg-Bosna Sports Association|BA|f
 Hereford Hockey Club
 Herne Hill Harriers
@@ -3696,6 +3760,7 @@ HK Prešov|SK
 HKK Stolac|HR
 HKS Bydgoszcz|PL
 HKS Łódź|PL
+HKW '21|NL
 HNK Ladimirevci|HR
 HNK Radnički Mece|HR
 HNK Vrlika|HR
@@ -3764,6 +3829,7 @@ HSK Trias
 HŠK Zagorac Varaždin|HR
 HSV Bergtheim|DE
 HSV Rügenwalde|DE
+HSV Saints|NL
 HSV Schneidemühl|DE
 HSV Supporters Club|DE
 HSV Unteroffiziersschule Mewe|DE
@@ -3776,6 +3842,13 @@ Hungarian Wrestling Federation|HU|f
 Huntingdon Gymnastics Club|GB
 Huringen Idrettsforening|NO
 Huskvarna Gymnastikförening|SE
+HV BDC|NL
+HV Cometas|NL
+HV EOC|NL
+HV Havana Nijmegen|NL
+HV Kolping|NL
+HV Tonegido|NL
+HV Vrone|NL
 Hvaler Idrettslag|NO
 Hvaler seilforening|NO
 Hvalsø Idrætsforening|DK
@@ -3843,6 +3916,10 @@ IHF-Århus|DK
 Iisalmen Visa|FI
 Iitin Pyrintö|FI
 Iittalan Pallo|FI
+IJsclub Bleiswijk|NL
+IJsclub Eindhoven|NL
+IJssportvereniging Alblasserwaard|NL
+IJsvereniging Groningen|NL
 IK Bergaström|SE
 IK Falken|FI
 IK Makkabi|SE
@@ -3961,6 +4038,7 @@ Jong & Moedig Genk|BE
 Jong en Moedig Genk|BE
 Jönköpings fältrittklubb|SE
 Jönköpings Segelsällskap|SE
+Jouster Watersportvereniging|NL
 Joutele|FI
 Joutsan Seudun Urheiluautoilijat|FI
 Joutsenon Kullervo|FI
@@ -4067,6 +4145,7 @@ Kelkit Belediye Hürriyetspor
 Kemin Kunto|FI
 Kemin Uimaseura|FI
 Keminmaan Pallo|FI
+Kenamju|NL
 Kensu|FI
 Kenya Lacrosse Federation||f
 Kerala State Sports Council||f
@@ -4130,6 +4209,7 @@ Klassikern|FI
 Klaukkalan Kiri|FI
 Kletterclub Alpstein
 Klim- en Bergsportfederatie Vlaanderen|BE|f
+KLM Aeroclub|NL
 Klootschießerkreis I Butjadingen|DE
 Klootschießerverein Esenshamm|DE
 Klub ekstremnih sportova ETO|HR
@@ -4144,6 +4224,7 @@ Kluby snookerowe w Polsce|PL
 KMF Konjarnik|RS
 KMKL Sztorm Kołobrzeg|PL
 Knivsta IK|SE
+KNVB Fair Playklassement|NL|f
 Knysna Yacht Club|ZA
 Kodokan Norderstedt|DE
 Koillis-Pirkan Kiekko|FI
@@ -4162,10 +4243,14 @@ Kongahälla AIK|SE
 Königlich Privilegierte Scharfschützengesellschaft Lichtenfels|DE
 Königlich Privilegierte Schützengesellschaft 1443 Volkach|DE
 Königsspringer Hamburg|DE
+Koninklijk Nederlands Christelijk Gymnastiek Verbond|NL|f
 Koninklijke Antwerpse Schaakkring|BE
 Koninklijke Atletiek Vrienden Roeselare|BE
 Koninklijke Atletiekclub Lebbeke|BE
+Koninklijke HandboogSport Nederland|NL|f
 Koninklijke Katholieke Turnvereniging Nut en Vermaak Vzw|BE
+Koninklijke Nederlandse Doven Sport Bond|NL|f
+Koninklijke Nederlandse Hippische Sportfederatie|NL|f
 Koninklijke Turnkring Rust-Roest Brugge|BE
 Koninklijke Willebroekse Turnvereniging|BE
 Konneveden Moottorikerho/Urheiluautoilijat|FI
@@ -4418,6 +4503,7 @@ Lintulammen Palloseura|FI
 Liperin Hiihtoseura|FI
 Liperin Taimi|FI
 Lisnaskea Emmetts GAC
+Lissesche IJsclub|NL
 Lista de artilheiros do Grêmio na Arena|BR
 Lista de eventos no Estádio Beira-Rio|BR
 Lista de patrocinadores e fornecedores do Botafogo de Futebol e Regatas|BR
@@ -4451,6 +4537,7 @@ Lotsarna|SE
 Louisiana Soul|US
 Louisville Raiders|US
 Lövsta skytteförening|SE
+LRTV Swift|NL
 LSG Waterkant-Zetel|DE
 LSV Alexandria|DE
 LSV Anklam|DE
@@ -4575,6 +4662,7 @@ Melsunger Turngemeinde 1861|DE
 Merenkävijät|FI
 Merikarvian Into|FI
 Merisataman venekerho|FI
+Messemaker 1847|NL
 Messukylän Toverit|FI
 Mexico Golden Aztecs|MX
 MFC Komet 1908 Magdeburg|DE
@@ -4642,6 +4730,7 @@ Motor Hennigsdorf|DE
 Motor-Rennboot-Club Berlin|DE
 Motorcycle Union of Ireland||f
 Motorcycling Australia|AU|f
+Motorsport Organisatie Nederland|NL|f
 Mouloudia Club d'Alger|DZ
 Mouloudia Club Oranais|DZ
 Mount Waverley Football Club|AU
@@ -4689,6 +4778,7 @@ Muuramen Yritys|FI
 Myllykosken Kilpa-Veikot|FI
 Mynämäen Suunnistajat -52|FI
 Myślenicki Klub Pétanque|PL
+N.S.Z.V. De Loefbijter|NL
 Na Gaeil Aeracha
 Na Piarsaigh/Blackrock CLG
 Naantalin purjehdusseura|FI
@@ -4711,6 +4801,7 @@ Nashville NightWatch|US
 Nasr athletic Hussein Dey|DZ
 Nastolan Kiekko|FI
 Nation's Capital Swim Club
+Nationaal Overleg Orgaan Competitieroeien|NL|f
 National Alcohol And Liquor Factory|ET
 National Baseball Commission|US|f
 National Off-Road Racing Association|US|f
@@ -4723,6 +4814,11 @@ Neasden Gaels
 Nebraska Cornhuskers bowling|US
 Nebraska Cornhuskers rifle|US
 Nebraska Cornhuskers swimming and diving
+Nederlandse Rope Skipping Organisatie|NL|f
+Nederlandse Studenten Roei Federatie|NL|f
+Nederlandse Toer Fiets Unie|NL|f
+Nederlandse Touwtrekbond|NL|f
+Nederlandse Triathlon Bond|NL|f
 Nederlandstalige Liga voor Onderwateronderzoek en -Sport|BE|f
 Nedre Glomma Turn|NO
 Nedre Romerike Cheerleading Tigers|NO
@@ -4857,6 +4953,11 @@ Nokian Pyry|FI
 Nokian Urheilijat|FI
 Nolby Alpina SK|SE
 Nõmme Rattaklubi|EE
+Noord Brabantse Schaak Bond|NL|f
+Noord Nederlandse Aeroclub - Eelde|NL
+Noord Nederlandse handboog federatie|NL|f
+Noord Nederlandse Ranking Snooker|NL|f
+Noordelijke Schaakbond|NL|f
 Norane Idrettslag|NO
 Nord Cricket Klubb|NO
 Nordic Combined Ski Canada|CA|f
@@ -4929,6 +5030,7 @@ Offroad Wolves|RU
 Ohio Cannon|US
 Ohio High School Athletic Association|US|f
 Ojakkalan Visa|FI
+OJC Rosmalen|NL
 OK Danilovgrad|ME
 OK Fyrismalm
 OK Jedinstvo Bijelo Polje|ME
@@ -4946,6 +5048,7 @@ Old School Derby Association|US|f
 Oldenburg Knights
 OLG Rymenzburg
 Olimpo Rugby Club
+Oliveo Gymnastiek|NL
 Oliver Plunketts GFC
 Ölmanäs Segelsällskap|SE
 Olympia Gymnastic Association|CY
@@ -5006,6 +5109,8 @@ Osternienburger HC|DE
 Östersunds SK|SE
 Östhammars Segelsällskap|SE
 Østmarka OK|NO
+Ostrabeke (1946)|NL
+Osv Amerongen|NL
 OTK Schwarz-Weiß 1922 im Sport Club Siemensstadt|DE
 Otmęt Krapkowice|PL
 Ottawa Gaels|CA
@@ -5092,6 +5197,7 @@ Perniön Sisu|FI
 Perth Racing|AU
 Perttelin Peikot|FI
 Pétanque SV Freistadt|AT
+PFC Rheden|NL
 Pfeffersport|DE
 Phil Sports Federation of the Deaf|PH|f
 Philadelphia Division GAA Board|US|f
@@ -5198,9 +5304,11 @@ Privilegierte Feuerschützengesellschaft Schwabach|DE
 Privilegierte Schützengesellschaft 1834 Presseck|DE
 Privilegierte Schützengilde zu Cöthen von 1443|DE
 Pro Patria A.R.C. Busto Arsizio|IT
+Pro Patria Zoetermeer|NL
 ProSki Oulu|FI
 Prosperidade Futebol Clube|BR
 Proteinfabrikken / KTM UCI Mountainbike Racing Team|NO
+Provinciale Friese Dambond|NL|f
 Prvi hrvatski automobilni klub|HR
 PSG Dynamo Brandenburg Mitte|DE
 PSV Olympia Berlin|DE
@@ -5328,6 +5436,7 @@ Rheinland Lions|DE
 Rhenania Bottrop|DE
 Rhode Island Indians|US
 Ri rock climbing klub|HR
+Richhill Raiders|GB
 Riemukaari (yhdistys)|FI
 Riga Volleyball Club|GB
 Riihimäen Kisko|FI
@@ -5344,6 +5453,7 @@ Rio Branco Cabritos|BR
 Rio Preto Weilers|BR
 Rio Yacht Club|BR
 Riobamba Sporting Club|EC
+River Skate Team|NL
 RK Biograd|HR
 RK Brod Slavonski Brod|HR
 RK Daruvar|HR
@@ -5385,6 +5495,7 @@ RK Zrinski Tuzla|HR
 RK Županja|HR
 RKG Freiburg 2000|DE
 RKP Broń Radom|PL
+RKSV Union|NL
 RLZ Ostschweiz|CH
 RMSV Edelweiss Aach|DE
 Robotniczy Komitet Olimpijski w Polsce|PL|f
@@ -5394,6 +5505,7 @@ Rock Aqua Jays|US
 Rock’n’Roll Club Sixteen Luzern
 Rock'n'Swing Dance Club Comets|FI
 Rockford Dactyls
+Rode Sport Eenheid|NL|f
 Rogne Idrettslag|NO
 Roller Eagles|FI
 Roller Skating Amiens|FR
@@ -5405,6 +5517,7 @@ Romerikslaget|NO
 Ronilački klub Geronimo|HR
 Ronilački klub Split|HR
 Ronneby OK|SE
+Rooms Katholieke Gymnastiek Bond|NL|f
 Rörviks Segelsällskap|SE
 Rose Street Sports Club|ZA
 Roslagens IF|SE
@@ -5414,6 +5527,8 @@ Rostocker GC Hansa|DE
 Rostocker Nasenbären|DE
 Rosvik IK|SE
 Röthaer SV|DE
+Rotterdam Anaconda's|NL
+Rotterdamsche Cricket en Voetbal Vereniging Rotterdam|NL
 Rovaniemi Nordmen|FI
 Rovaniemi roller derby|FI
 ROW Rybnik|RO
@@ -5559,6 +5674,7 @@ SC Wasungen|DE
 SC Wiesbaden 1911|DE
 SC04 Tuttlingen|DE
 SCB Langendamm|DE
+Schaakbond Overijssel|NL|f
 Schaffhauser Turnverband|CH
 Schleswig-Holsteinischer Turnverband|DE
 Schüler-Ruder-Riege Leibniz-Gymnasium Bad Schwartau|DE
@@ -5695,6 +5811,7 @@ Similienne de Nantes|FR
 Sinsen Cricket Club|NO
 Sippolan Kunto|FI
 Sippurasti|FI
+Sissa|NL
 Sisu Hockey|FI
 Sjåstad/Vestre Lier Idrettslag|NO
 Sjøbrott Ungdoms- og Idrettslag|NO
@@ -5824,6 +5941,7 @@ Southern Football||f
 Southern Veterans Cycling Club|AU
 Space Team Aachen|DE
 Sparbu Rugby|NO
+Sparta 1888 Cricket Club|NL
 Sparta Lubliniec|PL
 Sparta/Bragerøen|NO
 Spartak Moscou|RU
@@ -5968,6 +6086,7 @@ St. Johannis Toten- und Schützengilde von 1192|DE
 St. John's GAA
 St. Lucia Rugby Football Union||f
 St. Martinus Schützenbruderschaft Borschemich|DE
+St. Mauritius Volendam|NL
 St. Nicholas GFC
 St. Paul's Boxing Academy, Hull
 St. Petri-Junggesellenschützenbruderschaft|DE
@@ -6092,6 +6211,7 @@ SuS Kaiserau|DE
 Sutjeska Nikšić|ME
 Sutton and District Athletics Club
 Suunta-Jurva|FI
+Suvrikri|NL
 SV 04 Plauen-Oberlosa|DE
 SV 09 Eitorf|DE
 SV 09/35 Wermelskirchen|DE
@@ -6121,6 +6241,7 @@ SV Breitling|DE
 SV Brilon|DE
 SV Budberg|DE
 SV Casino Kleinwalsertal|AT
+SV CCW '16|NL
 SV Chemie Guben|DE
 SV Concordia Erfurt|DE
 SV Contienen Königsberg|DE
@@ -6174,6 +6295,8 @@ SV Nierfeld|DE
 SV Nordenham|DE
 SV Oberteuringen|DE
 SV Oberzell
+SV OKK|NL
+SV Pax Haarlemmermeer|NL
 SV Phönix Düdelsheim
 SV Rehnenhof|DE
 SV Remagen|DE
@@ -6206,6 +6329,7 @@ SV Weiskirchen|DE
 SV Wettersdorf-Glashofen e.V.|DE
 SV Winterwerb|DE
 SV Woppenroth|DE
+SV Zeeburg|NL
 SV Zeltingen-Rachtig|DE
 SV Zussdorf|DE
 Svenska Babysimförbundet||f
@@ -6219,6 +6343,7 @@ SVg Mayrhofen|AT
 SVG Neuss-Weißenberg|DE
 SVG Steinheim|DE
 SVg Tyrol|AT
+SVO Schinnen|NL
 Svømmeklubben Føniks Kristiansund|NO
 SVS Merkstein|DE
 SVWF|SE|f
@@ -6234,7 +6359,9 @@ Swiss Aquatics|CH|f
 Swiss Hang Gliding Association|CH|f
 Sysmän Sisu|FI
 Szawer Leszno|PL
+SZG Zutphen|NL
 T.C.H. Oldenburg|DE
+T.I.O.S.|NL
 T.J. Sokol Kolín|CZ
 T.J. Sokol Zlín|CZ
 T1w.GZA
@@ -6305,6 +6432,7 @@ Tenis Clube São José|BR
 Tenisový klub Neridé|CZ
 Tennessee Lady Volunteers rowing|US
 Tennis Club Horní Počernice|CZ
+Tennisclub Elburg|NL
 Tennisclub Grün-Weiß Ilsfeld|DE
 Terianniaq-58 Upernavik Kujalleq
 Termon GAA
@@ -6325,9 +6453,11 @@ Thames Valley Harriers|GB
 THC Brühl|DE
 The Armenian Mountaineering and Mountain Tourism Federation|AM|f
 The Basin Football Club|AU
+The Big Stones|NL
 The Royal Caledonian Hunt|GB
 The Twin Club|SE
 The University of Texas Sailing Team|US
+The Wheely's|NL
 Thiruvananthapuram District Football Association||f
 Thisted Sejlklub|DK
 Thompson Estate and Eastern Suburbs Athletics|AU
@@ -6338,6 +6468,7 @@ Thurgauer Turnverband|CH
 Thurgorienta
 Tiburones Rugby Club|EC
 Tiger Karateklubb|NO
+Tijgertje|NL
 Tim Blanchard Racing|AU
 Timbó Rex|BR
 Tinahely GAA
@@ -6365,11 +6496,14 @@ Tokat Belediye Plevnespor|TR
 Tokat HSK
 Tolworth Gymnastics Club|GB
 Tomelilla Motorklubb|SE
+Tonego '65|NL
 Tonnerre Kalara Club de Yaoundé
 Tønsberg Raiders|NO
 Tønsberg Volley
 Top Junior FC
+Top Turnen Zuid-Holland|NL
 TOPi Ujumisklubi|EE
+Topsport Noord Heerenveen|NL
 Torneo Nacional de Clubes Femenino Juvenil|AR
 Tornion Kendoseura Tenshu Ken Kai|FI
 Toronto R & AA
@@ -6568,6 +6702,7 @@ Turku Titans|FI
 Turn- og Idrettslaget National|NO
 Turn- und Gymnastikverein Lauchhammer 92|DE
 Turn- und Sportverein 1863 Mudau e.V.|DE
+Turnacademie Regio Zwolle|NL
 Turnclub
 Turnclub GV Gent|BE
 Turnerbund Essen-Frintrop 1903|DE
@@ -6582,11 +6717,13 @@ Turngemeinde Neuss von 1848|DE
 Turngemeinde von 1848 Northeim|DE
 Turnkring Kerels Waasmunster|BE
 Turnkring Reynaert Kemzeke|BE
+Turnschool Alianza Waalwijk|NL
 Turnsportzentrum Dornbirn|AT
 Turnverband Luzern Ob- und Nidwalden|CH
 Turnverband Mittelrhein|DE
 Turnverein 1886 Langenselbold|DE
 Turnverein 1908 Neunkirchen|DE
+Turnz Amsterdam Gymnastics|NL
 Turnzentrum Saarländischer Turnerbund|DE
 Turun Naisvoimistelijat|FI
 Turun Riennon Voimistelu ry|FI
@@ -6674,6 +6811,7 @@ TV Sennfeld|DE
 TV Wädenswil|CH
 TVD Velbert|DE
 Tveter Idrettslag|NO
+TWC Tempo|NL
 Tyringe Konståkningssällskap|SE
 TZ Fürstenland|CH
 U.S. Olympic Festival|US|f
@@ -6690,6 +6828,7 @@ UKP Unia Oświęcim|PL
 UKS 19 Bojary Białystok|PL
 UKS Lider Katowice|PL
 Ulbra Esportes|BR
+Ulftse Gecombineerde HV|NL
 Ultimate Club
 Ulvik Idrottslag|NO
 Umeå Budoklubb|SE
@@ -6760,6 +6899,7 @@ Uranienborg Turnforening|NO
 Urdaburu Mendizale Elkartea|ES
 Urshults IF|SE
 Uruguay Athletic Montevideo
+US|NL
 US Talence Athlétisme
 USC Magdeburg|DE
 USC München
@@ -6942,6 +7082,7 @@ Virtain Veikot|FI
 Virtasalmen Urheilijat|FI
 Virtus Basket|SE
 Vissenbjerg Gymnastik- og Idrætsforening|DK
+Vita 2000|NL
 Vitória Rugby Club|BR
 Vivil Idrettslag|NO
 VK Adriatic Šibenik|HR
@@ -6967,6 +7108,8 @@ VK Zvončac Split|HR
 Vlaamse Roeiliga|BE|f
 Vlaamse Schaakfederatie|BE|f
 Vlaamse Traditionele Sporten|BE|f
+Vliegclub Rotterdam|NL
+Vliegclub Twente|NL
 Volda Idrettslag|NO
 Volejbalový klub Třebíč|CZ
 Volley Smash 05 Laufenburg-Kaisten
@@ -6981,6 +7124,7 @@ VSK MZLU Brno|CZ
 VŠSK MFF Praha|CZ
 Vuollerims SK|SE
 VVK Magla 1975 Split|HR
+VZV Njord|NL
 WA Boufarik|DZ
 Wacker Fürstenwalde|DE
 Waginger Ruderverein|DE
@@ -7028,6 +7172,7 @@ Wided sportif de Montfleury|TN
 Widzew Łódź
 Wiedenbrücker TV|DE
 Wiehl Penguins
+Wielervereniging Schijndel|NL
 Wiener Fachverband für Turnen|AT
 Wiener Neustadt Diving Ducks|AT
 Wiener Schwimm-Club Austria|AT
@@ -7129,12 +7274,15 @@ Zarzewie Prudnik|PL
 Zawisza Bydgoszcz|PL
 Zé do Rádio|BR
 Zebre Parma
+Zeeuwse Schaakbond|NL|f
 Zefir Bytom|PL
 Żeglina Sieradz|PL
 Zel Praga Warschau
 Ženski kuglački klub Plitvice Plitvička Jezera|HR
 Ženski odbojkaški klub "Bilje"|HR
+ZHV Apollo|NL
 ZOSK Zaostrog|HR
+ZPC Hoogeveen|NL
 ŽRK Dugo Selo '55|HR
 ŽRK Livno|HR
 ŽRK Pelister|MK
@@ -7150,6 +7298,7 @@ Zurich State Spartans
 Zveza za hokej na travi Slovenije|SI|f
 ŽVK Gusar Sveti Filip i Jakov|HR
 ŽVK Zagreb|HR
+Zwem- en Waterpolovereniging Raket Delft|NL
 Związek Polskich Klubów Sportowych Śląska Opolskiego|PL|f
 Związek Polskich Klubów Sportowych w Czechosłowacji|PL|f
 Związek Polskich Robotniczych Klubów Sportowych|PL|f
@@ -7910,6 +8059,7 @@ Koninklijke Mechelse Schermkring VTB|BE
 Koninklijke Schermmaatschappij Sint-Michiel, Oudenaarde|BE
 Koninklijke Sporting Kring Doven Brugge vzw|BE
 Koninklijke Sportkring 's Gravenwezel-Schilde|BE
+Koninklijke Sportvereniging Vriendschap en Kracht-Hygiëa|NL
 Koninklijke Turn- en Wapenkring Moed en Kracht|BE
 Koninklijke Veloclub (Kessel-Lo)|BE
 Koninklijke Veloclub de Verenigde Vrienden Koksijde vzw|BE
@@ -8049,6 +8199,7 @@ Park City Ski & Snowboard|US
 Pavilhão do Académico
 Pazarköy Sports Club|TR
 Pearl River's Wildcats
+Pelgrim Proffesionals|NL
 Pennsylvania State Atheltic Commission||f
 Penryn Gymnastics Centre|GB
 Penya Apa Anem-hi
@@ -8091,6 +8242,7 @@ Ridklubben 4 Ben|SE
 Ridklubben Mulen|SE
 Ridklubben Norrtälje Ryttare|SE
 Ringebu Fåvang Tur- Og Trim Klubb|NO
+RKV het Anker|NL
 Rokoborski klub Murska Sobota|SI
 Rokometni klub Robit Olompija Ljubljana|SI
 Romerike Runners løpeklubb|NO
@@ -8145,6 +8297,7 @@ Sección Femenina de Madrid|ES
 Seitenwechsel e. V.
 Senja Ski|NO
 Siasconset Casino Association|US
+Sint Mauritius|NL
 Sint-Pietersturnkring Jette|BE
 Sint-Pietersturnkring Moedig en Vrij, Nekkerspoel|BE
 Sint-Sebastiaansgilde te Ieper|BE
@@ -8216,6 +8369,7 @@ Sportverein Mörtelstein e.V.|DE
 Sportverein Solidarität Ismaning|DE
 Sportverein Viktoria|DE
 Sportverein Wasbek von 1947 e. V.|DE
+Sportvereniging ELLA|NL
 SSV Geyer|DE
 St. Clement's Tennis Club
 Stadium Venecia|ES
@@ -8250,6 +8404,7 @@ Sundby Ridklubb|SE
 Sundbybergs Ryttarförening|SE
 SUST Bubušinac
 SV Dallau 1912 e.V.|DE
+SV De Brug|NL
 SV Eiche 05 Biederitz|DE
 SV Frisch-Auf Dielbach e.V.|DE
 SV Gehrden|DE

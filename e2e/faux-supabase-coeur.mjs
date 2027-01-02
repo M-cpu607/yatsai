@@ -418,8 +418,10 @@ export function creerFauxSupabase(options = {}) {
       if (JSON.parse(corps || '{}').p_code !== '123456' || !codesEmail.club) return envoyer(200, { erreur: "Ce n'est pas le bon code. Regarde bien l'e-mail." });
       const verifie = codesEmail.club.email.endsWith('@staderennais.fr');
       delete codesEmail.club;
+      const club = verifie && !/rennais/i.test(profil.organization) ? 'Stade rennais' : undefined;
+      if (club) profil.organization = club;
       if (verifie) profil.verified = true;
-      return envoyer(200, { verifie });
+      return envoyer(200, { verifie, club });
     }
     if (u.pathname === '/rest/v1/rpc/mon_accord_parental') {
       if (!demandeAccord) return envoyer(200, []);

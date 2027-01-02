@@ -68,6 +68,7 @@ Club Firrete|ES
 Club Fluvial de Lugo|ES
 Clube de piragüismo Altruán de Ribadeo|ES
 Confédération africaine de canoë||f
+De Kanoniers|NL
 Donostia Kayak|ES
 Estonian Canoe Federation|EE|f
 ESV Dresden|DE
@@ -79,6 +80,7 @@ Forth Canoe Club|GB
 FUS de Rabat|MA
 Godesberger Kanu-Club|DE
 Gödi SE kajak-kenu szakosztály|HU
+Groninger Kanovereniging|NL
 Gruppo Sportivo Paralimpico della Difesa|IT
 Hessischer Kanu-Verband|DE|f
 Idroscalo Club|IT
@@ -87,6 +89,7 @@ Italian Canoe and Kayak Federation|IT|f
 Japan Canoe Federation|JP|f
 Jönköpings KK|SE
 Kanotsällskapet Ägir|SE
+Kanovereniging Frisia|NL
 Kanu-Club Limmer|DE
 Kanu-Club Potsdam im Olympischen Sportclub Luftschiffhafen e. V.|DE
 Kanu-Verband Baden-Württemberg|DE|f

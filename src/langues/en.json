@@ -1238,5 +1238,7 @@
 "C'est une adresse personnelle. Il faut celle que ton club t'a donnée.": "This is a personal address. We need the one your club gave you.",
 "Cette adresse sert déjà pour un autre compte.": "This address is already used for another account.",
 "Cette adresse sert déjà pour un compte Yatsai.": "This address is already used for a Yatsai account.",
-"L'adresse n'a pas été changée. Réessaie.": "The address wasn't changed. Try again."
+"L'adresse n'a pas été changée. Réessaie.": "The address wasn't changed. Try again.",
+"Ton badge vaut pour {0}, le club de cette adresse. Ton profil l'indique maintenant.": "Your badge applies to {0}, the club this address belongs to. Your profile now shows it.",
+"Adresse confirmée par code, mais ce nom de domaine existe depuis moins d'un an. Appelle le club avant de vérifier.": "Address confirmed by code, but this domain name is less than a year old. Call the club before verifying."
 }

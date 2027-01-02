@@ -16,13 +16,16 @@ Huskies du Connecticut|US
 Orange de Syracuse|US
 Tigers d'Auburn|US
 Wildcats de Northwestern|US
+Amsterdam Pirates|NL
 Blue Devils de Duke|US
 Cougars de Houston|US||UH
 Gators de la Floride|US
 Terrapins du Maryland|US
+UVV Utrecht|NL||UVV
 Volunteers du Tennessee|US
 Bulldogs de Mississippi State|US
 Fédération européenne de softball||f
+Honkbalclub Allen Weerbaar|NL
 Tigers du Missouri|US
 Eimsbütteler TV|DE
 IMG Academy|US|a
@@ -33,6 +36,7 @@ Bison de North Dakota State|US
 Bobcats de l'Ohio|US
 Cougars de BYU|US
 Fédération d'Espagne de baseball|ES|f
+Fédération des Pays-Bas de baseball|NL|f
 Liniers de Bahía Blanca|AR
 Mannheim Tornados|DE
 Racing de Olavarría|AR
@@ -57,6 +61,7 @@ Ogaki Minamo|JP
 Panthers de Georgia State|US
 Ramblers de Loyola|US
 Retrievers d'UMBC|US
+Sparks Haarlem|NL
 St. Thomas Tommies|US
 Taiyo Yuden Solfille|JP
 Thunderbirds de Southern Utah|US
@@ -83,10 +88,14 @@ Kansas City Roos|US
 McNeese Cowboys and Cowgirls|US
 National Christian College Athletic Association|US|f
 Norwegian Softball and Baseball Federation|NO|f
+Olympia Haarlem|NL
 Polish Baseball and Softball Federation|PL|f
 Portuguese Baseball and Softball Federation|PT|f
+Quick Amersfoort|NL
+Racing Club Heemstede|NL
 Sultanes de Monterrey (sóftbol)|MX
 Tigers de Texas Southern|US
+Twins Sporting Club|NL
 UNC Greensboro Spartans|US
 Wayne State Warriors|US
 Arizona State Sun Devils softball|US
@@ -100,6 +109,7 @@ Central Washington Wildcats|US
 Chicago Bandits|US
 Club Beisbol i Softbol Gavà|ES
 Club de Beisbol i Softbol Hèrcules de l'Hospitalet|ES
+Drachten Diamonds|NL
 Eagles Baseball Softball Club|CH
 Fayetteville State Broncos|US
 Feather River Golden Eagles|US
@@ -113,6 +123,7 @@ Federazione di softball della Slovacchia|SK|f
 Finnish Baseball and Softball Federation|FI|f
 Gambia Baseball & Softball Association|GM|f
 Hørsholm Hurricanes|DK
+HSV Celeritas|NL
 Iowa Colored Cowboys|US
 Jacks Softball Torino|IT
 Karusel Bosco-sport|RU
@@ -124,9 +135,11 @@ Oklahoma City Spark|US
 Olmecas de Tabasco|MX
 Oregon Ducks softball|US
 Oslo Pretenders|NO
+OVVO|NL
 Pasos Pardubice|CZ
 Pitt Greensburg Bobcats|US
 Purdue Fort Wayne Mastodons|US
+R.V. & A.V. Sparta|NL
 Romanian Baseball and Softball Federation|RO|f
 Royal Greys BSC|BE
 Saint Michael's Purple Knights|US
@@ -136,6 +149,7 @@ SIU Edwardsville Cougars|US
 Softball Confederation of Asia
 Softball South Africa|ZA|f
 Technika Brno|CZ
+Terrasvogels|NL
 Texas Volts|US
 TJ Tempo Praha|CZ
 United States Collegiate Athletic Association|US|f
@@ -175,11 +189,16 @@ Berlin Skylarks|DE
 Bethune–Cookman Wildcats softball|US
 Bielefeld Peanuts|DE
 Biola Eagles softball|US
+Bloemendaal|NL
+Blue Birds|NL
+Blue Devils|NL
+Blue Socks|NL
 Boston College Eagles softball|US
 Boston University Terriers softball|US
 Bowling Green Falcons softball|US
 Bremen Dockers|DE
 Brown Bears softball|US
+BSV Moorfielders|NL
 Bucknell Bison softball|US
 Buffalo Bulls softball|US
 Butler Bulldogs softball|US
@@ -219,6 +238,7 @@ Dakota State Trojans|US
 Dawson Buccaneers|US
 Dayton Flyers softball|US
 DePaul Blue Demons softball|US
+Diamonds|NL
 Dodge City Conquistadors|US
 Drake Bulldogs softball|US
 Duke Blue Devils softball|US
@@ -277,6 +297,7 @@ FIU Panthers softball|US
 Florida A&M Lady Rattlers softball|US
 Florida Atlantic Owls softball|US
 Florida State Seminoles softball|US
+Flying Petrels|NL
 Fordham Rams softball|US
 Freising Grizzlies|DE
 Fresno State Bulldogs softball|US
@@ -292,6 +313,7 @@ Graceland Yellowjackets|US
 Grand Canyon Antelopes softball|US
 Grand Forks Spitfires|US
 Grand Valley State Lakers softball|US
+H.S.V. The Braves|NL
 Hafna- og Mjúkboltaband Íslands|IS|f
 Hamburger Baseball und Softball Verband|DE|f
 Hampton Lady Pirates softball|US
@@ -304,8 +326,12 @@ Hoboken Pioneers|BE
 Hofstra Pride softball|US
 Holy Cross Crusaders softball|US
 Hong Kong Softball Association||f
+Honk- en softbalvereniging Adegeest|NL
 Houston Christian Huskies softball|US
 Houston Cougars softball|US
+HSV Houten Dragons|NL
+HSV Thamen|NL
+HSV The Stags|NL
 Illinois Fighting Illini softball|US
 Illinois State Redbirds softball|US
 Incarnate Word Cardinals softball|US
@@ -433,11 +459,14 @@ San Jose State Spartans softball|US
 Santa Clara Broncos softball|US
 Saronno Softball|IT
 Saudi Baseball and Softball Federation|SA|f
+SC Neptunus|NL
 Schleswig-Holsteinischer Baseball und Softball Verband|DE|f
 Scrap Yard Fast Pitch|US
 Seton Hall Pirates softball|US
+SHV Boosters|NL
 Singapore Baseball & Softball Association|SG|f
 Sioux Falls Cougars|US
+Sittard Condors|NL
 SIU Edwardsville Cougars softball|US
 Snow Badgers|US
 Softball Association of India|IN|f
@@ -463,11 +492,14 @@ Stanford Cardinal softball|US
 Stephen F. Austin Ladyjacks softball|US
 Südwestdeutscher Baseball- und Softballverband|DE|f
 Sunville Tigers|BE
+SV Hygiea|NL
+SV United/DAVO|NL
 Sweet Briar Vixens softball|US
 Syracuse Salts|US
 Tasmanian Softball Council|AU|f
 Temple Owls softball|US
 Tennessee Lady Volunteers softball|US
+Tex Town Tigers|NL
 Texas A&M Aggies softball|US
 Texas A&M–Corpus Christi Islanders softball|US
 Texas Longhorns softball|US
@@ -475,6 +507,8 @@ Texas Southern Tigers softball|US
 Texas State Bobcats softball|US
 Texas Tech Red Raiders softball|US
 Texas–Arlington Mavericks softball|US
+The Pioneers|NL
+TIW-Survivors|NL
 TJ Olympia Blansko|CZ
 Towcestrians Sports Club|GB
 Troy Trojans softball|US

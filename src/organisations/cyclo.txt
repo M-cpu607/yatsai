@@ -5,9 +5,11 @@ Movistar|ES
 Groupama-FDJ United|FR||FDJ
 Red Bull-Bora-Hansgrohe|DE
 Soudal-Safety Jogger|BE||DQT
+Team Visma-Lease a Bike|NL
 Decathlon CMA CGM Team|FR||ACT
 Lotto-Intermarché|BE||LTS
 UAE Team Emirates XRG|IT
+Team Picnic-PostNL|NL||DSM SUN GIA
 Cofidis|FR
 XEFI|FR||DEN
 NSN|CH
@@ -18,6 +20,7 @@ Caja Rural-Seguros RGA|ES||CJR
 GW Erco Sportfitness|IT
 Équipe cycliste Novo Nordisk|US||TNN
 Team Polti VisitMalta|ES||KMT
+Team SD Worx-Protime|NL
 Uno-X Mobility|NO||UXT
 Canyon//SRAM|DE
 UAE Team L'IMAD|IT
@@ -47,6 +50,7 @@ Anicolor/Campicarn|PT
 ColoQuick|DK
 Human Powered Health|US||RLW
 Lotto Intermarché Ladies|BE||LSL
+Rabobank Lease a Bike Women|NL
 Team Vorarlberg|AT||VBG
 Unibet Rose Rockets|FR
 AG Insurance-Soudal|BE
@@ -55,6 +59,7 @@ EF Education|US
 Fenix-Premier Tech|BE
 Hoosiers de l'Indiana|US
 Laboral Kutxa-Fundación Euskadi|ES
+Parkhotel Valkenburg|NL
 Pogi Team Gusto Ljubljana|SI||RAR
 Racing Club de France|FR||RCF
 Røa AIL|NO
@@ -65,11 +70,13 @@ Top Girls Fassa Bortolo|IT
 U.C. Trevigiani Energiapura Marchiol|BG
 Vini Caldirola|IT
 Vini Fantini-BePink|IT
+VolkerWessels Cycling Team|NL||PHV
 ATT Investments|CZ
 BHS-Almeborg Bornholm|DK
 CLAS-Cajastur|ES||CLA
 Cofidis Women Team|FR
 Confédération asiatique de cyclisme||f|ACC
+Development Team Picnic PostNL|NL
 Groupement Sportif des Pétroliers Algérie|DZ
 Hrinkow Advarics|AT
 Kyiv-Kolss|UA||KLS
@@ -82,6 +89,7 @@ AC Sparta Praha|CZ
 Aisan Racing Team|JP
 AZS Wrocław|PL
 Baloise-Golazo Lions|BE
+BEAT Cycling Club|NL||BCY
 BridgeLane|AU
 CIC Pro Cycling Academy|FR
 Drøbak-Frogn IL|NO
@@ -91,6 +99,7 @@ Lotto-Groupe Wanty|BE
 Mayenne-Monbana-MyPie|FR
 Mazowsze Serce Polski|PL
 Mes Sungun-Azad|IR
+Metec-Solarwatt p/b Mantel|NL
 Minsk CC|BY||MCC
 NU Colombia|CO||EPM UNE
 Orgullo Paisa|CO
@@ -134,6 +143,7 @@ Saint Michel-Preference Home-Auber 93|FR
 São José dos Campos-Kuota|BR
 Seoul Cycling Team|KR
 Shimano Racing Team|JP
+Team Lease a Bike Development|NL
 Team Lotto Kern-Haus Outlet Montabaur|DE
 Team Medellín-EPM|CO
 Trinity Racing|GB
@@ -153,11 +163,13 @@ Chevalmeire|BE
 China Anta-Mentech Cycling Team|CN
 Confédération africaine de cyclisme||f
 Cycles Gitane|FR
+Destil-Parkhotel Valkenburg|NL
 DNA Pro Cycling|US
 Domin Sport|PL
 EF Education-Aevolo|US
 Extremadura-Pebetero|ES
 Fana IL|NO
+Farm Frites - Hartol|NL
 Fédération française de cyclisme|FR|f
 Ferencváros TC|HU
 Geumsan Insam Cello|KR
@@ -173,6 +185,7 @@ MAT Atom Deweloper Wrocław|PL
 MG.K Vis Costruzioni e Ambiente|IT
 Monzon-Incolor-Gub|RO
 Red Bull-grenke|DE
+SEG Racing Academy|NL
 Seven Racing|BE
 Sindicato de Empleados Públicos de San Juan|AR
 Swiss Cycling|CH|f
@@ -181,6 +194,7 @@ Team United Shipping|HU
 Team Vino-North Qazaqstan Region|KZ
 Tianyoude Hotel Cycling Team|CN
 Union cycliste danoise|DK|f
+Union royale néerlandaise de cyclisme|NL|f
 Victoire Hiroshima|JP
 Vini Ricordi|IT
 WSA KTM Graz|AT
@@ -242,6 +256,7 @@ Colavita-Bianchi|US
 Confédération océanienne de cyclisme||f
 Czech Cycling Federation|CZ|f
 Data3 Cisco Racing-Scody|AU
+EEW-VDK Cyclingteam|NL
 Electro Hiper Europa|ES
 Fédération cycliste italienne|IT|f
 Fédération du sport cycliste luxembourgeois|LU|f
@@ -352,7 +367,9 @@ Japan Cycling Federation|JP|f
 Korea Cycling Federation|KR|f
 Liechtenstein Cycling Federation|LI|f
 LKT-Team|DE
+Locomotief-Vredestein|NL
 Lotto|BE
+Löwik Meubelen|NL
 Lucky Sport Cycling Team|SE
 Lupus Racing|US
 Lviv|UA
@@ -402,6 +419,7 @@ Thailand Continental Cycling Team|TH
 Thailand Women's|TH
 Thy Cykle Ring|DK
 Union Raiffeisen Radteam Tirol|AT
+Van Hemert Groep-De Jonge Renner|NL
 Vatican Cycling|VA|f
 Veloç Sport Balear|ES
 Venezuelan Cycling Federation|VE|f
@@ -621,6 +639,8 @@ VfL Stade|DE
 Victoria Sports Pro Cycling|PH
 VIF Cycling Team|CZ
 Vivo Team Grupo Oresy|PY
+Vlasman CT|NL
+Watersley R&D Cycling Team|NL
 Welsh Cycling|GB|f
 Weltour|PL
 Willing Able Racing Men|DK
@@ -724,6 +744,7 @@ Cykleklubben FIX Rødovre|DK
 Dalane Sykleklubb|NO
 Dansk Bicycle Club|DK
 Dansk Mountainbike Klub|DK
+De Jonge Renner|NL
 De Rosa-Stac Plastic|IT
 Deschacht-Hens-FSP|BE
 Drammens IF|NO
@@ -757,6 +778,7 @@ Fany Gastro Integray L27|CZ
 FC Porto|PT
 FC Rheinland-Pfalz/Saar Mainz|DE
 FC Schweinberg|DE
+FC Unitas|NL
 Fédération Algérienne de Cyclisme|DZ|f
 Fédération royale marocaine de cyclisme||f
 Fédération sénégalaise de cyclisme|SN|f
@@ -778,6 +800,7 @@ Gauldal Sykleklubb|NO
 Gaverzicht-Be Okay|BE
 Gazprom-RusVelo Track Team|RU
 Geumsan Insam Cello 2014
+Giant Pro XC Team|NL
 Gjerstad IL|NO
 Gl. Rye MTB|DK
 Glåmdal Sykleklubb|NO
@@ -799,6 +822,7 @@ Helsingin Työväen Luistelijat
 HKSI 2016|HK
 Holbæk Cykelsport|DK
 Horsens Amatør Cykleklub|DK
+HRTC DOK|NL
 Huansheng-Vonoa-Taishan Sport Team|CN
 Hülser Sportverein|DE
 Idrettsforeningen Frøy|NO
@@ -839,6 +863,7 @@ LUKK Ełk|PL
 Lviv Bicycle Club|UA
 Lyngby Cycle Club|DK
 Madison Saracen Factory Team
+Magneet-Vredestein|NL
 Malak Cycling Team|CN
 Masta|BE
 May Stars|RW
@@ -914,6 +939,7 @@ Sande SK|NO
 Sandnes Sykleklubb|NO
 SC Korb|DE
 SC Riesa|DE
+Scorpions Racing Team|NL
 Scott-Sram|CH
 Scottish Cycling|GB|f
 Sepahan|IR
@@ -927,6 +953,7 @@ Skive Cykle Klub|DK
 Skrænten Cyclocross Club|DK
 Sky Track Cycling|GB
 Slagelse MTB|DK
+Snelle Wiel|NL
 Soigneur-Copenhagen 2016|DK
 Sokół Szczyrk|PL
 Solbjerg IF MTB|DK
@@ -951,8 +978,10 @@ SuS Olfen|DE
 SV Hellern|DE
 Svarstad IL|NO
 Swiss Association for Sport, Leisure and Traffic (ATB)|CH|f
+TalentNED|NL
 Team Aalborg-Sparekassen Danmark Dame|DK
 Team ABC Junior|DK
+Team Bomba JOIN|NL
 Team Brennan|AU
 Team BULLS|DE
 Team Caisse d'Épargne|ES
@@ -975,6 +1004,7 @@ Team Nyt Syn by Fialla - U19P|DK
 Team Nyt Syn by Fialla powered by Extreme|DK
 Team OK Kvickly Odder Elite|DK
 Team Technipes #inEmiliaRomagna Caffè Borbone|IT
+Team TVE Sport|NL
 Team Vandergroup|ZA
 Team Vermarc Sportswear
 Team Zulu|DK
@@ -997,6 +1027,7 @@ TSV Frankonia Höpfingen|DE
 TuS Durmersheim|DE
 TuS Fürstenfeldbruck|DE
 TV 1846 Mosbach|DE
+TWC 't Verzetje Bemmel|NL
 Uganda Cycling Association||f
 Ullensaker Cykleklub|NO
 Uni Sport Lamentinois|FR
@@ -1004,6 +1035,7 @@ Union cycliste Châteauroux|FR
 Union nationale des cyclistes professionnels|FR
 Union sportive d'El Omrane supérieur|TN
 Union sportive de Créteil|FR
+Universe Cycling Team|NL
 Upsala Cykelklubb|SE
 US Montauban 82|FR
 USSA Pavilly Barentin|FR
@@ -1075,6 +1107,7 @@ Academy Région Sud Powered by Giant|FR
 Accademia Nazionale Mountain Bike||a
 ACCVU|UY
 Acélvakond|HU
+Acifit|NL
 Acrog-Tormans|BE
 ACS Development|CZ
 ACT Cycling APE|FR
@@ -1108,6 +1141,7 @@ All Star Thailand|TH
 Allegro|CH
 Altopack-Eppela VC Coppi Lunata
 American Samoa Cycling Federation||f
+AMEV|NL
 Amicale cycliste bisontine|FR
 Amicale du Cyclisme et de la Verdure de Petit-Bourg|FR
 Amici del Ciclismo|IT
@@ -1130,6 +1164,7 @@ ARBÖ Bundesteam|AT
 ARBÖ headstart On-Fahrrad|AT
 ARBÖ Kärnten Sport Feld am See|AT
 ARBO Raiffeisen RC Feld am See|AT
+ARC Ulysses|NL
 Arco Iris|DO
 Arenas Tlax Mex-Esparza Training|MX
 Arenas Tlaxcala|MX
@@ -1183,6 +1218,9 @@ Avena Polaca|EC
 Avena Polaca - LDU|EC
 Avia Wcup|BE
 Avinal-Alcaldía El Carmen de Viboral|CO
+AW Groep Swabo CT|NL
+AWV de Zwaluwen|NL
+Axa-VVZ Professional 2002|NL
 Axess Racing
 Axman team Taiwan|TW
 Bærum OCK|NO
@@ -1228,6 +1266,7 @@ Bicyclette Aiglon
 Bicyclette Humber
 Biesse Arvedi 2021|IT
 BigMat-Auber 93 1997|FR
+Bik Powerplate|NL
 BIKE AID Südliche Weinstrasse Development Team|DE
 Bike Market Team|DE
 Bikelife Dong Nai|VN
@@ -1255,6 +1294,7 @@ Bonda-Lukowski|PL
 Bonnat 91|FR
 Boompods EDCo NRG|GB
 Bordeaux regional road cycling team|FR
+Boretti Ladies Cycling Team|NL
 Borgo Molino Vigna Fiorita|IT
 Bornholm 2012
 Bornholm 2013
@@ -1524,6 +1564,7 @@ Cycling Sheffield|GB
 Cycling Team Dakwerken Eddy Stroobant|BE
 Cycling Team Glabbeek|BE
 Cycling Team Keukens Buysse|BE
+Cycling Team Limburg|NL
 Cycling Team Valcavasia|IT
 Cyclo Club Uzelais|FR
 Cykel Motion Viborg|DK
@@ -1566,10 +1607,13 @@ Dominica Cycling Association|DM|f
 Donckers Koffie-Jelly Belly 2011|BE
 Đồng Nai Sports Team|VN
 Dr.Ronan Veloza-Inv.Alexander|VE
+DRC de Mol|NL
 Drøbak Sykkelklubb|NO
 Droguería Yaneth|CO
 Dronninglund Motions Cykel Club|DK
 Dunkerque Littoral Cyclisme 2017|FR
+Dura Vermeer Cycling Team|NL
+Dutch Food Valley Cycling Team|NL
 Dym Tlaxcala|MX
 Dynamo Cover|GB
 E.C. Evel-Baud|FR
@@ -1757,6 +1801,7 @@ Galten Cykel Klub|DK
 Gas Sport Team|IT
 Gateway Devo Cycling|US
 Gaursa La Tostadora|ES
+Gazelle|NL
 GB junior|IT
 GB Junior Team|IT
 GB Junior Team Piemonte Pedale Castanese A.S.D.|IT
@@ -1771,9 +1816,11 @@ Gesundshop24.de|DE
 Ghana Cycling Federation||f
 Giant Factory Off-road Team - DH|US
 Giant Lakeside-Audi McKinney|US
+Giant Store Assen–NWVG CT|NL
 Giro Cycle Club|SE
 GKS Cartusia Kartuzy|PL
 Gladiator|FR
+Global Cycling Team|NL
 Global Racing Team|GB
 Glud & Marstrand Horsens 2009|DK
 GM Recycling Team|BE
@@ -1798,6 +1845,7 @@ Gran Canaria Bike Team|ES
 Gran Pollo-Faro Eléctrico|CO
 Gray Goat Mobile|US
 Graz Corratec|AT
+GRC Jan van Arckel|NL
 Green Riders|HU
 Grenada Cycling Federation|GD|f
 Greve Cykle Club|DK
@@ -1859,6 +1907,7 @@ Hebei Women Continental Team|CN
 Hedehusene-Fløng Cykel Klub|DK
 Hedensted Cykelklub|DK
 Hemus Troyan|BG
+HEPRO Kozijnen-NWVG|NL
 Herbalife 24 Natures Bakery|US
 Hermanos Correa Pegasos HTCS|MX
 Herne Hill Youth Cycle Club|GB
@@ -1871,6 +1920,7 @@ Hjólreiðafélag Akureyrar|IS
 Hjólreiðafélag Reykjavíkur|IS
 HKSI Pro Cycling Team Women|CN
 HMT Hospitals-Giant Junior Cycling Team|GB
+Hobij Vittoria Development Team|NL
 Hobro Cykleklub|DK
 Höllviken Cykelklubb|SE
 Hopplà-Petroli Firenze 2016|IT
@@ -1878,6 +1928,7 @@ Horizons Cycling Club – Team 1971|IT
 Horten og Omegn Cykleklubb|NO
 Hostal Latorre-Ederlan|ES
 Hot Tubes Development Cycling Team|US
+Houttec Cycling Team|NL
 Hubo-Remotive|BE
 Huesca la Magia|ES
 Hustle Pro Cycling 2024|CA
@@ -1933,6 +1984,7 @@ Jenatec Nutrixxion Berlin Lady's|DE
 Jeunesse Cycliste des Abymes|FR
 JHS Aves|VE
 JHS Grupo|VE
+Jo Piels 2009|NL
 JOKO - Velamos|CZ
 Jonge Renners Roeselare|BE
 Jönköpings Cykelklubb|SE
@@ -1975,6 +2027,7 @@ Klampenborg Cycling Club|DK
 KLTC Konin|PL
 Klub Kolarski Tarnovia|PL
 Klub Sportowy GVT|PL
+KMC Ridley MTB Racing Team|NL
 Kőbánya Cycling Team 2018|HU
 Københavns BMX Klub|DK
 Københavns Cykleklub Herlev|DK
@@ -1989,8 +2042,10 @@ Korsør Cykle Club|DK
 Kortrijk Groeninge Spurters|BE
 Krakowski Klub Sportowy 72D|PL
 Krismar Big Silvant Team|PL
+KrolStonE Continental Team 2009|NL
 KS Creon Racing Team|PL
 KSV Deerlijk-Gaverzicht 2015|BE
+Kuil Groenoord Cycling Team - NWVG|NL
 Kujawy Pomorze Cycling Team|PL
 Kuota-Construcciones Paulino|ES
 Kuota-Indeland 2009|DE
@@ -2114,6 +2169,7 @@ Megamo Vosges Team|FR
 Meglo Jogi Kult Solkan|SI
 Men in Black|TH
 Merey-Luna Sport|CO
+Merida Cycling Team|NL
 Meridian Racing|US
 Mérignac VC Juniors|FR
 Merquimia Team|CO
@@ -2135,10 +2191,12 @@ Mista Verde
 MIX Borac/OBK Belgrad 2024|RS
 Mix Hauts-de-France/Grand-Est espoirs|FR
 Mix Paris-Centre|FR
+Mixed Vrienden-Therme|NL
 MKB Bank Cycling Team|HU
 MMR Cycling Academy|ES
 Molde Cykleklubb|NO
 Mölndals Cykelklubb|SE
+Monda Vakantieparken - IJsselstreek|NL
 Mondia|CH
 Mongolian Cycling Federation||f
 Monserrate Smarttex|CO
@@ -2151,6 +2209,7 @@ Morsø Cykel Klub|DK
 Mosjøen og Omegn Cycleclubb|NO
 Motiv3 2014|NO
 Mountainbike Klub Silkeborg|DK
+Moving Ladies Team|NL
 Movistar Team Academy|ES
 Movistar-Best PC 2022|EC
 Movistar-Best PC Women|CO
@@ -2209,12 +2268,14 @@ Neiza su amigo en el deporte|CO
 Nesset CK|NO
 Nesta - MMR Cycling Team|ES
 Nestlé-Giant|CR
+Netherlands Track Team|NL
 New Heebra-Lombarden 2010
 New Molini Dolo Cycling Team|IT
 NF Kimya Cycling|TR
 Nikeliuotas Špykis|LT
 NIPPO-EF-Martigues|FR
 NJC-Biemme-Echelon|GB
+Noordwesthoek Pedaalrdrs|NL
 Norco Race Division|CA
 Nord-Est/Centre (Tour de France 1952)|FR
 Nordhordland Sykkelklubb|NO
@@ -2234,6 +2295,7 @@ Nuevo León-Orven|MX
 Nuova Ciclistica Arma|IT
 Nursultan Cycling Team|KZ
 Nusantara-BYC|ID
+NWVG|NL
 NZ Cycling Project|NZ
 O.M.T.|FR
 Óbidos Cycling Team|PT
@@ -2251,6 +2313,7 @@ Olsztyński Klub Sportowy "Warmia i Mazury"|PL
 Oman Cycling Association||f
 Onder Ons Parike|BE
 ONEC Team|IT
+Opstalan|NL
 Ópticas de Luxe-Ninossport|GT
 Ópticas Deluxe-Ninossport|GT
 Opus bike|US
@@ -2269,6 +2332,7 @@ Ostra-Multicraft Čeladná|CZ
 Ottignies-Perwez 2015|BE
 Otto Jacome Cycling|MX
 Overall Cycling Team|IT
+OWC & AWV de Zwaluwen|NL
 P.A.S. Ioanninon-P&I PPI|GR
 Pacific Premier Bank Cycling|US
 Pafgio Dema|ES
@@ -2298,6 +2362,7 @@ Peebles Cycling Club|GB
 Pegasus La Guaira|VE
 Peloton Cycling Team|EE
 Peñarol de Colonia|UY
+People's Trust Ladies|NL
 People4you-Unaas Cycling 2013|SE
 Pereira|CO
 Philippe Wagner Cycling|FR
@@ -2372,6 +2437,8 @@ Quantec-Indeland 2013|DE
 Quark|US
 Québec|CA
 Quebec Air Transat|CA
+Rabo Lady Force|NL
+Rabobank Beloften 1997|NL
 Racing Bjerringbro|DK
 Racing Chance Foundation|GB
 Racing Students|DE
@@ -2379,6 +2446,7 @@ Rad-Union 1913 Wangen|DE
 Radsport Baden-Württemberg|DE
 Raid Hannibal|FR
 Randers BMX|DK
+Rapha Cycling Club Amsterdam|NL
 Rapha-Condor|GB
 Raptor Factory Racing|GB
 Rayon d'Argent|FR
@@ -2390,6 +2458,7 @@ RC Pesant Club Liégeois 2014
 RC Pesant Club Liégeois 2015|BE
 RCN TV-Tour y Nativa|CO
 Red Bull-Frankfurt|DE
+Regio Zuid-Limbourg|NL
 Region Centralny|PL
 Region Lubelski|PL
 Region West Slovakia|SK
@@ -2397,8 +2466,12 @@ Regional Cycling Committee of Saint-Martin||f
 Regional East Team|PL
 Regional Ekipp Letzebuerg|LU
 Regional Team Stuttgart|DE
+Regioteam Noord-Nederland|NL
+Regioteam Oost|NL
 Rein Taaramäe Rattaklubi|EE
 Republika Srpska Cycling Team|BA
+Restore|NL
+Restore-EBH Elshof CT|NL
 Revivir Gobierno DC Yokosuna Gourmet|VE
 Revivir-Produgar Caracas|VE
 Révvi-EGS Group-Velopro|BE
@@ -2409,6 +2482,7 @@ RH+ Polartec-Fundación Alberto Contador 2017|ES
 Rhône Alpes Vaujany|FR
 Ribino Alpine Resort Bled|SK
 Ribno Alpine Resort Bled|SI
+Ride United|NL
 Ride United Cycling Team|KE
 Rime|IT
 Rio de Janeiro Cycling Team|BR
@@ -2444,6 +2518,8 @@ RSV Coesfeld|DE
 RSV Osterweddingen|DE
 RSV Unna 1968|DE
 RTS-Monton Racing 2018|TW
+RTV Oldenzaalse|NL
+Ruiter Dakkapellen-Wieler|NL
 RWC Ahoy|NL
 Ryska Posten Racing Team|SE
 S.C. Arlunese|IT
@@ -2482,6 +2558,7 @@ SC Masters Automazione-Molteni Record|IT
 SC Romanese Cycling Team|IT
 SC Valle Seriana-Cene ASD|IT
 Scandinavia regional road cycling team
+Schijndel E&A-Maxibikes Cyclingteam|NL
 Schils-Doltcini|GB
 SchnelleStelle p/b SC DHfK Leipzig|DE
 Schroeder Iron Pro Cycling|US
@@ -2499,6 +2576,7 @@ Sélection de Catalogne de cyclisme|ES
 Selene Rama Mista|IT
 Selle Italia-Cieffe-Ursus|IT
 Semper Porro|US
+Sensa-Kanjers voor Kanjers Cyclingteam|NL
 Serotta-Appenzeller|CH
 Servetto Footon Mix|IT
 Seven Rivers 2015|KZ
@@ -2627,6 +2705,7 @@ Syrian Arab Cycling Federation||f
 System Data|IT
 Székesfehérvári KE|HU
 Tajikistan Cycling Federation||f
+Talent Development Team|NL
 Talentos Colombia|CO
 TalgoAmerica.com|US
 Taller y Distribuidora Hnos Soto|GT
@@ -2668,6 +2747,7 @@ Team Crescent D.A.R.E|SE
 Team Cycling Ringsted|DK
 Team Designa Køkken 2009|DK
 Team Designa Køkken Junior|DK
+Team Drenthe|NL
 Team Ecoflo Chronos|CA
 Team Elles-Groupama-Pays de Loire|FR
 Team Erdinger Alkoholfrei|DE
@@ -2756,6 +2836,7 @@ Team Sportforum Kaarst-Büttgen|DE
 Team Standert Brandenburg|DE
 Team Stuttgart|DE
 Team Tiepolo Udine Cycling|IT
+Team Tubanters|NL
 Team Type 1|US
 Team U Charente Maritime|FR
 Team VCA|IT
@@ -2785,6 +2866,7 @@ The Lead Out Cycling Academy|BE
 The Master Test Team|TH
 The MI Racing Academy|GB
 The Turcs & Caicos Cycling Federation||f
+Therme Skin Care|NL
 Thömus Maxon Team|CH
 Thriva SRCT|GB
 Tieltse Rennersclub|BE
@@ -2800,6 +2882,7 @@ TKK Pacific Nestlé Fitness Cycling Team|PL
 Toekomstvrienden-Rock Werchter 2015|BE
 Tofauti Everyone Active|GB
 Tolima es Pasión|CO
+Ton Van Bemmelen Sports|NL
 Tønder Amatør Cykle Ring|DK
 Tønsberg CK Elite|NO
 Tønsberg Triathlonklubb|NO
@@ -2839,6 +2922,9 @@ TV 1924 Geisenhausen|DE
 TV Königsberg 1862 e.V.|DE
 TVK Elite|NO
 TVK Sykkel|NO
+TWC De Kempen|NL
+TWC Pijnenburg|NL
+TWC Tempo - Hoppenbrouwers-Viro|NL
 Tzar Simeon-MBN|BG
 U.C. Monne|IT
 U.C. Pistoiese|IT
@@ -2884,6 +2970,7 @@ USSA Pavilly Barentin 2015|FR
 USSA Pavilly Barentin Junior|FR
 UVCA Troyes|FR
 UVT-Devron West Cycling Team|RO
+UWTC De Volharding|NL
 Uzbekistan Cycling Federation||f
 Værløse Farum Cykleklub|DK
 Valle del Cauca|CO
@@ -2966,13 +3053,16 @@ Virgin Islands Cycling Federation||f
 Viris Maserati-Sisal Matchpoint|IT
 VIS|AU
 Vitosha Cycling Team|BG
+Vitron Wilstra|NL
 Vittorio Veneto-Sprint|IT
 Vivarovar|BY
 Vizir Carpet Russian Roulette|RU
 Vizir Isoglass|RU
+VKS|NL
 VO2 Team Pink|IT
 Vodskov Motions Cykel Club|DK
 Vointa Cluj-Napoca|RO
+Volharding Cycling Team|NL
 Volkswagen MTB Team|PL
 Voltas-Madaris Cycling Team|LT
 Vondelmolen De Ceuster|BE
@@ -2991,13 +3081,17 @@ Warszawski Klub Kolarski|PL
 WC Oostende Noordzee|BE
 Weber Shimano Ladies Power / UnitedHealthcare Women's|US
 West Bohemia|CZ
+Westland Wil Vooruit|NL
 Wetterse Dakwerken-Trawobo-VDM 2015|BE
 Wheelbase CabTech Castelli|GB
 Wheeler pro team|CH
 Whistle Team Ziemia Brzeska|PL
 Wielerbond Vlaanderen|BE
+Wielerploeg Groot Amsterdam|NL
+Wielerzone Nederland|NL
 Wiesenhof-Akud 2006|DE
 Wilier Triestina-Pirelli|IT
+Willebrord Wil Vooruit|NL
 Wilton|NL
 WMKS Olsztyn|PL
 Wohnbefinden Graz Arbo|AT
@@ -3012,6 +3106,12 @@ WSV Clausthal-Zellerfeld|DE
 WSV Ilmenau|DE
 Würth-ONCE|ES
 WV de Amstel|NL
+WV de Hanzerenners|NL
+WV De Waardrenner|NL
+WV Schijndel|NL
+WV Uden|NL
+WV West-Frisia|NL
+WV Westland Wil Vooruit|NL
 XCO Project - Francesconi Racing|IT
 XDS China Women Team|CN
 Xorezm|UZ
@@ -3028,4 +3128,5 @@ Zatika|ES
 Zheroquadro Cycling Team|IT
 Zhiraf Pagliaccia|IT
 Ziemia Puławska|PL
+ZRTC Theo Middelkamp|NL
 Α.Σ.Α.Α. Ηρόδικος Κομοτηνής|GR

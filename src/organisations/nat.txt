@@ -83,6 +83,7 @@ Midshipmen de la Navy|US
 SG Essen|DE
 TSV Bayer Dormagen|DE
 TuS Erndtebrück|DE
+ZWV Nereus|NL
 ASC Duisburg|DE
 ASC Göttingen von 1846|DE
 Club Banco Nación|AR
@@ -90,8 +91,10 @@ Club Natació Montjuïc|ES
 Club Progresista|AR
 Cougars de BYU|US
 Fédération de Norvège de natation|NO|f
+Fédération royale néerlandaise de natation|NL|f
 Futbol Club Barcelona|ES
 Liniers de Bahía Blanca|AR
+Polar Bears|NL
 Regatas Corrientes|AR
 Sportivo Balcarce|AR
 Sportivo Las Parejas|AR
@@ -99,12 +102,16 @@ SV Lohhof|DE
 TSC Berlin|DE
 Uerdinger SV 08|DE
 Unión de Sunchales|AR
+Zwem- en Poloclub Het Ravijn|NL
 Alaska Nanooks|US
+Alphense Zwemclub|NL
+Amersfoortse Zwem en Polo Club|NL
 Aqua Centurions
 Bains des Pâquis|CH
 Belgrano San Nicolás|AR
 Benfica Lisbonne|PT
 Benin Swimming Federation|BJ|f
+Biltsche Zwemclub Brandenburg|NL
 Charilaos Trikoupis Messolonghi B.C.|GR
 Circolo Canottieri Aniene|IT
 Club Ciclista Olímpico|AR
@@ -135,11 +142,13 @@ Tala Rugby Club|AR
 TSG Weinheim|DE
 Urunday Universitario|UY
 USA Swimming|US|f
+UZSC|NL
 Apollon Kalamarias|GR
 Association Hongroise de Natation|HU|f
 Aurskog-Finstadbru SK|NO
 Basque Swimming Federation|ES|f
 Bondi Icebergs|AU
+BRC Borculo|NL
 Budapesti Honvéd SE|HU
 Buenos Aires Rowing Club|AR
 Cali Condors|US
@@ -168,6 +177,9 @@ Genève Natation 1885|CH
 Gruppo Sportivo FIAT|IT
 Hellenic Nautical Club of Alexandria|EG
 Helsingfors Simsällskap|FI
+Het Y|NL
+HZ Zian|NL
+HZC De Robben|NL
 Icelandic Swimming Association|IS|f
 Ionikos Nikaias|GR
 Israel Swimming Association|IL
@@ -200,10 +212,12 @@ TJ Bohemians Praha|CZ
 Tokyo Frog Kings|JP
 Tucumán Lawn Tennis Club|AR
 United States Aquatic Sports|US|f
+ZVL|NL
 A.S. Olympiakos Volou|GR
 Afghanistan National Swimming Federation|AF|f
 Amateur Swimming Union of Malaysia|MY|f
 AONS Milon|GR
+Aquarijn|NL
 Armenian Swimming Federation|AM|f
 Asker SK|NO
 Askim Idrettsforening|NO
@@ -242,8 +256,10 @@ Club Universitario de La Plata|AR
 Clubul Sportiv Central Dinamo|MD
 CSM Târgoviște|RO
 Dauphins du TOEC|FR
+De Zijl Zwemsport|NL
 Deportiva Náutica Portugalete|ES
 Dolphin Club|US
+Drachtster Zwem & Polo Club|NL
 Dürener Turnverein 1847|DE
 Estonian Swimming Federation|EE|f
 ESV Lokomotive Zwickau|DE
@@ -263,6 +279,7 @@ Hapoel Dolphin Netanya|IL
 Hellenic Swimming Federation|GR|f
 Holmestrand IF|NO
 Howard Bison|US
+HPC Heemstede|NL
 HSG Universität Greifswald|DE
 HTU Stadi|FI
 IFK Strömsund|SE
@@ -271,6 +288,7 @@ International Winter Swimming Association|LV
 Jönköpings SS|SE
 Kalmar SS|SE
 Kinder- und Jugendsportschule Luckenwalde|DD|a
+Koninklijke Amsterdamsche Zwemclub 1870|NL
 Kosovo Swimming Federation||f
 Latvijas Peldēšanas federācija|LV
 Lebanese Swimming Federation|LB|f
@@ -279,6 +297,9 @@ Magnisiakos Volos S.C.|GR
 Malmö KK|SE
 Minas Tênis Clube (swimming)|BR
 Mission Viejo Nadadores|US
+MNC Dordrecht|NL
+MSV Zeemacht|NL
+Neptunia '24|NL
 O.F.I.|GR
 Olympiacos|GR
 OSC Berlin|DE
@@ -324,18 +345,27 @@ Varbergs GIF|SE
 Waterpolo Donostia|ES
 Yacht Club de Rio de Janeiro|BR
 Yenimahalle Belediyesi SK|TR
+ZPC Nieuwleusen|NL
+Zwem- en Poloclub Barendrecht|NL
 Zwemfed|BE|f
+"Zwemvereniging De Meeuwen Diemen|NL
 1. FCN Schwimmen|DE
 A.O. Alexandroupoleos|GR
 A.O. Egaleo|GR
 Åbo Simklubb-Uintiklubi|FI
+ABS Bathmen|NL
 AD Fogar da Xuventude|ES
 Aeltere Casseler Turngemeinde|DE
 Albanian Swimming Federation|AL|f
+Algemene Voorburgse Zwemvereniging|NL
 All-Russian Swimming Federation|RU|f
 Anderson Ravens and Lady Ravens|US
 Andorran Swimming Federation|AD|f
 Angolan Swimming Federation|AO|f
+Aqua-Novio'94|NL
+Aqualero|NL
+Aquapoldro|NL
+Arnhemse Zwem en Polo Club Neptunus|NL
 ASC Brandenburg|DE
 Associação Atlética São Paulo|BR
 Associació Esportiva Santa Eulàlia,|ES
@@ -406,8 +436,20 @@ Comoros Swimming Federation|KM|f
 Concordia Golden Eagles|US
 Congolese Amateur Swimming Federation|CG|f
 Cyprus Swimming Federation|CY|f
+D.Z. & P.C. ""De IJsel"|NL
+D'Elft|NL
 De Beringse Tuimelaars|BE
+De Biesboschzwemmers|NL
+De Dolfijn|NL
+De Futen|NL
+De Ganze|NL
+De Kikker|NL
+De Waterkip|NL
+Dedemsvaart AC|NL
+Dommelbaarzen|NL
+DSZ WAVE|NL
 Egyptian Swimming Federation|EG|f
+Enschedese Zwemsport Combinatie|NL
 EOSC Offenbach
 Erie Kats|US
 Escuela Nacional de Natación Marcelo Salado|CU
@@ -419,11 +461,14 @@ Federación Venezolana De Karate|BO|f
 Federația Română de Natație și Pentatlon Modern|RO|f
 Fédération catalane de natation|ES|f
 Fédération sénégalaise de natation et de sauvetage|SN|f
+Feijenoord Albion|NL
 Fiji Swimming|FJ|f
 Florida Gators swimming and diving|US
 Foment Deportiu Cassanenc|ES
 Fribourg Natation|CH
 Froland IL|NO
+FZC'54|NL
+G.S.Z.V. De Golfbreker|NL
 George Mason Patriots swimming and diving|US
 George Washington Revolutionaries swimming and diving|US
 Girondins de Bordeaux Natation|FR
@@ -431,7 +476,9 @@ Gjerstad IL|NO
 Göteborgs Damers Simklubb|SE
 Göteborgs Simsällskap|SE
 Grimstad Svømmeklubb|NO
+Groninger zwemvereniging TriVia|NL
 GSI|NO
+Haagse Watervrienden|NL
 Halegatos|ES
 Hamburger Turnerbund von 1862|DE
 Hapoel Jerusalem|IL
@@ -439,11 +486,13 @@ Haszten Kirol Elkartea|ES
 Haukiputaan Heitto|FI
 Hausbruch-Neugrabener Turnerschaft|DE
 Hendrix Warriors|US
+Hippocampus|NL
 Holstebro Swimming Club|DK
 Homenetmen Athens|GR
 HSG DHfK Leipzig|DD
 HSG Uni Rostock|DE
 Hülser Sportverein|DE
+HZ&PC Heerenveen|NL
 Idun Idrettslag|NO
 IL Varg|NO
 Ilisiakos A.O.|GR
@@ -455,6 +504,7 @@ Iowa State Cyclones women's swimming and diving|US
 Irish Amateur Swimming Association|IE
 Jörns IF|SE
 Kempeleen Pyrintö|FI
+Kerkraadse Zwem- & PoloClub|NL
 Kokkolan Työväen Urheilijat|FI
 Korea Aquatics|KR|f
 Korea Para Swimming Federation|KR|f
@@ -469,10 +519,12 @@ Lappeenrannan Uimarit|FI
 Lausanne Natation|CH
 Les Mouettes de Paris|FR
 Lewis Flyers|US
+Lijst van Nederlandse zwemverenigingen|NL
 Lillesand IL|NO
 LSU Lady Tigers swimming and diving|US
 LSU Tigers swimming and diving|US
 Lüneburger SV|DE
+LZ 1886|NL
 Madla Svømmeklubb|NO
 Mainzer Schwimmverein 1901|DE
 Makedonikos Football Club|GR
@@ -486,12 +538,17 @@ MTV Vechelde|DE
 MTV Vorsfelde|DE
 Mulhouse Olympic Natation|FR
 Natation Sportive Genève
+Nationaal Zweminstituut Amsterdam|NL
+Nationaal Zweminstituut Eindhoven|NL
 Nautic Club angérien|FR
 New Jersey Swimming|US|f
 Nigeria Aquatics Federation|NG|f
+NIMO Landgraaf|NL
 Norrahammars GIS|SE
+NSZ&WV Hydrofiel|NL
 Ockelbo IF|SE
 OI Svømming|NO
+Oldenzaalse Zwem en Polo Club|NL
 Oulun Uinti|FI
 Outdoor Swimming Society
 Panathinaïkós (natation)|GR
@@ -500,6 +557,7 @@ Philippine Aquatics|PH|f
 Philippine Swimming League|PH
 Polish Swimming Federation|PL|f
 PSV 90 Dessau-Anhalt|DE
+PSV Zwemmen en waterpolo|NL
 Quakenbrücker TSV|DE
 Rasensportverein Hannover von 1926|DE
 Raufoss IL Allianse|NO
@@ -523,6 +581,7 @@ Scottish Swimming|GB
 Seccio Esportiva Universitat D'Alacant|ES
 Section natation des Cavaliers de la Virginie|US
 Section natation des Wolverines du Michigan|US
+SG IJmond|NL
 SG Motor Gohlis-Nord|DE
 Sigma Nordsjælland|DK
 Simklubben Vänersborg|SE
@@ -545,6 +604,7 @@ SSV Fortschritt Lichtenstein|DE
 SSV-Trier 1932|DE
 Stade lavallois omnisports|FR
 Startgemeinschaft Dortmund|DE
+Steenwijk'34|NL
 Surinaamse Zwem Bond|SR|f
 SV Fun-Ball Dortelweil|DE
 SV Lokomotive Aschersleben|DE
@@ -588,16 +648,30 @@ Uinti Tampere|FI
 USV Potsdam|DE
 USV TU Dresden|DE
 UT Southern FireHawks|US
+UZV Zwemlust Den Hommel|NL
+Van Vliet Barracuda|NL
 Vestkantsvømmerne|NO
 VfL Gladbeck 1921|DE
 VfL Lintorf|DE
+Vivax|NL
 VSC Dukla Banská Bystrica|SK
 Walddörfer SV|DE
 Warrender Baths Club|GB
 West London Penguin Swimming and Water Polo Club|GB
 Westminster Titans|US
 Wided sportif de Montfleury|TN
+Zignea|NL
+ZPCH|NL
+ZV Orca|NL
+ZV Tiamat|NL
+ZV Westland Dijkglas|NL
+Zwem- en Poloclub Katwijk|NL
+Zwem- en Poloklub Budel|NL
+Zwem- en waterpolovereniging MOSA-regio|NL
 Zwemclub Labio-FIRST|BE
+Zwemclub Zwanemeer Gieten|NL
+Zwemvereniging De Scheldestroom|NL
+Zwemvereniging De Valken|NL
 Белорусская федерация плавания|BY|f
 הפועל הוד השרון|IL
 הפועל יובלים|IL|f
@@ -753,6 +827,7 @@ Vĩnh Phúc Sports Team|VN
 VUB Foxes|BE
 Wandsbeker Turnerbund|DE
 Yên Bái Sports Team|VN
+ZPC Woerden|NL
 Zwemclub De IJsberen, Antwerpen|BE
 Zwemclub De Waterleeuwen|BE|a
 Α.Σ.Α.Α. Ηρόδικος Κομοτηνής|GR

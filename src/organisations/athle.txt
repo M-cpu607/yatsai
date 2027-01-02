@@ -98,6 +98,7 @@ OSC Bremerhaven|DE
 Panionios|GR
 Sandefjord TIF|NO
 Tampereen Pyrintö|FI
+Union royale néerlandaise d'athlétisme|NL|f
 United Kingdom Athletics|GB|f
 Association d'athlétisme de la république populaire de Chine|CN|f
 Athletics Kenya|KE|f
@@ -388,6 +389,7 @@ Rakkestad IF|NO
 Ranheim Idrettslag|NO
 Reds du Nouveau-Brunswick|CA
 Rissa IL|NO
+Sagitta|NL
 San Marino Athletics Federation|SM|f
 Sandnes IL|NO
 Sandnessjøen IL|NO
@@ -434,6 +436,7 @@ Varhaug IL|NO
 Vestfossen IF|NO
 Viby IF|DK
 Vika Idrettsforening|NO
+Voorschoten '97|NL
 World Mountain Running Association||f
 Aarhus 1900|DK
 Åfjord IL|NO
@@ -457,7 +460,11 @@ Athletics Norfolk Island||f
 Athletics Papua New Guinea|PG|f
 Atletismo Chapín Xerez Deportivo FC|ES
 Aurore de Vitré|FR
+AV 1923|NL
+AV Atletics Nijverdal|NL
+AV De Spartaan|NL
 AV Fortuna
+AV Horror '47|NL
 AZS AGH Kraków|PL
 Bangsund IL|NO
 Bardufoss og Omegn IF|NO
@@ -643,16 +650,20 @@ Osterøy IL|NO
 Otta IL|NO
 Overhalla Idrettslag|NO
 Øystese Idrettslag|NO
+PAC|NL
 Paghiakos GS|GR
 Palau Track and Field Association||f
 Paleo Faliro B.C.|GR
 Palestine Athletic Federation|PS|f
 Panachaiki GE|GR
 Persatuan Atletik Seluruh Indonesia|ID|f
+Phanos|NL
 Pitäjänmäen Tarmo|FI
 Podlasie Białystok|PL
 Polish Masters Atheltics|PL|f
+Prins Hendrik|NL
 Pro Patria Milano|IT
+R.V. & A.V. Sparta|NL
 Randesund IL|NO
 Raumnes & Årnes Idrettslag|NO
 RCD Espanyol Athletics|ES
@@ -692,6 +703,7 @@ Steinkjer Friidrettsklubb|NO
 Stjørdal Friidrettsklubb|NO
 Stovnerkameratene|NO
 Suriname Athletics Federation|SR|f
+SV Friesland|NL
 SV Halle|DE
 SV Karlsruhe-Beiertheim|DE
 SV Union Salzgitter|DE
@@ -751,9 +763,14 @@ A.E. Limnos|GR
 A.E. Psychikou|GR
 A.O. Alexandroupoleos|GR
 A.S. Koon Ippokratis|GR
+A.V. Lionitas|NL
 Aabenraa IG|DK
 Aachener TG|DE
+AAV '36|NL
+AAV Sisu|NL
 AC Tepo Kladno|CZ
+AC TION|NL
+ACW '66|NL
 AD Fogar da Xuventude|ES
 Agrupació Atlètica Catalunya|ES
 Ähtärin Urheilijat|FI
@@ -800,16 +817,53 @@ Athletics New Brunswick|CA|f
 Athletics Ontario|CA|f
 Athletics Vanuatu||f
 Athlétique sport aixois|FR
+Atledo|NL
 Atletica Brescia 1950 Metallurgica San Marco|IT
 Atletica Vomano|IT
+Atletiek Klub Uithoorn|NL
 Atletiekclub Alken|BE
 Atletiekclub Geraardsbergen|BE
 Atletiekclub Lanaken|BE
 Atletiekclub Sparta Bornem|BE
 Atletiekvereniging 't Swin|BE
+Atletiekvereniging de Sprinter|NL
+Atletiekvereniging SPRINT|NL
 Atletikklubben af 1973|DK
+ATV Scorpio|NL
 Aure IL|NO
 Aurskog-Høland Friidrettslag|NO
+AV '40|NL
+AV Aalsmeer|NL
+AV Altis|NL
+AV Archeus|NL
+AV Athlos|NL
+AV Attila|NL
+AV Caesar|NL
+AV Castricum|NL
+AV Clytoneus|NL
+AV De Gemzen|NL
+AV de Liemers|NL
+AV de Wielingen|NL
+AV Hollandia|NL
+AV NEA-Volharding|NL
+AV NOVA|NL
+AV Pallas '67|NL
+AV PEC 1910|NL
+AV Pijnenburg|NL
+AV Reusel '69|NL
+AV Salland|NL
+AV Spirit Lelystad|NL
+AV Startbaan|NL
+AV Trias|NL
+AV Triathlon|NL
+AV Unitas|NL
+AV Valkenswaard|NL
+AV Wieringermeer|NL
+AV Zeewolde|NL
+AV'34|NL
+AV'56|NL
+Avanti Wilskracht|NL
+Baarnse Atletiek Vereniging|NL
 Bærums Verk Hauger Idrettsforening|NO
 Bagsværd Atletik Club|DK
 Bahamas Association of Athletic Associations|BS|f
@@ -865,6 +919,8 @@ BYU Cougars track and field|US
 Caen Athlétic Club|FR
 California Community College Athletic Association|US|f
 California Golden Bears track and field|US
+CAV Climax|NL
+CAV Energie|NL
 Cayman Islands Athletic Association||f
 Central Michigan Chippewas track and field|US
 Central Missouri Mules and Jennies|US
@@ -901,6 +957,7 @@ Concordia Golden Eagles|US
 Cornellà Atlètic
 CSA Steaua București|RO
 CSU Alba Iulia|RO
+D.A.V. Kronos|NL
 Dakota State Trojans|US
 Dakota State Trojans track and field|US
 Dawson Buccaneers|US
@@ -914,6 +971,7 @@ Dolphin South End Running Club|US
 Dombås IL|NO
 Drammens IF|NO
 Duke Blue Devils track and field|US
+E.S.A.V. Asterix|NL
 East Carolina Pirates track and field|US
 Eastern Florida Titans|US
 Eastern Michigan Eagles track and field|US
@@ -986,6 +1044,7 @@ Fujitsu Athletics Team|JP
 G.S. Almyros|GR
 G.S. Ermis Schimatariou|GR
 G.S. Esperos Lamias|GR
+GAC Gemert|NL
 GAIS|SE
 Gamlakarleby IF|FI
 Gaular IL|NO
@@ -1000,17 +1059,22 @@ Glomfjord IL|NO
 Glostrup Idræts Club - Atletik & Motion|DK
 Godøy Idrettslag|NO
 Gol IL|NO
+Gooise Atletiek Club|NL
 Göteborgs Kvinnliga IK|SE
 Grane IL|NO
 Greater Boston Track Club|US
 Grefsen IL|NO
 Grenada Athletic Association|GD|f
 Grong IL|NO
+Groningen Atletiek|NL
 Grup Atletisme Lluïsos Mataró|ES
+GSAV Vitalis|NL
 GTI Friidrettsklubb|NO
 Gui Sportsklubb|NO
 Gullhaug Idrettslag|NO
+Haag Atletiek|NL
 Haapaveden Urheilijat|FI
+HAC'63|NL
 Haga Idrettsforening|NO
 Hallesche Leichtathletik-Freunde|DE
 Hamburger Leichtathletik-Verband|DE|f
@@ -1026,6 +1090,7 @@ Hausbruch-Neugrabener Turnerschaft|DE
 Haute Bretagne athlétisme|FR
 Heleneholms IF|SE
 Hellas Roskilde|DK
+Hellas Utrecht|NL
 Helsingin Jyry|FI
 Helsingin Tarmo|FI
 Hemnes IL|NO
@@ -1249,7 +1314,9 @@ Morgedal Idrottslag|NO
 Mosvik Idrettslag|NO
 Mouloudia Club Oranais|DZ
 Mountain Pacific Sports Federation|US|f
+MSAV Uros|NL
 MSU Denver Roadrunners|US
+MSV en AV Flakkee|NL
 MTG Mannheim|DE
 MTV 1862 Pfaffenhofen|DE
 MTV 48 Hildesheim5|DE
@@ -1273,6 +1340,7 @@ New Mexico Lobos women's cross country|US
 New Mexico State Aggies track and field|US
 NHHI|NO
 Niedersächsischer Leichtathletikverband|DE|f
+Nijmegen Atletiek|NL
 Nittedal Idrettslag|NO
 Niue Athletics Association|NZ|f
 Nivalan Urheilijat|FI
@@ -1291,6 +1359,7 @@ Northern Illinois Huskies track and field|US
 Northern Marianas Athletics|US|f
 Northwestern Wildcats track and field|US
 Notre Dame Fighting Irish track and field|US
+NSAV 't Haasje|NL
 Nyborg GIF|DK
 O.K.A. Arkadi|GR
 Odense Atletik/Odense Gymnastikforening|DK
@@ -1357,6 +1426,8 @@ RK Athletics Warszawa|PL
 RLTL GGG Radom|PL
 Road Runners Club|GB
 Romedal Idrettslag|NO
+Rotterdam Atletiek|NL
+Rotterdamse Wandelsport Vereniging|NL
 Royal Daring Tennis Hockey Club Molenbeek|BE
 Royal Tour mates Athletics Club Sint-Truiden|BE
 Røyrvik Idrettsforening|NO
@@ -1385,6 +1456,7 @@ SC Freital|DE
 SC Hemmingen-Westerfeld|DE
 SC Riesa|DE
 SCM Gloria Buzău|RO
+Scopias|NL
 Scorpio-71|ES
 Seattle Pacific Falcons|US
 Section Athlétisme Toulouse Université Club|FR
@@ -1451,6 +1523,7 @@ Stal Sanok
 Stanford Cardinal track and field|US
 Stavanger TF|NO
 Stegaberg IL|NO
+Streker Atletiek Vereniging|NL
 Sunndal IL|NO
 Sunnylven Idrottslag|NO
 Suomussalmen Rasti|FI
@@ -1458,6 +1531,7 @@ SuS Olfen|DE
 SV Blau-Weiß Dingden|DE
 SV Fun-Ball Dortelweil|DE
 SV Lokomotive Aschersleben|DE
+SV Noordkop|NL
 SV Preußen Berlin|DE
 SV Warnemünde|DE
 Svarstad IL|NO
@@ -1485,6 +1559,7 @@ Texas Longhorns women's track and field|US
 Texas Tech Red Raiders cross country
 TG Bad Soden|DE
 TG Friesen Klafeld-Geisweid|DE
+The Hague Road Runners|NL
 The Inter-University Athletics Union of Japan|JP
 Thorold Athletics
 Tierps IF|SE
@@ -1597,9 +1672,11 @@ Vilvoorde AC|BE
 Virginia Cavaliers track and field|US
 Virginia Tech Hokies track and field|US
 Virtus Atletica Bologna|IT
+Vitesse '08|NL
 Vlierzele Sportief|BE
 Vollan Oppdal Friidrett|NO
 VSC Dukla Banská Bystrica|SK
+W.A.V. Tartlétos|NL
 Wake Forest Demon Deacons track and field|US
 Walddörfer SV|DE
 Walton Athletic Club|GB

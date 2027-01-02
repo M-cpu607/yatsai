@@ -127,6 +127,7 @@ Real Club Náutico de Vigo|ES
 Reale Yacht club canottieri Savoia|IT
 Regatta Club Guanabara|BR
 Rowing club Vila de Cangas|ES
+Royal Dutch Rowing Federation|NL|f
 Royal Regatta Club of Alicante|ES
 Sociedade Deportiva As Xubias|ES
 Sport Club do Porto|PT
@@ -180,6 +181,7 @@ Ibaeta (remo)|ES
 Ibaialde Arraun Elkartea|FR
 Intercollegiate Rowing Association|US|f
 Kai-alde|ES
+KARZV De Hoop|NL
 Loiolatarra|ES
 Lübecker Ruder-Gesellschaft von 1885|DE
 Lutxana Arraun Elkartea|ES
@@ -192,6 +194,8 @@ Pocock Rowing Center|US
 Real Club Mediterraneo|ES
 Redbirds|CA
 Remeros del Nalón|ES
+Roeivereniging Aengwirden|NL
+Roeivereniging RICroeivereniging|NL
 Rowing Australia|AU|f
 Rowing Club Genovese|IT
 Rowing Federation of India|IN|f
@@ -208,6 +212,7 @@ The East Flemish Rowing League|BE
 Tigre Sailing Club|AR
 Txapel Aundi|ES
 Unione Canottieri Livornesi|IT
+Welsh Amateur Rowing Association|GB|f
 West Australian Rowing Club|AU
 Wisconsin Badgers crew|US
 1982 New Zealand eight|NZ
@@ -215,6 +220,7 @@ Wisconsin Badgers crew|US
 AB Severn Rowing Club|GB
 American Collegiate Rowing Association|US|f
 Arkonia Szczecin (klub wielosekcyjny)|PL
+Asser Roeiclub|NL
 Associação Atlética São Paulo|BR
 Australian Paralympic Rowing Team|AU
 Austrian Rowing Federation|AT|f
@@ -292,6 +298,7 @@ Hanauer Ruderclub Hassia|DE
 Hanauer Rudergesellschaft 1879|DE
 Hannoverscher Ruder-Club von 1880|DE
 Heilbronner RG Schwaben|DE
+Hilversumse Roeivereniging Cornelis Tromp|NL
 Horten Roklubb|NO
 HRV Böllberg/Nelson|DE
 Hürther Rudergesellschaft|DE
@@ -301,7 +308,10 @@ Kansas Crew|US
 Karlsruher Ruder-Verein Wiking v. 1879|DE
 Kettwiger Rudergesellschaft|DE
 Koblenzer Ruderclub Rhenania 1877/1921|DE
+Koninklijke Dordrechtsche Roei- en Zeilvereeniging|NL
+Koninklijke Nederlandsche Studenten Roeibond|NL|f
 Kristiansand RK|NO
+Leeuwarder Roeivereniging Wetterwille|NL
 Mainzer Ruder-Gesellschaft 1898|DE
 Mainzer Ruder-Verein von 1878|DE
 Mannheimer Ruder-Club von 1875|DE
@@ -322,6 +332,7 @@ Pasai Donibaneko traineruak|ES
 Passauer Ruderverein von 1874|DE
 Pelops Meladias|TR
 Plentzia Traineru Baltza Arraun Kluba|ES
+R.S.V.U. Okeanos|NL
 Real Club Náutico de Valencia|ES
 Real Madrid rowing|ES
 Regensburger Ruderverein von 1898|DE
@@ -356,6 +367,7 @@ Ruderverein Treviris 1921|DE
 Ruderverein Weser von 1885|DE
 Rudervereinigung Hellas-Titania Berlin|DE
 RV Ingelheim 1920|DE
+RV Rijnmond|NL
 Saarbrücker Rudergesellschaft Undine|DE
 Sala Calvet|ES|a
 Scholastic Rowing Association of America||f
@@ -433,6 +445,7 @@ Kinder- und Jugendsportschule "Paul Gesche" Berlin|DD|a
 Kinder- und Jugendsportschule Halle|DD|a
 Kinder- und Jugensportschule Neubrandenburg|DD|a
 Lorne Amateur Aquatic Club|CA
+Minerva Amsterdam|NL
 Oceania Rowing Confederation||f
 Palestine Sailing and Rowing Federation|PS|f
 Pan American Rowing Confederation||f

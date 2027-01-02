@@ -110,6 +110,7 @@ function CompteVerifie({ profil, onProfil }) {
   const [enCours, setEnCours] = useState(null)
   const [ouvert, setOuvert] = useState(false)
   const [sansAdresse, setSansAdresse] = useState(false)
+  const [autreClub, setAutreClub] = useState(null) // le club de l'adresse, quand le profil en disait un autre
   const [texte, setTexte] = useState('')
   const [occupe, setOccupe] = useState(false)
   const [erreur, setErreur] = useState('')
@@ -143,8 +144,8 @@ function CompteVerifie({ profil, onProfil }) {
     if (error) console.error('Adresse de club :', error)
     return data ?? { erreur: error?.message }
   }
-  const adresseProuvee = async ({ verifie }) => {
-    setOuvert(false); setEnCours(null)
+  const adresseProuvee = async ({ verifie, club }) => {
+    setOuvert(false); setEnCours(null); setAutreClub(club)
     if (!verifie) { setDemande({ status: 'pending', created_at: new Date().toISOString() }); return }
     const { data, error } = await supabase.rpc('get_my_profile')
     if (error) console.error('Relecture du profil :', error)
@@ -153,7 +154,8 @@ function CompteVerifie({ profil, onProfil }) {
 
   if (demande === undefined) return null
   const badge = <BadgeCheck size={20} fill={C.gold} stroke={C.bg} strokeWidth={2.5} className="flex-shrink-0" />
-  if (profil.verified) return <Groupe><Ligne titre={tr('Compte vérifié')} detail={tr('Ton badge vaut pour {0}.', profil.organization)} droite={badge} /></Groupe>
+  if (profil.verified) return <Groupe><Ligne titre={tr('Compte vérifié')} droite={badge}
+    detail={autreClub ? tr("Ton badge vaut pour {0}, le club de cette adresse. Ton profil l'indique maintenant.", autreClub) : tr('Ton badge vaut pour {0}.', profil.organization)} /></Groupe>
   if (profil.structure === 'agence') return <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Réservé aux clubs et aux fédérations pour l'instant.")} /></Groupe>
   if (!profil.structure) return (
     <Groupe><Ligne titre={tr('Badge vérifié')} detail={tr("Indique d'abord si tu recrutes pour un club, une fédération ou une agence : sur ton profil, touche « Modifier ».")} /></Groupe>

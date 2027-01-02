@@ -154,7 +154,7 @@ export function FileDeVerification({ onSelectProfile, sports }) {
                       <Fait nom={tr('E-mail du club')}>
                         <strong dir="ltr">{d.email_club}</strong>
                         <span className="block" style={{ color: C.textDim }}>
-                          {d.club_connu ? tr('Adresse confirmée par code. Cette fin est celle de : {0}.', d.club_connu) : tr("Adresse confirmée par code. Vérifie que la fin est celle du site officiel du club.")}
+                          {d.domaine_recent ? tr("Adresse confirmée par code, mais ce nom de domaine existe depuis moins d'un an. Appelle le club avant de vérifier.") : d.club_connu ? tr('Adresse confirmée par code. Cette fin est celle de : {0}.', d.club_connu) : tr("Adresse confirmée par code. Vérifie que la fin est celle du site officiel du club.")}
                         </span>
                       </Fait>
                     )}

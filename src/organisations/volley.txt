@@ -234,6 +234,7 @@ Pallavolo Femminile Matera|IT
 Panasonic Panthers|JP
 Praia Clube|BR
 SK UP Olomouc|CZ
+Sliedrecht Sport|NL
 Tigers d'Auburn|US
 Tigers de Clemson|US
 TSV Unterhaching|DE
@@ -268,6 +269,7 @@ Cuprum Lubin|PL
 CVM Tomis Constanța|RO
 Daejeon Samsung Fire and Marine Insurance Bluefangs VC|KR
 Deutscher Volleyball-Verband|DE|f|DVV
+Dynamo Apeldoorn|NL
 Ethnikos Athènes|GR
 Fakel Novy Ourengoï|RU
 Falkenbergs VBK|SE
@@ -345,6 +347,7 @@ Montpellier Université Club|FR
 Neptunes de Nantes Volley-ball|FR
 Nova KBM Branik|SI
 OK Kamnik|SI
+Ortec Nesselande Rotterdam|NL
 OSC Bremerhaven|DE
 Pallavolo Pinerolo|IT
 Panionios|GR
@@ -381,13 +384,16 @@ VK Minsk|BY
 VK Severodontchanka|UA
 Vôlei Natal|BR
 Volley Lindemans Asse-Lennik|BE
+VV Alterno|NL
 Wolfdogs Nagoya|JP
 ŽOK Jedinstvo|RS
 ŽOK Rijeka|HR
 A.E.K. Athens V.C.|GR
+Abiant Lycurgus|NL
 AC Near East|GR
 Aggies d'Utah State|US
 Al Arabi Qatar|QA
+AMVJ Amstelveen|NL
 Aon hotVolleys Vienne|AT
 Aranmare Akita Shonai|JP
 Australian Volleyball Federation|AU|f
@@ -445,6 +451,7 @@ Midshipmen de la Navy|US
 MTV Ingolstadt|DE
 Narbonne Volley|FR
 Nea Salamis Famagusta VC|CY
+Nederlandse Volleyball Bond|NL|f
 New Mater Volley Castellana Grotte|IT
 NTNUI|NO
 NUC Volleyball|CH
@@ -481,6 +488,7 @@ TuS Erndtebrück|DE
 TV Amriswil|CH
 UAI Urquiza|AR
 VC Kanti Schaffhouse|CH
+VC Sneek|NL
 VfB Friedrichshafen|DE
 Virtus Reggio de Calabre|IT
 VK Karlovarsko|CZ
@@ -567,6 +575,7 @@ Leonas de Ponce|US
 Liniers de Bahía Blanca|AR
 Lokomotiv Balajary|AZ
 Lokomotiv-Izoumroud Iekaterinbourg|RU
+Longa '59 Lichtenvoorde|NL
 LOVB Nebraska|US
 Luk Lublin|PL
 Markopoulo A.O.|GR
@@ -577,6 +586,7 @@ Nippon Steel Sakai Blazers|JP
 Norges Volleyballforbund|NO|f
 NRK Nyíregyháza|HU
 Oita Miyoshi Weisse Adler|JP
+Orion Doetinchem|NL
 Örkelljunga VK|SE
 P.A.E.E.K.|CY
 Pakistan Volleyball Federation|PK|f
@@ -587,6 +597,7 @@ Pinkin de Corozal|US
 Polish Volleyball Federation|PL|f
 Polisportiva Adolfo Consolini|IT
 Polisportiva Filottrano Pallavolo|IT
+Pollux Oldenzaal|NL
 Pribuzhie|BY
 Qatar Volleyball Association|QA|f
 Racing de Olavarría|AR
@@ -620,6 +631,7 @@ Trojans de Little Rock|US
 TSC Berlin|DE
 Tungsram SC|HU
 Turun Toverit|FI
+TVC Amstelveen|NL
 Unión de Sunchales|AR
 Valencianas de Juncos|US
 Vandœuvre Nancy Volley-Ball|FR
@@ -627,6 +639,7 @@ VC Epicentr-Podolyany|UA
 VC Marek Union-Ivkoni|BG
 VC Oudegem|BE
 VC Shakhtar Donetsk|UA
+VC Weert|NL
 VfR Garching|DE
 Victorina Himeji|JP
 VK Chakhtior Salihorsk|BY
@@ -793,6 +806,7 @@ Pallavolo Falconara|IT
 Pallavolo Molfetta|IT
 Pallavolo Virtus Sassuolo|IT
 Panionios V.C.|GR
+Peelpush|NL
 Piraikos Syndesmos|GR
 Płomień SA Sosnowiec|PL
 Prikame Perm|RU
@@ -832,6 +846,7 @@ Supervolley Ens|AT
 Supreme Chonburi VC|TH
 SVS Sokol V|AT
 Székesfehérvári MÁV Előre SC|HU
+Talentteam Papendal|NL
 Terville Florange Olympique Club|FR
 Thunderbirds de Southern Utah|US
 Tioumen|RU
@@ -876,7 +891,9 @@ Volleyball Federation of Kosovo|XK|f
 Volleyball South Africa|ZA|f
 Voreas Hokkaido|JP
 VT Toyota Wouters Averbode|BE
+VV Apollo 8|NL
 VV Essen|DE
+VV Set-Up'65|NL
 ŽOK Split 1700|HR
 A.S. Apollon Patras|GR
 AA Supergas Brás|BR
@@ -1046,6 +1063,7 @@ KV Tirana|AL
 KWK Gabrowo|BG
 L.E. Leipzig|DE
 La Rochette Volley|FR
+Landstede Volleybal|NL
 LiigaPloki|FI
 Lokomotyv Kyiv|SU
 London Malory|GB
@@ -1087,6 +1105,7 @@ OK Maribor
 OK Napredak Odžak
 OK Ribnica Kraljevo|RS
 Omichka VK|RU
+Omniworld Almere|NL
 Omonoia AC Volleyball|CY
 Orange Attackers|JP
 Österreichischer Volleyballverband|AT
@@ -1112,6 +1131,7 @@ Philippine Volleyball Federation|PH|f
 Plataneros de Corozal|PR
 Plessis-Robinson Volley-ball|FR
 Polisportiva Antares|IT
+Prima Donna Kaas Huizen|NL
 Pro Sport Berlin 24|DE
 Progona VBK|SE
 PTSV Aachen|DE
@@ -1146,6 +1166,7 @@ Spor Toto SK|TR
 Stanford Cardinal women's volleyball|US
 Stokke IL|NO
 SV Braunsbedra|DE
+SV Dynamo Apeldoorn|NL
 SV Empor Berlin|DE
 SV Sinsheim|DE
 Taipei Jinghua Women's Volleyball Team|TW
@@ -1183,10 +1204,12 @@ VBC Cheseaux|CH
 VC Neuwied 77|DE
 VC Wiesbaden|DE
 VC Yurydychna Akademiya Kharkiv|UA
+VC Zwolle|NL
 Verona Volley Femminile|IT
 Vigo Volleyball Club|ES
 Vingåkers VK|SE
 Virtus Pallavolo Bologna|IT
+VISADE Voorburg|NL
 VK Chemes Humenné|SK
 VK Lvi Praha|CZ
 VK Selver Tallinn|EE
@@ -1203,7 +1226,9 @@ Volley Toggenburg|CH
 Volleyball Franches-Montagnes|CH
 Volleyball New Zealand|NZ|f
 Volleyball Santa Croce|IT
+Volleybalvereniging SSS|NL
 VT Hambourg|DE
+VV Flamingo's '56|NL
 Washington Huskies women's volleyball|US
 Wayne State Warriors|US
 Win Streak|TW
@@ -1274,6 +1299,7 @@ Associação de Voleibol das Bermudas||f
 Associação de Voleibol das Ilhas Cook||f
 Associação de Voleibol das Ilhas Virgens Britânicas|GB|f
 Associação de Voleibol das Maldivas|MV|f
+Associação de Voleibol de Aruba|NL|f
 Associação de Voleibol de Barbados|BB|f
 Associação de Voleibol de Belize|BZ|f
 Associação de Voleibol de Dominica|DM|f
@@ -1412,6 +1438,7 @@ Deutscher Turn- und Sportverein|NA
 Develi Belediyespor|TR
 DHV Odense|DK
 Dionysos VC|CY
+DOK Dwingeloo|NL
 Dresdner SSV|DE
 Duke Blue Devils women's volleyball|US
 Dunaferr SE|HU
@@ -1445,6 +1472,7 @@ Federação de Voleibol da Moldávia|MD|f
 Federação de Voleibol da Papua Nova Guiné|PG|f
 Federação de Voleibol da República Islâmica da Mauritânia|MR|f
 Federação de Voleibol da Serra Leoa|SL|f
+Federação de Voleibol das Antilhas Neerlandesas|NL|f
 Federação de Voleibol das Bahamas||f
 Federação de Voleibol das Ilhas Cayman||f
 Federação de Voleibol das Ilhas Feroe||f
@@ -1491,12 +1519,14 @@ Fédération nigériane de volley-ball|NG|f
 Federazione pallavolistica del Nicaragua|NI|f
 Fenice Volley Isernia|IT
 Ferrocarril Oeste
+Flash Nieuwleusen|NL
 Florida Gators women's volleyball|US
 Fluminense Football Club|BR
 Forest Leaves Kumamoto|JP
 Fragolad Kagoshima|JP
 FTSV Straubing|DE
 FUS de Rabat|MA
+Fusion Rotterdam|NL
 Futura Volley Giovani|IT
 G.N.O. Aris Nikaias|GR
 G.S. Iraklis Thessalonikis|GR
@@ -1524,6 +1554,7 @@ Gruppo Sportivo Vigili del Fuoco Natale Casadio|IT
 Gruppo Sportivo Volley Cadelbosco|IT
 GSS Sunbeams|JP
 GSVE Delitzsch|DE
+GSVV Donitas|NL
 Guam Volleyball Federation|US|f
 Guerreras|DO
 Gümüşhane Torul Gençlik|TR
@@ -1681,6 +1712,7 @@ OK Takovo|RS
 OK Železničar Beograd|RS
 Oklahoma Sooners women's volleyball|US
 Ole Miss Rebels women's volleyball|US
+Olhaco|NL
 Olimpia Sulęcin|PL
 Olimpiada Neapolis|CY
 Olympias Frenarou|CY
@@ -1795,6 +1827,7 @@ South Carolina Gamecocks women's volleyball|US
 South China AA volleyball team|CN
 South Florida Bulls women's volleyball|US
 SPD Radnički|RS
+Sport Federatie Quintus|NL
 Sportvg Feuerbach|DE
 SSC Karlsruhe|DE
 St. Lucia Amateur Volleyball Association|LC
@@ -1807,11 +1840,14 @@ SV Hafen Rostock|DE
 SV Halle|DE
 SV Karlsruhe-Beiertheim|DE
 SV Liebertwolkwitz|DE
+SV Oeverzwaluwen|NL
 SV Tanne Thalheim|DE
 Svedala VBK|SE
 Taichung Apollo
 Tallinna Kalev (võrkpalliklubi)
 Tapatías Voleibol|MX
+Taurus|NL
+Team Eurosped|NL
 Tennessee Lady Volunteers volleyball|US
 Terre Verdiane Volley|IT
 Texas A&M Aggies women's volleyball|US
@@ -1843,10 +1879,12 @@ TuS Griesheim|DE
 TV Hardheim 1895|DE
 TV Rheinbach|DE
 TV Rottenburg|DE
+Twente'05|NL
 UC Davis Aggies women's volleyball|US
 UC Irvine Anteaters men's volleyball|US
 UCF Knights women's volleyball|US
 UCLA Bruins men's volleyball|US
+UDIROS|NL
 Uganda Volleyball Federation|UG|f
 União Pioneira de Integração Social|BR
 Union sportive dacquoise omnisports|FR
@@ -1863,6 +1901,7 @@ UT Arlington Mavericks women's volleyball|US
 UVT Agroland Timișoara|RO
 Vaasan Kiisto|FI
 Vaasan Vasama|FI
+Vallei Volleybal Prins|NL
 Vampulan Urheilijat|FI
 Vannes Volley-Ball|FR
 VAO|GR
@@ -1873,6 +1912,7 @@ VC Bitterfeld-Wolfen|DE
 VC Bottrop 90|DE
 VC Eltmann|DE
 VC Gotha|DE
+VC Joure|NL
 VC La Chaîne Orp|BE
 VC Mamer|LU
 VC Schelde-Natie Kapellen|BE
@@ -1897,6 +1937,8 @@ VK Prometei Dnipro|UA
 VK Rivaal Rakvere|EE
 VK Spartak UJS Komárno|SK
 VK Voronej|RU
+VOC-Maarssen|NL
+VOKO-Irodion|NL
 Vôlei Brasil Centro de Excelência|BR
 Vôlei Ribeirão|BR
 Volejbal Přerov|CZ
@@ -1918,10 +1960,16 @@ Volley Team Agrigento|IT
 Volley Towers|IT
 Volley Tricolore Reggio Emilia|IT
 Volley Vlaanderen|BE|f
+Volleybal Combinatie Amigos, Smash en Avanti|NL
+Volleybalclub Activia|NL
 Volleyball Canada|CA|f
 Volleyball Club Fentange|LU
 Volleyball Club Strassen|LU
 Volleyball Federation of Slovenia|SI|f
+Volleybalvereniging Capelle Nieuwerkerk|NL
+Volleybalvereniging Inter Rijswijk|NL
+Volleybalvereniging Utrecht|NL
+Volleybalvereniging Zaanstad|NL
 Volta Redonda Futebol Clube|BR
 VSC Fatra Zlín|CZ
 VSK Univerzita Brno|CZ
@@ -1962,11 +2010,13 @@ A.E. Psychikou|GR
 A.E. Pylaias|GR
 A.O. Dafni Agiou Dimitriou|GR
 A.O. Egaleo|GR
+A.R.S.V.V Alcazar/Erasmus|NL
 A.S. Ionikos Ionias|GR
 A.S. Zefyros '02 Anatolikis Aktis|GR
 A.S.D. Modugno Volley|IT
 Aachener TG|DE
 AASI Volley|DK
+ABS Bathmen|NL
 AC Omonia Nicosia|CY
 AC Oulu Volley|FI
 Academica Coimbra – volleyball|PT
@@ -2088,8 +2138,11 @@ ATSV Sebaldsbrück|DE
 Attack Line|TW
 ATUS Amstetten|AT
 Atyrau|KZ
+AV Flash|NL
+AVC '69|NL
 AVC Famalicão|PT
 Avia Świdnik|PL
+AVV Keistad|NL
 Azerneft Baku|AZ
 Azəryol Baku|AZ
 AZS AWF|PL
@@ -2125,8 +2178,10 @@ Bevo Roeselare|BE
 Beykozspor|TR
 Bielawianka Bielawa|PL
 Bjølsen Idrettslag|NO
+Blauw Wit Oldebroek|NL
 Błękitni Ropczyce|PL
 Blindheim
+Blokkeer Rijswijk|NL
 BMV Beveren Melsele Volleybal|BE
 Bor Trieste|IT
 Bornova Anadolu Lisesi Spor Kulübü|TR
@@ -2175,6 +2230,7 @@ Caribes de San Sebastián|PR
 Cariduros de Fajardo|US
 CAS BNCI Alger|FR
 Cascade Volley Club|SC
+Castellum|NL
 Castres Volley-Ball|FR
 CD Cisneros Alter|ES
 CD Voleibol Río Duero Soria|ES
@@ -2208,6 +2264,8 @@ CHTPS Chodzież|PL
 Cignal HD Spikers|PH
 Circolo Culturale Sportivo Cogne Aosta|IT
 Circolo Sportivo Italiano|PE
+Cito|NL
+Civitas. Allemagne|NL
 Clai Imola Volley|IT
 Clearskiiin UV Smashers|PH
 Clemson Tigers women's volleyball|US
@@ -2310,6 +2368,7 @@ CVJM Siegen|DE
 Czarni Rząśnia|PL
 Czarni Słupsk|PL
 Częstochowianka Częstochowa|PL
+D.S.V.V. Punch|NL
 D'Navigators Iloilo
 Daejeon Jung Kwan Jang Red Sparks WVC R|KR
 Daejeon Samsung Fire Insurance Bluefangs VC R|KR
@@ -2319,15 +2378,20 @@ Danderyds SK|SE
 Dawson Buccaneers|US
 Dayton Flyers women's volleyball|US
 DC Flight|US
+De Bevers|NL
+De Burgst|NL
 De La Salle Green Spikers volleyball|PH
 De La Salle VC|JO
+De Plakkers|NL
 Delaware Fightin' Blue Hens women's volleyball|US
 Denizli Büyükşehir Belediyespor (kadın voleybol takımı)|TR
 Deportivo Estudiantil Rebaza Acosta|PE
+DeVoKo|NL
 DH Volley|AZ
 Di.Po. Vimercate|IT
 Dikefalos Geri|CY
 Diltaş Eğitim Kurumları Volleyball Team|TR
+DIO Bedum|NL
 Dionysos|CY
 Dionysos Empas|CY
 Distrito Nacional Men
@@ -2354,6 +2418,7 @@ DVC Bravo|IE
 Dynaco Lede|BE
 Dynamo|RU
 Dynamo Berlin|DD
+Dynamo Tubbergen|NL
 E.G.S. Zafeirakis Naousas|GR
 E.O. Stavroupolis|GR
 EAC Generals|PH
@@ -2370,6 +2435,7 @@ Emlakbank Women's Volleyball|TR
 Emmanuel Lions|US
 Emmanuel Lions men's volleyball|US
 Enagure|MN
+Energo|NL
 Enka|TR
 Enosis Neon Paralimni|CY
 Enosis Neon Paralimni VC|CY
@@ -2411,6 +2477,7 @@ Finstad sportsklubb|NO
 Fixit Volley Kalmthout
 Fjellhug/Vereide IL|NO
 Flamingo Volley-SM Tauras|LT
+Flash Veendam|NL
 Flogbóltsfelagið Fleyr|DK
 Florida State Seminoles women's volleyball|US
 FMV Işık Volleyball Club|TR
@@ -2442,6 +2509,7 @@ Gamboa Coffee Spikers|PH
 Gandaki Thunders
 Gaudia|PL
 Gazi University Volleyball Club|TR
+Gemini-Kangeroes|NL
 Generika Lifesavers|PH
 Gentaşspor|TR
 George Mason Patriots men's volleyball|US
@@ -2471,6 +2539,7 @@ Groupement Sportif des Pétroliers|DZ
 Gruppo Sportivo Vigili del Fuoco Francesco Ravalico|IT
 GS Diagoras Rhodes|GR
 GSO Villa Cortese|IT
+GSVV Veracles|NL
 GTPS Gorzów Wielkopolski|PL
 GTRV Neuwied|DE
 GTS Wilga Garwolin|PL
@@ -2481,9 +2550,12 @@ Guerreras de Puebla|MX
 Güneş Sigorta|TR
 Güneş Sigorta SK|TR
 Gwardia Zielona Góra|PL
+Haaften Kwiek|NL
+Hajraa|NL
 Halense Volleybalclub|BE
 Hapoel Jerusalem|IL
 Hapoel Kfar Saba|IL
+Harambee|NL
 Harbour Raiders VC|NZ
 Harnes Volley-Ball|FR
 Harvard Crimson men's volleyball|US
@@ -2501,14 +2573,17 @@ Helsingør VK|DK
 Henan Volleyball|CN
 Hendrix Warriors|US
 Hetman Włoszczowa|PL
+HHC|NL
 Hibernians Paola|MT
 High Point Panthers women's volleyball|US
 Ho Chi Minh City women's volleyball team|VN
 Hóa Chất Đức Giang|VN
 Hohnstädter SV|DE
+HOVOC|NL
 Hrvatski akademski odbojkaški klub Rijeka|HR
 HSG Uni Rostock|DE
 Hülser Sportverein|DE
+HVV Hattem|NL
 Hwaseong IBK Industrial Bank of Korea Altos WVC R|KR
 Hyderabad Black Hawks|IN
 Hyogo Delfino|JP
@@ -2535,6 +2610,7 @@ Instituto Estetico Manila Phoenix Volley Masters|PH
 Inzingvolley|AT
 Iowa Hawkeyes women's volleyball|US
 Iriga City Oragons|PH
+Isala '77|NL
 Ishøj Volley|DK
 İstanbul Emlak Bankası|TR
 İstanbul Emniyet Spor Gücü Volleyball Club|TR
@@ -2555,6 +2631,7 @@ Jeunesse olympique de Sfax|TN
 Jiangsu Nanjing BS Maomao|CN
 Joc Volley|MA
 Johanneksen Pojat|FI
+Jokers VC|NL
 Jörns IF|SE
 Joutsan Seudun Pallo|FI
 JSA Bordeaux Volley|FR
@@ -2566,6 +2643,7 @@ Kaarinan Ura|FI
 KAC de Kénitra|MA
 Kalaallit Nunaanni Volleyballertartut Kattuffiat||f
 Kalecik Belediyespor|TR
+Kalinko|NL
 Kallhälls BK|SE
 Kanebo Volleyball Club|JP
 Karadeniz Teknik Üniversitesi Women's Volleyball|TR
@@ -2600,6 +2678,7 @@ Kolkata Thunderbolts|IN
 Konak Belediyesi Gençlik ve Spor Kulübü|TR
 Korson Kaiku|FI
 KPS Siedlce|PL
+Krathos|NL
 Kristall Voronezh|RU
 Kristiansund VBK
 Kristiansund Volleyballklubb|NO
@@ -2657,6 +2736,7 @@ Lumbini Lavas
 Lyceum Pirates|PH
 Lycurgus|NL
 Lyngby-Gladsaxe Volley|DK
+M.S.V.V. Fyrfad|NL
 Maaningan Mahti|FI
 Maccabi Ashdod|IL
 Maccabi Hadera|IL
@@ -2750,6 +2830,7 @@ MTV Vorsfelde|DE
 Mulos de Juncos|PR
 Muratori Vignola|IT
 Myrskylän Myrsky|FI
+Mytilus|NL
 Nagano GaRons|JP
 Namur Volley|BE
 Nara Dreamers|JP
@@ -2765,6 +2846,7 @@ NCAA Season 98 volleyball tournaments||f
 Ndejje Elites|UG
 NECホームエレクトロニクス・ホワイトブリッツ|JP
 NEC関西レイクスターズ|JP
+Nederlandse Spoorwegen Hengelo|NL
 Neftchi volleyball club|AZ
 Negros–ICC Blue Hawks
 Nepal Police women's volleyball team|NP
@@ -2774,11 +2856,13 @@ New Mexico State Aggies women's volleyball|US
 New San Jose Builders Victorias|PH
 New Volley Libertas|IT
 Newcastle Staffs Volleyball Club|GB
+Next Volley Dordrecht|NL
 NHHI|NO
 Nicholls Colonels women's volleyball|US
 Nigeria Customs Service|NG
 Niki Amaroussiou|GR
 Niki Volou|GR
+Nisei Veterans Committee|NL
 NKKナイツ|JP
 Norde Vôlei|BR
 Norsjö VK|SE
@@ -2792,13 +2876,16 @@ Northern Illinois Huskies women's volleyball|US
 Northern Iowa Panthers women's volleyball|US
 Northwestern Wildcats women's volleyball|US
 Nova Southeastern Sharks women's volleyball|US
+NSVV Heyendaal|NL
 NTT西日本レグルス|JP
 NTT西日本女子バレーボール部|JP
 NU Bulldogs volleyball|PH
 NU Lady Bulldogs women's volleyball|PH
+Numidia/VC Limax|NL
 Numune GSK|TR
 Numunespor|TR
 Nuova San Giorgio Pallavolo Sassuolo|IT
+NVC Nieuwegein|NL
 Nxled Chameleons|PH
 Nyköpings FK|SE
 O.K.A. Arkadi|GR
@@ -2904,6 +2991,7 @@ Patriotas de San Juan|US
 Pavia Volley|IT
 PCSO Bingo Milyonaryo Puffins|PH
 Peak Form Lady Spikers|PH
+Pegasus|NL
 Pekpol Ostrołęka|PL
 Penicilina Iaşi|RO
 Penn Quakers women's volleyball|US
@@ -2916,6 +3004,7 @@ Philippine Army Lady Troopers|PH
 Philippine Army Troopers|PH
 Philippine Navy Fighting Stingrays|PH
 Philippine Super Liga All-Stars|PH
+Phoenix|NL
 Phoenix Ascension|US
 Piast Szczecin|PL
 Piemar Volley|IT
@@ -2929,6 +3018,7 @@ PLDT HOME TVolution team|PH
 PLDT myDSL Speed Boosters|PH
 PMKS Nike Węgrów|PL
 PNP Lady Patrollers|PH
+Podarwic|NL
 Pokuttia-Prybyliv|UA
 Police SC Qatar|QA
 Poliisien Palloseura|FI
@@ -2942,6 +3032,7 @@ Porto Vólei
 Post SV Hannover|DE
 Power Smashers|PH
 Prefeitura Municipal de São José dos Pinhais|BR
+Primavo|NL
 Princeton Tigers women's volleyball|US
 Profilo Volleyball Club|TR
 Progetto Volley Team Modica|IT
@@ -2977,10 +3068,12 @@ Rhein-Sieg Volleys|DE
 Rheydter TV|DE
 Rice Owls women's volleyball|US
 Rīgas Volejbola skola|LV|a
+Rijnmond Volleybal|NL
 Rinascita Volley '78 Lagonegro|IT
 Rising Tide|US
 Ristiinan Urheilijat|FI
 RIT Tigers women's volleyball|US
+Ritola|NL
 Rivier Raiders|US
 Rizal Golden Coolers
 RKS Grodziec|PL
@@ -2995,7 +3088,9 @@ Rush & Cash Dream Six Volleyball Club
 Ruskon Pallo -67|FI
 Rutgers Scarlet Knights women's volleyball|US
 Rutospor Women's Volleyball|TR
+RVN Nieuwegein|NL
 Rwanda Revenue Authority Women Volleyball Club|RW
+S.v. VOLO|NL
 Saco Halle|BE
 Şahinbey Belediye Gençlik ve Spor Kulübü|TR
 Şahinbey Belediyespor Women's Volleyball|TR
@@ -3040,6 +3135,7 @@ SC Traktor Schwerin|DD
 Schwimm- und Sportfreunde Bonn 1905|DE
 SCM Zalău|RO
 SCU Emlichheim|DE
+Scylla|NL
 Seattle Pacific Falcons|US
 Şekerbank|TR
 Seoul GS Caltex Kixx WVT R|KR
@@ -3079,12 +3175,15 @@ SK Aarhus
 SK Jēkabpils Lūši|LV
 ŠK Pomurje Deset|SI
 SK Rival|NO
+Skania|NL
+SKC|NL
 Skødstrup SF|DK
 Skovbakken Volley|DK
 SKP Nymburk|CZ
 Skra KPS Bełchatów|PL
 SKV Montana|BG
 Smart-Maynilad Net Spikers|PH
+Smashers|NL
 SMS PZPS Spała|PL
 Snow Badgers|US
 Sobieski Żagań|PL
@@ -3099,6 +3198,7 @@ Solna VBK|SE
 Someron Pallo|FI
 Sortland VBK
 Sotra Volleyballklubb|NO
+Sovoco|NL
 Spangereid IL|NO
 Sparta Warszawa (siatkówka)|PL
 Spartak Irkutsk|RU
@@ -3111,9 +3211,11 @@ Sport Club of Cyprus University|CY
 Sportfreunde Blau-Gelb Marburg|DE
 Sportfreunde Kladow|DE
 Sportunion McDonalds Supervolley Wels|AT
+Sportverband Blauw-wit Roosendaal|NL
 Sportverein Warnemünde 1949|DE
 SPS Politechnika Częstochowska|PL
 SPS Prudnik|PL
+SR Roosendaal|NL
 SSC Dodesheide|DE
 SSC Freisen|DE
 SSG Etzbach|DE
@@ -3141,6 +3243,7 @@ Studentspretten|NO
 STV St.Gallen Volleyball|CH
 Su Ragazzi VC|GB
 Sudety Kamienna Góra|PL
+Sudosa-Desto|NL
 Sümerbankspor|TR
 Sundom IF|FI
 Suomussalmen Palloseura|FI
@@ -3150,6 +3253,7 @@ Suwon Hyundai Engineering and Construction Hillstate WVC R|KR
 Suwon Korea Electric Power Corporation Vixtorm VC R|KR
 SV 1845 Esslingen|DE
 SV 1908 Grün-Weiss Ahrensfelde|DE
+SV Abcoude|NL
 SV Adorf/Erzgebirge|DE
 SV Allstedt|DE
 SV Altencelle|DE
@@ -3166,7 +3270,10 @@ SV Fun-Ball Dortelweil|DE
 SV Germania Adelsheim|DE
 SV Groitzsch 1861|DE
 SV Hage|DE
+SV Halle|NL
+SV Halley|NL
 SV Hellern|DE
+SV Irene Volleybal|NL
 SV Lindow-Gransee|DE
 SV Lok Engelsdorf|DE
 SV Lok Nossen|DE
@@ -3174,8 +3281,10 @@ SV Lokomotive Aschersleben|DE
 SV Motor Mickten-Dresden|DE
 SV Münster 91|DE
 SV Neptun Aachen 1910|DE
+SV NOK|NL
 SV Reudnitz|DE
 SV Roland Belgern|DE
+SV Twello|NL
 SV Union Meppen|DE
 SV Warnemünde|DE
 SV-DJK Taufkirchen|DE
@@ -3183,10 +3292,13 @@ SVC Nordhausen|DE
 Sveio IL|NO
 Svelgen TIF|NO
 SVS X-Volley|AT
+SVU Volleybal|NL
+SVVV Alexo|NL
 Sylvester Tallinn|EE
 Systema Active Smashers|PH
 ŠZ Soča|IT
 Szóstka Biłgoraj|PL
+T.S.V.V. Gepidae|NL
 Taichung Bank Club
 Tainionkosken Tähti|FI
 Taivalkosken Kuohu|FI
@@ -3233,6 +3345,7 @@ Thompson Rivers WolfPack|CA
 Tierps VBK|SE
 Tigina
 Tijuca Tênis Clube|BR
+Time Out '75|NL
 TJ Spartak Myjava|SK
 TK Kaunas|LT
 TKC Wriezen|DE
@@ -3245,10 +3358,13 @@ Top Speed|TW
 Top Volley Gela|IT
 Tornion Lentis -88|FI
 Toros Koleji Women's Volleyball|TR
+Touché '86|NL
 Towson Tigers women's volleyball|US
 Toyota Mobility Tokyo Sparkle|JP
 Traktor Basel Volleyball|CH
 Transgaz Stavropol Volleyball Team|RU
+Triade Volleybal Combinatie Tilburg|NL
+Trim- en Volleybalclub Maurik|NL
 Tripoli Volleyball Athletic Club|GR
 Trolla Idrettslag|NO
 Troy Trojans women's volleyball|US
@@ -3292,6 +3408,7 @@ Tuborg Pilsener Volleyball Club|TR
 Tulsa Golden Hurricane women's volleyball|US
 Tunis Air Club|TN
 TuRa Harksheide|DE
+Turfstekers-Drachten|NL
 Turner-Club Gelsenkirchen 1874|DE
 Turngemeinde 1861 Mainz-Gonsenheim|DE
 Turnverein Passau|DE
@@ -3330,6 +3447,7 @@ TV Schluttenbach|DE
 TV Wetzlar|DE
 TV/DJK Hammelburg|DE
 TVK Wattenscheid|DE
+TweeVV|NL
 U Mumba Volley|IN
 UC San Diego Tritons men's volleyball|US
 UC Santa Barbara Gauchos men's volleyball|US
@@ -3354,17 +3472,21 @@ Union Sud Volley 86 Couvin|BE
 Unione Sportiva Nike|IT
 Unione Volley Montecchio Maggiore|IT
 Unionvolleys Bisamberg/Hollabrunn|AT
+Univé-Lvv|NL
 Universidad de Granada|ES
 UOK Banjaluka Volley|BA
 UP Fighting Maroons women's volleyball|PH
 Uppsala VBS|SE
+US|NL
 US Mulhousienne|FR
+US Volleybal|NL
 USC Gießen|DE
 USC Konstanz|DE
 USC Magdeburg|DE
 UST Golden Spikers volleyball|PH
 UST Golden Tigresses|PH
 USV Potsdam|DE
+USV Protos|NL
 USV TU Dresden|DE
 UT Southern FireHawks|US
 Utah State Aggies women's volleyball|US
@@ -3372,6 +3494,7 @@ Utah Stingers|US
 Utah Utes women's volleyball|US
 Utah Valley Wolverines women's volleyball|US
 UTEP Miners women's volleyball|US
+UvO Amsterdam|NL
 V.C. Heist Delhaize Herenthout|BE
 Vaasan Toverit|FI
 Vallentuna VBK|SE
@@ -3393,6 +3516,7 @@ VBC Volleya OW
 VBC Zandhoven|BE
 VC 73 Freudenberg
 VC Antonius / VT Herentals|BE
+VC Atak'55|NL
 VC Dnipro|UA
 VC Dresden|DE
 VC Eintracht Mendig|DE
@@ -3400,10 +3524,13 @@ VC Essen-Borbeck|DE
 VC Fakel Ivano-Frankivsk|UA
 VC Fortuna Kyritz|DE
 VC Gleisdorf
+VC Goirle|NL
 VC Götzis|AT
 VC Helios Zonhoven|BE
 VC Kalken|BE
 VC La Loi|CD
+VC Ledûb|NL
+VC Leeuwarden|NL
 VC Maccabi Hadera|IL
 VC Offenburg|DE
 VC Olympia Berlin|DE
@@ -3411,22 +3538,27 @@ VC Olympia Dresden|DE
 VC Olympia Innsbruck|AT
 VC Olympia München|DE
 VC Olympia Münster|DE
+VC Pegasus|NL
+VC Sarto|NL
 VC Shirvan|AZ
 VC Smash Winterthur|CH
 VC Straubing|DE
 VC Temse|BE
+VC Velden|NL
 VC Walhain|BE
 VC Wolfurt|AT
 VC Zoersel|BE
 VC Zschopau|DE
 VCB Tecklenburger Land|DE
 VCK Bolderberg 73|BE
+VCN|NL
 VCU Rams women's volleyball|US
 VdS Berlin|DE
 Veddige Varberg VBK|SE
 Vederslöv/Dänningelanda IF|SE
 Veertien Mie|JP
 Velmez volejbal|CZ
+VELO Volleybal|NL
 VfB Ulm|DE
 VfL Gladbeck 1921|DE
 VfL Lintorf|DE
@@ -3435,6 +3567,7 @@ VfL Telstar Bochum|DE
 VG-62|FI
 VGA Saint-Maur|FR
 VGF Marktredwitz|DE
+VHZ|NL
 Via Mare Voyagers|PH
 Viatin Mie Women's Volleyball Team|JP
 Vice Co. Blockbusters|PH
@@ -3442,6 +3575,7 @@ Vihtavuoren Pamaus|FI
 Vikingos de Miranda|VE
 Virtus Volley Napoli|IT
 Viva Volley Tortoreto|IT
+Vives|NL
 VK Almaty|KZ
 VK Botev Lukovit|BG
 VK Ferram Opava|CZ
@@ -3490,7 +3624,11 @@ Volley Segrate 1978|IT
 Volley Team Temse|BE
 Volley Tigers Ludwigslust|DE
 Volley16wien|AT
+Volley2b|NL
+Volleybal Club Limax|NL
+Volleybal Combinatie Spaarnestad|NL
 Volleybalclub Packo Zedelgem|BE
+Volleybalclub YVC|NL
 Volleyball Association of Hong Kong, China||f
 Volleyball Aversa|IT
 Volleyball Club Fully|CH
@@ -3501,25 +3639,46 @@ Volleyball Club Val-de-Travers|CH
 Volleyball Federation of Yugoslavia|YU|f
 Volleyball Ireland|IE|f
 Volleyballclub Voléro Zürich
+Volleybalvereniging CSC|NL
+Volleybalvereniging De Meeuwen|NL
+Volleybalvereniging DoskoActa|NL
+Volleybalvereniging Fizz reclame + communicatie Meppel AZ|NL
+Volleybalvereniging Sudosa|NL
+Volleybalvereniging SVI|NL
+Volleybalvereniging Voltena|NL
+Volleybalvereniging Woudenberg|NL
 VolleySLIDE||f
 VolleyTeam Wien|AT
 VolleyYoungStars Friedrichshafen|DE
 Volzhanin|RU
+Vovero|NL
+Vrevok|NL
 VSK Technika Brno|CZ
+VSTS|NL
 VSV Havel Oranienburg|DE
 VSV Oelsnitz|DE
 VT Lendelede|BE
+VTC Woerden|NL
 VTI Hasselt|BE
 VV 70 Meiningen|DE
+VV Coendersborg|NL
+VV Dosko|NL
 VV Grimma|DE
+VV Kroton|NL
 VV Leipzig|DE
+VV Pijlslag Quintus|NL
+VV Switch|NL
 VV Temse|BE
+VV Voltena|NL
 Vzliot Orsha|BY
+WaHo|NL
 Walddörfer SV|DE
 Wanda Kraków|PL
+Warande|NL
 Warta Działoszyn|PL
 Wartburg Knights women's volleyball|US
 Wayne State Wildcats|US
+Webton Hengelo|NL
 Western European Volleyball Zonal Association||f
 Western Kentucky Lady Toppers volleyball|US
 Western Michigan Broncos women's volleyball|US
@@ -3534,6 +3693,7 @@ WSH Płomień Sosnowiec|PL
 WTS Solna Wieliczka|PL
 WTS Warka|PL
 Wüstenbrander SV 1862|DE
+WVC Volley|NL
 WWK Volleys München|DE
 Wyoming Cowgirls volleyball|US
 Yale Bulldogs women's volleyball|US
@@ -3737,6 +3897,7 @@ Boston College Eagles women's volleyball|US
 Bowling Green Falcons women's volleyball|US
 Brandenburgischer Volleyball Verband|DE|f
 Brasil Esporte Clube|BR
+Brevok Breda|NL
 Brock Badgers men's volleyball|CA
 Brossolette Olympique Reims Volley-Ball|FR
 BSC Materials Sassuolo|IT
@@ -3862,6 +4023,7 @@ DPUPR Rafabinar Grobogan|ID
 Dresdner SV 1910|DE
 Dunaújváros|HU
 Dürener TV|DE
+DVC Dokkum|NL
 DVTK Ongropack|HU
 East Swedish Volleyball Association|SE|f
 Eastern Caribbean Volleyball Association||f
@@ -4017,6 +4179,7 @@ La Rocca Rumi Bergamo|IT
 Las Delicias VC|DO
 Latino Amisa|PE
 Latte Tre Valli Jesi|IT
+Laudame Financials VCN|NL
 Leixões SC|PT
 Lemesos Volleyball Academy|CY
 Leones de La Habana|CU
@@ -4145,6 +4308,7 @@ RDM Pomezia Volley|IT
 REA BAS Białystok|PL
 Real Volley Mazzano|IT
 Recrea Volley Oostende|BE
+Regio Zwolle Volleybal|NL
 Rehina-MEGU-OSJVSM|UA
 Rieker UJS Komárno|SK
 Rīgas Volejbola Skola/LU|LV
@@ -4384,6 +4548,7 @@ VBC Wattignies|FR
 VC Akademik Sofia|BG
 VC Canon|CD
 VC Dornbirn|AT
+VC Geldrop|NL
 VC Kama|RU
 VC Marl
 VC Mosan|BE

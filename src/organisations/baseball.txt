@@ -109,6 +109,7 @@ Huskies de Washington|US
 Huskies du Connecticut|US
 Indians d'Indianapolis|US
 National Association of Intercollegiate Athletics|US|f|NAIA
+Neptunus|NL
 Organisation coréenne de baseball|KR||KBO
 Redbirds de Memphis|US
 San Marino Baseball Club|SM
@@ -118,6 +119,7 @@ Wildcats de Northwestern|US
 Wolfpack de North Carolina State|US
 Aces de Reno|US
 Aggies du Texas|US
+Amsterdam Pirates|NL
 Beavers de l'État de l'Oregon|US
 Blue Devils de Duke|US
 Brothers de CTBC|TW
@@ -150,6 +152,7 @@ Sun Devils de l'État de l'Arizona|US
 Terrapins du Maryland|US
 Tigers de Memphis|US
 Tigres de Quintana Roo|MX
+UVV Utrecht|NL||UVV
 Volunteers du Tennessee|US
 Wildcats de Kansas State|US
 Acereros de Monclova|MX
@@ -164,8 +167,10 @@ Demon Deacons de Wake Forest|US
 Diablos Rojos del México|MX
 Green Wave de Tulane|US
 Hokies de Virginia Tech|US
+Honkbalclub Allen Weerbaar|NL
 Indios de Mayagüez|US
 Jumbo Shrimp de Jacksonville|US
+Kinheim|NL
 Knights de l'UCF|US
 Leones de Yucatán|MX
 Lions de Columbia|US
@@ -231,6 +236,7 @@ Storm Chasers d'Omaha|US
 Tecolotes de Nuevo Laredo|MX
 Tigres del Licey|DO
 Trojans de Troy|US
+Vaessen Pioniers|NL
 Vaqueros Laguna|MX
 Warhawks de Louisiana-Monroe|US
 Yankees de Staten Island|US
@@ -262,6 +268,7 @@ Draci Brno|CZ
 Eckford de Brooklyn|US
 El Paso Chihuahuas|US
 Fédération d'Espagne de baseball|ES|f
+Fédération des Pays-Bas de baseball|NL|f
 Forest Citys de Cleveland|US
 Futbol Club Barcelona|ES
 Georgia Southern Eagles|US
@@ -305,6 +312,7 @@ Seawolves de Stony Brook|US
 Shochiku Robins|JP
 Sidewinders de Tucson|US
 South African Baseball Union|ZA|f
+Sparta/Feyenoord|NL
 St. Louis Maroons / Indianapolis Hoosiers|US
 Sydney Blue Sox|AU
 Templiers de Sénart|FR
@@ -322,8 +330,10 @@ Waves de Pepperdine|US
 Wildcats d'Abilene Christian|US
 Worcester Red Sox|US
 2006 World Baseball Classic Team Chinese Taipei|TW
+ADO|NL
 Aggies de North Carolina A&T|US
 Águilas de Mexicali|MX
+Ajax HVA|NL
 Alazanes de Granma|CU
 Anteaters d'UC Irvine|US
 Armenian Baseball Federation|AM|f
@@ -377,6 +387,7 @@ Godo Knights|IT
 Golden Knights de Clarkson|US
 Grays de Milwaukee|US
 Guangdong Leopards|CN
+Haarlem Nicols|NL
 Hartford Hawks|US
 Heidenheim Heideköpfe|DE
 Hoosiers d'Indianapolis|US
@@ -432,6 +443,7 @@ Sichuan Dragons|CN
 Skeeters de Jersey City|US
 Smokies du Tennessee|US
 Solar Sox de Mesa|US
+Sparks Haarlem|NL
 Spiders de Richmond|US
 St. Thomas Tommies|US
 Stars de Huntsville|US
@@ -465,6 +477,7 @@ Aeros d'Akron|US
 Aeros de Wichita|US
 Aigles de Trois-Rivières|CA
 All Nations|US
+Almere'90|NL
 Altoona Mountain City|US
 Atenienses de Manatí|US
 Auburn Doubledays|US
@@ -590,6 +603,7 @@ Norwegian Softball and Baseball Federation|NO|f
 Novara Baseball|IT
 Oakland Golden Grizzlies|US
 Oisix Niigata Albirex Baseball Club|JP
+Olympia Haarlem|NL
 Ontario Tower Buzzers|US
 Osprey de Missoula|US
 Øvrevoll Hosle IL|NO
@@ -608,6 +622,8 @@ Polish Baseball and Softball Federation|PL|f
 PONY Baseball and Softball|US
 Portuguese Baseball and Softball Federation|PT|f
 Power de Virginie-Occidentale|US
+Quick Amersfoort|NL
+Racing Club Heemstede|NL
 Rangers Redipuglia Baseball Club|IT
 Real Madrid Baseball|ES
 Revolutionaries de George Washington|US
@@ -641,6 +657,7 @@ Toledo Maumees|US
 TSV 1865 Dachau|DE
 TSV Landsberg|DE
 Tucson Toros|US
+Twins Sporting Club|NL
 UNC Greensboro Spartans|US
 UT Arlington Mavericks|US
 ValleyCats de Tri-City|US
@@ -784,6 +801,7 @@ Dominican Summer League Phillies|DO
 Dornbirn Indians|AT
 Dortmund Wanderers|DE
 Dover Phillies|US
+Drachten Diamonds|NL
 Dragones de Ciudad Trujillo
 Duisburg Dockers|DE
 Dumaguete Uni-bikers|PH
@@ -851,6 +869,7 @@ Hilldale Club|US
 Hørsholm Hurricanes|DK
 Hosei University Baseball Club|JP
 HSG Universität Greifswald|DE
+HSV Celeritas|NL
 Ibaraki Astro Planets|JP
 Independence Producers|US
 Indianapolis Hoosiers|US
@@ -963,6 +982,7 @@ Orioles de Montréal|CA
 Orlando Rays|US
 Oslo Pretenders|NO
 Ostioneros de Guaymas|MX
+OVVO|NL
 Pacifics de San Rafael|US
 Padova Baseball Club|IT
 Page Fence Giants|US
@@ -996,6 +1016,7 @@ Pulheim Gophers|DE
 Purdue Fort Wayne Mastodons|US
 Puumat|FI
 Queensland Rams|AU
+R.V. & A.V. Sparta|NL
 RailCats de Gary SouthShore|US
 Rapidz d'Ottawa|CA
 Rapiños de Occidente|VE
@@ -1056,6 +1077,7 @@ St. Lucie Legends|US
 St. Paul Colored Gophers|US
 Stars de Hawaii|US
 Stephen F. Austin Lumberjacks|US
+Storks|NL
 Surprise Saguaros|US
 Syracuse Stars|US
 Taitung Red Leaves
@@ -1064,6 +1086,7 @@ Taiwan Power Company baseball team|TW
 Tampa Tarpons|US
 Technika Brno|CZ
 Tempo Titans Praha|CZ
+Terrasvogels|NL
 Texas A&M Aggies baseball|US
 Texas Longhorns baseball|US
 The Citadel Bulldogs|US
@@ -1103,6 +1126,7 @@ Virginians de Richmond|US
 Volcanoes de Salem-Keizer|US
 Vols de Nashville|US
 Voyagers de Great Falls|US
+VVGA|NL
 Waikiki BeachBoys|US
 Wake Forest Demon Deacons baseball|US
 Waseda University Baseball Club|JP
@@ -1163,6 +1187,7 @@ Aguada Explorers|US
 Águilas de Bogotá|CO
 Aguiluchos de Mexicali|MX
 Aguiluchos de Veracruz|MX
+AHC Quick|NL
 Aichi Gakuin University Baseball Club|JP
 Aichi Institute of Technology Baseball Club|JP
 Aiken Foxhounds|US
@@ -1202,6 +1227,7 @@ Algona Brownies|US
 All Ashikaga Club|JP
 All Cubans I|US
 All Fuchu Baseball Club|JP
+All In|NL
 All-American Black Tourists|US
 Allentown Brooks|US
 Allentown Cardinals|US
@@ -1463,13 +1489,17 @@ Bismarck Churchills|US
 Bismarck Larks|US
 Bismarck-Mandan Pards|US
 Biwako Seikei Sport College Baseball Club|JP
+Black Wings|NL
 Blackwell Broncos|US
 Bloomingdale Troopers|US
 Bloomsburg Blue Jays|US
 Bloomsburg Huskies baseball|US
+Blue Birds|NL
+Blue Devils|NL
 Blue Jays de la Côte du Golfe|US
 Blue Mountain Bears|US
 Blue Rapids|US
+Blue Socks|NL
 Bluffton Babes|US
 Blythe Heat|US
 Blytheville Giants|US
@@ -1547,6 +1577,7 @@ Brunswick Pirates|US
 Bryan Bombers|US
 Bryan Sports|US
 Bryant Bulldogs baseball|US
+BSV Moorfielders|NL
 Bucknell Bison baseball|US
 Bucyrus Bucks|US
 Buffalo Bisons|US
@@ -1919,6 +1950,7 @@ Detroit–New Orleans Stars|US
 Devils de Bron Saint-Priest|FR
 Diablos de Hermosillo|MX
 Diamond State Base Ball Club|US
+Diamonds|NL
 Dijon Université Club|FR
 Dirtbags de Long Beach State|US
 Dirty Sox Graz|AT
@@ -1972,6 +2004,7 @@ Dreieich Vultures|DE
 Drexel Dragons baseball|US
 Drummondville|CA
 Drury Panthers baseball|US
+DSS Haarlem|NL
 Dublin Irish|US
 Dubois County Bombers|US
 DuBois Miners|US
@@ -2183,6 +2216,7 @@ Florida Complex League Twins|US
 Florida Gulf Coast Eagles baseball|US
 Florida Southern Moccasins baseball|US
 Florida State Seminoles baseball|US
+Flying Petrels|NL
 Fond du Lac Dock Spiders|US
 Fond du Lac Mudhens|US
 Fond du Lac Panthers|US
@@ -2339,6 +2373,7 @@ Gulf Coast League White Sox|US
 Gulfport Tarpons|US
 Gustavus Adolphus Golden Gusties baseball|US
 Guthrie Senators|US
+H.S.V. The Braves|NL
 Hachinohe Gakuin University Baseball Team|JP
 Hafna- og Mjúkboltaband Íslands|IS|f
 Hagerstown Flying Boxcars|US
@@ -2387,6 +2422,7 @@ Hazlehurst-Baxley Tigers|US
 Headland Dixie Runners|US
 Heights de New York|US
 Helena Senators|US
+Hellevoet Athletics|NL
 Henderson Central League team|US
 Henderson Gamecocks|US
 Henderson Hens|US
@@ -2432,6 +2468,7 @@ Homestead Steel Workers|US
 Honda Baseball Team|JP
 Honda Kumamoto Baseball Team|JP
 Honda Suzuka Baseball Team|JP
+Honk- en softbalvereniging Adegeest|NL
 Honolulu Sharks|US
 Hope Flying Dutchmen|US
 Hope Flying Dutchmen baseball|US
@@ -2451,6 +2488,10 @@ Houston Christian Huskies baseball|US
 Houston Cougars baseball|US
 Howard Bison baseball|US
 Hroši Brno|CZ
+HSCV Mustangs|NL
+HSV Houten Dragons|NL
+HSV Thamen|NL
+HSV The Stags|NL
 Hudson Marines|US
 Hugo Scouts|US
 Humboldt Crabs|US
@@ -2541,6 +2582,7 @@ JASDF Hofu Baseball Club|JP
 Jeanerette Blues|US
 Jeannette Jays|US
 Jefferson City Convicts|US
+Jeka|NL
 Jenkins Cavaliers|US
 Jersey City A's|US
 Jersey City Indians|US
@@ -2822,6 +2864,7 @@ Mahanoy City Brewers|US
 Maine Black Bears baseball|US
 Malmö Pilots|SE
 Malta Baseball and Softball Association||f
+Mampaey The Hawks|NL
 Manchester Baseball Club|GB
 Manchester Silkworms|US
 Manchester Yankees|US
@@ -2916,6 +2959,7 @@ Memphis Giants|US
 Memphis Grays|US
 Memphis Reds|US
 Memphis Tigers baseball|US
+Meppers Eersel|NL
 Merced Bears|US
 Mercer Bears baseball|US
 Mercy Mavericks|US
@@ -3473,6 +3517,7 @@ Progreso|CU
 Providence Chiefs|US
 Providence Friars baseball|US
 Providence Rubes|US
+PSV Honk- en Softbalvereniging|NL
 PTSV Hof|DE
 Pueblo Bighorns|US
 Pueblo Braves|US
@@ -3617,6 +3662,7 @@ Rutherford County Owls|US
 Rutland Sheiks|US
 Ryukoku University Baseball Club|JP
 Ryukyu Blue Oceans|JP
+S.C. Vlaardingen Holy|NL
 SaB Orli Choceň|CZ
 SaBaT Praha|CZ
 Sacramento State Hornets baseball|US
@@ -3723,6 +3769,7 @@ Savannah Electrics|US
 Savannah Firefighters|US
 Savannah State Tigers baseball|US
 SB Rýchory|CZ
+SC Neptunus|NL
 Schaumburg Flyers|US
 Schenectady Blue Jays|US
 Schenectady Mohawk Giants|US
@@ -3754,6 +3801,7 @@ Sewanee Tigers baseball|US
 Seward Statesmen|US
 Shamokin Maroons|US
 Shamokin Shammies|US
+Shanghai Dragons|CN
 Sharon Giants|US
 Shawnee Blues|US
 Shawnee Hawks|US
@@ -3789,6 +3837,7 @@ Shreveport Gassers|US
 Shreveport Giants|US
 Shreveport Grays|US
 Shreveport Tigers|US
+SHV Boosters|NL
 Siena Saints baseball|US
 Siloam Springs Cardinals|US
 Silver Knights de Nashua|US
@@ -3800,6 +3849,7 @@ Sioux City Indians|US
 Sioux City Packers|US
 Sioux Falls Canaries|US
 Sioux Falls Cougars|US
+Sittard Condors|NL
 SIU Edwardsville Cougars baseball|US
 Skellefteå Basebollklubb|SE
 Skövde Saints BSK|SE
@@ -3981,6 +4031,7 @@ Terre Haute Rex|US
 Terre Haute Tots|US
 Terrell Red Stockings|US
 Terrell Terrors|US
+Tex Town Tigers|NL
 Texarkana Bears|US
 Texarkana Shine-Oners|US
 Texarkana Tigers|US
@@ -3996,6 +4047,8 @@ Texas–Rio Grande Valley Vaqueros baseball|US
 The 77 Bank Baseball Team|JP
 The Citadel Bulldogs baseball|US
 The Grays|US
+The Hawks|NL
+The Pioneers|NL
 The University of Tokyo Junko Baseball Club|JP
 Thetford Mines Pirates|CA
 Thibodaux Giants|US
@@ -4015,6 +4068,7 @@ Tigres de Comintra|MX
 Tigres de Tuxpan|MX
 Tigres de Uriangato|MX
 Tijuana Cimarrones|MX
+TIW-Survivors|NL
 TJ Lokomotiva Louny, oddíl baseballu|CZ
 TJ Olympia Blansko|CZ
 Tobis de Acayucan|MX

@@ -60,6 +60,7 @@ Real Club Jolaseta|ES
 RH Rolta Louvain
 Rink hockey club de Lyon|FR
 Roller Club Biasca
+Rolschaatsclub de Lichtstad|NL
 Royal Sunday's Club de Bruxelles|BE
 RSC Darmstadt|DE
 Secció Hoquei Unió Maçanetenca|ES
@@ -219,6 +220,7 @@ Pumas Ancora Viareggio|IT
 Reggiana Hockey Club|IT
 Rink hockey Gleizé en Beaujolais|FR
 Rink-Hockey Club Diessbach|CH
+Rolhockey Club Residentie|NL
 Roller Armor Club Saint-Brieuc|FR
 Roller Bassano femminile|IT
 Roller Matera|IT

@@ -84,6 +84,7 @@ Fencing Federation of South Africa|ZA|f
 G.N.O. Aris Nikaias|GR
 Górnik Katowice|PL
 Hungarian Fencing Federation|HU|f
+MSV Zeemacht|NL
 National Fencing Federation of Ukraine|UA|f
 Nigerian Fencing Federation|NG|f
 Norwegian Fencing Federation|NO|f
@@ -163,6 +164,8 @@ Sala Calvet|ES|a
 SC Korb|DE
 Scaramouche|SR
 Schekul-Parcival|BE
+Schermvereniging Pallós|NL
+Schermvereniging Surtout|NL
 Section paloise|FR
 Sheffield Buccaneers Fencing Club
 Slagelse Fægteklub|DK

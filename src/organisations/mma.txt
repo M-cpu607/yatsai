@@ -47,6 +47,7 @@ UFO|JP
 Vos Gym|JP
 World Alliance of Mixed Martial Arts||f
 World Fighting Championship Akhmat
+World Fighting League|NL|f
 World Freefight Challenge|SI
 Архангел Михаил|RU
 Alania Fighting Team|RU

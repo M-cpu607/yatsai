@@ -98,6 +98,7 @@ CFC Hertha 06|DE
 Chartres ASTT|FR
 DJK Don Bosco Bamberg|DE
 Estonian Table Tennis Federation|EE|f
+Fédération néerlandaise de tennis de table|NL|f
 Fédération Suisse de Tennis de Table|CH|f
 Fenerbahçe SK|TR
 FSV Kroppach|DE
@@ -162,6 +163,7 @@ HSG Universität Greifswald|DE
 IFK Ölme|SE
 Kinoshita Abyell|JP
 Les Loups d'Angers|FR
+Li-Ning/Infinity Heerlen|NL
 Linz AG Froschberg|AT
 Mariedals IK|SE
 Müller Würzburger Hofbräu|DE
@@ -211,6 +213,7 @@ TTC indeland Jülich|DE
 TTC Neu-Ulm|DE
 TTC RhönSprudel Fulda-Maberzell|DE
 TTK Großburgwedel|DE
+TTV Kwiek|NL
 Turn-Klubb zu Hannover|DE
 Turngemeinde Bornheim|DE
 Turnverein Seckbach 1875|DE
@@ -235,6 +238,7 @@ ALCL Grand-Quevilly|FR
 Amicale Laïque Bruz TT|FR
 Amicale laïque Échirolles-Eybens TT|FR
 Amiens Sport Tennis de table|FR
+Amsterdam '78|NL
 AMTV Hamburg|DE
 Årsta AIK|SE
 AS Messine Paris|FR
@@ -291,6 +295,8 @@ CP Lys-lez-Lannoy Lille Métropole|FR
 Croatian Table Tennis Association|HR|f
 CTT Silver Star Genève|CH
 Cyprus Table Tennis Association|CY
+De Batswingers|NL
+De Treffers '70|NL
 DJK Falke Nürnberg|DE
 DJK Schwäbisch Gmünd|DE
 DJK Sportbund Stuttgart|DE
@@ -299,6 +305,8 @@ DJK TuSA 06 Düsseldorf|DE
 DJK VfL Willich|DE
 Djurgårdens IF Bordtennisförening|SE
 Dommitzscher SV Grün-Weiß|DE
+DOV|NL
+Dutch Butterfly Team|NL
 Emaia Vittoria|IT
 Entente pongiste isséenne|FR
 ESV Blau-Rot Bonn|DE
@@ -322,6 +330,7 @@ Foment Deportiu Cassanenc|ES
 Fóti SE|HU
 FTG Frankfurt|DE
 Gießener SV|DE
+Gispen|NL
 GKS Gorzovia Gorzów Wielkopolski|PL
 Górnik Pszów|PL
 Gui Sportsklubb|NO
@@ -336,6 +345,7 @@ Helsingør Bordtennisklub|DK
 Hessischer Tischtennis-Verband|DE|f
 Hillerød GI Bordtennis|DK
 Homberger TS|DE
+Hotak'68|NL
 HSG DHfK Leipzig|DD
 HSG Uni Rostock|DE
 Hudiksvalls IF|SE
@@ -365,6 +375,8 @@ Lappeenrannan Työväen Urheilijat|FI
 Larkollen IL|NO
 Lille Métropole Tennis de table
 Los Angeles Spinners|US
+LTTC De Toekomst|NL
+LTTV Scylla|NL
 Lüneburger SV|DE
 Lye IL|NO
 Magyar Asztalitenisz Szövetség|HU|f
@@ -396,8 +408,10 @@ NSC Watzenborn-Steinberg|DE
 Nyborg GIF|DK
 Okayama Rivets|JP
 Östermalms IS|SE
+OTTC|NL
 Palestine Table Tennis Federation|PS|f
 Pan American Table Tennis Confederation||f
+Pecos|NL
 Philippine Table Tennis Federation|PH|f
 Pocztowiec-Joolla|PL
 Polski Związek Tenisa Stołowego|PL|f
@@ -411,6 +425,7 @@ PSV Neustrelitz|DE
 PTM Sanjaya|ID
 PTSV Hof|DE
 Qatar Table Tennis Association||f
+Re/Max Hendrix|NL
 Rheydter TV|DE
 Rimforsa IF|SE
 Rollstuhl-Sport-Club Frankfurt|DE
@@ -427,6 +442,7 @@ SC Regensburg|DE
 SC Riesa|DE
 Schwimmverein Hof 1911|DE
 SCM Gloria Buzău|RO
+SETT|NL
 SG Jänschwalde|DE
 SG Motor Gohlis-Nord|DE
 SG Nickelhütte Aue|DE
@@ -435,12 +451,15 @@ Shizuoka Jade|JP
 Sigtuna IF|SE
 Sisu/MBK|DK
 ŠK 98 Pruské|SK
+SKF|NL
 Skodje IL|NO
+Smash '70|NL
 Società Tennis Tavolo Riva San Vitale
 Sofielunds IF|SE
 SPG Walter Wels|AT
 Sport athlétique Gazinet-Cestas|FR
 Sportfreunde Kladow|DE
+Sportverband Blauw-wit Roosendaal|NL
 Sportverein Neckarburken 1947 e.V.|DE
 SpVgg Rommelshausen|DE
 SSV Blau-Weiß Gersdorf|DE
@@ -484,6 +503,7 @@ Table Tennis Canada|CA|f
 Table Tennis Federation of Russia|RU|f
 Table Tennis Victoria|AU|f
 Tatai Atlétikai Club|HU
+Taverzo|NL
 TB Uphusen|DE
 Tennis de Table Club Dr. Casl Zagreb
 Tennistavolo Brescia|IT
@@ -550,6 +570,7 @@ TTC Heusenstamm|DE
 TTC HS Schwarza|DE
 TTC Karlsruhe-Neureut|DE
 TTC Kloten|CH
+TTC Middelburg|NL
 TTC Mörfelden|DE
 TTC Nantes Atlantique|FR
 TTC Neuhausen|CH
@@ -574,7 +595,19 @@ TTG Remscheid|DE
 TTG Weitmar-Munscheid|DE
 TTK Anröchte|DE
 TTSV Saarlouis-Fraulautern|DE
+TTV Avanti|NL
+TTV BIT.NL|NL
+TTV de Veluwe|NL
+TTV Irene|NL
+TTV Megacles|NL
 TTV Metelen|DE
+TTV Noordkop|NL
+TTV Tempo-Team|NL
+TTV Torenstad|NL
+TTV Twenty-One Up|NL
+TTV Unicum|NL
+TTV Valkenswaard|NL
+TTV VETA Velden|NL
 TuRa Harksheide|DE
 Türkiye Table-Tennis|TR
 Turngemeinde Hochheim am Main 1845|DE
@@ -599,6 +632,7 @@ Tvøroyri Table Tennis Club|DK
 UCAM Himoinsa Cartagena TM|ES
 Union sportive de tennis de table de Valenciennes|FR
 Union St. Pölten|AT
+US|NL
 US Fontenay Tennis de Table|FR
 US Kremlin-Bicêtre|FR
 US Saint-Berthevin/Saint-Loup TT|FR
@@ -615,6 +649,7 @@ VfL Lintorf|DE
 VfL Sankt Augustin|DE
 VGA Saint-Maur|FR
 Vic Tennis Taula|ES
+Vice Versa '51|NL
 Victoria Moscou|RU
 Volley Tigers Ludwigslust|DE
 VSC 1862 Donauwörth|DE
@@ -623,6 +658,7 @@ Walddörfer SV|DE
 Wandsbeker Männer-Turnverein von 1872|DE
 Wargöns IK|SE
 Weiß-Rot-Weiß Kleve|DE
+Westa|NL
 Ylikiimingin Nuijamiehet|FI
 Zamalek SC
 Α.Π.Σ. Ναύαρχος Βότσης|GR

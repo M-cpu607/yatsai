@@ -10,6 +10,7 @@ Aston Martin F1 Team|GB
 English Racing Automobiles|GB||ERA
 Surtees Racing Organisation|GB
 Embassy-Hill|GB
+Boro|NL
 All American Racers|US
 Chip Ganassi Racing|US||CGR
 Formula One Constructors Association|||FOCA
@@ -73,6 +74,7 @@ Zengő Motorsport|HU
 Andretti Formula E Team
 Atlético de Madrid|ES
 Champion Racing|FR
+DUT Racing|NL
 Ferm Power Tools World Rally Team
 Iron Lynx|IT
 JTG Daugherty Racing|US
@@ -107,6 +109,7 @@ Rick Ware Racing|US
 Royal Automobile Club de Belgique|BE|f
 RuSPORT|US
 Russian Automobile Federation|RU|f
+RW Racing GP|NL
 Societa Valdostana Automobili|IT
 Triarsi Competizione|US
 Vector Sport|GB

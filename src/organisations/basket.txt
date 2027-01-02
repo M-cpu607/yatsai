@@ -281,6 +281,7 @@ Long Island Nets|US
 OKK Belgrade|RS
 Promitheas Patras B.C.|GR
 Sigal Prishtina|XK
+SPM Shoeters Den Bosch|NL
 Sporting Clube de Portugal|PT
 Tango Bourges Basket|FR
 TTT Riga|LV
@@ -367,6 +368,7 @@ Czarni Słupsk|PL
 Estudiantil Porteño|AR
 Fédération du Japon de basket-ball|JP|f|JBA
 Fédération française de basketball|FR|f|FFBB
+GasTerra Flames|NL
 Golden Gophers du Minnesota|US
 Hapoel HaEmek|IL
 Hustle de Memphis|US
@@ -451,6 +453,7 @@ Wildcats du Kentucky|US
 Wollongong Hawks|AU
 Zhejiang Lions|CN
 ŽKK RMU Banovići
+Zorg en Zekerheid Leiden|NL
 Alvarado de Mar del Plata|AR
 APOEL Nicosie|CY
 Apollon Limassol BC|CY
@@ -573,6 +576,7 @@ Fédération d'Israël de basket-ball|IL|f|IBBA
 Fédération d'Ukraine de basket-ball|UA|f
 Fédération de Bosnie-Herzégovine de basket-ball|BA|f|KSBIH
 Fédération de Lettonie de basket-ball|LV||LBS
+Fédération des Pays-Bas de basket-ball|NL|f|NBB
 Fédération des Philippines de basket-ball|PH|f|SBP
 Fédération du Kosovo de basket-ball|XK|f
 Fédération polonaise de basket-ball|PL|f
@@ -868,6 +872,7 @@ Knights de l'UCF|US
 Korihait|FI
 Kouvot|FI
 Kymi B.C.|GR
+Landstede Hammers|NL
 Levanga Hokkaido|JP
 Link Tochigi Brex|JP
 Lions de Columbia|US
@@ -946,6 +951,7 @@ Al Rayyan Basketball Team|QA
 Alliance de Montréal|CA
 American Gears de Chicago|US
 Araski AES|ES
+Aris Leeuwarden|NL
 Arkadikos B.C.|GR
 Arsenal d'Anaheim|US
 Artego Bydgoszcz|PL
@@ -979,8 +985,10 @@ Botaş Spor Kulübü|TR
 Bristol Academy Flyers|GB
 Broncos de Boise State|US
 Brujos de Guayama|US
+BS Weert|NL
 BSC Raiffeisen Panthers Fürstenfeld|AT
 Bulls de South Florida|US
+BV Den Helder|NL
 CAB Madeira|PT
 Cáceres Ciudad del Baloncesto|ES
 Canada Basketball|CA|f
@@ -999,6 +1007,7 @@ Club Natació Terrassa|ES
 Club San Martín de Corrientes|AR
 Cougars de l'État de Washington|US
 CSO Voluntari|RO
+Den Helder Suns|NL
 Eagles d'Eastern Washington|US
 Eagles de l'Utah|US
 Erdemir Spor Kulübü|TR
@@ -1081,6 +1090,7 @@ Lightning de London|CA
 Lobos du Nouveau-Mexique|US
 Loma Negra de Olavarría|AR
 Maccabi Ironi Ramat Gan|IL
+Magixx Playing for KidsRights|NL
 Manchester Basketball
 MBC Mykolaiv|UA
 Mean Green de North Texas|US
@@ -1200,6 +1210,7 @@ Basket CRO Lyon|FR
 Basquete Cearense|BR
 Basquetebol da Sociedade Esportiva Palmeiras|BR
 BBC Sparta Bertrange|LU
+BC Apollo|NL
 BC Arsenal Tula|RU
 BC Barsy Atyrau|KZ
 BC Dnipro-Azot Dniprodzerzhynsk|UA
@@ -1629,6 +1640,7 @@ Dresden Titans|DE
 Dukes de Duquesne|US
 Dunav 8806 Ruse|BG
 Durham Wildcats|GB
+Dutch Windmills|NL
 Dynamo région de Moscou|RU
 Eagles de Florida Gulf Coast|US
 Ebun Comets|NG
@@ -1674,6 +1686,7 @@ Fédération péruvienne de basket-ball|PE|f
 Fédération royale belge de basket-ball|BE|f
 Fighting Camels de Campbell|US
 Fighting Eagles Nagoya|JP
+Flamingo's Haarlem|NL
 Flash de l'Utah|US
 Florida Gators men's basketball|US
 Flyers de Dayton|US
@@ -1860,6 +1873,7 @@ Rizing Zeypher Fukuoka|JP
 Roadrunners de Cal State Bakersfield|US
 Rose Basketball Club|US
 Roter Stern Leipzig|DE
+Rotterdam Basketbal|NL
 Rueil Athletic Club|FR
 S.C. Lusitânia|PT
 Sacred Heart Pioneers|US
@@ -1925,6 +1939,7 @@ Unió Esportiva Mataró|ES
 Union sportive de la médina d'Alger|DZ
 Union sportive ouvrière de Mondeville|FR
 Unione Cestistica Casalpusterlengo|IT
+United Basketball|NL
 Université du Proche-Orient|TR
 UPB Gandia|ES
 Ura Basket|FI
@@ -1979,11 +1994,13 @@ Al-Jaish SC Syria|SY
 Al-Shorta SC|IQ
 Alliance Sport Alsace|FR
 Almaty Legion|KZ
+Almere Sailors|NL
 Aloña Mendi Kirol Elkartea|ES
 Alsace de Bagnolet|FR
 Altiri Chiba|JP
 American Eagles|US
 Ammerud Basket|NO
+AMVJ Basketball|NL
 Apollon Kalamarias|GR
 APR B.C.|RW
 Aris Thessalonikis|GR
@@ -2022,6 +2039,7 @@ Basket Femminile Le Mura Lucca|IT
 Basket Racing Club Luxembourg|LU
 Basket Recanati|IT
 Basket Spezia Club|IT
+Basketball Academie Limburg|NL
 Basketball Club Batumi|GE
 Basketball Löwen Erfurt|DE
 Basketball South Africa|ZA|f
@@ -2077,6 +2095,7 @@ Blaze de Chicago|US
 Blizzard de Grand Rapids|US
 Blizzard de la Nouvelle-Angleterre|US
 Blue Hose de Presbyterian|US
+Blue Stars|NL
 Botafogo de Futebol e Regatas|BR
 Bowie State Bulldogs|US
 Brahe Basket|SE
@@ -2094,6 +2113,7 @@ Bucheon KEB–Hana Bank|KR
 Budapesti Honvéd SE|HU
 Bullets de Camden|US
 Butler Bulldogs men's basketball|US
+BV Landlust|NL
 BVM2012|ES
 Byblos Club|LB
 BYU Cougars men's basketball|US
@@ -2203,6 +2223,7 @@ Dallas Chaparrals|US
 Danilo's Pizza SK|TR
 Dayton Wings|US
 Debreceni EAC|HU
+DED Basketball Club|NL
 Dell Aspac Jakarta|ID
 Delta Devils de l'université d'État de la Vallée du Mississippi|US
 Demons de Northwestern State|US
@@ -2212,6 +2233,7 @@ Detroit Titans|US
 Diablos Rojos del México|MX
 Diamonds de Dallas|US
 DJK Don Bosco Bamberg|DE
+DSBV Punch|NL
 Dynamo Basketball Club|BI
 Dynamo Lebanon Club|LB
 Eagles de Coppin State|US
@@ -2602,6 +2624,7 @@ Sudbury Five|CA
 Super City Rangers|NZ
 Surge de Calgary|CA
 SV Empor Berlin|DE
+SVE Utrecht|NL
 Szeviép Szeged|HU
 Tachikawa Dice|JP
 Taipei Taishin Mars|TW
@@ -2616,6 +2639,7 @@ Terra Firma Dyip|PH
 Texans de Tarleton State|US
 Texas A&M–Corpus Christi Islanders|US
 The Hague Royals
+The Wolves Amsterdam|NL
 Thermaikos Football Club|GR
 Thunderbirds de la UCB|CA
 Tigers de Jackson State|US
@@ -2772,6 +2796,7 @@ Alcorn State Braves men's basketball|US
 Algodoneros de la Comarca|MX
 Aliens|US
 Allentown Rockets|US
+Almere Pioneers|NL
 Alviks BK|SE
 Amateur Basketball Association of DPR of Korea|KP|f
 Amchit Club|LB
@@ -2802,6 +2827,7 @@ Arizona Wildcats men's basketball|US
 Arkansas ArchAngels|US
 Arkansas Impact|US
 Arkansas Razorbacks women's basketball|US
+Arke Stars Enschede|NL
 Ármann|IS
 Ármann women's basketball|IS
 AS Police|ML
@@ -2829,6 +2855,7 @@ Atlanta Vision|US
 Atlantic City Seagulls|US
 Atlético Echagüe Club|AR
 Atlético Olimpo Asociación Mutual|AR
+Attacus Veghel|NL
 Auckland Stars|NZ
 Auckland Tuatara|NZ
 Audentes Tallinn|EE
@@ -2903,7 +2930,9 @@ BC Telšiai|LT
 BC Ternopil|UA
 BC Titebi Tbilisi|GE
 BC Trakai|LT
+BC Triple Threat|NL
 BC Vilnius|LT
+BC Virtus Werkendam|NL
 BC Zanavykas|LT
 BCF Elfic Fribourg|CH
 BCJ Hamburg|DE
@@ -2960,6 +2989,9 @@ Budapest SE|HU
 Bulldogs de Bryant|US
 Bursa Uludağ Basketbol Kulübü|TR
 Büyük Kolej B.K.|TR
+BV Groningen|NL
+BV Orca's|NL
+BV RZ|NL
 C.D. Maxaquene|MZ
 C'Chartres Métropole Basket Féminin|FR
 Cafeteros de Armenia|CO
@@ -2991,6 +3023,7 @@ CB Roser|ES
 CB Salou|ES
 CB Tormes|ES
 CB Villa de Valdemoro|ES
+CBV Binnenland|NL
 CDB Amistad y Deporte|ES
 CE Europa|ES
 CE Vilanova i la Geltrú|ES
@@ -3111,6 +3144,7 @@ Darwin Salties|AU
 Dayton Air Strikers|US
 Dayton Flyers men's basketball|US
 Dayton Metropolitans|US
+DBV Rowic|NL
 Debreceni Vadkakasok|HU
 Delaware Stars|US
 Delaware State Hornets|US
@@ -3297,6 +3331,7 @@ Ginnastica Triestina|IT
 Glasgow Storm|GB
 Glenelg Tigers|AU
 GlobalPort Batang Pier|PH
+GOBA Gorinchem|NL
 Goga Basket|AL
 Gold Coast Rollers|AU
 Golden Bears et Pandas de l'Alberta|CA
@@ -3304,6 +3339,7 @@ Golden Cyclones|US
 Golden Eagles|US
 Gombe Bulls|NG
 Gothia Basket|SE
+Grasshoppers|NL
 Great Danes|DK
 Great Falls Sky|US
 Great Taste Coffee Makers|PH
@@ -3404,6 +3440,7 @@ Jiangxi Ganchi|CN
 Jœuf Homécourt basket|FR
 Johannesburg Giants|ZA
 Johor Southern Tigers|MY
+Jolly Jumpers|NL
 Jonction Basket|CH
 Jönköpings AIF|SE
 Joondalup Wolves|AU
@@ -3502,9 +3539,11 @@ Laguneros de La Comarca|MX
 Laisvė Kaunas
 Lake Michigan Admirals|US
 Lakeside Lightning|AU
+Landslake Lions|NL
 Las Vegas Aces|US
 Latvijas Universitāte men's basketball|LV
 LDP Donza|BE
+Lecdetec.nl Bemmel|NL
 Leeds Force|GB
 Leñadores de Durango|MX
 Léon Trégor Basket 29
@@ -3600,10 +3639,12 @@ Montigarda Basket|IT
 Morgan State Bears and Lady Bears|US
 Motilones del Norte|CO
 Mount St. Mary's Mountaineers|US
+MSV Zeemacht|NL
 MTK Budapest|HU
 MTSV Schwabing|DE
 Murfreesboro Musicians|US
 Murray State Racers men's basketball|US
+NAC Basketbal|NL
 Nairobi City Thunder|KE
 Nam Ching Basketball|CN
 Namuwongo Blazers|UG
@@ -3761,6 +3802,7 @@ Real Canoe NC|ES
 Real Grupo de Cultura Covadonga|ES
 Real Sebastiani Rieti|IT
 Realtors de Sta. Lucia|PH
+Red Giants Meppel|NL
 Red Roses de Lancaster|US
 Reims Basket féminin|FR
 RheinStars Köln|DE
@@ -4002,6 +4044,7 @@ Valur women's basketball|IS
 Vancouver Bears|US
 Vancouver Dragons|CA
 VAO|GR
+VBC Akrides|NL
 Venados de Mazatlán|MX
 VfL Stade|DE
 Videoland Hunters|TW
@@ -4039,6 +4082,7 @@ Winnipeg Cyclone|CA
 Wisconsin Badgers men's basketball|US
 Wisconsin Blast|US
 Women's Basketball Coaches Association|US
+World Class Aviation Academy Giants|NL
 Wuhan Dangdai|CN
 Wyoming Cowgirls basketball|US
 Yale Bulldogs men's basketball|US
@@ -4223,6 +4267,7 @@ Albuquerque Thunderbirds|US
 Alcorn State Lady Braves basketball|US
 Alderson Broaddus Battlers men's basketball|US
 Alfred Saxons men's basketball|US
+Alkmaar guardians|NL
 Allegany Trojans men's basketball|US
 Allegheny Gators men's basketball|US
 Alma Basket Patti|IT
@@ -4294,6 +4339,7 @@ Arkansas–Monticello Boll Weevils basketball|US
 Armstrong State Pirates men's basketball|US
 Army Black Knights men's basketball|US
 Army Black Knights women's basketball|US
+Arnhem Eagles|NL
 Arvi Marijampolė|LT
 AS Aulnoye-Aymeries|FR
 AS Cherbourg|FR
@@ -4319,6 +4365,7 @@ Asociación Bahiense de Básquetbol|AR
 Asociación Marplatense de Básquetbol|AR
 Aspida Xanthis|GR
 Assi Basket Ostuni|IT
+Assist Assen|NL
 Associação Atlética São Paulo|BR
 Associação Beneficente Cultural e Esportiva de Lins|BR
 Associação de Basketball Our Team|BR
@@ -4479,13 +4526,16 @@ Basketball Vigarano|IT
 Basketball Western Australia|AU|f
 Basketball-Verband Sachsen-Anhalt|DE|f
 Basketball-Verband Schleswig-Holstein|DE|f
+Basketballclub Lieshout|NL
 Basketballgemeinschaft Bonn 92|DE
 Basketballverband Baden-Württemberg|DE|f
 Basketballverband Mecklenburg-Vorpommern|DE|f
 Basketballverband Rheinland-Pfalz|DE|f
 Basketballverband Saar|DE|f
 Basketballverband Sachsen|DE|f
+Basketballvereniging Uitsmijters|NL
 Basketbola klubs Biznesa augstskola Turība|LV
+Basketiers'71|NL
 Baskets 96 Rahden|DE
 Baskets Feldkirch|AT
 Bàsquet Club Sant Joan Despí|ES
@@ -4494,6 +4544,7 @@ Bataan Risers|PH
 Batangas Blades|PH
 Batangas City Tanduay Athletics|PH
 Bates Bobcats men's basketball|US
+Batouwe Basketball|NL
 Bayerischer Basketball-Verband|DE|f
 Bayern Múnich
 Baylor Lady Bears basketball|US
@@ -4519,6 +4570,7 @@ BC Chelbasket Chelyabinsk|RU
 BC CNCC|CD
 BC Dresden|DE
 BC Druskininkai|LT
+BC Eindhoven|NL
 BC Erebuni Cedars|AM
 BC Gladiator Cluj-Napoca|RO
 BC Grand Sport|AM
@@ -4548,6 +4600,7 @@ BC Titans|CA
 BC Vienne-Saint-Romain|FR
 BC Vysočina|CZ
 BC Wetzikon|CH
+BCB Akros|NL
 BCC Mars|TW
 BDF V|BW
 BEAC Basketball|CM
@@ -4555,6 +4608,7 @@ Bears Mestre|IT
 Beau Vallon Heat|SC
 Beaujolais Basket|FR
 Beaumont Panthers|US
+Becege '74|NL
 BEEFMAN.EXE|JP
 Békési Sportjáték és Szabadidő Klub|HU
 Belhaven Blazers men's basketball|US
@@ -4636,6 +4690,7 @@ Blue Rocks Ronse-Kluisbergen|BE
 Blue Stars (Liban)|LB
 Bluefield State Big Blues men's basketball|US
 Bnot Hertzliya|IL
+BOB Oud-Beijerland|NL
 Bodrum Basketbol SK|TR
 Boeheim's Army
 Boise State Broncos men's basketball|US
@@ -4663,6 +4718,7 @@ Brandenburgischer Basketball-Verband|DE|f
 Brave Hearts BC|MW
 Braves of Customs|GH
 Bravos de Piedras Negras|MX
+Break Stars|NL
 Breiðablik women's basketball|IS
 Bremer Basketball-Verband|DE|f
 Brevard Blue Ducks|US
@@ -4719,6 +4775,10 @@ Butler|US
 Butler Bulldogs women's basketball|US
 Butler Grizzlies men's basketball|US
 Büyük Salat Tekirdağ Basketbol|TR
+BV Amstelveen|NL
+BV Amsterdam|NL
+BV Scylla|NL
+BV Wyba|NL
 BYU Cougars women's basketball|US
 BYU–Hawaii Seasiders men's basketball|US
 C.A. Nacional Potosí|BO
@@ -4782,6 +4842,7 @@ Campbellsville Tigers men's basketball|US
 Campetto Stamura 1920|IT
 Canarias Basketball Academy|ES
 Canberra Basketball|AU
+Cangeroes Utrecht|NL
 Cangrejeros de Bolívar|CO
 Canisius Golden Griffins men's basketball|US
 Canisius Golden Griffins women's basketball|US
@@ -5028,6 +5089,7 @@ Coastal Carolina Chanticleers men's basketball|US
 Coastal Carolina Chanticleers women's basketball|US
 Coastal Georgia Buccaneers|US
 Cobra Energy Drink Iron Men|PH
+CobraNova|NL
 COC Ribeirão Preto|BR
 Coe Kohawks men's basketball|US
 Coffeyville Red Ravens men's basketball|US
@@ -5112,6 +5174,7 @@ CUS Bari Pallacanestro|IT
 CUS Padova Basket|IT
 CUS Palermo Pallacanestro|IT
 CUS Torino Basket|IT
+D.B.V. Arriba|NL
 Daegu Korea Gas Corporation Pegasus BC R|KR
 Daemen Wildcats men's basketball|US
 Dafni Dafniou|GR
@@ -5129,6 +5192,7 @@ Danaoi WBC|GR
 Dartmouth Big Green men's basketball|US
 Dartmouth Big Green women's basketball|US
 Dārznieks/Cēsis|LV
+DAS Delft|NL
 Daugavpils Universitāte/Swedbank|LV
 Davao Eagles|PH
 Davao Occidental Tigers|PH
@@ -5221,6 +5285,7 @@ Eagles Basket Bologna|IT
 Eaglettes Gold|DE
 Éanna Basketball Club|IE
 Earlham Quakers men's basketball|US
+Early Bird|NL
 Easo Saskibaloi Taldea|ES
 East Carolina Pirates women's basketball|US
 East Central Tigers men's basketball|US
@@ -5410,6 +5475,7 @@ Fisk Bulldogs men's basketball|US
 Fitchburg State Falcons men's basketball|US
 FIU Panthers women's basketball|US
 Fjölnir women's basketball|IS
+Flashing Heiloo|NL
 Flint Fuze|US
 Florence Basket|IT
 Floriana basketball club|MT
@@ -5685,6 +5751,7 @@ Hope Flying Dutch women's basketball
 Hope Flying Dutchmen|US
 Hope Flying Dutchmen men's basketball|US
 Horsens Basketball Club|DK
+Hot Pepper Heat|NL
 Houston Ada Oilers|US
 Houston Baptist Huskies women's basketball|US
 Houston Christian Huskies men's basketball|US
@@ -5820,6 +5887,7 @@ Johnson C. Smith Golden Bulls basketball|US
 Joventut Mariana CB|ES
 JRU Heavy Bombers|PH
 JRU Heavy Bombers basketball
+Jump '80|NL
 Juniata Eagles men's basketball|US
 JUSSI Jennersdorf/Fehring|AT
 Juvenilia Reggio Emilia|IT
@@ -5997,6 +6065,7 @@ Lamar Lady Cardinals basketball|US
 Lancashire Spinners|GB
 Lancaster Bible Chargers|US
 Lancaster Storm|US
+Landstede Basketbal ZAC|NL
 Lane Dragons men's basketball|US
 Langston Lions basketball|US
 Lansing Capitals|US
@@ -6518,6 +6587,7 @@ Oakland Golden Grizzlies men's basketball|US
 Oakland Golden Grizzlies women's basketball|US
 Oakland Slammers|US
 Oaklands Wolves|GB
+Oaters|NL
 Oberlin Yeomen basketball|US
 OBG Roma|IT
 Occidental Tigers men's basketball|US
@@ -6831,6 +6901,7 @@ Ripon Red Hawks men's basketball|US
 RIT Tigers men's basketball|US
 Riva Basket|CH
 Riva del Garda Basket|IT
+River Trotters|NL
 Rivier Raiders|US
 Riviera Vado Basket|IT
 Rizal Golden Coolers|PH
@@ -6984,6 +7055,7 @@ Seattle Redhawks women's basketball|US
 Sebastiani Basket Club Rieti|IT
 Seccio Esportiva Universitat D'Alacant|ES
 Section basket-ball de l'association sportive madinet d'Oran|DZ
+Selezioni giovanili della nazionale femminile di pallacanestro dei Paesi Bassi|NL
 Semailles BC|BE
 Seoul Samsung Thunders BC R|KR
 Seoul SK Knights BC R|KR
@@ -7133,6 +7205,7 @@ Sporting Clube de Benguela|AO
 Sporting Clube de Braga|PT
 Sporting Clube de Espinho (košarka)|PT
 Športno društvo Marmor Hotavlje|SI
+Sportverband Blauw-wit Roosendaal|NL
 Spring Arbor Cougars men's basketball|US
 Spring Hill Badgers men's basketball|US
 Springfield Pride men's basketball|US
@@ -7233,9 +7306,11 @@ SV Hellern|DE
 SV Lok Nossen|DE
 SV Motor Mickten-Dresden|DE
 SV Reha Augsburg|DE
+SV Twello|NL
 SVD 49 Dortmund|DE
 Svelgen TIF|NO
 Sverresborg Hoops|NO
+SVVV Alexo|NL
 Swan City Mustangs|AU
 Swarthmore Garnet men's basketball|US
 Swords Thunder|IE
@@ -7332,6 +7407,7 @@ TG Neuss Tigers|DE
 Thailand Tigers|TH
 Thames Valley Cavaliers|GB
 Thames Valley Tigers|GB
+The Black Eagles|NL
 The boys are back|DE
 The Brides|DE
 The Citadel Bulldogs basketball|US
@@ -7451,6 +7527,7 @@ Twin City Ballers|US
 Tyler Apaches men's basketball|US
 Työväen Maila-Pojat|FI
 UAB Blazers women's basketball|US
+Uball Amazone|NL
 UBBC Herzogenburg|AT
 UBC Thunderbirds women's basketball|CA
 Uberlândia Tênis Clube|BR
@@ -7543,6 +7620,7 @@ Urania Genève
 Urania Genève Sport|CH
 Uratex Dream|PH
 Ursinus Bears men's basketball|US
+US|NL
 US Laveyron|FR
 USA All-Stars
 USAO Drovers men's basketball|US
@@ -7574,6 +7652,7 @@ Utenos Juventus KKSC|LT
 Utenos Utena|LT
 UTEP Miners women's basketball|US
 Utica Pioneers men's basketball|US
+Utrecht Basketball|NL
 UTSA Roadrunners women's basketball|US
 Vaasan Salama|FI
 Vængir Júpíters|IS
@@ -7632,8 +7711,10 @@ Virtus Siena|IT
 Vis Basket Cervia|IT
 Vis Fortitudo Pomezia|IT
 Visa-Basket|FI
+VKH|NL
 VKK Mostar|HR
 Vladas Knašius Basketball School|LT
+Vlijmscherp SVH|NL
 VMI Keydets basketball|US
 Volcanes del Estado de México|MX
 Voorhees Tigers men's basketball|US
@@ -7725,6 +7806,7 @@ Widener Pride men's basketball|US
 Widzew Łódź|PL
 Wiener Basketball Verband|AT
 Wilberforce Bulldogs men's basketball|US
+Wildcats Nijmegen|NL
 Wildwood Aces|US
 Wilfrid Laurier Golden Hawks men's basketball|CA
 Wilfrid Laurier Golden Hawks women's basketball|CA

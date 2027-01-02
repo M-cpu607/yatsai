@@ -77,6 +77,7 @@ Durham County Cricket Club|GB
 Essex County Cricket Club|GB
 Gloucestershire County Cricket Club|GB
 Kent County Cricket Club|GB
+Koninklijke Nederlandse Cricket Bond|NL|f
 Oxford University Cricket Club|GB||OUCC
 Sussex County Cricket Club|GB
 Uganda Cricket Association|UG|f|UCA
@@ -113,6 +114,7 @@ Sylhet Titans|BD
 Tamil Nadu cricket team|IN
 Tamil Union Cricket and Athletic Club|LK
 Vidarbha cricket team|IN
+VOC Rotterdam|NL
 Zimbabwe Cricket|ZW|f|ZC
 Athletica Vaticana|VA|f
 Auckland cricket team|NZ
@@ -670,6 +672,8 @@ Uva Next|LK
 Vazir Sultan Tobacco cricket teams|IN
 Vidarbha women's cricket team|IN
 Vishal Warriors|NP
+Voorburg Cricket Club|NL
+VRA|NL
 Wales Minor Counties Cricket Club|GB
 Warwickshire Women cricket team|GB
 Washington Freedom|US
@@ -683,11 +687,13 @@ World Series Cricket Australia XI|AU
 Yokohama Country & Athletic Club|JP
 Zarai Taraqiati Bank Limited women's cricket team
 Abbottabad women's cricket team
+ACV Volharding|NL
 Adelaide Strikers|AU
 Adelaide University Cricket Club|AU
 Albion Cricket Club|NZ
 Allahakbarries|GB
 Amo Region
+Amsterdam Flames|NL
 APF cricket team
 Army and Navy cricket team|GB
 Arunachal Pradesh women's cricket team
@@ -709,6 +715,7 @@ Bay Blazers|US
 Bay of Plenty cricket team
 Bedfordshire Women cricket team
 Beenleigh Logan Cutters|AU
+Belfast Wolves|GB
 Berbice cricket team
 Berkshire county cricket teams
 Berkshire Women cricket team|GB
@@ -914,6 +921,7 @@ Moroccan Cricket Association||f
 Mosman Cricket Club|AU
 Mpumalanga cricket team|ZA
 Mpumalanga women's cricket team
+MSV Zeemacht|NL
 Muckamore Cricket Club|IE
 Multan women's cricket team
 Mutare Sports Club|ZW
@@ -969,6 +977,7 @@ Proposed Welsh cricket team|GB
 Pudsey St Lawrence Cricket Club|GB
 Queen's Park Cricket Club|TT
 R. K. Mody's XI|IN
+R.V. & A.V. Sparta|NL
 Rajasthan women's cricket team|IN
 Rangers cricket team
 Rangitikei cricket team
@@ -978,6 +987,7 @@ Richmond Cricket Club|GB
 Rickmansworth Cricket Club|GB
 Rishton Cricket Club|GB
 Roma Capannelle Cricket Club|IT
+Rotterdam Dockers|NL
 Royal Air Force cricket team|GB
 Royal Bengal Tigers|IN
 Royal Navy Cricket Club|GB
@@ -1095,6 +1105,7 @@ York Cricket Club|GB
 Yorkshire Diamonds|GB
 Yorkshire Women cricket team|GB
 Zambia Cricket Union||f
+AC & HC VVV|NL
 Accrington Cricket Club|GB
 Adelaide Cricket Club|AU
 Afghan Women's XI|AU
@@ -1104,6 +1115,7 @@ Alderley Edge Cricket Club|GB
 Alexandra and Eastern Hills Cricket Association||f
 All Stars Dallas|US
 Alstonville & District Cricket Club|AU
+Amsterdamsche Cricket Club|NL
 Andover Cricket Club|GB
 Arcadians CC|BE
 Ardmore Cricket Club|IE
@@ -1187,6 +1199,7 @@ Cowdrey Cricket Club|GB
 Cregagh Cricket Club|IE
 Cricket ACT|AU|f
 Cricket Association for the Blind in India|IN
+Cricket Club Bloemendaal|NL
 Cricket Club, Aligarh Muslim University
 Cricket Reporting Agency
 Cricket Victoria|AU|f
@@ -1252,6 +1265,8 @@ Greater Northern Raiders
 Greenwich Cricket Club|GB
 Gumley Cricket Club|GB
 Guyana Cricket Board|GY|f
+H.C.C. Groen-Geel|NL
+Haarlemsche Cricket Club Rood en Wit|NL
 Hackenthorpe Cricket Club|GB
 Ham and Petersham Cricket Club|GB
 Hanoi Cricket Club|VN
@@ -1262,8 +1277,10 @@ Haugerud IF|NO
 Havant Cricket Club|GB
 Hawkesbury Cricket Club|AU
 Hawthorn-Monash University Cricket Club|AU
+HCC|NL
 Hertford Cricket Club|GB
 Higher Education Commission women's cricket team
+Hilversumsche Cricket Club|NL
 Himachal Pradesh Rural Cricket League|IN|f
 Himley Cricket Club|GB
 Hollywood Cricket Club|US
@@ -1296,6 +1313,7 @@ Kingsgrove Cricket Club|IT
 Kingston Cricket Club|GB
 Kingstonian Cricket Club|GB
 Kiveton Park Colliery Cricket Club|GB
+Koninklijke Haagse Cricket & Voetbal Vereniging|NL
 L.C. Stevens' XI|GB
 Lahore Badshahs|IN
 Lansdown Cricket Club|GB
@@ -1411,6 +1429,7 @@ Rangpur Riders in 2016|BD
 Rangpur Riders in 2017|BD
 Rawalpindi women's cricket team
 Rawtenstall Cricket Club|GB
+RC & VV Victoria|NL
 Richmond Cricket Club|AU
 Ringwood Cricket Club|AU
 Ripon Cricket Club|GB
@@ -1563,6 +1582,7 @@ Royal Classics|SG
 Servotech Siliguri Strikers|IN
 Soroti Cricket Academy|UG|a
 Sparc Cricket Academy|US|a
+Still Going Strong|NL
 TSV 1862 Bad Reichenhall|DE
 TSV Tittmoning|DE
 Warlingham Rugby Football Club|GB

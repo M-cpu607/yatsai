@@ -105,6 +105,7 @@ Judo Federation of Armenia|AM|f
 Judo Federation of Ukraine|UA|f
 Kosovo Judo Federation|XK|f
 Ligue belge de judo|JP|f
+MSV Zeemacht|NL
 Nesbyen IL|NO
 Pakistan Judo Federation|PK|f
 PanAmerican Judo Union||f
@@ -113,6 +114,7 @@ Polish Judo Association|PL|f
 SC Berlin|DE
 SC Krefeld 05|DE
 SG Eltmann|DE
+SKVM Kinran|NL
 Società Italiana di Tiro a Segno|AR
 Sportvg Feuerbach|DE
 SV Halle|DE
@@ -183,6 +185,7 @@ Judoteam Shiai-Do Union Thermenregion|AT
 JV Ippon Rodewisch|DE
 Karijoen Tappara|FI
 Kaustisen Pohjan-Veikot|FI
+Kodokan Sint Anthonis|NL
 KS Budowlani Sosnowiec|PL
 Lempäälän Kisa|FI
 Masutaro Otani Society of Judo||f

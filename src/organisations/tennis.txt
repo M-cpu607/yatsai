@@ -213,6 +213,7 @@ Club Italiano|AR
 Club Mercedes|AR
 Club Tennis de la Salut|ES
 CS Universitatea Cluj-Napoca|RO
+DSV Concordia|NL
 East Tennessee State Buccaneers|US
 Estonian Tennis Association|EE|f
 Estudiantes de Paraná|AR
@@ -254,6 +255,7 @@ PTSV Aachen|DE
 Råde IL|NO
 Real Sociedad de Tenis de La Magdalena|ES
 Rochusclub|DE
+Royal Dutch Lawn Tennis Association|NL|f
 Royal Racing Club de Bruxelles|BE
 San Isidro de San Francisco|AR
 SK Njård|NO
@@ -326,6 +328,7 @@ CSM Târgoviște|RO
 CUS Bologna|IT
 Czech Tennis Association|CZ|f
 David Lloyd Club Turó|ES
+De Vliegende Bal|NL
 Deutscher Sportklub Düsseldorf|DE
 Deutscher Turn- und Sportverein|NA
 DJK Abenberg|DE
@@ -364,9 +367,12 @@ Kungälvs tennisklubb|SE
 Lenhovda IF|SE
 Lisvane Tennis Club|GB
 Louisiana Christian Wildcats and Lady Wildcats|US
+LTC NOMI|NL
+LTC Plaswijck'62|NL
 Mälarhöjdens IK|SE
 Manila Mavericks|TH
 Mississippi College Choctaws|US
+MSV Zeemacht|NL
 MTTC Iphitos|DE
 North Carolina Tar Heels women's tennis|US
 Norwegian Tennis Federation|NO|f
@@ -386,6 +392,8 @@ Philippine Columbian Association|PH
 Philippine Tennis Association|PH|f
 Pitt Greensburg Bobcats|US
 Preußen Duisburg|DE
+R.V. & A.V. Sparta|NL
+Ring Pass Delft|NL
 Rjukan IL|NO
 Roehampton Club|GB
 Royal Orée Club|BE
@@ -401,6 +409,7 @@ Smash du Delaware|US
 Spånga IS|SE
 Spartakos Glyfadas|GR
 Spentrup IF|DK
+Sport Federatie Quintus|NL
 Stade Français, Chile|CL
 SV Halle|DE
 SV Karlsruhe-Beiertheim|DE
@@ -434,6 +443,7 @@ Vegas Rollers|US
 Vestli IL|NO
 Voss Idrottslag|NO
 VTC Pezinok|SK
+VVGA|NL
 Washington Kastles|US
 Western Carolina Catamounts|US
 Wiener Park Club|AT
@@ -450,6 +460,7 @@ Alabama Crimson Tide men's tennis|US
 Alabama Crimson Tide women's tennis|US
 Albanischer Tennisverband|AL|f
 Alexander Park Tennis Club|AU
+ALTC De Algemene|NL
 Amackassin Club Tennis|US
 American Tennis Association|US|f
 Anderson Ravens and Lady Ravens|US
@@ -484,6 +495,7 @@ Beynost Tennis|FR
 Bielefelder TTC|DE
 Bishopton Tennis Club|GB
 Blommenholm og Sandvika Tennisklubb|NO
+BLTC|NL
 Bodø Tennisklubb|NO
 Boise State Broncos men's tennis|US
 Boise State Broncos tennis|US
@@ -549,6 +561,7 @@ Deutscher Tennis Verein Hannover|DE
 DHC Hannover|DE
 Donau-Ruder-Club Ingolstadt von 1889|DE
 Downshire Lawn Tennis Club|GB
+Drachtster Lawn Tennis Club|NL
 Drøbak Tennisklubb|NO
 Duke Blue Devils men's tennis|US
 Duke Blue Devils women's tennis|US
@@ -586,6 +599,8 @@ Frankfurter TC Palmengarten|DE
 Fresno State Bulldogs men's tennis|US
 Fresno State Bulldogs women's tennis|US
 FT09 Starnberg|DE
+Game'78|NL
+Geeren|NL
 Geneva Golden Tornadoes|US
 Georgia Bulldogs men's tennis|US
 Georgia Bulldogs women's tennis|US
@@ -601,6 +616,7 @@ Golia Tennisklubb|NO
 Górnik Bytom (tenis)|PL
 Grand Canyon Antelopes women's tennis|US
 Gransholms IF|SE
+Groninger Lawn Tennis Bond|NL
 Hägglunds IoFK|SE
 Halden Tennisklubb|NO
 Hamburger Tennis-Verband|DE|f
@@ -618,6 +634,8 @@ Helsingør Tennis Club|DK
 Het Zeen|BE
 HIK Tennis|DK
 Hjorthagens TK|SE
+HLTC Leimonias|NL
+HLTC Marquette|NL
 Hockey-Club Hannover|DE
 Höllvikens TK|SE
 Holmenkollen TK|NO
@@ -627,6 +645,7 @@ Houston Cougars men's tennis|US
 Houston E-Z Riders|US
 HTC Blau-Weiß Krefeld|DE
 HTC Würzburg|DE
+HTV Assumburg|NL
 Hülser Sportverein|DE
 Hurdal Idrettslag|NO
 HVS-Tennis|FI
@@ -664,6 +683,7 @@ Korea Tennis Association|KR|f
 Kristiansand TK|NO
 KTC Brugge|BE
 Kungliga Lawn tennis klubben|SE
+L.T.C. 't Loo|NL
 Lagunda AIK|SE
 Lahden Tenniskerho|FI
 Lamar Cardinals men's tennis|US
@@ -688,6 +708,10 @@ Lixouri Nautical Sports Cultural Club|GR
 Longwood Cricket Club|US
 Los Angeles Strings|US
 Louisiana Ragin' Cajuns men's tennis|US
+LTC Aeolus-Oledo|NL
+LTC de Munnik|NL
+LTC Festina|NL
+LTC Naaldwijk|NL
 LTC Winterthur|CH
 Lübzer SV|DE
 Lugi|SE
@@ -724,6 +748,8 @@ MTV Vorsfelde|DE
 Mumbai Tennis Masters|IN
 Murray State Racers men's tennis|US
 Myrskylän Myrsky|FI
+N.S.L.T.C. Slow|NL
+N.T.C. De Wiltsangh|NL
 Nagpur Orangers|IN
 Namibia Tennis Association|NA|f
 National Intramural and Recreational Sports Association|US|f
@@ -742,6 +768,7 @@ Newport Beach Tennis Club|US
 NHHI|NO
 Nicholls State Colonels men's tennis|US
 Nittedal Idrettslag|NO
+Norger Tennis Vereniging|NL
 Norrahammars GIS|SE
 Norrmjöle Tennisklubb|SE
 North Carolina Tar Heels men's tennis|US
@@ -749,6 +776,7 @@ Northwestern Wildcats men's tennis|US
 Notre Dame Fighting Irish men's tennis|US
 Nova Southeastern Sharks women's tennis|US
 Nürnberger HTC|DE
+Oegstgeester Lawn Tennis Club|NL
 Ohio State Buckeyes men's tennis|US
 Ohio State Buckeyes women's tennis|US
 Oklahoma Christian Eagles men's tennis|US
@@ -765,6 +793,7 @@ Omagh Tennis Club|GB
 Omonoia Nafpaktou|GR
 Oporto Cricket and Lawn Tennis Club|PT
 Orange Lawn Tennis Club|US
+Oranje Tennisclub|NL
 Oratory Tennis Club
 Oregon Ducks women's tennis|US
 Orlando Storm|US
@@ -784,6 +813,7 @@ Pepperdine Waves women's tennis|US
 Philadelphia Freedoms|US
 Philippine Tennis Academy|PH|a
 Phoenix Racquets|US
+Phonosmash|NL
 Piatti Tennis Center|IT|a
 Pittsburgh Panthers women's tennis|US
 Pittsburgh Triangles|US
@@ -889,6 +919,7 @@ SV Union Velbert|DE
 SV Weiß-Blau Untergriesbach|DE
 Syracuse Orange women's tennis|US
 Syro-lebanese Club of Buenos Aires|AR
+T.V. Tie-Breakers|NL
 Tabergs SK|SE
 Taçspor|TR
 Tähtvere Tennis School|EE|a
@@ -896,6 +927,7 @@ Tarcoola Tennis Club|AU
 Tåsen Idrettslag|NO
 TBC Reykjavík|IS
 TBV|IS
+TC '91 Stadshagen|NL
 TC 1899 Blau-Weiss Berlin|DE
 TC 1960 e.V. Hardheim|DE
 TC Altenstadt|AT
@@ -909,6 +941,7 @@ TC Blau-Weiß Neufahrn|DE
 TC Blau-Weiss Neuss|DE
 TC Blau-Weiß Wesel-Flüren|DE
 TC Bruckmühl-Feldkirchen|DE
+TC Cash|NL
 TC Großhesselohe|DE
 TC Grün-Weiß 50 Buchen e. V.|DE
 TC Grün-Weiss Luitpoldpark München|DE
@@ -925,6 +958,7 @@ TC Weimar 1912|DE
 TC Weiss Blau Wittighausen|DE
 TC Wolfsberg Pforzheim|DE
 TC ZWS Moers 08|DE
+TCO|NL
 TCU Horned Frogs men's tennis|US
 TCU Horned Frogs women's tennis|US
 TEC Waldau Stuttgart|DE
@@ -936,6 +970,7 @@ Tennessee Volunteers women's tennis|US
 Tennis & Padel TC Zottegem|BE
 Tennis and Rackets Association|GB|f
 Tennis Club Albaro|IT
+Tennis Club Amsterdam|NL
 Tennis Club da Figueira da Foz|PT
 Tennis Club Marfisa|IT
 Tennis Club Municipal de Denain|FR
@@ -953,13 +988,21 @@ Tennis-Club 1. FC Nürnberg|DE
 Tennis-Club Rot-Weiss 1925 Walldürn|DE
 Tennis-Club SCC|DE
 Tennis-Verband Niederrhein|DE|f
+Tennisbond Het Noorden|NL|f
 Tennisclub Hof|DE
 Tennisclub im TSV Tauberbischofsheim|DE
+Tennisclub Kattenlaan|NL
 Tennisclub Orange-Weiß Friedrichshagen|DE
 Tennisclub Tübingen|DE
 Tennisfélag Hafnarfjarðar
 Tennispark Versmold|DE
 Tennisverband Niedersachsen-Bremen|DE|f
+Tennisvereniging Joure|NL
+Tennisvereniging Linnaeushof|NL
+Tennisvereniging Lomm|NL
+Tennisvereniging Osdorp|NL
+Tennisvereniging PST|NL
+Tennisvereniging Woudrichem|NL
 Texas A&M Aggies men's tennis|US
 Texas A&M Aggies women's tennis|US
 Texas A&M–Corpus Christi Islanders men's tennis|US
@@ -976,6 +1019,7 @@ Titirangi Rackets Club|NZ
 TK Blau-Weiss Aachen|DE
 TK Bosna Sarajevo|BA
 TK Hobby|SE
+TOB Tennis|NL
 Toronto-Buffalo Royals|US
 Torres Tennis Sassari|IT
 Torrevieja Tennis Club|ES
@@ -1009,8 +1053,10 @@ Tuse Idrætsforening|DK
 TV 1861 Ingolstadt|DE
 TV 1864 Altötting|DE
 TV Altdorf|DE
+TV Eresloch|NL
 TV Espelkamp-Mittwald|DE
 TV Fischbek|DE
+TV Forescate|NL
 UC Irvine Anteaters men's tennis|US
 UC Santa Barbara Gauchos men's tennis|US
 UC Santa Barbara Gauchos women's tennis|US
@@ -1201,6 +1247,7 @@ Long Beach State Beach men's tennis|US
 Long Beach State Beach women's tennis|US
 Louisiana Ragin' Cajuns women's tennis|US
 Louisiana–Monroe Warhawks men's tennis|US
+LTC Oude Pekela|NL
 Match Ball Firenze Country Club|IT
 Mauritius Tennis Federation|MU|f
 MBB SG Manching|DE
@@ -1349,6 +1396,7 @@ Tennisklub Blau-Weiß Asbach e.V.|DE
 Tennisklubben Julianehaab|DK
 Tennisverein Blau-Weiß '79 Reichenbuch e.V.|DE
 TJ Jiskra Třeboň|CZ
+Tonido|NL
 Trinity Tigers men's tennis|US
 Trinity Tigers women's tennis|US
 TSG Stadtbergen 1892|DE

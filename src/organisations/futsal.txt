@@ -152,6 +152,7 @@ Club Atlético Boca Juniors|AR
 Espolada Hokkaido|JP
 Étoile lavalloise Mayenne Futsal Club|FR
 FC Feniks Drenas|XK
+FC Marlène|NL
 FJ Antunes|PT
 FK Nikars|LV
 Foz Cataratas Futsal|BR
@@ -242,6 +243,7 @@ Golden Futsal Team|FI
 Grembach Łódź|PL
 Helas Brno|CZ
 Hemako Sztutowo|PL
+Hovocubo|NL
 InBew-NPU Żytomierz/Kijów|UA
 Inturist Zaporoże|UA
 Iskra Ługańsk|UA
@@ -414,6 +416,7 @@ Horizonte Futsal Clube|BR
 Horizontina Futsal|BR
 Horten Futsal|NO
 Hulløy Futsal|NO
+HV Veerhuys|NL
 IFK Willmanstrand|FI
 Indonesia Futsal Federation|ID|f
 Inha Charków|UA
@@ -431,7 +434,9 @@ Kontynhent Żytomierz|UA
 KS Acana Orzeł Futsal Jelcz-Laskowice|PL
 Kyjiw-Unisport Kijów|UA
 LCF Martina|IT
+Leekster Eagles|NL
 Lillehammer Futsal|NO
+LVV Friesland|NL
 Lwiwchołod Lwów
 Lynx Futsal Club
 Manzana Kijów|UA
@@ -452,6 +457,7 @@ MNK Seljak Livno
 Moghavemat Qarchak FSC|IR
 Moghavemat Shahrekord FSC|IR
 More Illicziwśk
+MSV Zeemacht|NL
 Næstved Idræts Forening|DK
 NAFI Stuttgart|DE
 Napoli Barrese|IT
@@ -487,6 +493,7 @@ Sant Joan C.E.|ES
 São Caetano Futsal|BR
 São Paulo Futebol Clube|BR
 Sapar Donieck|UA
+SC Lions '66|NL
 SC Vila Verde|PT
 Scandals Futsal Club
 Semey
@@ -517,6 +524,7 @@ Surat Thani Futsal Club|TH
 SWH Futsal Club
 Tan Hiep Hung Futsal Club|VN
 Tełekom Donieck
+Tigers Roermond|NL
 Tio Sam Esporte Clube|BR
 Toczpryład Charków|UA
 Tonio Team Sosnowiec|PL
@@ -576,6 +584,7 @@ AD Alcorcón FSF|ES
 AD Sala Zaragoza FS|ES
 ADDP/Cabo Frio|BR
 ADHering|BR
+AGOVV|NL
 Agra-Marioss Opole|PL
 Ajax Tanger
 Akademski futsal klub Universitas|HR
@@ -593,6 +602,7 @@ Araupel Quedas Futsal|BR
 AS Bagneux Futsal|FR
 AS Moon|FI
 ASAI RED ROSE|JP
+ASC Nieuwland|NL
 Associação Atlética Balsas Futsal|BR
 Associação Atlética Banco do Brasil|BR
 Associação Atlética Banfort Clube|BR
@@ -713,6 +723,8 @@ CSD Colo-Colo
 CUS Calcio a 5 Chieti|IT
 Daegu FS|KR
 Daejeon Nimble WFC|KR
+De Bedstee|NL
+De Haantjes|NL
 Delta Te Quiero|VE
 Department of Highways Futsal Club|TH
 Desamparados Borussia Futsal
@@ -721,6 +733,8 @@ Discover Football
 Dream Hug Gunsan FS|KR
 Dundee Futsal Club|GB
 Dural Warriors|AU
+DZV'82|NL
+EBZV|NL
 Ecole des Jeunes Futsal Morlanwelz
 Eléctrico F.C.|PT
 Elhurt-Helios Białystok|PL
@@ -729,6 +743,7 @@ Empire Futsal Club Ebikon|CH
 Energetyk Jaworzno|PL
 Epicentr K10 Iwano-Frankiwsk
 EREM|KG
+ESZVV Totelos|NL
 Ethnikos Latsion|CY
 Euromaster Chrobry Głogów|PL
 F.C. AFA
@@ -736,6 +751,7 @@ Fabrizio Calcio a 5|IT
 Fair City Santos
 FANTASISTA (フットサルチーム)|JP
 FAX Futsal
+FC Bordeauxboys|NL
 FC Deisenhofen|DE
 FC Démoni Česká Lípa|CZ
 FC Fellow Nice|FR
@@ -744,10 +760,15 @@ FC Kalmar|SE
 FC Kiisto|FI
 FC La Habana
 FC Nikers|LV
+FC Pellor|NL
 FC Picasso Echirolles|FR
 FC Portus Pforzheim|DE
 FC St. Pauli Futsal|DE
+FC Tutor|NL
+FC Zaanstad|NL
 FC Zawisza Bydgoszcz Futsal|PL
+FCD/'t Sportcafé|NL
+FCK De Hommel|NL
 Federação Acreana de Futsal|BR|f
 Federação Alagoana de Futsal|BR|f
 Federação Amapaense de Futsal|BR|f
@@ -776,6 +797,7 @@ Feldi Eboli|IT
 Finplanet Fiumicino|IT
 FK IrAero
 Flamurtari Vlorë Futsal|AL
+FM Sranang|NL
 Football Club Kingersheim|FR
 Fotballklubben Futsal Ørn-Horten|NO
 FSP Turbo Minden|DE
@@ -807,10 +829,12 @@ Futsal klub Zagorje
 Futsal Nowiny|PL
 Futsal Pistoia|IT
 Futsal Polistena|IT
+Futsal Rotterdam|NL
 Futsal Saalfelden
 Futsal Samb|IT
 Futsal Villorba|IT
 Futsalicious Essen|DE
+G.S.F.V. Drs. Vijfje|NL
 GAF Jasna Gliwice|PL
 GAIS|SE
 Gais Futsal|SE
@@ -837,6 +861,7 @@ Gumi Apro ZD Sports WFC|KR
 Gunwharf Futsal Club
 Gwiazda Ruda Śląska|PL
 Gyeonggi LB FS|KR
+GZV Watergras|NL
 Halus FC Jakarta|ID
 Hapoel Ironi Rishon LeZion|IL
 Harstad Idrettslag Futsal|NO
@@ -852,6 +877,7 @@ Holmlia Futsal|NO
 Holzpfosten Schwerte|DE
 Homan Saz Khozestan jonob FSC|IR
 Hongyen Thakam Futsal Club|TH
+HSV Wasmeer|NL
 Hwaseong FS|KR
 Hwaseong WFS|KR
 I Am Sport Futsal Club|TH
@@ -1065,6 +1091,8 @@ Surgut|RU
 Surinaamse Zaalvoetbal Bond|SR|f
 SUW-TOR Łódź|PL
 SV Jeetze Salzwedel|DE
+SV Putten|NL
+SV Twello|NL
 Sydney Scorpions|AU
 TAF Toruń|PL
 Tallinna FC Cosmos|EE
@@ -1079,6 +1107,7 @@ TEAM WESTWIND|JP
 Telsport Katowice|PL
 Tenerife Iberia Toscal|ES
 Ternana Unicusano Femminile|IT
+TFC/Three Musketeers|NL
 TFSE|HU
 Tiger Academia|BR
 Tiller Futsal|NO
@@ -1136,12 +1165,19 @@ XANADU loves NHC|JP
 Y.S.C.C.横浜|JP
 Yanshufei Agudat Sport Tel Awiw
 YOTSUYA CLOVERS|JP
+Z.V.V. Avanti|NL
 Zaalvoetbalclub Group K Borgloon|BE
 ZC Excess Futsal Club|MT
 ZhMFK Kristall|RU
 ZIS Gaszyńscy Kraków|PL
 ZRQ Bormla Futsal
+ZSW|NL
 Zurrieq FC Futsal
+Zvv Adelaars|NL
+ZVV Demi Sport|NL
+ZVV Ede|NL
+ZVV Groene Ster|NL
+ZVV West Stars|NL
 Арсенал|RU
 Асоціація футзалу Волині|UA
 БГПУ|RU
@@ -1180,6 +1216,7 @@ Zurrieq FC Futsal
 石家庄福美足球俱乐部|CN
 表参道BEAUTY|JP
 蹴竹G|JP
+AIFC Futsal|NL
 Belgisch zaalvoetbalteam|BE
 Boandanza Fene Fútbol Sala|ES
 Club Deportivo de Sordos de Jerez|ES

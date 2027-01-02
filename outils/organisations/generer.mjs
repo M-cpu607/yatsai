@@ -17,14 +17,14 @@ const SELECTION = /^(Sele[cç][aãcç]|Selecci|Nationalm|Equipo (Nacional|Ol[ií
 const SECTION = /\s*\((?!Oder\))[^()]*(f[ée]m|masc|wom|\bmen|vrouw|mannen|gemengd|dames|heren|ball?\b|ball |balon|бол|футз|клуб|piłka|koszyk|hokej|hockey|rugby|sport|futsal|omni|σφαίρ|ファーム|football|żużel|club|team|équipe|athlét|tennis)[^()]*\)\s*$/iu
 // L'esport n'est pas proposé. « Esports » est aussi le mot catalan pour sports.
 const ESPORT = /\bgaming\b|sports? électroniques|(?<!d['’])\be-?sports\b/i
-const ISO = { Q756617: 'DK', Q29999: 'NL' }
+const ISO = { Q756617: 'DK', Q29999: 'NL', Q55: 'NL', Q26: 'GB', Q25: 'GB', Q22: 'GB' }
 const parSport = {}
 const rejets = { sansNom: 0, equipe: 0, sansPays: 0, doublon: 0 }
 for (const o of orgs.sort((a, b) => b.liens - a.liens || (a.nom ?? '').localeCompare(b.nom ?? ''))) {
   const nom = (o.nom ?? '').replace(/[|\n]/g, ' ').replace(/\s+/g, ' ').replace(SECTION, '').trim()
   if (!nom || /^Q\d+$/.test(nom) || nom.length < 2 || nom.length > 80) { rejets.sansNom++; continue }
   if (EQUIPE.test(nom) || SELECTION.test(nom) || ESPORT.test(nom)) { rejets.equipe++; continue }
-  const code = o.pays.map((p) => pays[p] ?? ISO[p]).find(Boolean) ?? ''
+  const code = o.pays.map((p) => pays[p]).find(Boolean) ?? o.pays.map((p) => ISO[p]).find(Boolean) ?? ''
   const genre = o.genres.includes('f') ? 'f' : o.genres.includes('a') ? 'a' : ''
   // Un pays qui n'existe plus (URSS, RDA) : le club non plus, ou il en a un autre.
   if (!code && o.pays.length) { rejets.sansPays++; continue }

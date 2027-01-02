@@ -41,6 +41,7 @@ Shturm 2002|RU
 Club Esportiu Mediterrani|ES
 Dynamo Moscow|RU
 Étoile rouge Belgrade|RS
+GZC Donk|NL
 Kinef Kirichi|RU
 Oceania Swimming Association|AU|f|OSA
 Orvosegyetem Sport Club|HU
@@ -147,6 +148,7 @@ G.S. Nireas Lamias
 Genève Natation 1885|CH
 Hellenic Nautical Club of Alexandria|EG
 Helsingfors Simsällskap|FI
+Het Y|NL
 Ionikos Nikaias|GR
 Kaposvári VK|HU
 Linköpings ASS|SE
@@ -228,6 +230,7 @@ Leioa Igeri Taldea|ES
 LSF water polo team|SE
 Lugano NPS|CH
 Miskolci VLC|HU
+MSV Zeemacht|NL
 NC Milano|IT
 NC Vouliagméni|GR
 Neptunes WPSC|MT
@@ -359,6 +362,7 @@ Cronulla Sharks Water Polo Club|AU
 Cronulla sharks waterpolo
 CW Redondela|ES
 De Akker Team|IT
+De Kikker|NL
 Dollard Water Polo Club
 Drummoyne Devils|AU
 Dunaújvárosi VE
@@ -413,6 +417,7 @@ Pittsburgh Panthers men's water polo|US
 Polisportiva Muri Antichi|IT
 Polo aquático do Fluminense|BR
 Promogest|IT
+PSV Zwemmen en waterpolo|NL
 Rari Nantes Bologna|IT
 Rari Nantes Cagliari|IT
 Rari Nantes Crotone|IT
@@ -443,6 +448,7 @@ SSV Union 06 Hannover|DE
 SSV-Trier 1932|DE
 Stanford Cardinal men's water polo|US
 Stanford Cardinal women's water polo|US
+Steenwijk'34|NL
 SV Augsburg|DE
 SV Basel
 SV Gronau
@@ -489,6 +495,7 @@ White Sharks Hannover|DE
 WTS Polonia Bytom|PL
 Ydraikos Nautikos Omilos
 Ženski vaterpolski klub Viktoria|HR
+ZV De Ham ZC|NL
 Zveza Vaterpolskih Društev Slovenije|SI|f
 Zwem- en waterpolovereniging De Ham ZC
 ΑΟ Καστέλλας Πειραιά|GR

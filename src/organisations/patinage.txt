@@ -1,3 +1,4 @@
+Union internationale de patinage|NL|f|ISU UIP IEV
 Södertälje SK|SE||SSK
 Dinamo Moscou|RU
 FK Gjøvik-Lyn|NO
@@ -71,6 +72,7 @@ Helsinki Figure Skating Academy|FI
 IF Castor|SE
 Jonstorps IF|SE
 Kölner EK|DE
+Koninklijke Nederlandsche Schaatsenrijders Bond|NL|f
 Lviv Skating Association|PL
 OSC Berlin|DE
 Oulun Tarmo|FI
@@ -103,6 +105,7 @@ Broadmoor Skating Club|US
 Český svaz rychlobruslení|CZ|f
 Club des sports sur glace Strasbourg-Alsace|FR
 Club Patinatge El Masnou|ES
+D.S.V. De Skeuvel|NL
 De Iendracht
 DEC Inzell|DE
 Deutsche Eisschnelllauf- und Shorttrack-Gemeinschaft|DE|f
@@ -110,6 +113,7 @@ Deutscher Eislauf-Verband|DD|f
 Dølemo Idrettslag|NO
 Drammens IF|NO
 Drammens Skøiteklub|NO
+E.S.S.V. Alcedo|NL
 Eislauf-Verein Dresden|DE
 Eissport-Verband Baden-Württemberg|DE|f
 ESC Erfurt|DE
@@ -141,6 +145,9 @@ Ice Skating Association of India|IN|f
 Ice Skating Australia|AU|f
 IF Thor|SE
 IFK Lidingö Konståkningsklubb|SE
+IJsclub de Vlecke|NL
+IJsclub Twenthe|NL
+IJssport Vereniging Leiden|NL
 International Gay Figure Skating Union|US|f
 Israel Ice Skating Federation|IL|f
 Jääkild|EE
@@ -189,6 +196,7 @@ Russian Skating Union|RU|f
 Sächsische Eissport Verband|DE|f
 San Diego Figure Skating Club|US
 Savitaipaleen Urheilijat|FI
+Schaatsclub Gouda|NL
 Schwimmverein Hof 1911|DE
 Seinäjoen Urheilijat|FI
 Silkeborg SF|DK
@@ -202,11 +210,13 @@ Södermalms IK|SE
 Søndre Høland Idretts- og Ungdomslag|NO
 Spartak Moscou|RU
 Sportgymnasium Chemnitz|DD|a
+Staan-CTS Group|NL
 STARskaters|US
 Stockholms Allmänna Skridskoklubb|SE
 Sydney Figure Skating Club|AU
 Tainionkosken Tähti|FI
 Team Mastermind
+Team Victorie|NL
 Tiiu Valgemäe School|EE|a
 Tikkurilan Taitoluisteluklubi|FI
 Uisuklubi Gliss|EE
@@ -224,6 +234,7 @@ Wissahickon Skating Club|US
 WKS Gwardia Warszawa|PL
 World Skating Federation||f
 КК Црвена звезда|RS
+Alkmaarse IJsclub|NL
 ASM Belfort Vitesse|FR
 Association sportive Meudon Vitesse|FR
 Bjugn/Ørland Skøyteklubb|NO
@@ -255,6 +266,7 @@ Hamar Figure Skating Club|NO
 Ice Club Merano|IT
 IceWorks Skating Club|US
 Iisalmen taitoluistelijat|FI
+IJsclub Haarlem|NL
 IK Wega|SE
 Jégvirág Skating Club|HU
 Jesenice Figure Skating Club|SI
@@ -288,6 +300,7 @@ Slovene Skating Union|SI|f
 South African Figure Skating Association|ZA|f
 Speedy on Ice Dijon Bourgogne|FR
 Tallinna Iluuisutamiskool|EE
+Team Palet Vastgoedonderhoud|NL
 TuS Bad Aibling|DE
 TuS Harsefeld|DE
 TV Freyung|DE

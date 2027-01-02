@@ -20,6 +20,7 @@ TSC Berlin|DE
 Benfica Lisbonne|PT
 Circolo Nautico Posillipo|IT
 Fédération française de triathlon|FR|f
+GVAV-Rapiditas|NL
 Roter Stern Leipzig|DE
 SC Neubrandenburg|DE
 TSG Weinheim|DE
@@ -125,6 +126,7 @@ TSV Hof 1861|DE
 TSV Solingen-Aufderhöhe|DE
 TuS Fürstenfeldbruck|DE
 TV Altdorf|DE
+TVZ Zeewolde|NL
 Ullensaker Cykleklub|NO
 Uplace-BMC Pro Triathlon Team|BE
 USC Magdeburg|DE

@@ -107,6 +107,7 @@ SV Lohhof|DE
 TSC Berlin|DE
 TSV Marl-Hüls|DE
 UMF Skallagrímur|IS
+USV Hercules|NL
 VfB Hermsdorf|DE
 VfL Sindelfingen|DE
 WSG Radenthein|AT
@@ -163,9 +164,12 @@ Badminton Australia|AU|f
 Badminton Federation of Nigeria|NG|f
 Badminton Finland|FI|f
 Badminton Ireland|IE|f
+Badminton Nederland|NL|f
 Badminton New Zealand|NZ|f
 Badminton Scotland|GB|f
 Bangladesh Badminton Federation|BD|f
+BC Duinwijck|NL
+BC Victoria|NL
 Belgian Badminton Federation vzw (BBF)|BE|f
 Berliner Sport-Club|DE
 BSC Rehberge Berlin|DE
@@ -257,10 +261,14 @@ Badminton Savez Bosne i Hercegovine|BA|f
 Badminton Savez Crne Gore|ME|f
 Badminton Savez Srbije|RS|f
 Badminton South Africa|ZA|f
+Badmintoncombinatie Sneek '97|NL
 Badmintonklubben abc Aalborg|DK
 Badmintonsamband Føroya|FO|f
 Badmintonsamband Íslands|IS|f
 Badmintonska Zveza Slovenije|SI|f
+BC Amersfoort|NL
+BC Drop Shot|NL
+BC Smashing|NL
 BK FINEC St. Petersburg|RU
 BKS Bydgoszcz|PL
 Blau-Weiss Buchholz|DE
@@ -269,6 +277,7 @@ Bramfelder SV|DE
 BSC Eintracht/Südring 1931|DE
 BTS Neustadt|DE
 Bulgarian Badminton Federation|BG|f
+BV Van Zijderveld|NL
 Carabins de l'Université de Montréal|CA
 CB IES La Orden|ES
 CB Rinconada|ES
@@ -323,6 +332,7 @@ Macau Badminton Association|CN|f
 Meiendorfer SV|DE
 Moldawische Badminton-Föderation|MD|f
 Monolitten IL|NO
+MSV Zeemacht|NL
 MTSV Hohenwestedt|DE
 Myanmar Badminton Federation|MM|f
 Mygdonia A.C.|GR
@@ -344,11 +354,13 @@ Pulheimer SC|DE
 Rot-Weiß Walldorf|DE
 Sandefjord BK|NO
 Saudi Badminton Federation|SA|f
+SC Amelandia|NL
 SC Krefeld 05|DE
 SC Münster 08|DE
 SG EBT Berlin|DE
 SKB Litpol-Malow Suwałki|PL
 Sparta Złotów|PL
+Sport Federatie Quintus|NL
 Sportvg Feuerbach|DE
 Spvg Steinhagen|DE
 SpVg. Eidertal Molfsee|DE
@@ -405,8 +417,10 @@ Vigra IL|NO
 Wald-Merscheider Turnverein|DE
 Wedeler TSV|DE
 Wilga Garwolin|PL
+Wispolia|NL
 World Tamil Badminton Federation|CH|f
 Zuzenak|ES
+'t Pluumke|NL
 1. BC Düren|DE
 1. BC Wipperfeld|DE
 1. BSC Bottrop|DE
@@ -461,6 +475,7 @@ Zuzenak|ES
 2027 European Mixed Team Badminton Championships squads
 A. O. Thiseas Zografou|GR
 Aarhus Badmintonklub|DK
+ABS Bathmen|NL
 Aeltere Casseler Turngemeinde|DE
 Afghanistan Badminton Federation|AF|f
 Ahmedabad Smash Masters|IN
@@ -489,6 +504,7 @@ Badminton Club Differdange|LU
 Badminton Federation of Tajikistan|TJ|f
 Badminton klub Kungota|SI
 Badminton København|DK|f
+Badminton Limburg|NL|f
 Badminton Norfolk Island|AU|f
 Bádminton Olimpia Torrelavega|ES
 Badminton Players Federation|DK|f
@@ -496,27 +512,37 @@ Badminton Savez Jugoslavije|YU|f
 Badminton Union St. Peter/AU|AT
 Badminton Verband Rheinland|DE|f
 Badminton Verband Sachsen|DE|f
+Badminton Vereniging Nijeveen|NL
+Badminton Vereniging United Shuttle Champions|NL
 Badminton Vlaanderen|BE|f
 Badminton-Landesverband Nordrhein-Westfalen|DE|f
 Badminton-Verband Berlin-Brandenburg|DE|f
 Badminton-Verein 57 Niedersedlitz|DE
 Badmintondeild KR|IS
 Badmintonfélag Hafnarfjarðar|IS
+Badmintonferiening VKH|NL
 Badmintonklubben af 1937|DK
 Badmintonteam Halle '86|BE
 Badmintonverband Rheinhessen-Pfalz|DE|f
+Badmintonvereniging Smashing Maasdam|NL
 Bayerischer Badminton-Verband|DE|f
 BC Damme|BE
 BC Dudelange|LU
 BC Düsseldorf|DE
+BC Gilze|NL
+BC Inside '82|NL
 BC Montfort Feldkirch|AT
 BC Potsdam|DE
 BC Prešov|SK
 BC Remagen|DE
+BC Ritte-Spijkenisse|NL
 BC Schwarz-Weiß Köln|DE
+BC Twello|NL
+BC Vijfsluizen|NL
 BC Wachtberg|DE
 BC Zwijndrecht|BE
 Bengaluru Raptors|IN
+Bergse Badminton Vereniging|NL
 Bermuda Badminton Association|GB|f
 Bhutan Badminton Federation|BT|f
 Biprogy Badminton Team|JP
@@ -534,6 +560,7 @@ Bryn Mawr Owls|US
 BSC 1899 Offenbach|DE
 BSC Vitudurum|CH
 BSG Neustadt|DE
+BV Gaasperdam|NL
 BV Gifhorn|DE
 BV Tröbitz|DE
 BV Wesel Rot-Weiss|DE
@@ -555,12 +582,16 @@ Confederação Brasileira de Badminton|BR|f
 Cooperative Bank Badminton-Team|TW
 CS Știința Bacău|RO
 De Studerendes Idræt Odense|DK
+De Swiepers|NL
 Delhi Dashers|IN
 Delhi Smashers|IN
 DJK Fortuna Dilkrath|DE
 DJK SB Regensburg|DE
 DJK Schweinfurt|DE
+DKC BC|NL
 Donsö IS|SE
+DOV|NL
+DVS-Koto Misi|NL
 Egyptian Badminton Federation|EG|f
 ESV Dresden|DE
 ESV Kirchmöser|DE
@@ -571,6 +602,7 @@ Eswatini Badminton Association|SZ|f
 Ethnikós Alexandroúpolis|GR
 Farmsener TV|DE
 Favorit Ramenskoe|RU
+FC De Westhoek|NL
 FC Junkersdorf|DE
 FC Schweinberg|DE
 Federação Gaúcha de Badminton|BR|f
@@ -591,6 +623,7 @@ Fortschritt Hohenstein-Ernstthal|DD
 Fortuna Wuppertal|DE
 Fóti SE|HU
 Freie Turnerschaft Schweinfurt|DE
+Frisian badminton clubs|NL
 Frogner Idrettslag|NO
 FTM Schwabing|DE
 Funder Gymnastikforening|DK
@@ -604,11 +637,13 @@ Grong Badmintonklubb|NO
 Grün-Weiß Wuppertal|DE
 Grupo Desportivo do Estreito|PT
 GS Halandriou|GR
+GSBC AMOR|NL
 Guyana Badminton Association|GY|f
 Hastedter TSV|DE
 Haugerud IF|NO
 Haukiputaan Heitto|FI
 Headingley BC|GB
+Heesche Badminton Vereniging|NL
 Heesseler SV|DE
 Helsingborgs Badmintonklubb|SE
 Herlev/Hjorten Badminton|DK
@@ -746,6 +781,8 @@ Someron Pallo|FI
 Sportfreunde Kladow|DE
 Sportfreunde Salzgitter|DE
 Sporting Patras|GR
+Sportverband Blauw-wit Roosendaal|NL
+Sportvereniging Vridos|NL
 SpVgg Groß-Flottbek|DE
 Spvgg Mössingen|DE
 SpVgg Sterkrade-Nord|DE
@@ -788,6 +825,7 @@ Team Skælskør-Slagelse|DK
 TG Bad Soden|DE
 TG Hanau|DE
 TGB 1865 Darmstadt|DE
+The Flying Shuttle '57|NL
 The West Hants Club|GB
 TJ Astra ZM Praha|CZ
 TJ Lokomotíva Košice|SK
@@ -879,12 +917,14 @@ Uganda Badminton Association|UG|f
 UiSI|NO
 Union Aktiv Brigittenau|AT
 Uppåkra IF|SE
+US|NL
 USC Magdeburg|DE
 USV Potsdam|DE
 USV TU Dresden|DE
 Vancouver Lawn Tennis and Badminton Club|CA
 Varbergs Badmintonklubb|SE
 Västerås Badmintonförening|SE
+VELO|NL
 Vester Hassing Gymnastikforening|DK
 VfB Fallersleben|DE
 VfB Sennfeld 1923|DE
@@ -897,6 +937,7 @@ VfL Maschen|DE
 VfR Simmern|DE
 Viby Idrætsforening|DK
 Vivild Idrætsforening|DK
+VKH|NL
 Vorwärts Gronau|DE
 W&L|BE
 Walddörfer SV|DE
@@ -1222,6 +1263,7 @@ Fővárosi Tanács|HU
 Fővárosi Vízművek SK|HU
 Fraser and Neave SC|SG
 Frederikshavn BK|DK
+Gay Badminton Amsterdam|NL
 Ghent B. C.|BE
 Gibralflora|GB
 Gibralflora White|GB
@@ -1532,6 +1574,7 @@ Stanley Badminton Club|GB|f
 Start Club Sofia|BG
 Start Gdynia|PL
 Strasbourg Université Club|FR
+Stuban|NL
 Sudan Badminton Federation|SD|f
 Sunderland PBC|GB
 Super Stars Most|CZ

@@ -21,6 +21,7 @@ Offaly GAA|IE
 Roscommon GAA|IE
 Sligo GAA|IE
 Cork GAA|IE
+Derry GAA|GB
 Down GAA|GB
 Kildare GAA|IE
 Kilkenny GAA|IE
@@ -173,6 +174,7 @@ Adrigole GFC|IE
 Affane Cappoquin GAA|IE
 Aghabullogue GAA|IE
 Aghada GAA|IE
+Aghadrumsee St Macartan's GAC|GB
 Aghaloo O'Neills GAC|GB
 Aghamore GAA|IE
 Aghyaran St. Davog's GAC|GB
@@ -189,6 +191,7 @@ Annaghmore Pearses GFC|GB
 Annanough GAA|IE
 Annascaul GAA|IE
 Antrim county football team|IE
+Antrim county hurling team|GB
 Araglen GAA|IE
 Ardboe O'Donovan Rossa GAC|GB
 Ardclough GAA|IE
@@ -309,6 +312,7 @@ Beaufort GAA|IE
 Bective GFC|IE
 Belgooly GAA|IE
 Bellaghy GAC|GB
+Belnaleck Art McMurroughs GAC|GB
 Bennettsbridge GAA|IE
 Beragh Red Knights GAC|GB
 Bere Island GFC|IE
@@ -333,6 +337,7 @@ Brian Dillons GAA|IE
 Brick Rangers GAA|IE
 Brickey Rangers GAA|IE
 Bride Rovers GAA|IE
+Bright GFC|GB
 Broadford GAA|IE
 Brosna Gaels GAA|IE
 Brownstown Hurling Club|IE
@@ -376,6 +381,7 @@ Carrigaline GAA|IE
 Carrigdhoun GAA|IE
 Carrignavar GAA
 Carrigtwohill GAA|IE
+Carryduff GAC|GB
 Cashel King Cormacs GAA|IE
 Castleconnor GAA|IE
 Castledawson GAC|GB
@@ -400,6 +406,7 @@ Causeway GAA|IE
 Cavan county football team|IE
 Cavan county hurling team|IE
 Cavan Gaels GAA|IE
+Ceann Creige Hurling and Camogie Club|GB
 Celbridge GAA|IE
 Celtic Camogie Club|IE
 Charlestown Sarsfields GAA|IE
@@ -747,6 +754,7 @@ Kilbree GAA|IE
 Kilbrin GAA|IE
 Kilbrittain GAA|IE
 Kilcavan GAA|IE
+Kilclief Ben Dearg GAC|GB
 Kilcock GAA|IE
 Kilcommon GAA|IE
 Kilconieron GAA|IE
@@ -872,6 +880,7 @@ Lorrha-Dorrha GAA|IE
 Lough Lene Gaels GAA|IE
 Lough Rovers GAA
 Loughgiel Shamrocks GAC|IE
+Loughinisland GAC|GB
 Loughmacrory St. Teresa's GAC|GB
 Loughmore-Castleiney GAA|IE
 Loughrea GAA|IE
@@ -1071,6 +1080,7 @@ Ringtown GAA|IE
 Rinn Ó gCuanach CLG|IE
 Roanmore GAA|IE
 Robert Emmets GAA|IE
+Robert Emmets GAC Cushendun|GB
 Robert Emmetts GAA|IE
 Robert Emmetts GAA|GB
 Robertstown GAA|IE
@@ -1147,6 +1157,7 @@ St Brendan's GAA|IE
 St Brendan's GAA|GB
 St Brendan's Hurling Club|IE
 St Brigid's GAA|IE
+St Brigid's GAC Cloughmills|GB
 St Brigid's GFC|IE
 St Colmcilles GAA|GB
 St Enda's GAC|GB
@@ -1160,6 +1171,7 @@ St Lawrence's GAA|GB
 St Michael's GAA|IE
 St Oliver Plunkett's GAA|IE
 St Patrick's Carrickcruppen GFC|GB
+St Patrick's GFC, Donagh|GB
 St Patrick's, Greencastle GAC|GB
 St Paul's GFC, Lurgan
 St Vincent's GAA|IE
@@ -1216,6 +1228,7 @@ St. Thomas' GAA|IE
 Starlights GAA|IE
 Steelstown GAC|GB
 Stewartstown Harps GAC|GB
+Stirling Carrigans GFC|GB
 Strabane Sigersons GAC|GB
 Stradbally GAA|IE
 Straffan GFC|IE
@@ -1324,6 +1337,10 @@ Wolfe Tones GFC Drogheda
 Wolfe Tones na Sionna GAA|IE
 Youghal GAA|IE
 Young Irelands GAA|IE
+Antrim Senior Football Team|GB
+Antrim Senior Hurling Team|GB
+Armagh Senior Football Team|GB
+Armagh Senior Hurling Team|GB
 Bohermeen GAA|IE
 Carlow Senior Football Team|IE
 Carlow Senior Hurling Team|IE
@@ -1334,11 +1351,17 @@ Clare Senior Hurling Team|IE
 Cologne Celtics GAA|DE
 Cork Senior Hurling Team|IE
 Cumann Lúthchleas Gael Cárna/Caiseal|IE
+Derry Senior Football Team|GB
+Derry Senior Hurling Team|GB
 Donegal Senior Football Team|IE
 Donegal Senior Hurling Team|IE
+Down Senior Football Team|GB
+Down Senior Hurling Team|GB
 Dresden Hurling|DE
 Dublin Senior Hurling Team|IE
 Dunlavin GAA|IE
+Fermanagh Senior Football Team|GB
+Fermanagh Senior Hurling Team|GB
 Galway Senior Football Team|IE
 Galway Senior Hurling Team|IE
 Kerry Senior Football Team|IE
@@ -1372,6 +1395,8 @@ Sligo Senior Football Team|IE
 Sligo Senior Hurling Team|IE
 Tipperary Senior Football Team|IE
 Tipperary Senior Hurling Team|IE
+Tyrone Senior Football Team|GB
+Tyrone Senior Hurling Team|GB
 Waterford Senior Football Team|IE
 Waterford Senior Hurling Team|IE
 Westmeath Senior Football Team|IE

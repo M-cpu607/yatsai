@@ -216,6 +216,7 @@ Ungmennafélagið Stjarnan|IS
 VSG Altglienicke|DD
 Ajax Heroes|DK
 AS Otohô|CG
+Association néerlandaise de handball|NL|f|NHV
 Balonmano Remudas|ES
 Benfica Lisbonne|PT
 BM Bera Bera|ES
@@ -326,6 +327,7 @@ HC Zalău|RO
 Helsingør HF|DK
 HSG Düsseldorf|DE
 Hungarian Handball Federation|HU|f
+HV Sittardia|NL
 IK Skovbakken|DK
 IL Sandviken|NO
 Klaipeda Dragunas|LT
@@ -336,6 +338,7 @@ OGC Nice Côte d'Azur Handball|FR
 OSC Bremerhaven|DE
 Reinickendorfer Füchse|DE
 RK Poreč|HR
+RKHV Volendam|NL
 Sandefjord TIF|NO
 Sélestat Alsace Handball|FR
 Sola HK|NO
@@ -392,6 +395,7 @@ Helsinki IFK|FI
 HH Elite|DK
 HK Malmö|SE
 HSC 2000 Coburg|DE
+HV Aalsmeer|NL
 IK Heim|SE
 Initia Hasselt|BE
 IS Gota|SE
@@ -403,6 +407,7 @@ Kongsvinger IL|NO
 KS Azoty-Puławy|PL
 KS Warszawianka|PL
 Kyndil Tórshavn|DK
+Limburg Lions|NL
 London GD Handball Club|GB
 Lugi HB|SE
 Maccabi Rishon LeZion|IL
@@ -454,6 +459,7 @@ ASA Tel-Aviv|IL
 ASC Göttingen von 1846|DE
 Asker SK|NO
 Association qatarienne de handball|QA|f
+Bevo HC|NL
 BK-46 Karis
 BM Servigroup Benidorm|ES
 BNTU Minsk|BY
@@ -531,6 +537,7 @@ SønderjyskE Håndbold|DK
 SønderjyskE Herrehåndbold|DK
 Spono Nottwil Lucerne|CH
 Stal Mielec|PL
+SV Dalfsen|NL
 SV Henstedt-Ulzburg|DE
 SV Todesfelde|DE
 Sverresborg IF|NO
@@ -541,6 +548,7 @@ Tyresö Handboll|SE
 Vasas SC Handball|HU
 VfR Garching|DE
 Virum-Sorgenfri HK|DK
+VOC Amsterdam|NL
 Zarja Kaspija Astrakhan|RU
 ŽRK Metalurg Skopje|MK
 Aarhus United|DK
@@ -554,6 +562,7 @@ Associação Atlética de Águas Santas|PT
 Association sportive d'Hammamet|TN
 Athinaïkós|GR
 Avanti Lebbeke|BE
+Beekse Fusie Club|NL
 Belgrano San Nicolás|AR
 Bergen Håndball|NO
 Bergen Studentidrettslag|NO
@@ -588,6 +597,7 @@ Eiðis Bóltfelag|FO
 Eidsvold TF|NO
 Eintracht Hildesheim|DE
 El Jaish SC|QA
+Emmen en Omgeving|NL
 Eslövs IK|SE
 FC Bayern Munich handball team|DE
 Fédération américaine de handball|US|f
@@ -619,6 +629,7 @@ HC Eynatten-Raeren|BE
 HC Homiel|BY
 HC MŠK Považská Bystrica|SK
 HC Portovik|UA
+Hellas Den Haag|NL
 Hellerup IK|DK
 HRK Karlovac|HR
 HSG Raiffeisen Bärnbach/Köflach|AT
@@ -649,6 +660,7 @@ Mérignac Handball|FR
 Moelven IL|NO
 Montevideo Rowing Club|UY
 Nidelv IL|NO
+Niloc Amsterdam|NL
 Nilüfer Belediyespor|TR
 Nynäshamns IF|SE
 ØIF Arendal|NO
@@ -670,6 +682,7 @@ RK Ovce Pole Sveti Nikole|MK
 RK Proleter Zrenjanin|RS
 RK Radnički Kragujevac|RS
 RK Sutjeska Nikšić|ME
+RKHV Quintus|NL
 ROC Flémalle|BE
 Roter Stern Leipzig|DE
 RSV Mülheim|DE
@@ -912,6 +925,7 @@ Nordre Land IL|NO
 Nordreisa IL|NO
 Odder Håndbold|DK
 Olse Merksem Handbal Club|BE
+Olympia Hengelo|NL
 Önnereds HK|SE
 Örebro SK|SE
 Orkanger IF|NO
@@ -1019,6 +1033,7 @@ UK-51 Helsinki
 Union Beynoise|BE
 Union Mios-Biganos-Bègles Handball|FR
 UoIF Matteuspojkarna|SE
+V&L|NL
 Váci KSE|HU
 Vadmyra IL|NO
 Varhaug IL|NO
@@ -1307,6 +1322,9 @@ HSV Solingen-Gräfrath|DE
 HT Norderstedt|DE
 Hubo Handbal|BE
 HV Arena|BE
+HV Hurry-Up|NL
+HV Kwiek|NL
+HV Tachos Waalwijk|NL
 HV Uilenspiegel Wilrijk|BE
 ÍB Vestmannaeyja|IS
 Idrettslaget Leik|NO
@@ -1422,6 +1440,7 @@ Philippine Handball Federation|PH|f
 Piotrcovia Piotrków Trybunalski|PL
 Polizei SV Rostock|DE
 Port Saïd|EG
+PSV Eindhoven|NL
 Ramat Ha-Sharon HC|IL
 Randesund IL|NO
 Rapid Vienne
@@ -1495,6 +1514,7 @@ Spårvägens HF|SE
 SPD Radnički|RS
 SPE Strovolos Nicosie
 Spentrup IF|DK
+Sport Federatie Quintus|NL
 Sporting Clube da Horta|PT
 Sportunion Edelweiss Linz
 Sportvg Feuerbach|DE
@@ -1507,6 +1527,7 @@ Steigen SPK|NO
 Stockholms-Flottans IF|SE
 Strasbourg Eurométropole Handball|FR
 Supercoupe d'Afrique de handball féminin
+SV Gemini|NL
 SV Germania Obrigheim|DE
 SV Tanne Thalheim|DE
 Svendborg HK|DK
@@ -1583,6 +1604,7 @@ VOO HC Herstal-Flémalle ROC|BE
 Weißenfelser HV|DE
 Welta Mechelen|BE
 Westdeutscher Handball-Verband|DE|f
+Westfriesland SEW|NL
 Xico Andebol|PT
 Yalıkavakspor|TR
 Yellow Winterthur|CH
@@ -1607,18 +1629,25 @@ A.A.P.M. Vigili del Fuoco Siracusa
 A.M. Madeira Andebol SAD|PT
 A.S Dragon
 A.S. Polisport Siracusa|IT
+AAC 1899|NL
 Aalborg HK|DK
 AASI Håndbold|DK
+ABS Bathmen|NL
 AC Latsia Nicosia
 Academia|UA
 Académico do Funchal|PT
 AD Maravillas Benalmádena|ES
 AD Xiria|ES
 ADC Cátedra 70|ES
+Aeolus|NL
 Aetos Patras|GR
 Africa Sports
 AGU ADYIF Maïkop|RU
+AHC '31|NL
 AHC Dunărea Călărași|RO
+AHC Kolping|NL
+AHV Achilles|NL
+AHV Swift|NL
 Aigle sportif de Téboulba|TN
 Ajax Farum|DK
 AK 28|NO
@@ -1649,6 +1678,7 @@ Arminia Bielefeld
 AS Cannes Mandelieu Handball|FR
 AS Dumbea
 AS Faa'a
+ASC Najaden|NL
 ASD Capua Pallamano|IT
 ASD Pallamano Aretusa
 ASD Pallamano Musile 2006|IT
@@ -1681,6 +1711,7 @@ ASUL Vaulx-en-Velin|FR
 ASV Dachau|DE
 ASV Einigkeit Süchteln|DE
 ASV Senden|DE
+ASV UDI|NL
 Athletic Club de Boulogne-Billancourt|FR
 ATW Winterthur|CH
 Aunis HB La Rochelle-Périgny|FR
@@ -1689,6 +1720,7 @@ Avanti Femina Lebbeke|BE
 Avenir sportif de La Marsa|TN
 Avenir sportif sfaxien|TN
 Avtomobilist|UA
+AVV Andijk|NL
 AZS Uniwersytet Warszawski|PL
 AZS-AWFiS Gdańsk|PL
 B.S.B. Batumi
@@ -1710,6 +1742,7 @@ Bardu IL|NO
 Barkåker IF|NO
 Bassin Mussipontain Handball|FR
 Bavarian Handball Association|DE|f
+BDC '90|NL
 Békési FKC|HU
 Belassitza Petritch
 Belize Handball Federation|BZ|f
@@ -1785,6 +1818,7 @@ Byttorps IF|SE
 C.D. Exército
 C.S. Esercito Roma|IT
 C.S. Marítimo|PT
+Cabezota|NL
 Caen Handball|FR
 Cambodian Handball Federation|KH|f
 Cambridge University Handball Club|GB
@@ -1865,6 +1899,7 @@ CNOE Râmnicu Vâlcea|RO|a
 Cocody HBC
 Colegio Ward Handball|AR
 Colombes sportives de la Manouba|TN
+Combinatie '64|NL
 Commonwealth Handball Association||f
 Córdoba Balonmano|ES
 Coventry handball club
@@ -1889,12 +1924,16 @@ Daido Steel|JP
 Dalhems IF|SE
 Dameshandbalclub Aalst Sportief|BE
 De Gasperi Enna|IT
+De Gazellen|NL
+De Volewijckers|NL
 Debreceni Dózsa|HU
 Degernes Idrettslag|NO
+Des'72|NL
 Dessauer HV|DE
 Dessauer SV ZAB|DE
 Desselgemse HC|BE
 Detmolder Turnverein von 1860|DE
+DFS Arnhem|NL
 DHB Rotweiss Thun|CH
 DHT Middelkerke-Izegem|BE
 DJK Eintracht Coesfeld|DE
@@ -1909,6 +1948,8 @@ Dorica Pallamano Ancona|IT
 Drammen Kvinnehåndball|NO
 Dreux Athletic Club Handball|FR
 DSC Wanne-Eickel|DE
+DWS|NL
+Dynamico|NL
 Dynamo Riihimäki|FI
 E.G.S. Zafeirakis Naousas|GR
 Earth Friends BM|JP
@@ -1918,17 +1959,22 @@ Efterslægtens Boldklub|DK
 Egen Ungdoms- & Idrætsforening|DK
 Egge IL|NO
 Eikefjord IL|NO
+Eindhovense Handbal Vereniging|NL
 Eintracht Oberlübbe|DE
+Eksplosion '71|NL
 El Fouladh Sport|TN
 El Menzah Sport|TN
 El Wak Wings|GH
 Electro SC do Lobito
 Ellingsrud IL|NO
+Elsloo-Stein Combinatie '90|NL
+EMM Middelburg|NL
 Energiya Voronej|RU
 Entente amicale laïque Abbeville|FR
 Entente du Centre CLH|BE
 Entente Sportive Ain Touta|DZ
 Ereintza Eskubaloia|ES
+Eridos Hios Combinatie|NL
 Ermuko Errotabarri EKE|ES
 ES Nanterre Handball|FR
 Esbo Idrottsförening|FI
@@ -1942,6 +1988,7 @@ Estnische Frauen-Handballnationalmannschaft
 ESV Dresden|DE
 ESV Lok Meiningen|DE
 ESV Neuaubing|DE
+ESZV Oktopus|NL
 Ethiopian Handball Federation|ET|f
 Étoile sportive colombienne|FR
 Étoile sportive de Ghardimaou|TN
@@ -1978,6 +2025,7 @@ Fédération Nigérienne de Handball (FENIHAND)|NE|f
 Fédération Tahitienne de Handball|FR|f
 Fédération Vanuatuane de Handball|VU|f
 Fémina Grâce-Hollogne|BE
+Feyenoord Handball|NL
 Finneid IL|NO
 Fiorentina Handball|IT
 Fjellhug/Vereide IL|NO
@@ -1988,6 +2036,7 @@ Fon Idrettsforening|NO
 Foolad Mobarakeh Sepahan|IR
 Forsand IL|NO
 Førslev Idrætsforening|DK
+Fortes Venlo|NL
 Forus og Gausel IL|NO
 Fóti SE|HU
 Froland IL|NO
@@ -2019,6 +2068,7 @@ Gjøvik HK|NO
 Glomfjord IL|NO
 Gloppen HK|NO
 GO Gudme Svendborg TGI
+GOconnectIT/Fortissimo|NL
 Godøy Idrettslag|NO
 Gökstens BK|SE
 Gol IL|NO
@@ -2045,6 +2095,7 @@ Guyana Handball Federation|GY|f
 GW Landskrona HK|SE
 Gwangju Metropolitan City Corporation|KR
 Gyeongnam Development Corporation|KR
+Ha-STU|NL
 Hadsten Sports Klub|DK
 Halkbank Ankara
 Halmstad HP|SE
@@ -2053,7 +2104,10 @@ Hamburger Handball-Verband|DE|f
 Hammarby IF Handboll Dam|SE
 Handbal Club Argeș|RO
 Handbal Club Sibiu|RO
+Handbal Houten|NL
 Handbal Putte|BE
+HandbaL Venlo|NL
+Handbal Vereniging Zephyr|NL
 Handbalclub Duffel|BE
 Handbalclub Schoten|BE
 Handball Association of Hong Kong|CN|f
@@ -2096,6 +2150,7 @@ Handball SA|AU|f
 Handball Salerno|IT
 Handball Siena|IT
 Handball Sportunion Leoben|AT
+Handball Tilburg|NL
 Handball Villers 59|BE
 Handball-Verband Berlin|DE|f
 Handball-Verband Saar|DE|f
@@ -2121,6 +2176,7 @@ Haugen IL|NO
 Haugerud IF|NO
 Hauketo Idrettsforening|NO
 Hausbruch-Neugrabener Turnerschaft|DE
+Havas HC|NL
 Hazebrouck HB 71|FR
 Házená Kynžvart|CZ
 HB3M|FR
@@ -2157,6 +2213,7 @@ HC Odense|DK
 HC Old Blacks|BE
 HC Olimpus-85 Chișinău|MD
 HC Port Burgas|BG
+HC Posterholt|NL
 HC Riviera Chișinău
 HC Sachsen Neustadt-Sebnitz|DE
 HC San Giorgio Molteno
@@ -2166,15 +2223,18 @@ HC Svilengrad
 HC Teramo 2002|IT
 HC TuRa Bergkamen|DE
 HC Verviers|BE
+HC Vites'se|NL
 HC Westfalia Herne|DE
 HC Zlín|CZ
 HCA Lommel|BE
 Heidal IL|NO
+Heldia|NL
 Helgerød IL|NO
 Helsingborgs AIS|SE
 Helsingor IF|DK
 Hemnes IL|NO
 Herceg-Bosna Handball Association|BA|f
+Hercules'81|NL
 Hermes Den Haag
 Hernes IL|NO
 Herøya IF|NO
@@ -2190,6 +2250,8 @@ HG Hamburg-Barmbek|DE
 HG Norderstedt|DE
 HG Odense|DK
 HG Owschlag-Kropp-Tetenhusen|DE
+HHV Donar|NL
+HHV DSS|NL
 HHV Meeuwen|BE
 Hida Takayama Black Bulls Gifu|JP
 Hisingens HK
@@ -2266,15 +2328,56 @@ HSV Apolda|DE
 HSV Bad Blankenburg|DE
 HSV Minden-Nord|DE
 HSV Püttlingen|DE
+HSV Wasmeer|NL
 HT München|DE
 HTV Hemer|DE
 Hülser Sportverein|DE
 Husøy og Foynland IF|NO
 Hutnik Kraków|PL
+HV Alkmaar & Omstreken|NL
+HV Apollo '70|NL
+HV Berdos|NL
+HV BEVO|NL
+HV Blerick|NL
+HV Born|NL
+HV Brunssum|NL
+HV Bunschoten Spakenburg|NL
 HV Chemnitz|DE
+HV Con Zelo|NL
+HV Dongen|NL
+HV DOS|NL
+HV DOS '80|NL
+HV DVO|NL
+HV Foreholte|NL
+HV Gemini|NL
+HV Groene Ster|NL
+HV Gulpen|NL
+HV Huissen|NL
+HV Iason|NL
+HV Kerkrade|NL
+HV LimMid|NL
+HV Manual|NL
+HV Margraten|NL
+HV Marsna|NL
+HV Merefeldia|NL
+HV Nieuwegein|NL
+HV Olympia Bocholtz|NL
+HV Rapiditas|NL
+HV Savosa|NL
+HV Smurfen United|NL
+HV Stiens|NL
 HV Stuttgarter Kickers|DE
+HV Swift 2000|NL
 HV Vallendar|DE
+HV VELO|NL
+HV Ventura|NL
+HV VZV|NL
+HV Wijnandia|NL
+HV Wilskracht|NL
+HV ZAP|NL
 Hvarnes IL|NO
+HVC|NL
+HVV '70|NL
 Hyen IL|NO
 Idrætsforeningen Hasle Fuglebakken|DK
 Idrætsklubben Viking Rønne|DK
@@ -2404,6 +2507,7 @@ Le Pouzin Handball 07|FR
 Leeds Carnegie Handball Club|GB
 Lehrter SV|DE
 Leichlinger TV|DE
+Lemelerveldse Handbal Club|NL
 Lensbygda SK|NO
 Liechtensteiner Handball-Verband|LI|f
 Ligue de Handball de Martinique|FR|f
@@ -2417,6 +2521,7 @@ Lillesand IL|NO
 Lillestrøm HK|NO
 Lillestrøm Topphåndball|NO
 Lillpite IF|SE
+Limburg Wild Dogs|NL
 Linderud IL|NO
 LiT Handball NSM|DE
 Lødingen Idrettslag|NO
@@ -2443,6 +2548,7 @@ Manchester United
 Mantorps IF|SE
 Marnardal Idrettslag|NO
 Marshall Islands Handball Federation|MH|f
+Marsna Iason Combinatie|NL
 Massy Essonne Handball|FR
 Mastra IL|NO
 Mathopen IL|NO
@@ -2452,8 +2558,10 @@ Meble Wójcik Elbląg|PL
 Mecklenburger Stiere Schwerin|DE
 Meldal SK|NO
 Melhus/Gimse Håndballklubb|NO
+MenG Optimo|NL
 Metz Handball
 MHáK Martin|SK
+MHV '81|NL
 Midtbygdens IL|NO
 Mie Violet Iris|JP
 Miedź Legnica|PL
@@ -2489,6 +2597,7 @@ Namdalseid Idrettslag|NO
 Nancy Handball|FR
 Nannestad Idrettslag|NO
 National Academy of Handball|HU|a
+NEA Handbal|NL
 Nedre Sigdal IF|NO
 Neptun Końskie|PL
 Nerskogen Idrettslag|NO
@@ -2502,6 +2611,7 @@ NHHI|NO
 Niger United
 Nödinge SK Handboll|SE
 Noisy-le-Grand Handball|FR
+Nooit Ophouden Altijd Voorwaarts|NL
 Nordstrand Håndball|NO
 Nordstranda Idrettslag|NO
 Nore Neset IL|NO
@@ -2522,6 +2632,8 @@ Olimp Grodków|PL
 Olimpia La Salle|IT
 Olimpia Piekary Śląskie|PL
 Olimpia-Beskid Nowy Sącz|PL
+Oliveo Handbal|NL
+Olympia '89|NL
 Olympia HC|GB
 Olympic Catuvellauni|GB
 Olympique Club d'Alger|DZ
@@ -2612,6 +2724,7 @@ Red Star OJA|CI
 Renaissance de Berkane|MA
 Rennebu Idrettslag|NO
 Rheydter TV|DE
+RHV Snelwiek|NL
 Ribe HK|DK
 Rindal Idrettslag|NO
 Ring IL|NO
@@ -2622,6 +2735,7 @@ RK Buzet|HR
 RK Cepelin|ME
 RK Dalmatinka Ploče|HR
 RK Dračevo|MK
+RK Goirlese Handbalvereniging|NL
 RK Lipovac Vranjic|HR
 RK Orijent Rijeka|HR
 RK Pljevlja|ME
@@ -2629,6 +2743,8 @@ RK Radnicki Kragujevac
 RK Struga
 RK Varteks|HR
 RK Žito Prilep|MK
+RKSV Hercules|NL
+RKSV Trajectum ad Mosam|NL
 ROC Flémalle Mat.599|BE
 Rokometni klub Ajdovščina|SI
 Rokometni klub Arcont Radgona|SI
@@ -2645,6 +2761,8 @@ Rom Cri Brașov|RO
 Rombo Sports
 Rørvik Idrettslag|NO
 Rostocker HC|DE
+Rowah|NL
+RSC Animo|NL
 Ruch Chorzów|PL
 Ruislip Eagles Handball Club|GB
 Runar Sandefjord|NO
@@ -2682,11 +2800,13 @@ SC Riesa|DE
 SC Westfalia Kinderhaus|DE
 Schwaaner SV
 Scottish Handball Association|GB|f
+SDS '18|NL
 SE Beaune Handball|FR
 Seccio Esportiva Universitat D'Alacant|ES
 SEDALO|AR
 Selbjørn IL|NO
 Selbu IL|NO
+Selectie|NL
 Selfoss men's handball|IS
 Seoul Metropolitan Government|KR
 SFN Vechta|DE
@@ -2808,6 +2928,7 @@ SV 1860 Minden|DE
 SV 1946 Crumstadt|DE
 SV Allensbach|DE
 SV Anhalt Bernburg|DE
+SV Atomium '61|NL
 SV Aue Liebenau|DE
 SV Beckdorf|DE
 SV Blau-Weiß Dingden|DE
@@ -2815,6 +2936,7 @@ SV Blau-Weiß Hand|DE
 SV Chemie Guben|DE
 SV Chemnitz/Harthau|DE
 SV Concordia Staßfurt|DE
+SV De Lutte|NL
 SV Eintracht Dolberg|DE
 SV Fides St. Gallen
 SV Fun-Ball Dortelweil|DE
@@ -2826,8 +2948,13 @@ SV Mönkeberg|DE
 SV Motor Mickten-Dresden|DE
 SV Munster|DE
 SV Roland Belgern|DE
+SV Twello|NL
+SV Vilt|NL
+SV Voorwaarts|NL
 SV Warnemünde|DE
 SV Westerholt|DE
+SV Westsite|NL
+SV Zwolle|NL
 Sveio IL|NO
 Svendborg TGI|DK
 Sverresborg HK|NO
@@ -2835,6 +2962,7 @@ SVG Celle|DE
 SVH Kassel|DE
 SVO Innsbruck|AT
 Svorkmo/NOI|NO
+Swift Helmond|NL
 Sydals Håndboldklub|DK
 Százhalombattai KE|HU
 Szombathelyi KKA|HU
@@ -2861,6 +2989,7 @@ TGS Pforzheim|DE
 TGS Vorwärts Frankfurt|DE
 Thames HC|GB
 The Commonwealth of the Northern Mariana Islands Handball Federation|US|f
+The Flyers|NL
 The Terrace Hotels La Tida|JP
 Tiassalé HBC
 Timor Leste Handball Federation|TL|f
@@ -3041,11 +3170,13 @@ Universitatea Craiova|RO
 Université de Liège|BE
 Uppsala HK|SE
 Urædd Håndball|NO
+US|NL
 US Saintes HB|FR
 USAFA Team Handball|US
 USC Magdeburg|DE
 USV TU Dresden|DE
 Utah State Aggies Handball
+Utille Dulci Sport Vereent|NL
 Utleira IL|NO
 UTS-UC Hawks Handball Club|AU
 Vaaler IF|NO
@@ -3093,6 +3224,7 @@ Vinslövs HK|SE
 Viret Zawiercie|PL
 Visby IF Gute HK|SE
 Vitória F.C.|PT
+VKH|NL
 VKLSE Győr|HU
 Voo Royal Handball Club Grâce-Hollogne/Ans|BE
 Vorwärts Nordhorn|DE
@@ -3102,12 +3234,16 @@ Walddörfer SV|DE
 Wambeler SV|DE
 WAT Fünfhaus|AT
 Waterloo ASH|BE
+Watersley R+D Handball Team|NL
 Wermelskirchener TV|DE
 Weseler TV|DE
 West Point Team Handball
+White Demons|NL
 Widad Smara Handball|MA
 Wided sportif de Montfleury|TN
+Wijhe '92|NL
 Wing Orienteringsklubb|NO
+Wings Hermes Combinatie|NL
 Women's Handball Bundesliga|DE|f
 WSG Magdeburg-Reform|DE
 Yellow Red Koninklijke Voetbalclub Mechelen
@@ -3128,6 +3264,7 @@ Zeekstar Tokyo|JP
 ŽRK Split|HR
 ŽRK Trogir|HR
 ŽRK Žalec|SI
+Zwart-Wit Schinnen|NL
 Zwickauer HC Grubenlampe|DE
 Α.Ο. Κύδων Χανίων
 Γ.Σ.Σ. Ιδομενέας Γαλατά 1908|GR

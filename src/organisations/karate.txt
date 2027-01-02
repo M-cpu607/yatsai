@@ -65,6 +65,7 @@ Karate India Organisation|IN|f
 Karate klub Ljubišnja|BA
 Kyokushin-kan|JP
 Mongolian Karate-do Federation|MN
+MSV Zeemacht|NL
 Pakistan Karate Federation|PK|f
 Polish Karate Federation|PL|f
 Real Federación española de karate y disciplinas asociadas|ES|f
@@ -111,6 +112,7 @@ International Karate Organization World Zen-Kyokushin|JP
 Kampfkunst Kollegium|DE|f
 Karate Association of India|IN|f
 Karate ohne Grenzen|DE
+Karate-do Bond Nederland|NL|f
 Karlstad karateförening|SE
 Kazakhstan Karate-do Federation|KZ|f
 Kime Aalter|BE

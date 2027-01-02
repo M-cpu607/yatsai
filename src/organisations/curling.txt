@@ -107,6 +107,7 @@ Curling Club New Wave|IT
 Curling Club Olimpia|IT
 Curling Club Tofane|IT
 Curling Club Tre Cime|IT
+Curling Club Utrecht|NL
 Curling Pilipinas|PH|f
 CurlON|CA|f
 Curlsask||f
@@ -172,6 +173,8 @@ Milwaukee Curling Club|US
 Minnesota Curling Association|US|f
 Mountain Pacific Curling Association|US|f
 Nanaimo Curling Club|CA
+Nederlands curlingteam|NL
+Nederlandse Curling Bond|NL|f
 New Brunswick Curling Association
 Newfoundland and Labrador Curling Association||f
 Newtonmore Curling Club Hut|GB

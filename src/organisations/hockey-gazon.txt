@@ -46,6 +46,7 @@ Buckeyes d'Ohio State|US
 Estudiantes de Río Cuarto|AR
 Football Club de Lyon|FR
 Gimnasia y Esgrima de Buenos Aires|AR||GEBA
+HBS-Craeyenhout|NL
 Racing Club de France|FR||RCF
 SCC Berlin|DE||SCC
 Stade français|FR
@@ -65,6 +66,7 @@ Club de Campo Villa de Madrid|ES
 Deportivo Maipú|AR
 Hockey India|IN|f|HI
 Terrapins du Maryland|US
+Amsterdamsche Hockey & Bandy Club|NL
 Carrasco Polo Club|UY
 Club Egara|ES
 Club Universitario de Buenos Aires|AR
@@ -82,6 +84,7 @@ Club Atlético Provincial|AR
 Club Atlético Quilmes (Mar del Plata)|AR
 Club San Albano|AR
 Grunwald Poznań|PL
+HC Rotterdam|NL
 Hindú Club|AR
 Pakistan Hockey Federation|PK|f
 Swedish Bandy Association|SE|f
@@ -96,7 +99,12 @@ Der Club an der Alster|DE
 Düsseldorfer SC 1899|DE
 Ethnikos Piraeus|GR
 Fédération allemande de hockey|DE|f
+H.O.C. Gazellen-Combinatie|NL
+Haagsche Delftsche Mixed Hockey Club|NL
 Harvestehuder THC|DE
+HC 's-Hertogenbosch|NL
+HC Bloemendaal|NL
+HC Klein Zwitserland|NL
 Huracán Las Heras|AR
 IK Göta|SE
 Jockey Club Rosario|AR
@@ -109,6 +117,7 @@ R. Beerschot HC|BE
 Royal Léopold Club|BE
 Saint-Germain-en-Laye Hockey Club|FR
 Sports universitaires de l'Ontario|CA|f
+SV Kampong|NL
 Argentine Hockey Confederation|AR|f
 Asociación Deportiva Francesa|AR
 Association royale belge de hockey|BE|f
@@ -128,10 +137,12 @@ Club San Cirano|AR
 Club San Luis|AR
 Cyprus Hockey Association|CY|f
 England Hockey|GB|f
+Fédération des Pays-Bas de hockey|NL|f
 Freiburger Turnerschaft von 1844|DE
 Grange Hockey Club|GB
 Grove Menzieshill Hockey Club|GB
 HC Donchanka|RU
+HC Oranje-Rood|NL
 Hockey Club Roma|IT
 HTC Uhlenhorst Mülheim|DE
 Instonians RFC|IE
@@ -149,6 +160,7 @@ Real Club Jolaseta|ES
 Rot-Weiss Köln|DE
 Royal Daring Hockey Club|BE
 Southgate Hockey Club|GB
+Stichtse Cricket en Hockey Club|NL
 Surbiton Hockey Club|GB
 Swedish Hockey Association|SE|f
 Tala Rugby Club|AR
@@ -218,6 +230,7 @@ MTV Braunschweig|DE
 Münchner SC|DE
 Old Georgian Club|AR
 Pembroke Wanderers Hockey Club|IE
+Pinoké|NL
 Punjab Warriors|IN
 Real Federación Española de Hockey|ES|f
 Real Sociedad de Tenis de La Magdalena|ES
@@ -260,7 +273,9 @@ Banco Rugby Club|AR
 Bangalore Hi-Fliers|IN
 Bangladesh Hockey Federation|BD|f
 Basler Hockey Club 1911
+BHC Overbos|NL
 Bramfelder SV|DE
+Bredasche Hockey en Bandy Club|NL
 Calgary Dinos|CA
 Campana Boat Club|AR
 Canterbury Hockey Club|GB
@@ -290,6 +305,8 @@ Corinthian Hockey Club|IE
 Cöthener Hockeyclub|DE
 Crefelder HTC|DE
 CUS Bologna|IT
+De Kieviten|NL
+Delftsche Studenten HC|NL
 Delhi SG Pipers
 Dürkheimer HC|DE
 Eagles Hockey Club
@@ -308,10 +325,16 @@ Gintra–Strektė–Universitetas|LT
 Gladbacher HTC|DE
 Gordonians Hockey Club|GB
 Górnik Katowice|PL
+Graspiepers|NL
 Great Britain Hockey||f
+Harlinger Mixed Hockey Club|NL
 Havant Hockey Club|GB
 HC Kilppari|FI
+HC Montfoort|NL
 HC Rotweiss Wettingen|CH
+HC Tilburg|NL
+HH & CC HDS|NL
+Hilversumsche Mixed Hockey Club|NL
 Hockey Cernusco|IT
 Hockey Club Genova|IT
 Hockey Club Liguria|IT
@@ -322,21 +345,27 @@ Hockey Femminile Libertas San Saba|IT
 Hockey Femminile Lorenzoni|IT
 HSG Universität Greifswald|DE
 HTC Schwarz-Weiss Bonn|DE
+Huizer Hockey Club|NL
 Hurling Club|AR
 Hyderabad Sultans|IN
 Hyderabad Toofans
 Indonesian Hockey Association|ID|f
 Iran Hockey Federation|IR|f
+JHC Stix|NL
 Junior Futbol Club|ES
 Karlsruher Turnverein 1846|DE
 KL Hockey Club|MY
 Klipper THC|DE
 La Rasante|BE
+Laren Mixed Hockey Club|NL
 Leicester Hockey Club|GB
 Limburger HC|DE
 Maratha Warriors|IN
 Marista Rugby Club|AR
 Maybank HC|MY
+MHC Leeuwarden|NL
+MHC Lelystad|NL
+MHC Woerden|NL
 Mohun Bagan AC|IN
 Monte Grande Rugby Club|AR
 MSC Sumchanka|UA
@@ -344,6 +373,7 @@ Namibia Hockey Union|NA|f
 New South Wales Waratahs|AU
 New Zealand Hockey Federation|NZ|f
 Nigeria Hockey Federation|NG|f
+NMHC Nijmegen|NL
 Northern Cavaliers|PK
 Odisha Warriors
 Olympique lillois|FR
@@ -357,6 +387,8 @@ Portuguese Field Hockey Federation|PT|f
 Potsdamer Sport-Union|DE
 R. Uccle Sport|BE
 Ranchi Royals|IN
+Ring Pass Delft|NL
+RKHV Union|NL
 Romanian Field Hockey Federation|RO|f
 Royal Baudouin Hockyclub|BE
 Royal Moroccan Hockey Federation|MA|f
@@ -374,6 +406,7 @@ Savona Hockey Club|IT
 SC Stroitel Brest|BY
 Shan-e-Punjab|PK
 Sindh Qalanders|PK
+Sneeker Mixed Hockey Club|NL
 Società Hockey Paolo Bonomi|IT
 Società Italiana di Tiro a Segno|AR
 Soorma Hockey Club
@@ -391,6 +424,7 @@ TeamBath|GB
 Teddington Hockey Club|GB
 Tenaga Nasional Berhad HC|MY
 Terengganu Hockey Team|MY
+THC Hurley|NL
 Three Rock Rovers Hockey Club|IE
 Tigres Rugby Club|AR
 TSV Mannheim|DE
@@ -402,14 +436,25 @@ University of Birmingham Hockey Club|GB
 University of Exeter Hockey Club|GB
 UP Rudras
 Valley Hockey Club|AU
+Xenios|NL
+ZSV Schaerweijde|NL
 Политотдел|SU
 Abant İzzet Baysal University SK|TR
 Aberdeen University Hockey Club
+AC & HC VVV|NL
 Acme Chattogram|BD
+AHC IJburg|NL
+Alkmaarse Mixed Hockey Club|NL
+Almeerse Hockey Club|NL
 American Eagles field hockey|US
 American Samoa Field Hockey Association|US|f
+Amersfoortse Mixed Hockey Club|NL
+AMHC FIT|NL
+AMHC Westerpark|NL
 Annadale Hockey Club|IE
 Antrim Hockey Club|GB
+Apeldoornse Mixed Hockey Club|NL
+Arnhemse Hockey Club|NL
 Ártabro Hockey Club|ES
 Arubaanse Mixed Hockey Club
 Ashmoor Hockey Club|GB
@@ -417,6 +462,8 @@ Asociación Atlético Boxing Club|AR
 Asociación de Ex-Alumnos del Colegio de La Salle|AR
 Athletic Coruña H.C.|ES
 Auckland women's field hockey team|NZ
+B.H.V. Push|NL
+Baarnse MHV|NL
 Barford Tigers Hockey Club|GB
 Barnes Hockey Club
 Belgium Red Giants|BE
@@ -424,6 +471,7 @@ Ben Rhydding Hockey Club|GB
 Bishop's Stortford Hockey Club|GB
 Blackheath Hockey Club|GB
 Blyde River Bunters
+BNMHC Zwart-Wit|NL
 Boston University Terriers field hockey|US
 Bowdon Club
 Bowdon Hockey Club|GB
@@ -441,11 +489,13 @@ Buerscher Hockey-Club|DE
 Bulgarian Hockey Federation|BG|f
 Butterfly Roma Hockey & Cricket Club|IT
 C.H. Cidade de Ourense|ES
+Cadetten Hockey Club|NL
 California Golden Bears field hockey|US
 Cambridge City Hockey Club|GB
 Canberra Chill|AU
 Canterbury|NZ
 Caroline Springs Hockey Club|AU
+Catwijck|NL
 Central|NZ
 Central Falcons|NZ
 Centre Colonels|US
@@ -454,6 +504,7 @@ Chichester Hockey Club|GB
 Chinese Taipei Hockey Association|TW|f
 Church of Ireland Hockey Club|IE
 Città del Tricolore|IT
+Civicum|NL
 Clifton Hockey Club|GB
 Cliftonville Hockey Club|IE
 Clontarf Hockey Club|IE
@@ -467,33 +518,46 @@ Coca-Cola Red Sparks|JP
 Colby Mules|US
 Collegians|IE
 Cork Harlequins HC
+Culemborgse Mixed Hockey Club|NL
 CUS Bologna Hockey|IT
 CUS Cagliari Hockey|IT
 CUS Catania Hockey|IT
 CUS Padova Hockey|IT
 CUS Pisa Hockey|IT
 CUS Torino Hockey|IT
+D.H.C. Hudito|NL
 Dabang Mumbai|IN
 Davis & Elkins Senators field hockey|US
+DDHC|NL
+De Hopbel|NL
 Deeside Ramblers Hockey Club|GB
 Defensores de Glew|AR
 Delhi Waveriders|IN
 Delhi Wizards|IN
 Dender Hockey|BE
 DeTas-Yayasan Pahang
+Deventer Hockey Vereniging|NL
+DHC Drienerlo|NL
 Dieppe université club hockey|FR
+DMHC Shinty|NL
+Doetinchemse Hockey Club|NL
 Doncaster Hockey Club|GB
 Doncaster Hockey Club|AU
+Doornse Hockey Club|NL
+Dordrechtse Mixed Hockey Club|NL
 Drakensberg Dragons
 Duke Blue Devils field hockey|US
 Dundee Wanderers HC
 Dundee Wanderers Hockey Club|GB
+E.S.H.V. Don Quishoot|NL
 Ealing Hockey Club|GB
 East Antrim Hockey Club|IE
 East Gippsland Hockey Association|AU
 East Region Hockey Association|GB|f
 Edinburgh University Hockey Club|GB
+EHC Prinses Wilhelmina|NL
 Eintracht Braunschweig
+Enschede Hockey Association|NL
 Erskine Stewart's Melville Hockey Club
 ESV Dresden|DE
 EuroHockey Club Trophy
@@ -509,35 +573,127 @@ Firebrands Hockey Club|GB
 FMGM Monarchs Hockey Club|GB
 Gaviria Hockey Club|ES
 Gentofte Hockey Klub|DK
+GHBS|NL
+GHC Rapid|NL
+GHHC Groningen|NL
 GHK Hockey Club|GB
 Glasgow University Hockey Club
 Glasgow Western LHC|GB
 Gloucester City Hockey Club|GB
+GMHC Gouda|NL
+Goese MHC|NL
 Golden Gate Gladiators|ZA
+Gooische Hockey Club|NL
+Goorse Mixed Hockey Club|NL
 Gordon-North Sydney Hockey Club|AU
 Grammarians HC
 Grange Royals Hockey Club|AU
 Grasshopper Club
 Grêmio Interlagos|BR
+Gron.Studs|NL
+Groningsche Cricket en Hockey Club|NL
+GZG Hardenberg|NL
+H.C. de Haaskamp|NL
+H.C.C. Groen-Geel|NL
+Haackey|NL
 Hampstead & Westminster Hockey Club|GB
 Harborne Hockey Club
 Haszten Kirol Elkartea|ES
+Hattemse Mixed Hockey Club|NL
 Hauraki Mavericks
 Havering Hockey Club|GB
 HC 1970 Bolevec|CZ
+HC Alkemade|NL
+HC AMVJ|NL
+HC Ares|NL
+HC Athena|NL
+HC Barendrecht|NL
+HC Bedum|NL
+HC Berlicum|NL
+HC Boekel|NL
 HC Bohemians
+HC Capelle|NL
+HC Cranendonck|NL
+HC De Hondsrug|NL
+HC De Meeuwen|NL
+HC Derby|NL
+HC Druten|NL
+HC Eelde|NL
+HC Eemsmond|NL
+HC Eemvallei|NL
+HC Eersel|NL
+HC Eindhoven|NL
 HC Essen 1899|DE
+HC Etten-Leur|NL
+HC Feijenoord|NL
+HC Geldermalsen|NL
+HC Gemert|NL
+HC Gilze-Rijen|NL
+HC Gorssel/Epse|NL
+HC Grave|NL
+HC Haarlem|NL
+HC Heeswijk Dinther Loosbroek|NL
+HC Helmond|NL
+HC Hilvarenbeek|NL
+HC Hoeksche Waard|NL
+HC Holten|NL
+HC Hoogeveen|NL
+HC Horst|NL
+HC Houten|NL
+HC Kampen|NL
 HC Kassel|DE
 HC Kopenhagen
+HC Kromme Rijn|NL
+HC Leerdam|NL
+HC Liempde|NL
+HC Mierlo|NL
+HC Mill|NL
+HC Mistral|NL
+HC Naarden|NL
+HC Nieuwkoop|NL
+HC Nijkerk|NL
 HC Nizjni Novgorod
+HC Nova|NL
+HC Nuenen|NL
+HC Nuth|NL
+HC Oirschot|NL
 HC Olympia|BE
+HC Overbetuwe|NL
+HC Peel en Maas|NL
+HC Pijnacker|NL
+HC Prinsenbeek|NL
 HC Red Sox
+HC Rijnvliet|NL
+HC Schiedam|NL
+HC Scoop|NL
+HC Twente|NL
+HC UNO|NL
+HC Voorne|NL
+HC Waddinxveen|NL
+HC Wageningen|NL
+HC Walcheren|NL
+HC Wateringse Veld|NL
+HC Winsum|NL
+HC Ypenburg|NL
+HC Zeewolde|NL
+HC Zevenbergen|NL
+HC Zwolle|NL
+HCAS|NL
+HCGO|NL
+HCHN|NL
+HCM Arnhem|NL
+HCOIJ|NL
+HCRB|NL
+HCSO|NL
 Helensburgh Hockey Club|GB
 Hermes Ladies' Hockey Club|IE
+HIC|NL
 Hightown HC
 Hightown Hockey Club|GB
 Hillhead Hockey Club|GB
+Hisalis|NL
 HK Velenje|SI
+Hockeer|NL
 Hockey Association of Malawi|MW|f
 Hockey Association of Zimbabwe|ZW|f
 Hockey Club Bondeno|IT
@@ -547,24 +703,52 @@ Hockey Club Excelsior Pola|IT
 Hockey Club Melbourne|AU
 Hockey Club Tevere Eur|IT
 Hockey Club Trieste|IT
+Hockey Club Uden|NL
 Hockey Club Valenciennes|FR
+Hockey Club Winschoten|NL
 Hockey Femminile Mori Villafranca|IT
 Hockey Geelong||f
+Hockey Geldrop|NL
+Hockey Heeze|NL
 Hockey India League Governing Council|IN
 Hockey Prato Valchisone|IT
 Hockey Queensland||f
 Hockey Team Bologna|IT
 Hockey Verein Schwenningen|DE
+Hockey Vereniging Assen|NL
+Hockey Vereniging Zevenaar|NL
 Hockey Victoria||f
 Hockey Villafranca|IT
 Hockey WA
 Hockey-Club Hannover|DE
+Hockeyclub Alphen|NL
+Hockeyclub Bakel|NL
+Hockeyclub Delfshaven|NL
+Hockeyclub Delta Venlo|NL
+Hockeyclub Geel-Zwart|NL
+Hockeyclub Schouwen-Duiveland|NL
+HOD|NL
 Hong Kong Hockey Association|CN|f
 Hounslow & Ealing Hockey Club
 Hounslow Hockey Club|GB
+HSC Hermes|NL
 HSG Uni Rostock|DE
 HT-85|FI
+HTC Son|NL
 HTC Würzburg|DE
+HV Abcoude|NL
+HV Berkel en Rodenrijs|NL
+HV Bleiswijk|NL
+HV De Terriërs|NL
+HV Dorsteti|NL
+HV Meerssen|NL
+HV Mijdrecht|NL
+HV MYRA|NL
+HV Spijkenisse|NL
+HV Victoria|NL
+HV Weert|NL
+HV Westland|NL
+IJsseloever|NL
 Iluro Hoquei Club|ES
 Indian Gymkhana Hockey Club|GB
 Indiana Hoosiers field hockey|US
@@ -580,21 +764,32 @@ Jockey Club Tucumán|AR
 Karnataka Lions|IN
 Kazakhstan Hockey Federation|KZ|f
 Keçiören Bağlumspor|TR
+KHC Strawberries|NL
+KMHC Waalwijk|NL
 Københavns Hockeyklub|DK
 Korea Hockey Association|KR|f
+Kromhouters|NL
 Lafayette Leopards field hockey|US
 Lancaster Bible Chargers|US
 Lara Wavre Hockey Club
 Le Touquet AC hockey|FR
 Leeds Hockey Club|GB
+Leidse Studs|NL
+LHC Roomburg|NL
 Lindum Hockey Club|GB
 Línia 22 Hoquei Club|ES
 LKS Gąsawa|PL
 Llanishen & Caerphilly Hockey Club
+Lochemse Hockey Club|NL
+Loenense Mixed Hockey Club|NL
+LOHC|NL
 Loreto Hockey Club|IE
 Louisville Cardinals field hockey|US
+LSC Alecto|NL
 Lytham St Annes Hockey Club|GB
+Maastrichtse Hockey Club|NL
 Macau Esporte Clube (hóquei sobre grama)|BR
+Madese Hockey Club|NL
 Madikwe Rangers
 Maids of the Mountain Hockey Club|IE
 Mapungubwe Mambas|ZA
@@ -603,15 +798,94 @@ Maropeng Cavemen|ZA
 Maryland Terrapins field hockey|US
 Melbourne University Hockey Club|AU
 Melton Hockey Club|AU
+Meppeler Hockey Vereniging|NL
 Mercy Mavericks|US
 Metro Express Barishal
+MHC Alliance|NL
+MHC Almelo|NL
+MHC Amstelveen|NL
+MHC Barneveld|NL
+MHC Bemmel 800|NL
+MHC Bennebroek|NL
+MHC Berkel Enschot|NL
+MHC Best|NL
+MHC Beuningen|NL
+MHC Bommelerwaard|NL
+MHC Buitenhout|NL
+MHC Castricum|NL
+MHC Dalfsen|NL
+MHC Dash|NL
+MHC De Dommel|NL
+MHC De Holestick|NL
+MHC De Kikkers|NL
+MHC De Mezen|NL
+MHC De Reigers|NL
+MHC De Warande|NL
+MHC de Westerduiven|NL
+MHC DES|NL
+MHC Deurne|NL
+MHC Dieren|NL
+MHC Drunen|NL
+MHC Ede|NL
+MHC Emmen|NL
+MHC Epe|NL
+MHC Fletiomare|NL
+MHC Flevoland|NL
+MHC Forescate|NL
+MHC Goirle|NL
+MHC HBS|NL
+MHC Heerhugowaard|NL
+MHC Heesch|NL
+MHC HOCO|NL
+MHC Hoevelaken|NL
+MHC Krimpen|NL
+MHC Lemmer|NL
+MHC Leusden|NL
+MHC Liberty|NL
+MHC Maarn|NL
+MHC Muiderberg|NL
+MHC Nieuwegein|NL
+MHC Nunspeet|NL
+MHC Olympia|NL
+MHC Ommen|NL
+MHC Oosterbeek|NL
+MHC Oss|NL
+MHC Oudenbosch|NL
+MHC Purmerend|NL
+MHC Rapide|NL
+MHC Roden|NL
+MHC Rosmalen|NL
+MHC Sint-Oedenrode|NL
+MHC Soest|NL
+MHC Steenwijk|NL
+MHC Tempo|NL
+MHC Teteringen|NL
+MHC Udenhout|NL
+MHC Uitgeest|NL
+MHC Venray|NL
+MHC Vianen|NL
+MHC Voorhout|NL
+MHC Weesp|NL
+MHC Westerkwartier|NL
+MHC Wijchen|NL
+MHC Zoetermeer|NL
+MHC Zutphen|NL
+MHV DVS|NL
+MHV Evergreen|NL
+MHV Forcial|NL
+MHV Maarssen|NL
 Miami RedHawks field hockey|US
 Michigan State Spartans field hockey|US
 Michigan Wolverines field hockey|US
 Midland Regional Hockey Association|GB|f
 Midlands|NZ
+Mixed Hockey Club Daring Veendam|NL
+Mixed Hockey Club HDL|NL
+Mixed Hockeyclub MEP|NL
+MMHC Voordaan|NL
 Monarch Padma
 Moorebank Liverpool District Hockey Club|AU
+MOP|NL
 Mossley Hockey Club|IE
 Mountain Pacific Sports Federation|US|f
 Mumbai Magicians|IN
@@ -623,6 +897,8 @@ NEOhc|BE
 Neston HC
 New Hampshire Wildcats field hockey|US
 New South Wales Arrows|AU
+NHC De IJssel|NL
+Noordwijkse Hockey Club|NL
 North Carolina Tar Heels field hockey|US
 North Down Hockey Club|IE
 North Harbour|NZ
@@ -633,9 +909,11 @@ Northern Tridents|NZ
 Northland|NZ
 Northwestern Wildcats field hockey|US
 Nottingham Hockey Club|GB
+NSHC Apeliotes|NL
 NSW Pride
 NT Stingers
 Odisha Hockey Team|IN
+OHC Bully|NL
 Ohio State Buckeyes field hockey|US
 Old Alex Hockey Club|IE
 Old Cranleighan Hockey Club|GB
@@ -646,6 +924,7 @@ Old Lions Rugby Club|AR
 Old Loughtonians Hockey Club|GB
 Olton & West Warwickshire HC|GB
 Olton & West Warwickshire Hockey Club|GB
+Ommoordse Mixed Hockeyclub|NL
 Orange River Rafters
 Oxford Hawks Hockey Club|GB
 Oxted Hockey Club
@@ -667,18 +946,26 @@ Princeton Tigers field hockey|US
 Qormi Hockey Club|MT
 Queen's University Hockey Club
 Queensland Blades|AU
+Qui Vive|NL
+Quick Stick|NL
+QZ|NL
 Ranchi Rays|IN
 Ranchi Rhinos|IN
 Rassemblement Hockey Club|IT
 Real Sociedad|ES
 Repton Hockey Club|GB
+RHC Concordia|NL
 RHC Verviers|BE
+RHV Leonidas|NL
 Rhythm Grodno|BY
 Richmond Hockey Club|GB
 Richmond Spiders field hockey|US
+Rijswijksche Hockey Club|NL
 Rivier Raiders|US
+RMHC De Pelikaan|NL
 Rock Gunners HC|GB
 Romford Hockey Club|GB
+Rood-Wit|NL
 Royal Baudouin THC|BE
 Royal Hockey Club Namur|BE
 Royal Orée|BE
@@ -687,23 +974,31 @@ Royal Victory HC|BE
 Rupayan City Cumilla
 Russian Field Hockey Federation|RU|f
 Rutgers Scarlet Knights field hockey|US
+S.H.C. Scoop|NL
 Saint Joseph's Hawks field hockey|US
 Salisbury Hockey Club|GB
+Sallandse Mixed Hockey Club|NL
 Sardinero HC|ES
+Saxenburg|NL
 SC Alstertal-Langenhorn|DE
+Schoonhovense Mixed Hockey Club|NL
 Sevenoaks Hockey Club|GB
 SG Rotation Prenzlauer Berg|DE
 Sheffield Hockey Club|GB
 Sheffield University Bankers Hockey Club|GB
 Šiauliai Ginstrektė|LT
 Singapore Hockey Federation|SG|f
+Sjinborn|NL
 Slavia Hradec Králové
 Sliema Hotsticks Hockey Club|MT
+SMHC Magnus|NL
 Sociedade Germânia|BR
 Solomon Islands Hockey Association||f
+Souburgh|NL
 South Saxons Hockey Club|GB
 Southern Alpiners
 Southern Counties Hockey Association|GB|f
+Spandersbosch|NL
 Spartak Moscou|RU
 Spencer Hockey Club|GB
 Sporting Club Abbeville|FR
@@ -711,14 +1006,19 @@ Sri Lanka Hockey Federation|LK|f
 Stade Lausanne
 Stade lavallois omnisports|FR
 Stourport Hockey Club|GB
+Studenten Hockey Vereniging Tilburg|NL
 Sutton Coldfield HC
 Sutton Coldfield Hockey Club|GB
+SV Phoenix|NL
+SVHC Dopie|NL
 Swansea Hockey Club|GB
 Swansea LHC
 Syracuse Orange field hockey|US
 Syro-lebanese Club of Buenos Aires|AR
 Team Bath Buccaneers Hockey Club|GB
+Tegelse Hockey Club|NL
 Temple Owls field hockey|US
+Tempo '34|NL
 Thailand Hockey Association|TH|f
 Three Rock Rovers HC
 Timperley Hockey Club|GB
@@ -740,16 +1040,24 @@ University of Bristol Hockey Club
 University of Nottingham Hockey Club
 University of Queensland Hockey Club|AU
 University of St Andrews Hockey Club|GB
+Upward|NL
 Urheiluseura Hatsina|FI
 Urú Curé Rugby Club|AR
 USA Field Hockey|US|f
+Utrechtse Studenten Hockey Club|NL
 Uttar Pradesh Wizards|IN
 Vanuatu Hockey Federation||f
 Vermont Catamounts field hockey|US
+VHC Twello|NL
 Victorian Vipers|AU
 Villa Primrose|FR
 Vilnius HFTC
 Virginia Cavaliers field hockey|US
+Vlijmense Mixed Hockey Club|NL
+VMHC Basko|NL
+VMHC Cartouche|NL
+VMHC Pollux|NL
+VMHC Spitsbergen|NL
 VSK Technika Brno|CZ
 VSK Technika Brno, oddíl pozemního hokeje|CZ
 WA Thundersticks|AU
@@ -761,18 +1069,24 @@ Wapping Hockey Club|GB
 Warta Poznań
 Watsonian Hockey Club|GB
 Waverley Hockey Club|AU
+Were Di Tilburg|NL
 West Chester Golden Rams field hockey|US
 West District Hockey|GB|f
 West Hockey Association|GB|f
 Westdeutscher Hockey-Verband|DE|f
 Western Province Cricket Club|ZA
 Western Samoa Hockey Association||f
+WFHC Hoorn|NL
+WMHC Avanti|NL
 Woking Hockey Club|GB
 Wrest Point Tassie Van Demons
 Yale Bulldogs field hockey|US
 Yayasan Negeri Sembilan HC|MY
 YMCA Hockey Club|IE
 Yorkshire Hockey Association|GB|f
+Zandvoortsche Hockey Club|NL
+ZHC de Kraaien|NL
+Zundertse Hockey Club|NL
 ККНАУ-КРАУСС|UA
 Лекс-Навігатор-ШВСМ|UA
 Олімпік-ШВСМ-ВДТУ|UA

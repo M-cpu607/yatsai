@@ -1238,5 +1238,7 @@
 "C'est une adresse personnelle. Il faut celle que ton club t'a donnée.": "É um endereço pessoal. É preciso o que o teu clube te deu.",
 "Cette adresse sert déjà pour un autre compte.": "Este endereço já é usado noutra conta.",
 "Cette adresse sert déjà pour un compte Yatsai.": "Este endereço já é usado numa conta Yatsai.",
-"L'adresse n'a pas été changée. Réessaie.": "O endereço não foi alterado. Tenta novamente."
+"L'adresse n'a pas été changée. Réessaie.": "O endereço não foi alterado. Tenta novamente.",
+"Ton badge vaut pour {0}, le club de cette adresse. Ton profil l'indique maintenant.": "O teu selo vale para {0}, o clube deste endereço. O teu perfil já o indica.",
+"Adresse confirmée par code, mais ce nom de domaine existe depuis moins d'un an. Appelle le club avant de vérifier.": "Endereço confirmado por código, mas este domínio existe há menos de um ano. Liga ao clube antes de verificar."
 }

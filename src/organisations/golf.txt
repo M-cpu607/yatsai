@@ -218,6 +218,7 @@ UNC Greensboro Spartans|US
 Valhalla Golf Club|US
 AIK Golf|SE
 American Junior Golf Association|US
+Amsterdam Old Course|NL
 Antwerp International Golf & Country Club Rinkven|BE
 ASEAN PGA Tour||f
 Ashgrove Golf Club|AU
@@ -252,6 +253,7 @@ Cosmopolitan Club|IN
 Crail Golfing Society|GB
 CUS Bologna|IT
 Dalton State Roadrunners|US
+De Zuid Limburgse Golf- en Countryclub Wittem|NL
 Delsjö Golf Club|SE
 Dinard Golf|FR
 DLF Golf and Country Club|IN
@@ -282,6 +284,7 @@ Fulford Golf Club|GB
 Glamorganshire Golf Club|GB
 Glendower Golf Club|ZA
 Golden Bears et Pandas de l'Alberta|CA
+Golf & Country Club Lauswolt|NL
 Golf Australia|AU|f
 Golf Canada|CA|f
 Golf Club 7 Fontaines|BE
@@ -301,14 +304,23 @@ Golf Union of Wales|GB|f
 Golf- und Land-Club Berlin-Wannsee|DE
 Golfclub Bad Kissingen|DE
 Golfclub Bergisch Land|DE
+Golfclub Efteling|NL
+Golfclub Gaasterland|NL
 Golfclub Hannover|DE
+Golfclub Houtrak|NL
+Golfclub Kralingen|NL
 Golfclub Maastricht|BE
 Golfclub München Eichenried|DE
 Golfclub Teutoburger Wald|DE
+Golfclub Wouwse Plantage|NL
+Golfclub Zeegersloot|NL
+Golfvereniging Albatross|NL
+Golfvereniging Het Rijk van Margraten|NL
 Grønmo GK|NO
 Hamilton Golf and Country Club|CA
 Haparanda Golfklubb|FI
 Hills Golf Club|SE
+Hilversumsche Golf Club|NL
 Honourable Company of Edinburgh Golfers|GB
 Horsforth Golf Club|GB
 Huntingdale Golf Club|AU
@@ -316,8 +328,10 @@ Huyton & Prescot Golf Club|GB
 Ilkley Golf Club|GB
 Invercargill Golf Club|NZ
 Japan Golf Association|JP|f
+Kennemer Golf & Country Club|NL
 Kikuoka Country Club|LU
 Kodaikanal Golf Club|IN
+Koninklijke Haagsche Golf & Country Club|NL
 Kristianstad Golf Club|SE
 Kungsängen Golf Club|SE
 La Cantera Golf Club|US
@@ -345,6 +359,8 @@ Murcar Links Golf Club|GB
 Nairn Golf Club|GB
 National Golf Resort Golf Club|LT
 New Ross Golf Club|IE
+Noord-Brabantsche Golfclub Toxandria|NL
+Noord-Nederlandse Golf & Country Club|NL
 Oakdale Golf & Country Club|CA
 Oakley Country Club|US
 Ohio State University Golf Club|US
@@ -371,9 +387,12 @@ Real Federación Española de Golf|ES|f
 Renaissance Club|GB
 Renfrew Golf Club|GB
 Richmond Golf Club|GB
+Rijswijkse Golfclub|NL
 Rivermead Golf Club|CA
+Riverside Golf Club|NL
 Robert Trent Jones Golf Club|US
 Rosedale Golf Club|CA
+Rosendaelsche Golfclub|NL
 Royal Ascot Golf Club|GB
 Royal Belfast Golf Club|GB
 Royal Cape Golf Club|ZA
@@ -419,11 +438,13 @@ The Gallery Golf Club|US
 The Golf Club at Dove Mountain|US
 The Grange Golf Club|AU
 The Hong Kong Golf Association|CN|f
+The International|NL
 The International Golf Club|US
 The National|BE
 The New Golf Club|GB
 The St Rule Club|GB
 The Wisley Golf Club|GB
+Tierra del Sol Resort, Spa & Country Club|NL
 Torekovs GK|SE
 TPC Eagle Trace|US
 TPC of Louisiana|US
@@ -439,10 +460,12 @@ Vasatorps GK|SE
 Vesper Country Club|US
 Vistahermosa Golf Club|ES
 Walton Heath Golf Club|GB
+Wassenaarse Golfclub Rozenstein|NL
 Waverley Country Club|US
 Wenvoe Castle Golf Club|GB
 Western Carolina Catamounts|US
 Western Gailes Golf Club|GB
+Westfriese Golfclub|NL
 Westmount Golf & Country Club|CA
 Weston Golf and Country Club|CA
 Whitchurch Golf Club|GB
@@ -452,6 +475,7 @@ Woodhall Spa Golf Club|GB
 Wynn Golf & Country Club|US
 Yale Bulldogs men's golf|US
 Yyteri Golf Club|FI
+ZSV Schaerweijde|NL
 A6 GK|SE
 Aalborg Golf Klub|DK
 Aberdare Golf Club|GB
@@ -469,6 +493,7 @@ Algonquin Golf Club|US
 Alice Springs Golf Club|GB
 Alternative Golf Association|US
 Alto Golf and Country Club|PT
+Amsterdamse Golf Club|NL
 Anderson Ravens and Lady Ravens|US
 Ångermanlands golfdistriktsförbund|SE
 Apawamis Club|US
@@ -622,6 +647,9 @@ Dalarnas golfdistriktsförbund|SE
 Danish Golf Union|DK|f
 Dansk Golf Union|DK
 Darling Downs Golf Association
+De Goese Golf|NL
+De Noordhollandse Golfclub|NL
+De Texelse Golfclub|NL
 De Zalze Golf Club|ZA
 Deepdale Golf Club|US
 Denbigh Golf Club|GB
@@ -632,6 +660,7 @@ Deutscher Minigolfsport Verband|DE|f
 Dewstow Golf Club|GB
 Djursholms GK|SE
 Dodge City Conquistadors|US
+Domburgsche Golf Club|NL
 Dornick Hills Golf & Country Club|US
 Dothan National Golf Club|US
 Drammen Golfklubb|NO
@@ -650,6 +679,7 @@ East Tennessee State Buccaneers men's golf|US
 Eastern Florida Titans|US
 Eastern Michigan Eagles women's golf|US
 Ebotse Golf & Country Estate|ZA
+Edese Golf Club|NL
 Eisenhower Golf Club|US
 Ekwanok Country Club|US
 Elie Golf Club|GB
@@ -658,6 +688,7 @@ Elm Park Golf Club|IE
 Emerald Valley Golf Club|US
 Emmaboda GK|SE
 Engadine Golf Club|CH
+Engelenburg Golf & Country Club|NL
 English Golf Union|GB|f
 English Turn Golf & Country Club|US
 English Women's Golf Association|GB|f
@@ -723,12 +754,21 @@ Glenelg Golf Club|AU
 Glenmarie Golf and Country Club|MY
 Gog Magog Golf Club|GB
 Golden Elephant Club|CN
+Golf & Country Club Capelle a/d IJssel|NL
+Golf & Country Club Herkenbosch|NL
+Golf & Country Club Hooge Graven|NL
 Golf & Country Club Schönenberg|CH
+Golf & Country Club Winterswijk|NL
+Golf & Countryclub 't Sybrook|NL
 Golf & Countryclub De Palingbeek|BE
+Golf & Countryclub Geijsteren|NL
 Golf Barrière de Deauville|FR
 Golf Barrière de Saint-Julien|FR
 Golf Blue Green Durbuy|BE
 Golf Club Bad Ragaz|CH
+Golf Club BurgGolf Gendersteyn Veldhoven|NL
+Golf Club BurgGolf Purmerend|NL
+Golf Club BurgGolf Wijchen|NL
 Golf Club de Genève|CH
 Golf Club de Lausanne|IT
 Golf Club de Lyon|FR
@@ -739,6 +779,7 @@ Golf Club Mergelhof|BE
 Golf Club Montreux|CH
 Golf Club Nimes Campagne|FR
 Golf Club Praha|CZ
+Golf Club Prise d'Eau|NL
 Golf Club Stará Boleslav|CZ
 Golf Club Třinec|CZ
 Golf Coaches Association of America|US
@@ -765,6 +806,7 @@ Golf des Alpes|FR
 Golf du Bernalmont|BE
 Golf du Mont Garni|BE
 Golf du Vaudreuil|FR
+Golf Duinzicht|NL
 Golf Gerre Losone|CH
 Golf Henri-Chapelle|BE
 Golf Park Tervuren|BE
@@ -773,16 +815,51 @@ Golf Queensland|AU
 Golf Saskatchewan||f
 Golf Terramar|ES
 Golf und Land Club Köln|DE
+Golfbaan Delfland|NL
+Golfcentrum Amsteldijk|NL
+Golfclub Almeerderhout|NL
+Golfclub Anderstein|NL
+Golfclub Broekpolder|NL
+Golfclub Brunssummerheide|NL
+Golfclub Cromstrijen|NL
+Golfclub De Breuninkhof|NL
+Golfclub De Compagnie|NL
+Golfclub De Dommel|NL
+Golfclub De Haar|NL
+Golfclub De Heelsumse|NL
+Golfclub De Hoge Kleij|NL
+Golfclub De Hooge Bergsche|NL
+Golfclub De Kurenpolder|NL
+Golfclub De Lage Mors|NL
+Golfclub De Semslanden|NL
+Golfclub Dirkshorn|NL
+Golfclub Dorhout Mees|NL
+Golfclub Flevoland|NL
 Golfclub Föhrenwald|AT
+Golfclub Grevelingenhout|NL
 Golfclub Gstaad - Saanenland|CH
+Golfclub Harderwold|NL
+Golfclub Havelte|NL
+Golfclub Kleiburg|NL
+Golfclub Landgoed Bergvliet|NL
+Golfclub Martensplek|NL
+Golfclub Oude Maas|NL
 Golfclub Paramaribo|SR
+Golfclub Princenbosch|NL
 Golfclub Schloss Ebreichsdorf|AT
+Golfclub Spaarnwoude|NL
+Golfclub Veldzijde|NL
+Golfclub Welschap|NL
 Golfforum Lummen|BE
 Golfing Union of Ireland|IE|f
 Golfklubben Hvide Klit|DK
+Golfpark Almkreek|NL
 Golfplatz Schloss Schönborn|AT
+Golfsociëteit De Lage Vuursche|NL
 Golfverband Liechtenstein|LI
+Golfvereniging Edda Huzid|NL
 Göteborgs GK|SE
+Goyer Golf & Country Club|NL
 Graceland Yellowjackets|US
 Gramacho|PT
 Grayhawk Golf Club|US
@@ -792,6 +869,8 @@ GSI|NO
 Guildford Golf Club|GB
 Gunnarns GK|SE
 Gustavsviks GK|SE
+H.C.C. Groen-Geel|NL
+Haarlemmermeersche Golfclub|NL
 Hacienda Riquelme Golf Resort|ES
 Hallands golfdistriktsförbund|SE
 Hamburger Golf Club|DE
@@ -800,10 +879,13 @@ Harpenden Common Golf Club|GB
 Hartford Hawks men's golf|US
 Hartlepool Golf Club|GB
 Harvard Crimson men's golf|US
+Hattemse Golf & Country Club|NL
 Hawks Nest Golf Club|AU
+Heemskerkse Golfclub|NL
 Helsinki Golf Club|FI
 Heron Bay Golf Club|US
 Herzoglicher Golfclub Oberhof|DE
+Het Rijk van Nijmegen|NL
 HIFK Golf|FI
 High Meadows Country Club|US
 Highland Meadows Golf Club|US
@@ -863,6 +945,7 @@ Kent State Golden Flashes men's golf|US
 Kent State Golden Flashes women's golf|US
 Kentucky Wildcats men's golf|US
 Kentucky Wildcats women's golf|US
+Keppelse Golfclub|NL
 Killarney Country Club|ZA
 Killarney Golf & Fishing Club|IE
 Kilmarnock (Barassie) Golf Club|GB
@@ -894,8 +977,11 @@ Las Brisas Golf|ES
 Las Vegas National Golf Club|US
 LBV Phönix von 1903|DE
 Lee Flames|US
+Leender Golfclub Haviksoord|NL
 Lees–McRae Bobcats|US
 Leeton Soldiers Golf Club|AU
+Leeuwarder Golfclub De Groene Ster|NL
+Leidschendamse GV Leeuwenbergh|NL
 Leighton Buzzard Golf Club|GB
 Leopard Creek Club Golf|ZA
 Lewis Flyers|US
@@ -908,6 +994,7 @@ Linköping Golf Club
 Linna Golf Club|FI
 Llanwern Golf Club|GB
 Llanymynech Golf Club|GB
+Lochemse Golf & Country Club De Graafschap|NL
 Locust Hill Country Club|US
 Løgstør Golfklub|DK
 Losby Golf and Country Club|NO
@@ -996,6 +1083,7 @@ Nchanga Golf Club|ZM
 NCR Country Club|US
 Ndola Golf Club|ZM
 Nebraska Cornhuskers men's golf|US
+Nederlandse Golf Federatie|NL|f
 Nefyn & District Golf Club|GB
 Nevada Wolf Pack men's golf|US
 New Haven Country Club|US
@@ -1007,7 +1095,9 @@ Newburgh On Ythan Golf Club|GB
 Newbury & Crookham Golf Club|GB
 NHHI|NO
 Nicholls Colonels men's golf|US
+Nijmeegs Studenten Golf Genootschap|NL
 Nkana Golf Club|ZM
+Noordwijkse Golfclub|NL
 Norr- och Västerbottens golfdistriktsförbund|SE
 Norrmjöle GK|SE
 North Berwick Golf Club|GB
@@ -1022,6 +1112,7 @@ Northwestern Wildcats women's golf|US
 Notre Dame Fighting Irish men's golf|US
 Notts Golf Club|GB
 Nova Southeastern Sharks women's golf|US
+Nunspeetse Golfvereniging De Verwaeyde Sandbergen|NL
 Nuuk Golfklub|GL
 Nyköpings GK|SE
 Oak Hill Golf Club|US
@@ -1042,6 +1133,8 @@ Old Warson Country Club|US
 Old Waverly Golf Club|US
 Ole Miss Rebels men's golf|US
 Olgiata Golf Club|IT
+Oosterhoutse Golf Club|NL
+Open Golfclub Olympus|NL
 Oppenheimer Park Golf Club|ZA
 Oral Roberts Golden Eagles men's golf|US
 Örbyhus GK|SE
@@ -1168,6 +1261,7 @@ Royal Winchester Golf Club|GB
 Royale Jakarta Golf Club|ID
 Rustenburg Golf Club|ZA
 Salems Golfklubb|SE
+Sallandsche Golfclub 'de Hoek'|NL
 San Diego State Aztecs men's golf|US
 San Diego State Aztecs women's golf|US
 San Diego Toreros men's golf|US
@@ -1262,6 +1356,7 @@ The Cardinal at Saint John’s Resort|US
 The Club at Chatham Hills|US
 The Club at Snoqualmie Ridge|US
 The Country Club|PH
+The Dutch|NL
 The Els Club at Copperleaf|ZA
 The Estancia Club|US
 The Golf Club of Dallas|US
@@ -1302,6 +1397,7 @@ Tulane Green Wave women's golf|US
 Tulsa Golden Hurricane men's golf|US
 Tulsa Golden Hurricane women's golf|US
 Turun Ratagolfseura|FI
+Twentsche Golfclub|NL
 U. S. Kids Golf|US
 UAB Blazers men's golf|US
 UCF Knights men's golf|US
@@ -1317,6 +1413,7 @@ USC Trojans men's golf|US
 USC Trojans women's golf|US
 UT Southern FireHawks|US
 UTEP Miners men's golf|US
+Utrechtse Golfclub De Pan|NL
 Vaal de Grace Golf Estate|ZA
 Vallda Golf & Country Club
 Vanderbilt Commodores men's golf|US
@@ -1329,6 +1426,7 @@ Västmanlands golfdistriktsförbund|SE
 VCU Rams men's golf|US
 Veckefjärdens GC|SE
 Vellinge GK|SE
+Veluwse Golf Club|NL
 Vereinigung clubfreier Golfspieler|DE
 Vetlanda Golfklubb|SE
 Victoria Golf Club|AU
@@ -1379,6 +1477,7 @@ Wynyard Golf Club|GB
 Yale Golf Team|US
 Yarra Yarra Golf Club|AU
 Yokoya golf association|JP
+Zandvoortse Golfclub Sonderland|NL
 Zürich Golf & Country Club|CH
 الاتحاد السعودي للجولف|SA|f
 日光カンツリー倶楽部|JP
@@ -1397,6 +1496,7 @@ Aylesbury Vale Golf Club|GB
 Bala Golf Club|GB
 Balgowlah Golf Club|AU
 Berliner Golf Club Gatow e.V.
+Best Golf & Country Club|NL
 Bhubaneswar Golf Club|IN
 Blinn Buccaneers|US
 Boise State Broncos men's golf|US
@@ -1406,6 +1506,7 @@ Brighton Lakes Recreation & Golf Club|AU
 British Steel (Port Talbot) Golf Club|GB
 Builth Wells Golf Club|GB
 Bukit Pandawa Golf & Country Club|ID
+BurgGolf St. Nicolaasga|NL
 Château des Vigiers Golf Club|FR
 Clemson Tigers women's golf|US
 Club de Golf La Cañada|ES
@@ -1419,12 +1520,16 @@ Creighton Bluejays men's golf|US
 Crowlands Heath Golf Club|GB
 Dale Hill Golf Club|GB
 Damme Golf & Country Club|BE
+De Waterlandse Golfclub|NL
 Delgany Golf Club|IE
 Denham Golf Club|GB
 Denver Pioneers women's golf|US
 DePauw Tigers men's golf|US
+Drentsche Golf & Country Club|NL
+Drentse Golfclub De Gelpenberg|NL
 Dullatur Golf Club|GB
 Duquesne Dukes men's golf|US
+Dutch Golf Bokhorst|NL
 East Carolina Pirates women's golf|US
 Empordà Golf Resort|ES
 Fairbanks Golf & Country Club|US
@@ -1436,12 +1541,17 @@ Fortwilliam Golf Club|GB
 Galashiels Golf Club|GB
 Galgorm Castle Golf Club|GB
 Georgetown Hoyas women's golf|US
+Golf & Country Club De Tongelreep|NL
+Golf & Country Club Liemeer|NL
+Golf & Countryclub 't Kruisselt|NL
+Golf Club BurgGolf Zoetermeer|NL
 Golf club Ca' della Nave|IT
 Golf Club della Montecchia|IT
 Golf Club Garlenda|IT
 Golf Club Hardenberg|DE
 Golf Club Krivaja|BA
 Golf Club Le Robinie|IT
+Golf Club Meerssen|NL
 Golf de la Côte d'Argent|FR
 Golf de la Wantzenau|FR
 Golf de Pléneuf-Val-André|FR
@@ -1451,14 +1561,33 @@ Golf du Gouverneur|FR
 Golf du Lys Chantilly|FR
 Golf Sant Marc Puigcerdà|ES
 Golf- und Landclub Schloss Liebenstein|DE
+Golfbaan De Stok|NL
 Golfclub Augsburg|DE
+Golfclub de Gulbergen|NL
+Golfclub De Haenen|NL
+Golfclub De Scherpenbergh|NL
+Golfclub DeNeBa|NL
 Golfclub Haan-Düsseltal|DE
 Golfclub Heidelberg-Lobenfeld|DE
 Golfclub Hofgut Praforst|DE
 Golfclub Kaiserhöhe|DE
+Golfclub Kromme Rijn|NL
+Golfclub Midden-Brabant|NL
 Golfclub Mudau|DE
+Golfclub Oostburg|NL
+Golfclub Riel|NL
+Golfclub Roobeek|NL
+Golfclub Rosmalen|NL
+Golfclub Roxenisse|NL
+Golfclub Stippelberg|NL
 GOLFCLUB Storådalen|DK
+Golfclub Zwolle|NL
 Golfverband Berlin-Brandenburg|DE|f
+Golfvereniging AMVJ|NL
+Golfvereniging De Woeste Kop|NL
+Golfvereniging Golfhorst|NL
+Golfvereniging Reymerswael|NL
+Golfvereniging Spandersbosch|NL
 Gonzaga Bulldogs women's golf|US
 Green Lakes State Park Golf Club|US
 Haninge GK|SE
@@ -1502,6 +1631,7 @@ Nova Southeastern Sharks men's golf|US
 Ogbomosho Golf Club|NG
 Oklahoma City Stars men's golf|US
 Oklahoma Panhandle State Aggies men's golf|US
+Orange All Stars|NL
 Ormeau Golf Club|GB
 Österreichischer Golf-Verband|AT
 Pinehurst Golf & Country Club|TH
@@ -1512,6 +1642,7 @@ RAE Golf Club|AU
 Ranfurly Castle Golf Club, Golf Course Road, Bridge of Weir|GB
 Rayfield Golf Club|NG
 Real Club de Golf Guadalmina|ES
+Rijsbergse Golfclub De Turfvaert|NL
 Riverside Golf Club|ID
 Royal Homburger Golf Club 1899 e. V.|DE
 Ruthin-Pwllglas Golf Club|GB
@@ -1546,10 +1677,12 @@ UNC Greensboro Spartans women's golf|US
 Union House, Royal Burgess Golf Course, Whitehouse Road, Barnton, Edinburgh|GB
 UPDF golf club|UG
 Ushuaia Golf Club|AR
+Utrechtse Golfclub Amelisweerd|NL
 UTSA Roadrunners men's golf|US
 Virginia Wesleyan Marlins men's golf|US
 Virginian Golf Club|US
 Wixen|DE
 Xavier Musketeers men's golf|US
 Yale Bulldogs women's golf|US
+Zaanse Golf Club|NL
 福崎東洋ゴルフ倶楽部|JP

@@ -65,6 +65,7 @@ Asia Pacific Lacrosse Union||f
 ATV Leipzig 1845|DE
 Blaze d'Atlanta|US
 Budapest Blax Lacrosse|HU
+Buggenhout Lacrosse|NL
 Caribous de Québec|CA
 Cobras de Charlotte|US
 Crescent Athletic Club|US
@@ -160,6 +161,7 @@ Drexel Dragons men's lacrosse|US
 Duke Blue Devils men's lacrosse|US
 Duke Blue Devils women's lacrosse|US
 Durham University Men’s Lacrosse Club|GB
+Dutch Lacrosse Association|NL|f
 Emmanuel Lions|US
 English Lacrosse Association|GB|f
 Fairfield Stags men's lacrosse|US
